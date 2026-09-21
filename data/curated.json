@@ -1803,22 +1803,26 @@
     },
     {
       "id": "curated/news/south-whitehall-pa-104",
-      "name": "Proposed data center — South Whitehall Township",
-      "operator": null,
-      "lat": 40.61001,
-      "lng": -75.55559,
+      "name": "Project Atlas — Edged hyperscale campus (South Whitehall Township)",
+      "operator": "Edged",
+      "lat": 40.63867,
+      "lng": -75.54915,
       "city": "South Whitehall Township",
       "state": "PA",
       "status": "planned",
       "capacity_mw": null,
-      "operator_type": "unknown",
+      "area_sqft": 1500000,
+      "operator_type": "colocation",
       "purpose": "speculative",
-      "workload": "general",
-      "confidence": "low",
-      "summary": "A data center proposed in South Whitehall Township (Lehigh County), Pennsylvania, near Allentown. Plans were revised in spring 2026 amid local review; operator and scale not yet confirmed. Coordinates approximate.",
-      "website": null,
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "'Project Atlas' — a proposed ~406-acre hyperscale data center campus in South Whitehall Township (Lehigh County), Pennsylvania, adjacent to Parkland High School and now led by developer Edged (Edged US / Edged Energy). The current plan calls for three data center buildings of ~500,000 sq ft each (~1.5M sq ft) sited about 1,700 ft from the high school — scaled back from a December 2025 submission of six buildings and 5M+ sq ft. The developer touts ~$9B of private investment, ~280 permanent jobs, ~$16.5M a year in taxes and a 48-month build. The township is reviewing a third plan submission after earlier rounds drew hundreds to meetings; in September 2026 residents demanded a formal public hearing before any approval, citing traffic, noise and road strain, and told CBS they are 'here for the long fight'. No tenant, power capacity or timeline has been disclosed. Coordinates approximate (Parkland High School, next to the site).",
+      "website": "https://projectatlaspa.com/",
       "sources": [
-        "https://www.wfmz.com/"
+        "https://www.cbsnews.com/philadelphia/news/data-centers-south-whitehall-township-pennsylvania-fight/",
+        "https://www.lehighvalleypublicmedia.org/news/local/residents-push-for-public-hearing-as-south-whitehall-takes-new-look-at-hyperscale-data-center/",
+        "https://www.wfmz.com/news/area/lehighvalley/lehigh-county/allentown-area/data-center-developer-touts-economic-benefits-of-proposed-atlas-campus-south-whitehall-community-pushes-back/article_06a6803a-36f4-41c8-ab57-0f15ae32ec29.html",
+        "https://www.parklandsd.org/about-us/atlas-data-center"
       ]
     },
     {
@@ -4744,14 +4748,15 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A site/development plan application filed with the City of North Port on July 20, 2026 (one night before the City Commission discussed a moratorium) was made public on Aug 28, 2026 when a confidentiality agreement expired: North Port Holdings 300, LLC (principal Avi Peretz of Valley Stream, NY, who bought the parcels in Nov 2022) proposes seven data center buildings totaling ~896,000 sq ft (including ~123,000 sq ft of office) with generator and mechanical yards on ~112 acres southwest of Yorkshire Street and east of Oleander Drive, north of I-75, within a ~282-acre 'Deep Park' mixed-use concept near the Orange Hammock Wildlife Management Area; ~4.6 acres of wetland impact. City staff found the application deficient and are awaiting a response. On Aug 31, 2026 commissioners passed 4–1 on first reading a retroactive 18-month moratorium, amended so the pending application can continue review but cannot receive final approval; second reading is set for Sept 22, 2026. Sarasota County separately blocked hyperscale data centers for at least a year in July 2026. Highly contested and may not proceed; coordinates are the North Port city centroid (approximate).",
+      "summary": "A site/development plan application filed with the City of North Port on July 20, 2026 (one night before the City Commission discussed a moratorium) was made public on Aug 28, 2026 when a confidentiality agreement expired: North Port Holdings 300, LLC (principal Avi Peretz of Valley Stream, NY, who bought the parcels in Nov 2022) proposes seven data center buildings totaling ~896,000 sq ft (including ~123,000 sq ft of office) with generator and mechanical yards on ~112 acres southwest of Yorkshire Street and east of Oleander Drive, north of I-75, within a ~282-acre 'Deep Park' mixed-use concept near the Orange Hammock Wildlife Management Area; ~4.6 acres of wetland impact. City staff found the application deficient and are awaiting a response. On Aug 31, 2026 commissioners passed 4–1 on first reading a retroactive 18-month moratorium, amended so the pending application can continue review but cannot receive final approval; second reading is set for Sept 22, 2026. Sarasota County separately blocked hyperscale data centers for at least a year in July 2026. On Sept 3, 2026 the commission held an expert workshop on data center energy, water and infrastructure impacts (with Florida Power & Light and the Peace River Manasota Regional Water Supply Authority) to another packed City Hall, with dozens of residents pressing for answers on water and power. Highly contested and may not proceed; coordinates are the North Port city centroid (approximate).",
       "website": null,
       "sources": [
         "https://www.winknews.com/news/charlotte/new-plans-reveal-7-building-north-port-data-center/article_4efbb479-72ac-4844-9289-c2dca6e4822f.html",
         "https://www.sarasotamagazine.com/news-and-profiles/2026/09/north-port-data-center-moratorium-commissioner-meeting",
         "https://www.yoursun.com/northport/news/proposed-north-port-data-center-location-found/article_0526ec19-4ab2-4f57-96a6-a8707b7de5d3.html",
         "https://wslr.org/north-port-schedules-data-center-moratorium-vote/",
-        "https://www.mysuncoast.com/2026/07/09/sarasota-county-blocks-hyperscale-data-centers-least-one-year/"
+        "https://www.mysuncoast.com/2026/07/09/sarasota-county-blocks-hyperscale-data-centers-least-one-year/",
+        "https://www.mysuncoast.com/2026/09/03/north-port-workshop-looks-impact-proposed-data-center/"
       ]
     },
     {
@@ -5035,17 +5040,20 @@
       "city": "Tonganoxie",
       "state": "KS",
       "status": "planned",
-      "capacity_mw": null,
+      "capacity_mw": 1200,
       "operator_type": "unknown",
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "'Project BlueStem' — a proposed hyperscale AI data center campus by Cloverleaf Infrastructure on ~1,000 acres of the former Tailgate Ranch south of Tonganoxie in Leavenworth County, Kansas. Heavily contested: a 90-day county moratorium on data center applications lapsed in August 2026 after commissioners declined to extend it, then officials reversed course days later and moved to slow the project until a new commission is seated in January 2027; opposition group Citizens Against BlueStem has retained counsel and is preparing a legal challenge. Early-stage and strongly contested; coordinates approximate (Tonganoxie).",
+      "summary": "'Project BlueStem' — a proposed hyperscale AI data center campus by Cloverleaf Infrastructure on ~1,000 acres of the former Tailgate Ranch south of Tonganoxie in Leavenworth County, Kansas, near the Tonganoxie Business Park and within roughly 1–1.5 miles of the town's elementary and middle schools and a nursing home. Heavily contested: a 90-day county moratorium on data center applications lapsed in August 2026 after commissioners declined to extend it, then officials reversed course days later and moved to slow the project until a new commission is seated in January 2027; opposition group Citizens Against BlueStem has retained counsel and is preparing a legal challenge. In September 2026 Cloverleaf resubmitted a larger plan that roughly doubles the requested power draw to up to ~1.2 GW and adds an on-site natural-gas power plant (the capacity figure here is that requested power demand, not confirmed IT load). On Sept 16, 2026 more than 1,000 people (about 1,100 signed in) packed a special Leavenworth County Commission meeting at the Tonganoxie fairgrounds, with public comment running overwhelmingly against the project. Early-stage and strongly contested; coordinates approximate (Tonganoxie).",
       "website": null,
       "sources": [
         "https://www2.ljworld.com/news/general-news/2026/aug/13/leavenworth-co-officials-reverse-course-slow-down-on-data-center-proposed-for-site-near-tonganoxie/",
         "https://www.tonganoxiemirror.com/news/2026/aug/12/leavenworth-county-commission-lifts-moratorium-on-data-center-by-3-2-vote/",
-        "https://www.kcur.org/politics-elections-and-government/2026-08-14/leavenworth-county-kansas-data-center"
+        "https://www.kcur.org/politics-elections-and-government/2026-08-14/leavenworth-county-kansas-data-center",
+        "https://www2.ljworld.com/news/general-news/2026/sep/18/more-than-1000-people-attend-tonganoxie-meeting-to-oppose-proposed-data-center/",
+        "https://www.kshb.com/news/local-news/1-100-turn-out-at-meeting-wednesday-against-project-bluestem-data-center-proposal-in-tonganoxie-kansas",
+        "https://hoodline.com/2026/09/tonganoxie-neighbors-brace-as-data-center-plan-doubles-its-power-demand/"
       ]
     },
     {
@@ -5759,7 +5767,7 @@
     },
     {
       "id": "curated/news/st-lucie-county-fl-willow-lakes-285",
-      "name": "Proposed data center — Willow Lakes site, western St. Lucie County",
+      "name": "Project Neptune — Willow Lakes site, western St. Lucie County (Fort Pierce)",
       "operator": null,
       "lat": 27.44671,
       "lng": -80.32561,
@@ -5771,10 +5779,12 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Willow Lakes LLC, owner of ~203 acres at West Midway Road and Interstate 95 in western St. Lucie County, filed a rezoning application in June 2026 to move ~174 acres to light-industrial use, stating it intends to develop a data center on the rezoned portion (reported Aug 31, 2026). No operator, capacity or timeline has been disclosed, and nearby residents have raised concerns about the rural character of the area. Very early-stage; coordinates are the Fort Pierce centroid (approximate — the site is roughly 10 miles west, at I-95).",
+      "summary": "Willow Lakes LLC, owner of ~203 acres at West Midway Road and Interstate 95 in western St. Lucie County, filed a rezoning application in June 2026 to move ~174 acres to light-industrial use for a data center dubbed 'Project Neptune' (the remaining ~26 acres were sought as general commercial for a possible hotel, gas station or restaurants; reported Aug 31, 2026). No operator, capacity or timeline has been disclosed. At a contentious, protest-filled Planning Board meeting on Sept 17, 2026 the applicant tabled its rezoning request before any vote, and the board also declined to act on staff's proposed data-center zoning recommendations; residents were divided, with Fort Pierce commissioner Michael Broderick saying the use could be appropriate only if groundwater, utility-rate and noise impacts are ruled out. Application tabled 'for now' and may return; very early-stage. Coordinates are the Fort Pierce centroid (approximate — the site is roughly 10 miles west, at I-95).",
       "website": null,
       "sources": [
-        "https://www.wptv.com/news/local-news/our-community/fort-pierce/203-acre-data-center-proposed-for-western-st-lucie-county-near-interstate-95"
+        "https://www.wptv.com/news/local-news/our-community/fort-pierce/203-acre-data-center-proposed-for-western-st-lucie-county-near-interstate-95",
+        "https://www.hometownnewstc.com/news/st_lucie/from-surfing-site-to-proposed-industrial-scale-data-center/article_fedb0887-fd2d-50e0-a84d-5f7cf78f8a95.html",
+        "https://www.yahoo.com/news/us/articles/florida-data-center-proposal-draws-181305771.html"
       ]
     },
     {
@@ -6931,6 +6941,47 @@
         "https://www.kcrg.com/2026/09/17/central-city-council-supports-proposed-data-center/",
         "https://cbs2iowa.com/news/local/central-city-weighs-rules-for-proposed-small-scale-data-center",
         "https://cbs2iowa.com/news/local/central-city-residents-seek-answers-on-proposed-south-side-data-center-at-meeting"
+      ]
+    },
+    {
+      "id": "curated/news/forward-township-pa-misty-hollow-338",
+      "name": "Proposed 1M sq ft data center — Misty Hollow Farm, Forward Township (Butler County)",
+      "operator": null,
+      "lat": 40.787,
+      "lng": -80.05647,
+      "city": "Forward Township",
+      "state": "PA",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 1000000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "A ~1 million sq ft data center with an on-site power station, wastewater treatment facility and office building proposed on two parcels totaling ~274 acres at the former Misty Hollow Farm (the 232.4-acre property at 614 Prospect Road plus an adjacent 41.9-acre parcel) in Forward Township, Butler County, Pennsylvania, north of Pittsburgh. Connoquenessing Creek wraps around the site, but the plans do not draw water from or discharge to it. The preliminary plan was discussed at the Butler County Planning Commission in September 2026 and is under review by the township planning commission and its consulting engineer, Gannett Fleming; no developer or operator has been named publicly. Early-stage; coordinates from the site address (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.butlereagle.com/20260918/massive-data-center-proposed-in-forward-township/"
+      ]
+    },
+    {
+      "id": "curated/news/jim-hogg-county-tx-mesquite-h2-339",
+      "name": "Proposed 8,300-acre data center — Agua Nueva, Jim Hogg County (Mesquite H2 LLC)",
+      "operator": null,
+      "lat": 26.90172,
+      "lng": -98.6003,
+      "city": "Hebbronville",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "A large data center development proposed on more than 8,000 acres (two parcels totaling ~8,341 acres) south of Hebbronville near the settlement of Agua Nueva, off FM 1017, in rural Jim Hogg County, Texas. A June 30, 2026 purchase agreement names Mesquite H2, LLC — a Delaware limited liability company with a Chicago office — as the buyer of the land; no operator, capacity or timeline has been disclosed. At a September 2026 community meeting residents raised concerns about groundwater, how few permanent jobs a data center would leave once construction ends, and the effect on the area's ranching way of life. Very early-stage; coordinates are the Agua Nueva locality (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.kiiitv.com/article/news/local/jim-hogg-county-residents-raise-concerns-over-proposed-massive-data-center/503-503b4139-0f9d-48a8-9580-49753558ce74"
       ]
     }
   ]

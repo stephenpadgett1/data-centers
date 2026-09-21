@@ -37,6 +37,10 @@
     "lat": 33.61205,
     "lng": -84.55684
   },
+  "614 prospect road, evans city, pa": {
+    "lat": 40.787,
+    "lng": -80.05647
+  },
   "650 south harrisburg street, harrisburg, pa": {
     "lat": 40.25148,
     "lng": -76.86441
@@ -72,6 +76,10 @@
   "adamstown, md": {
     "lat": 39.30889,
     "lng": -77.46673
+  },
+  "agua nueva, jim hogg county, tx": {
+    "lat": 26.90172,
+    "lng": -98.6003
   },
   "ahwatukee, az": {
     "lat": 33.31942,
@@ -520,6 +528,10 @@
     "lat": 41.07999,
     "lng": -85.1386
   },
+  "forward township, butler county, pa": {
+    "lat": 40.79132,
+    "lng": -80.01587
+  },
   "frackville, pa": {
     "lat": 40.78382,
     "lng": -76.23039
@@ -603,6 +615,10 @@
   "hazle township, pa": {
     "lat": 40.95719,
     "lng": -76.06007
+  },
+  "hebbronville, jim hogg county, tx": {
+    "lat": 27.31033,
+    "lng": -98.67985
   },
   "henderson county, tx": {
     "lat": 32.1826,
@@ -1011,6 +1027,10 @@
   "panhandle, tx": {
     "lat": 35.34546,
     "lng": -101.38066
+  },
+  "parkland high school, allentown, pa": {
+    "lat": 40.63867,
+    "lng": -75.54915
   },
   "pecos, reeves county, tx": {
     "lat": 31.42541,
