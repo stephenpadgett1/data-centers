@@ -6983,6 +6983,94 @@
       "sources": [
         "https://www.kiiitv.com/article/news/local/jim-hogg-county-residents-raise-concerns-over-proposed-massive-data-center/503-503b4139-0f9d-48a8-9580-49753558ce74"
       ]
+    },
+    {
+      "id": "curated/news/ada-county-id-rhea-data-blacks-creek-340",
+      "name": "Rhea Data (Arevia Power) data center — BLM land near Blacks Creek, south of Boise",
+      "operator": "Rhea Data (Arevia Power subsidiary)",
+      "lat": 43.47835,
+      "lng": -116.03892,
+      "city": "Ada County",
+      "state": "ID",
+      "status": "planned",
+      "capacity_mw": 600,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "A proposed ~4 million sq ft, ~600 MW data center campus with an on-site gas-fired power plant on roughly 3,700 acres of Bureau of Land Management land just south of Boise, near the Blacks Creek Bird Reserve off Interstate 84 — the first data center proposed on federal public land in Idaho and roughly four to five times the size of Meta's Kuna facility. The applicant is Rhea Data, a subsidiary of Nevada-based Arevia Power; it first filed with the BLM in fall 2025, resubmitted a revised application in spring 2026 after the BLM asked for changes, and an environmental impact study is under way, with a Federal Register notice of intent (opening public comment) expected before the end of 2026. Very early-stage and likely to be contested; coordinates are the Blacks Creek Road area off I-84 (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.boisestatepublicradio.org/politics-government/2026-09-21/idaho-data-center-blacks-creek-blm",
+        "https://idahonews.com/newsletter-daily/new-data-center-proposed-on-federal-land-south-of-boise",
+        "https://www.spokesman.com/stories/2026/sep/21/data-center-5-times-bigger-than-metas-is-planned-f/"
+      ]
+    },
+    {
+      "id": "curated/news/mcdonald-oh-oppidan-341",
+      "name": "Oppidan Connect data center — former McDonald Steel site, McDonald",
+      "operator": "Oppidan Connect (Oppidan) / AP McDonald (Allied Partners)",
+      "lat": 41.16367,
+      "lng": -80.72424,
+      "city": "McDonald",
+      "state": "OH",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "A proposed ~$1B data center that Minnesota developer Oppidan (through its Oppidan Connect data-center arm) is negotiating to build on the former McDonald Steel property in the village of McDonald, Trumbull County, in the Youngstown area. McDonald Steel closed in December 2023 and its 650,000 sq ft plant was sold to Allied Partners in July 2024; the AP McDonald entity also has ~250 adjacent acres (Larry's Truck and Electric) and ~65 acres owned by U.S. Steel under contract. Oppidan touts ~250 full-time jobs and ~$7.3M a year in property taxes. Residents have objected over emissions, noise and environmental issues, and in mid-September 2026 village council imposed a one-year moratorium on data centers; the developer says it respects the decision and will keep working with the village. Capacity not disclosed; coordinates are the village centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.vindy.com/news/local-news/2026/09/company-touts-proposed-data-center-for-mcdonald/",
+        "https://businessjournaldaily.com/major-data-center-planned-for-mcdonald-steel-site/",
+        "https://www.tribtoday.com/news/local-news/2026/09/mcdonald-passes-1-year-moratorium-on-data-centers/"
+      ]
+    },
+    {
+      "id": "curated/news/bradley-county-tn-sdcl-midspan-342",
+      "name": "'Project MidSpan' data center campus (SDCL) — Walker Valley, Bradley County",
+      "operator": "SDCL (Sustainable Development Capital)",
+      "lat": 35.28584,
+      "lng": -84.7575,
+      "city": "Charleston",
+      "state": "TN",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "A data center campus (code-named 'Project MidSpan') that London-based investor SDCL, through a Tennessee property entity, intends to build on ~306 acres it bought in 2024 behind Walker Valley High School near Charleston, in unincorporated Bradley County north of Cleveland, TN. Rumors of the project drew resident opposition in April 2026, and that month the county commission unanimously adopted zoning rules — including a 3,000-ft setback from homes, schools and churches — that make data centers nearly impossible to build in unincorporated areas. On Sept 21, 2026 SDCL sued Bradley County, alleging the April vote did not follow the process required under Tennessee law and that the restrictions are arbitrary and discriminatory; the county mayor separately said the county had received a new, 'concerning' data center application for the site. Capacity not disclosed; contested and early-stage. Coordinates are Charleston, TN (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.timesfreepress.com/news/2026/sep/21/global-firm-sues-bradley-county-to-build-300-acre/",
+        "https://newschannel9.com/news/local/lawsuit-company-behind-project-midspan-sues-bradley-county-over-data-center-rules-sdcl-tennessee-propco-project-midspan-walker-valley-high-school-data-center-bradley-county-lawsuit-zoning",
+        "https://www.chattanoogan.com/2026/9/21/523662/Bradley-Mayor-Says-County-Gets.aspx"
+      ]
+    },
+    {
+      "id": "curated/news/frankfort-in-dataone-343",
+      "name": "DataOne 'AI factory' campus — Logix Innovation Campus, Frankfort",
+      "operator": "DataOne",
+      "lat": 40.27977,
+      "lng": -86.51082,
+      "city": "Frankfort",
+      "state": "IN",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "A ~$7.5B, ~800,000 sq ft 'AI factory' — a high-density facility built to train and run AI models — that DataOne (a data-center developer with operations in France and New Jersey, also building the Nebius campus in Vineland, NJ) proposes on ~115 acres at the Logix Innovation Campus, 3500 W County Road 0 N/S on the west side of Frankfort in Clinton County, about five miles east of I-65. DataOne projects ~200 permanent jobs and supporters cite ~$331M in local benefits; open houses were held Sept 21–22, 2026 and the plan goes to Frankfort City Council on Sept 28, 2026, with critics questioning water use. If approved, groundbreaking is targeted for late 2026 or early 2027 with an 18–24 month build. Capacity not disclosed; coordinates are the Frankfort centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.insideindianabusiness.com/articles/7-5-billion-data-center-campus-planned-for-frankfort",
+        "https://clintoncountydailynews.com/dataone-seeks-frankfort-approval-for-7-5-billion-ai-factory/",
+        "https://clintoncountydailynews.com/635328-2/"
+      ]
     }
   ]
 }

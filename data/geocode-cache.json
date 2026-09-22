@@ -28,6 +28,7 @@
     "lat": 47.61235,
     "lng": -122.34043
   },
+  "3500 west county road 0 north, frankfort, in": null,
   "50 northwest point boulevard, elk grove village, il": null,
   "52 locke road, concord, nh": {
     "lat": 43.23988,
@@ -53,6 +54,7 @@
     "lat": 41.97572,
     "lng": -87.96466
   },
+  "750 lauderdale memorial highway, cleveland, tn": null,
   "800 north 1st street, minneapolis, mn": {
     "lat": 44.99066,
     "lng": -93.27664
@@ -189,6 +191,15 @@
     "lat": 33.52068,
     "lng": -86.80243
   },
+  "blacks creek bird reserve, ada county, id": null,
+  "blacks creek road, ada county, id": {
+    "lat": 43.47835,
+    "lng": -116.03892
+  },
+  "blacks creek, idaho": {
+    "lat": 43.45933,
+    "lng": -116.14123
+  },
   "boling, tx": {
     "lat": 29.26249,
     "lng": -95.9398
@@ -301,6 +312,10 @@
   "central city, linn county, ia": {
     "lat": 42.20396,
     "lng": -91.52436
+  },
+  "charleston, bradley county, tn": {
+    "lat": 35.28584,
+    "lng": -84.7575
   },
   "charlestown, in": {
     "lat": 38.44286,
@@ -535,6 +550,10 @@
   "frackville, pa": {
     "lat": 40.78382,
     "lng": -76.23039
+  },
+  "frankfort, clinton county, in": {
+    "lat": 40.27977,
+    "lng": -86.51082
   },
   "frazer, pa": {
     "lat": 40.03233,
@@ -883,6 +902,10 @@
   "mccormick, sc": {
     "lat": 33.87953,
     "lng": -82.27977
+  },
+  "mcdonald, trumbull county, oh": {
+    "lat": 41.16367,
+    "lng": -80.72424
   },
   "mcgregor, tx": {
     "lat": 31.4367,
@@ -1394,6 +1417,7 @@
     "lat": 31.54919,
     "lng": -97.14746
   },
+  "walker valley high school, charleston, tn": null,
   "walla walla county, wa": {
     "lat": 46.20552,
     "lng": -118.51743
