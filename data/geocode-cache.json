@@ -54,6 +54,10 @@
     "lat": 41.97572,
     "lng": -87.96466
   },
+  "7400 infantry ridge road, manassas, va": {
+    "lat": 38.8034,
+    "lng": -77.51058
+  },
   "750 lauderdale memorial highway, cleveland, tn": null,
   "800 north 1st street, minneapolis, mn": {
     "lat": 44.99066,
@@ -66,6 +70,10 @@
   "934 central street, kansas city, mo": {
     "lat": 39.1032,
     "lng": -94.58699
+  },
+  "9651 hornbaker road, manassas, va": {
+    "lat": 38.74728,
+    "lng": -77.53183
   },
   "abbott, tx": {
     "lat": 31.88993,
@@ -491,6 +499,10 @@
     "lat": 36.39676,
     "lng": -97.87913
   },
+  "equinix dc14, manassas, va": {
+    "lat": 38.80341,
+    "lng": -77.51057
+  },
   "evanston, wy": {
     "lat": 41.26825,
     "lng": -110.96376
@@ -654,6 +666,10 @@
   "hermantown, st. louis county, mn": {
     "lat": 46.80689,
     "lng": -92.23825
+  },
+  "highland street, swatara township, dauphin county, pa": {
+    "lat": 40.23195,
+    "lng": -76.82768
   },
   "hillsboro, tx": {
     "lat": 32.01085,
@@ -946,6 +962,10 @@
   "moss bluff, calcasieu parish, la": {
     "lat": 30.30379,
     "lng": -93.2075
+  },
+  "mount carmel road, walterboro, sc": {
+    "lat": 32.93073,
+    "lng": -80.68593
   },
   "mount shasta, ca": {
     "lat": 41.4092,
@@ -1426,6 +1446,10 @@
     "lat": 36.29541,
     "lng": -80.14171
   },
+  "walterboro, colleton county, sc": {
+    "lat": 32.90214,
+    "lng": -80.66726
+  },
   "west columbia, mason county, wv": {
     "lat": 38.98313,
     "lng": -82.06348
@@ -1461,6 +1485,10 @@
   "wheatland, wy": {
     "lat": 42.05442,
     "lng": -104.95273
+  },
+  "wilmington, clinton county, oh": {
+    "lat": 39.44534,
+    "lng": -83.82854
   },
   "wisconsin rapids, wood county, wi": {
     "lat": 44.39176,

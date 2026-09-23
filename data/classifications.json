@@ -111,10 +111,19 @@
     "operator_type": "colocation",
     "purpose": "multi_tenant",
     "workload": "general",
-    "confidence": "low",
-    "summary": "A ~53,000 sq ft building in Manassas / Prince William County, VA, the second major Northern Virginia data center cluster after Loudoun, where AWS, QTS and Compass operate campuses around Innovation Park. Identified by location only; the OSM footprint is unnamed and the operator is unconfirmed.",
+    "confidence": "medium",
+    "summary": "A ~53,000 sq ft building on Equinix's DC14 campus at 7400 Infantry Ridge Road, Manassas (Prince William County), VA — the former Verizon / Terremark Manassas data center that Equinix took over in its 2017 purchase of Verizon's colocation portfolio. The footprint sits within ~10 m of the OSM way tagged 'Equinix DC14' (operator Equinix), so it is most likely the same building mapped twice or an annex; retail/interconnection colocation.",
     "source": "claude",
-    "classified_on": "2026-08-17"
+    "classified_on": "2026-09-23"
+  },
+  "osm/way/45583037": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "general",
+    "confidence": "medium",
+    "summary": "A ~227,000 sq ft hall ~230 m northwest of the OSM way tagged 'Equinix DC14' at 7400 Infantry Ridge Road, Manassas (Prince William County), VA — the former Verizon / Terremark Manassas campus that Equinix acquired in 2017 and now markets as DC14 (datacenterHawk and datacentermap both list DC14 at this Infantry Ridge Road address, 6 km north of Equinix's Hornbaker Road campus). The 2009-era OSM footprint is consistent with the Verizon-built main hall; OSM carries only building=data_center, so the building's current Equinix designation is unconfirmed.",
+    "source": "claude",
+    "classified_on": "2026-09-23"
   },
   "osm/way/1498670679": {
     "operator_type": "hyperscaler",
@@ -3729,10 +3738,10 @@
     "operator_type": "colocation",
     "purpose": "multi_tenant",
     "workload": "mixed",
-    "confidence": "medium",
-    "summary": "Unnamed ~82k sq ft hall on Lockridge Road in Loudoun County, VA, ~210 m from a QTS facility — classified as part of QTS's Lockridge Road campus.",
+    "confidence": "high",
+    "summary": "Now tagged in OSM (Piedmont Environmental Council 'Virginia Data Centers' source) as EdgeCore Ashburn AS02 with operator EdgeCore, at 1501 Moran Road, Sterling (Loudoun County), VA — an ~82,000 sq ft footprint adjoining the larger AS02 hall (way 299929046) on EdgeCore Digital Infrastructure's wholesale Ashburn campus. Earlier classified by proximity as part of QTS's Lockridge Road campus; superseded by the operator tag.",
     "source": "claude",
-    "classified_on": "2026-07-28"
+    "classified_on": "2026-09-23"
   },
   "osm/way/1012918195": {
     "operator_type": "colocation",
@@ -5443,5 +5452,32 @@
     "summary": "OSM still carries the old 'Golds Gym Ashburn' name, but the ~55,000 sq ft footprint at 21625 Red Rum Drive, Ashburn (Loudoun County), VA is the former Gold's Gym (closed 2021, demolished April 2024) that owner GI Partners (GI TC Ashburn LLC, which also owns the adjoining 21631 and 21635 Red Rum Drive buildings on the same street as DataBank's Ashburn campus) rebuilt and markets as the 'Red Rum Data Center' — a ~70,000 sq ft powered shell with 20 MW of critical IT load and 19 on-site carriers. No operator or tenant has been publicly announced.",
     "source": "claude",
     "classified_on": "2026-09-10"
+  },
+  "osm/way/299929046": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "mixed",
+    "confidence": "high",
+    "summary": "EdgeCore Digital Infrastructure's Ashburn AS02 wholesale data center at 1501 Moran Road, Sterling (Loudoun County), VA — this ~153,000 sq ft footprint carries the AS02 name, EdgeCore's website and a 42 MW IT-power tag in OSM. Second building of EdgeCore's Ashburn campus, leasing large blocks of capacity to hyperscale and enterprise tenants.",
+    "source": "claude",
+    "classified_on": "2026-09-23"
+  },
+  "osm/way/1489625230": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "mixed",
+    "confidence": "medium",
+    "summary": "One of two ~122,000 sq ft buildings under construction at BlackChamber Group's Dulles 28 Technology Park in Sterling (Loudoun County), VA — a 39.8-acre site at the northwest corner of Waxpool Road and Pacific Boulevard (45128–45136 Waxpool Rd; OSM tags 45870 Memphis Plaza) planned for ~531,000 sq ft of data center space and ~65 MW of critical power. BlackChamber, a Washington DC-based private-equity developer founded in 2019, builds wholesale / build-to-suit shells for hyperscale tenants; the project had not been commissioned or leased as of Sept 2026.",
+    "source": "claude",
+    "classified_on": "2026-09-23"
+  },
+  "osm/way/1489625231": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "mixed",
+    "confidence": "medium",
+    "summary": "One of two ~122,000 sq ft buildings under construction at BlackChamber Group's Dulles 28 Technology Park in Sterling (Loudoun County), VA — a 39.8-acre site at the northwest corner of Waxpool Road and Pacific Boulevard (45128–45136 Waxpool Rd; OSM tags 45870 Memphis Plaza) planned for ~531,000 sq ft of data center space and ~65 MW of critical power. BlackChamber, a Washington DC-based private-equity developer founded in 2019, builds wholesale / build-to-suit shells for hyperscale tenants; the project had not been commissioned or leased as of Sept 2026.",
+    "source": "claude",
+    "classified_on": "2026-09-23"
   }
 }

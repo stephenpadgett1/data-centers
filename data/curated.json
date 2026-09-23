@@ -69,7 +69,7 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "Elon Musk's xAI training supercomputer on a former Electrolux site in South Memphis. Colossus 1 went live in 2024 and Colossus 2 came online in January 2026; xAI has since purchased a third building, making Colossus a three-building, ~2.6M sq ft cluster straddling the Tennessee–Mississippi line. As of spring 2026 the cluster carried roughly 1 GW of IT load (~770,000 GPUs per Wikipedia's tally); the ~2 GW / ~555,000-GPU figure announced in January 2026 is the full build-out target that Musk projects will be reached over the coming years. Still the largest single-site AI training installation in the world. Notable for on-site gas turbines drawing local controversy: the NAACP's Clean Air Act suit over the unpermitted turbines at the Southaven, MS power plant feeding Colossus 2 had a preliminary-injunction hearing set for Aug 24, 2026 (after the DOJ intervened on xAI's behalf in June 2026 seeking dismissal), but the hearing was postponed by a notice filed Aug 21, 2026 and had not been rescheduled as of early Sept 2026.",
+      "summary": "Elon Musk's xAI training supercomputer on a former Electrolux site in South Memphis. Colossus 1 went live in 2024 and Colossus 2 came online in January 2026; xAI has since purchased a third building, making Colossus a three-building, ~2.6M sq ft cluster straddling the Tennessee–Mississippi line. As of spring 2026 the cluster carried roughly 1 GW of IT load (~770,000 GPUs per Wikipedia's tally); the ~2 GW / ~555,000-GPU figure announced in January 2026 is the full build-out target that Musk projects will be reached over the coming years. Still the largest single-site AI training installation in the world. Notable for on-site gas turbines drawing local controversy: the NAACP's Clean Air Act suit over the unpermitted turbines at the Southaven, MS power plant feeding Colossus 2 had a preliminary-injunction hearing set for Aug 24, 2026 (after the DOJ intervened on xAI's behalf in June 2026 seeking dismissal), but the hearing was postponed by a notice filed Aug 21, 2026 and had not been rescheduled as of early Sept 2026. The cluster is no longer solely xAI's own training estate: per Wikipedia's account (checked Sept 2026), Anthropic agreed in May 2026 to rent essentially all of Colossus 1's compute, and in June 2026 Google agreed to rent access to ~110,000 GPUs from Oct 2026 through June 2029.",
       "website": "https://x.ai/colossus",
       "sources": [
         "https://en.wikipedia.org/wiki/Colossus_(supercomputer)",
@@ -6517,10 +6517,11 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Texas-based hyperscale developer Corscale Data Centers presented a 121-page development plan in Sept 2026 for a ~$10B, ~157-acre data center campus along Highland Street in Swatara Township (Dauphin County), in a field less than two miles from the Dauphin Highlands golf course site that Provident Realty is separately converting to a data center. The plan calls for two one-story data center buildings with closed-loop cooling (~7,500 gallons of water) and a company-funded substation and switch station. Early-stage; capacity not disclosed. Coordinates are the township centroid (approximate).",
+      "summary": "Texas-based hyperscale developer Corscale Data Centers presented a 121-page development plan in Sept 2026 for a ~$10.5B, ~157-acre data center campus along Highland Street in Swatara Township (Dauphin County), in a field less than two miles from the Dauphin Highlands golf course site that Provident Realty is separately converting to a data center. The plan calls for two one-story data center buildings with closed-loop cooling (~7,500 gallons of water) and a company-funded substation and switch station — 'we'll pay for everything', its executive vice president told the township, saying nothing would be subsidized by ratepayers. Early-stage; capacity not disclosed. Coordinates are the township centroid (approximate).",
       "website": null,
       "sources": [
-        "https://www.fox43.com/article/life/announcements/developer-introduces-plans-to-build-10-billion-data-center-project-in-swatara-township/521-407caab8-89bd-4d5f-9643-c498da650751"
+        "https://www.fox43.com/article/life/announcements/developer-introduces-plans-to-build-10-billion-data-center-project-in-swatara-township/521-407caab8-89bd-4d5f-9643-c498da650751",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOHpkSUxhamllYkFFUXJIaTNVZ3lXbE5NSEhVT2ZrMzMxNGw2djVWdTJ3WGNHZUxyNUlRNmtDZm1pQ3lRV2NsaGJLRVFHM2w2SUQ2eWFIbkVSd3IzMjB0cGF3dE95d3ZtRGFBb08wQVIxY2hlOG5FSjI0dnJoX3QzR1F1c0tfcjZRbE9wVWJUNWFJRlpCMVZPRXYxT1FOOW9iaE9fdlFsRy1fSW1PcUtzOERTUGdXb29udjhLUHhtMEtzc0dqUXc?oc=5"
       ]
     },
     {
@@ -6945,7 +6946,7 @@
     },
     {
       "id": "curated/news/forward-township-pa-misty-hollow-338",
-      "name": "Proposed 1M sq ft data center — Misty Hollow Farm, Forward Township (Butler County)",
+      "name": "Misty Hollow Energy and Data Campus (proposed 1M sq ft) — Forward Township (Butler County)",
       "operator": null,
       "lat": 40.787,
       "lng": -80.05647,
@@ -7070,6 +7071,53 @@
         "https://www.insideindianabusiness.com/articles/7-5-billion-data-center-campus-planned-for-frankfort",
         "https://clintoncountydailynews.com/dataone-seeks-frankfort-approval-for-7-5-billion-ai-factory/",
         "https://clintoncountydailynews.com/635328-2/"
+      ]
+    },
+    {
+      "id": "curated/news/colleton-county-sc-rhodes-technology-park-344",
+      "name": "Rhodes Technology Park ~1 GW campus (Eagle Rock Partners) — Colleton County",
+      "operator": "Eagle Rock Partners (developer)",
+      "lat": 32.93073,
+      "lng": -80.68593,
+      "city": "Walterboro",
+      "state": "SC",
+      "status": "planned",
+      "capacity_mw": 1000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Real-estate developer Eagle Rock Partners is proposing the Rhodes Technology Park, a ~$6B, ~1,000 MW 'single-user large hyperscale campus' of ten data center buildings and two substations on more than 1,200 acres west of I-95 off Mount Carmel Road near Walterboro, inside the digital infrastructure overlay district that Colleton County Council approved on Sept 15, 2026 despite resident pushback. No end user has been named — project representatives cite Microsoft, Meta and Oracle as the kind of tenant sought and promise ~$95,000–105,000 salaries — and the county Economic Alliance's information session on Sept 22, 2026 drew questions on water use, power demand, noise and jobs. Eagle Rock preps sites for future operators rather than running facilities (compare its Christian County, IL proposal), so this is very early-stage. Coordinates are from Mount Carmel Road (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.live5news.com/2026/09/23/new-proposed-colleton-county-data-center-campus-draws-residents-questions/",
+        "https://www.live5news.com/2026/09/15/colleton-county-approves-controversial-data-center-rules-despite-pushback/",
+        "https://www.postandcourier.com/rising-waters/data-center-colleton-county-zoning/article_7e2de544-6b94-4578-885a-1150ed570bf2.html",
+        "https://cleanview.co/data-centers/south-carolina/1917/eagle-rock-partners-colleton-county-data-center"
+      ]
+    },
+    {
+      "id": "curated/news/wilmington-oh-aws-cosler-farm-345",
+      "name": "Amazon (AWS) ~$4B data center — Cosler Farm, Wilmington (Clinton County)",
+      "operator": "Amazon Web Services",
+      "lat": 39.44534,
+      "lng": -83.82854,
+      "city": "Wilmington",
+      "state": "OH",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 1900000,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "A proposed ~$4B, ~1.9 million sq ft Amazon Web Services data center on the 471-acre Cosler Farm parcel along South U.S. 68 in Wilmington, Clinton County, Ohio, backing directly onto the Timber Glen subdivision. After a federal judge found earlier in 2026 that the city had violated open-meetings rules in its first approval and ordered a redo, Wilmington City Council re-passed the light-industrial rezoning as 'emergency' legislation on Sept 3, 2026 — a designation that takes effect immediately and cannot be challenged by referendum under Ohio law. A neighboring resident sued on Sept 4, 2026 seeking a restraining order so signatures could be gathered for a ballot measure, and on Sept 19, 2026 the Ohio Supreme Court rejected opponents' bid to put data center regulations on the November ballot, leaving the rezoning in place. Capacity and timeline not disclosed. Coordinates are the Wilmington city centroid (approximate; the site lies south of the city).",
+      "website": null,
+      "sources": [
+        "https://www.fox19.com/2026/09/04/tri-state-resident-sues-block-emergency-rezoning-data-center/",
+        "https://www.wcpo.com/news/local-news/resident-sues-wilmington-over-emergency-legislation-tied-to-amazon-data-center-rezoning",
+        "https://www.fox19.com/2026/09/19/wilmington-data-center-opponents-lose-bid-november-ballot-measure/",
+        "https://www.fox19.com/2026/08/20/emergency-vote-wilmington-amazon-data-center-would-block-resident-backed-referendum/"
       ]
     }
   ]
