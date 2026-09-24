@@ -1,4 +1,5 @@
 {
+  "11530 elevate drive, manassas, va": null,
   "13490 university boulevard, gainesville, va": {
     "lat": 38.7942,
     "lng": -77.58908
@@ -59,6 +60,10 @@
     "lng": -77.51058
   },
   "750 lauderdale memorial highway, cleveland, tn": null,
+  "7500 geoint drive, springfield, va": {
+    "lat": 38.75353,
+    "lng": -77.19659
+  },
   "800 north 1st street, minneapolis, mn": {
     "lat": 44.99066,
     "lng": -93.27664
@@ -467,6 +472,10 @@
     "lat": 40.30935,
     "lng": -112.01198
   },
+  "east 48th avenue and e-470, aurora, co": {
+    "lat": 39.7838,
+    "lng": -104.72599
+  },
   "eastern iowa airport, cedar rapids, ia": {
     "lat": 41.8853,
     "lng": -91.71472
@@ -687,6 +696,10 @@
     "lat": 42.20712,
     "lng": -72.60759
   },
+  "homer city, indiana county, pa": {
+    "lat": 40.5434,
+    "lng": -79.16226
+  },
   "hood county, tx": {
     "lat": 32.41076,
     "lng": -97.82828
@@ -750,6 +763,10 @@
   "kaufman county, tx": {
     "lat": 32.60164,
     "lng": -96.33751
+  },
+  "kearney, buffalo county, ne": {
+    "lat": 40.69948,
+    "lng": -99.08186
   },
   "kenilworth, nj": {
     "lat": 40.67714,
@@ -1212,6 +1229,10 @@
     "lat": 38.5173,
     "lng": -82.69766
   },
+  "sahuarita, pima county, az": {
+    "lat": 31.95753,
+    "lng": -110.95566
+  },
   "salem township, luzerne county, pa": {
     "lat": 41.10782,
     "lng": -76.17912
@@ -1331,6 +1352,10 @@
   "statesboro, ga": {
     "lat": 32.44901,
     "lng": -81.78329
+  },
+  "strasburg, shenandoah county, va": {
+    "lat": 38.98873,
+    "lng": -78.36228
   },
   "strasburg, va": {
     "lat": 38.98873,
@@ -1493,6 +1518,10 @@
   "wisconsin rapids, wood county, wi": {
     "lat": 44.39176,
     "lng": -89.82288
+  },
+  "wood haven road, roanoke county, va": {
+    "lat": 37.33213,
+    "lng": -80.00611
   },
   "wrightsville, ar": {
     "lat": 34.60232,

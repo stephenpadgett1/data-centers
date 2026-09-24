@@ -34,6 +34,8 @@
     { "name": "TierPoint", "aliases": ["tierpoint", "tier point"], "operator_type": "colocation", "workload": "general", "purpose": "multi_tenant" },
     { "name": "Sabey", "aliases": ["sabey", "intergate"], "operator_type": "colocation", "workload": "general", "purpose": "multi_tenant" },
     { "name": "Aligned", "aliases": ["aligned"], "operator_type": "colocation", "workload": "mixed", "purpose": "multi_tenant" },
+    { "name": "DC BLOX", "aliases": ["dc blox", "dcblox"], "operator_type": "colocation", "workload": "mixed", "purpose": "multi_tenant" },
+    { "name": "Data Canopy", "aliases": ["data canopy", "datacanopy"], "operator_type": "colocation", "workload": "general", "purpose": "multi_tenant" },
     { "name": "Cyxtera", "aliases": ["cyxtera"], "operator_type": "colocation", "workload": "general", "purpose": "multi_tenant" },
     { "name": "Stream Data Centers", "aliases": ["stream data", "stream realty"], "operator_type": "colocation", "workload": "mixed", "purpose": "multi_tenant" },
     { "name": "T5 Data Centers", "aliases": ["t5 data", "t5 "], "operator_type": "colocation", "workload": "mixed", "purpose": "multi_tenant" },

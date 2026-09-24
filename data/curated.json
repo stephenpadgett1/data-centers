@@ -876,11 +876,13 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "Project Jupiter — a ~1,400-acre AI data center campus in Santa Teresa (Doña Ana County), New Mexico near El Paso, developed by Stack Infrastructure and BorderPlex Digital with Oracle as the confirmed tenant as part of the OpenAI/Oracle Stargate initiative. Plans span four buildings with on-site gas generation, battery storage and a desalination plant; headline investment cited up to $165B. Approved by county commissioners in 2025; developers revised the power plan in 2026.",
+      "summary": "Project Jupiter — a ~1,400-acre AI data center campus in Santa Teresa (Doña Ana County), New Mexico near El Paso, developed by Stack Infrastructure and BorderPlex Digital Assets with Oracle as the confirmed tenant and operator (18-year lease) as part of the OpenAI/Oracle Stargate initiative. Plans span four buildings with on-site gas generation, battery storage and a desalination plant, designed around ~2.45 GW of power with first capacity targeted for 2028; headline investment cited up to $165B. Approved by county commissioners in 2025; developers revised the power plan in 2026. The project hit serious headwinds during 2026: the State Land Commissioner denied the right-of-way for the natural gas pipeline meant to feed the on-site generation (pipeline filings now point to 2027), the New Mexico Department of Justice opened an investigation into fraudulent public-comment submissions, and the project's debt traded below 90 cents on the dollar. On Sept 24, 2026 Bloomberg reported that Oracle had sent a force majeure notice to financing partner Blue Owl tied to the project. Construction is reported to be continuing, but schedule and financing are now uncertain.",
       "website": null,
       "sources": [
         "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNld4d2ROT0p3d05GLWNzZmdwTlJ1V2dIYmJwTERNTkFIWnA2dE45ekFtSmt1QzkxY2dxTzg2UnRXcTg2WE53bENzS1IyVGNOSHhZSWpEck1Oa1BjVGh2R2ZBbGtyOEp5VkVVS2lJSGNlTDFzRGdmbUlwT3hSeTJ3eG1qQlZLX3hTbU96MWJQMnVQeGdQd3FXRi1lUDM4cEkwQ05rdHVlRGhGbDJfaV8za2N2OXM?oc=5",
-        "https://www.datacenterdynamics.com/en/news/oracle-revealed-as-tenant-of-project-jupiter-data-center-campus-in-new-mexico/"
+        "https://www.datacenterdynamics.com/en/news/oracle-revealed-as-tenant-of-project-jupiter-data-center-campus-in-new-mexico/",
+        "https://247wallst.com/investing/2026/09/24/oracle-declares-force-majeure-on-165-billion-project-jupiter-data-center/",
+        "https://www.dailylobo.com/article/2026/08/project-jupiter-where-the-ai-data-center-project-stands-in-nm"
       ]
     },
     {
@@ -4974,15 +4976,18 @@
       "city": "Statesboro",
       "state": "GA",
       "status": "planned",
-      "capacity_mw": null,
+      "capacity_mw": 99,
       "area_sqft": 230000,
       "operator_type": "unknown",
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A proposed two-story, ~230,000 sq ft data center with a ~32,000 sq ft electrical substation on ~26.5 acres at 6539 Burkhalter Road in Statesboro, Georgia, requested by 4AM Development, LLC. The city Planning Commission voted 5-1 on Aug 4, 2026 to recommend rezoning from high-density residential to Office/Business District; City Council was to take it up Aug 18 amid resident protests, and a separate special-use permit would still be required. Early-stage; coordinates approximate (Statesboro).",
+      "summary": "A proposed two-story, ~230,000 sq ft data center campus (reported at ~99 MW) with a ~32,000 sq ft electrical substation on ~26.5 acres at 6539 Burkhalter Road in Statesboro, Georgia, requested by 4AM Development, LLC. The city Planning Commission voted 5-1 on Aug 4, 2026 to recommend rezoning from high-density residential to Office/Business District, and City Council approved the rezoning (RZ 26-07-05) on Aug 18, 2026 amid resident protests; a separate special-use permit is still required. On Sept 17, 2026 the nonprofit Coastal Community United and eleven residents filed a petition in Bulloch County Superior Court under Georgia's Zoning Procedures Law challenging the rezoning, which the petitioners say stays proceedings tied to the decision; the developers said they intend to move forward. Early-stage and contested; coordinates approximate (Statesboro).",
       "website": null,
       "sources": [
+        "https://www.wtoc.com/2026/09/22/group-sues-statesboro-over-data-center-rezoning/",
+        "https://www.statesboroherald.com/local/eleven-citizens-and-nonprofit-group-file-legal-challenge-to-statesboro-data-center-rezoning/",
+        "https://www.statesboroherald.com/local/burkhalter-road-data-center-developers-intend-to-move-forward-despite-challenge-to-zoning/",
         "https://www.wtoc.com/2026/08/04/statesboro-planning-commission-backs-proposed-data-center-rezoning-5-1-vote/",
         "https://www.griceconnect.com/local-government/statesboro-planning-commission-recommends-rezoning-for-burkhalter-road-data-center-12628324",
         "https://www.statesboroherald.com/local/statesboro-city-planning-board-recommends-zoning-change-for-burkhalter-rd-data-center/"
@@ -6959,10 +6964,13 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A ~1 million sq ft data center with an on-site power station, wastewater treatment facility and office building proposed on two parcels totaling ~274 acres at the former Misty Hollow Farm (the 232.4-acre property at 614 Prospect Road plus an adjacent 41.9-acre parcel) in Forward Township, Butler County, Pennsylvania, north of Pittsburgh. Connoquenessing Creek wraps around the site, but the plans do not draw water from or discharge to it. The preliminary plan was discussed at the Butler County Planning Commission in September 2026 and is under review by the township planning commission and its consulting engineer, Gannett Fleming; no developer or operator has been named publicly. Early-stage; coordinates from the site address (approximate).",
+      "summary": "A ~1 million sq ft data center with an on-site ~300 MW power generation facility (tied to a gas well pad, spread over ~10 acres), an ~80,000 sq ft wastewater treatment facility, a ~23,800 sq ft office building and a security building proposed on two parcels totaling ~274 acres at the former Misty Hollow dairy farm (the 232.4-acre property at 614 Prospect Road / PA Route 528 plus an adjacent 41.9-acre parcel) in Forward Township, Butler County, Pennsylvania, north of Pittsburgh; a further ~416,000 sq ft area is reserved for future expansion. Connoquenessing Creek wraps around the site, but the plans do not draw water from or discharge to it. Preliminary plans were filed by a Florida LLC together with a Coraopolis-based microgrid company; the plan was discussed at the Butler County Planning Commission in September 2026 and the Forward Township planning commission took it up on Sept 24, 2026, with review by its consulting engineer, Gannett Fleming. No end operator has been named publicly. Early-stage; coordinates from the site address (approximate).",
       "website": null,
       "sources": [
-        "https://www.butlereagle.com/20260918/massive-data-center-proposed-in-forward-township/"
+        "https://www.butlereagle.com/20260918/massive-data-center-proposed-in-forward-township/",
+        "https://www.butlereagle.com/20260924/forward-township-planning-commission-to-discuss-proposed-data-center-sept-24/",
+        "https://www.wpxi.com/news/local/massive-data-center-proposed-butler-county/TEWUVIMG6ZFVJGEASBDSDRZCSE/",
+        "https://marcellusdrilling.com/2026/09/butler-co-data-center-plans-300-mw-power-plant-tied-to-gas-well-pad/"
       ]
     },
     {
@@ -6999,9 +7007,10 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A proposed ~4 million sq ft, ~600 MW data center campus with an on-site gas-fired power plant on roughly 3,700 acres of Bureau of Land Management land just south of Boise, near the Blacks Creek Bird Reserve off Interstate 84 — the first data center proposed on federal public land in Idaho and roughly four to five times the size of Meta's Kuna facility. The applicant is Rhea Data, a subsidiary of Nevada-based Arevia Power; it first filed with the BLM in fall 2025, resubmitted a revised application in spring 2026 after the BLM asked for changes, and an environmental impact study is under way, with a Federal Register notice of intent (opening public comment) expected before the end of 2026. Very early-stage and likely to be contested; coordinates are the Blacks Creek Road area off I-84 (approximate).",
+      "summary": "A proposed ~4 million sq ft, ~600 MW data center campus with an on-site gas-fired power plant on roughly 3,700 acres of Bureau of Land Management land just south of Boise, near the Blacks Creek Bird Reserve off Interstate 84 — the first data center proposed on federal public land in Idaho and roughly four to five times the size of Meta's Kuna facility. The applicant is Rhea Data, a subsidiary of Nevada-based Arevia Power; it first filed with the BLM in fall 2025, resubmitted a revised application in spring 2026 after the BLM asked for changes, and an environmental impact study is under way, with a Federal Register notice of intent (opening public comment) expected before the end of 2026. On Sept 23, 2026 Boise Mayor Lauren McLean issued a statement opposing the project, saying public lands should stay in public hands and that no data center of this size should be considered until a statewide framework protects residents and natural resources. Very early-stage and contested; coordinates are the Blacks Creek Road area off I-84 (approximate).",
       "website": null,
       "sources": [
+        "https://www.cityofboise.org/news/mayor/2026/september/mayor-mcleans-statement-on-proposed-data-center-southeast-of-boise",
         "https://www.boisestatepublicradio.org/politics-government/2026-09-21/idaho-data-center-blacks-creek-blm",
         "https://idahonews.com/newsletter-daily/new-data-center-proposed-on-federal-land-south-of-boise",
         "https://www.spokesman.com/stories/2026/sep/21/data-center-5-times-bigger-than-metas-is-planned-f/"
@@ -7118,6 +7127,143 @@
         "https://www.wcpo.com/news/local-news/resident-sues-wilmington-over-emergency-legislation-tied-to-amazon-data-center-rezoning",
         "https://www.fox19.com/2026/09/19/wilmington-data-center-opponents-lose-bid-november-ballot-measure/",
         "https://www.fox19.com/2026/08/20/emergency-vote-wilmington-amazon-data-center-would-block-resident-backed-referendum/"
+      ]
+    },
+    {
+      "id": "curated/news/roanoke-county-va-wood-haven-clearview-346",
+      "name": "Proposed data center — Wood Haven Technology Park, Roanoke County (Clearview Dynamics)",
+      "operator": "Clearview Dynamics LLC (undisclosed end user)",
+      "lat": 37.33213,
+      "lng": -80.00611,
+      "city": "Roanoke",
+      "state": "VA",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "The Western Virginia Regional Industrial Facility Authority voted in closed session in September 2026 to enter a purchase agreement for the 111-acre Wood Haven Technology Park near the I-81 / I-581 interchange in Roanoke County, and confirmed on Sept 22, 2026 that the buyer, Clearview Dynamics LLC, is evaluating the site for a data center that would draw water from the Spring Hollow reservoir. Clearview Dynamics is a newly formed entity (registered January 2026) using a Corporation Service Company registered agent — the kind of vehicle hyperscalers use to buy land anonymously — and the parties are under a nondisclosure agreement, which has drawn public backlash, an ethics debate at Roanoke City Council and calls from Virginia's US senators to end NDAs in data center deals. No operator, capacity or timeline has been disclosed. Very early-stage; coordinates from Wood Haven Road (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.wdbj7.com/2026/09/22/who-wants-buy-wood-haven-tech-park-digging-into-proposed-data-center/",
+        "https://cardinalnews.org/2026/09/22/wood-haven-project-in-roanoke-county-confirmed-as-data-center-will-use-spring-hollow-water/",
+        "https://www.wdbj7.com/2026/09/22/data-center-being-considered-roanoke-wood-haven-technology-park-authority-says/",
+        "https://www.wdbj7.com/2026/09/16/roanoke-county-under-nda-after-land-sale-wood-haven-tech-park-leaving-neighbors-demanding-answers/"
+      ]
+    },
+    {
+      "id": "curated/news/sahuarita-az-project-gravel-347",
+      "name": "Project Gravel (Sahuarita Holdings / W.R. Henderson Construction) — Sahuarita (Pima County)",
+      "operator": "Sahuarita Holdings, LLC (W.R. Henderson Construction)",
+      "lat": 31.95753,
+      "lng": -110.95566,
+      "city": "Sahuarita",
+      "state": "AZ",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 1624000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "A proposed eight-building data center development known as Project Gravel on ~160 acres of vacant land across three parcels west of Sahuarita, south of Tucson in Pima County, Arizona, owned by Sahuarita Holdings, LLC, a subsidiary of Idaho-based W.R. Henderson Construction. Plans call for eight buildings of roughly 203,000 sq ft each (~1.6 million sq ft total) with an on-site substation, roads and parking, fully built out by 2029; contractors have been scoping the land's environmental, floodplain and cultural conditions since at least August 2025. The Pima County Board of Supervisors approved a temporary data center moratorium on Sept 23, 2026, but the developers say the land is already zoned industrial, so the moratorium's effect on the project is unclear; the proposal has drawn local opposition. Early-stage; coordinates are the Sahuarita town centroid (approximate; the site lies west of town).",
+      "website": null,
+      "sources": [
+        "https://tucson.com/news/local/government-politics/article_88b66e8c-6502-49de-832e-7cba5f958a77.html",
+        "https://www.gvnews.com/sahuarita/news/local/county-pauses-new-data-centers-as-project-eyes-land-near-sahuarita/article_cb38f969-1373-4bb6-b699-d51eb97492cc.html",
+        "https://news.azpm.org/p/news-splash/2026/9/23/231316-board-of-supervisors-approves-temporary-data-center-moratorium/",
+        "https://www.tucsonsentinel.com/local/report/091126_sahuarita_data_center/potential-data-center-sahuarita-faces-opposition"
+      ]
+    },
+    {
+      "id": "curated/news/kearney-ne-tech-one-crossing-348",
+      "name": "Tech One Crossing data center campus (368 MW, 'Project Horizon') — Kearney",
+      "operator": null,
+      "lat": 40.69948,
+      "lng": -99.08186,
+      "city": "Kearney",
+      "state": "NE",
+      "status": "planned",
+      "capacity_mw": 368,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "medium",
+      "summary": "A multi-phase data center campus planned east of Antelope Avenue and south of Tech One Boulevard in Kearney, Nebraska (referred to locally as 'Project Horizon'), replacing the existing ~100 MW Marathon Digital Holdings bitcoin mine on the site. On Sept 8, 2026 the Kearney City Council voted 5-0 to adopt the city's first data center zoning code (addressing noise, water and energy use) and approved a conditional use permit for the campus — choosing to regulate rather than join the dozen-plus Nebraska counties with moratoriums. Projected to draw ~368 MW at full build-out (more than Kearney, Grand Island and Hastings combined), with the first phase slated for late 2027 and the final phase around 2030. The developer has not been named in coverage. Coordinates are the Kearney city centroid (approximate; the site is on the city's east side).",
+      "website": null,
+      "sources": [
+        "https://www.ksnblocal4.com/2026/09/09/kearney-city-council-approves-code-permit-massive-tech-one-crossing-data-center/",
+        "https://journalstar.com/news/state-regional/nebraska/article_41562b88-0a7b-5699-b99a-45305a8e1eb6.html",
+        "https://nebraskapublicmedia.org/en/news/news-articles/kearney-poised-to-go-all-in-on-data-centers-even-as-many-nebraska-towns-throttle-back/",
+        "https://foxnebraska.com/news/local/kearney-city-council-approves-project-horizon-data-center"
+      ]
+    },
+    {
+      "id": "curated/news/strasburg-va-oranda-road-providence-349",
+      "name": "Providence Digital Capital proposed data center campus — Oranda Road, Strasburg (Shenandoah County)",
+      "operator": "Providence Digital Capital",
+      "lat": 38.98873,
+      "lng": -78.36228,
+      "city": "Strasburg",
+      "state": "VA",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "A data center campus pitched by Providence Digital Capital of Middleburg, VA (managing member and engineer Alax von Hell) for a site on Oranda Road near Strasburg in Shenandoah County, Virginia, presented to a skeptical crowd of residents in September 2026. Von Hell said the design would be the third of its kind in the world (she designed the other two, including the Middletown Data Center in neighboring Frederick County), that Providence would retain ownership and lease the buildings long term, that it is seeking no state, county or town tax breaks, and that the project would generate roughly $137M in tax revenue for the county and town over an unstated period. Residents raised a 2025 lawsuit filed against von Hell by her former partner Foundation Data Centers. No formal application, capacity or timeline has been reported. Very early-stage; coordinates are the Strasburg town centroid (approximate; Oranda Road lies south of town).",
+      "website": null,
+      "sources": [
+        "https://www.winchesterstar.com/winchester_star/developer-pitches-data-center-to-skeptical-crowd/article_990f08e6-83ea-510d-b1e2-846da4407249.html",
+        "https://www.nvdaily.com/nvdaily/developer-pitches-oranda-road-data-center-to-a-skeptical-crowd/article_21e64423-acd3-50c2-8500-b0d79151fd22.html"
+      ]
+    },
+    {
+      "id": "curated/news/aurora-co-vantage-trident-350",
+      "name": "Vantage Data Centers 'Trident' hyperscale campus — E-470 & East 48th Avenue, Aurora",
+      "operator": "Vantage Data Centers",
+      "lat": 39.7838,
+      "lng": -104.72599,
+      "city": "Aurora",
+      "state": "CO",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 1500000,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "A proposed two-story, ~1.5 million sq ft hyperscale data center on 108 acres at the northwest corner of E-470 and East 48th Avenue in Aurora, Colorado, submitted by Vantage Data Centers on Aug 25, 2025 — which would be Colorado's largest data center by square footage. The site is zoned industrial, where data centers are a permitted use that can be approved administratively without a public hearing; the plan has been through two formal city reviews with a third under way as of late September 2026. Residents of the neighboring Green Valley Ranch and The Reserve (55+) communities said in September 2026 they were blindsided, having heard nothing from the city or developer Oakwood Homes until early September, and have urged the Aurora council to halt the project. Capacity not disclosed. Coordinates from the E-470 / East 48th Avenue intersection (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.denvergazette.com/2026/09/23/aurora-residents-gather-to-share-data-center-concerns/",
+        "https://coloradonewsline.com/2026/09/21/colorado-largest-data-center/",
+        "https://www.denver7.com/news/local-news/in-your-community/aurora-arapahoe-county/denver-aurora-residents-say-they-were-kept-in-the-dark-about-massive-data-center-planned-near-homes",
+        "https://www.westword.com/news/aurora-colorado-residents-say-data-center-regulation-falls-short-40935162/"
+      ]
+    },
+    {
+      "id": "curated/news/homer-city-pa-aws-36-building-campus-351",
+      "name": "Amazon (AWS) six-phase, 36-building campus — former Homer City power plant site, Center/Blacklick townships (Indiana County)",
+      "operator": "Amazon Web Services",
+      "lat": 40.5434,
+      "lng": -79.16226,
+      "city": "Homer City",
+      "state": "PA",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "Amazon Web Services is seeking to buy about 2,200 acres in Center and Blacklick Townships in Indiana County, Pennsylvania — the site of the former Homer City coal-fired power plant, now being redeveloped as a gas-fired energy campus — and has asked the county to approve a preliminary master land-development plan for a six-phase campus of 36 data center buildings. More than 100 residents packed the county courthouse in early September 2026, with Amazon representatives present, to voice concerns about noise, water and unanswered questions; several told Amazon it was 'not welcome' while a few supporters cited job prospects. Part of Amazon's $20B+ Pennsylvania data center commitment. Capacity and timeline not disclosed. Coordinates are Homer City borough (approximate; the plant site lies just outside it).",
+      "website": null,
+      "sources": [
+        "https://wjactv.com/news/local/not-welcome-indiana-county-residents-voice-concerns-over-proposed-amazon-data-centers-homer-city-power-plant-site-pennsylvania-aws-ai",
+        "https://hoodline.com/2026/09/indiana-county-residents-grill-commissioners-over-amazon-data-center-secrecy/",
+        "https://www.constructiondive.com/news/amazon-pennsylvania-data-centers-invest/750284/"
       ]
     }
   ]

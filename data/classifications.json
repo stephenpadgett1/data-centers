@@ -5479,5 +5479,14 @@
     "summary": "One of two ~122,000 sq ft buildings under construction at BlackChamber Group's Dulles 28 Technology Park in Sterling (Loudoun County), VA — a 39.8-acre site at the northwest corner of Waxpool Road and Pacific Boulevard (45128–45136 Waxpool Rd; OSM tags 45870 Memphis Plaza) planned for ~531,000 sq ft of data center space and ~65 MW of critical power. BlackChamber, a Washington DC-based private-equity developer founded in 2019, builds wholesale / build-to-suit shells for hyperscale tenants; the project had not been commissioned or leased as of Sept 2026.",
     "source": "claude",
     "classified_on": "2026-09-23"
+  },
+  "osm/way/1561790221": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "mixed",
+    "confidence": "medium",
+    "summary": "A ~45,000 sq ft building under construction ~540 m south of Iron Mountain VA-6 on the southern edge of Iron Mountain's Manassas (Prince William County, VA) colocation campus — consistent with the VA-8/VA-9 expansion (a ~40-acre site rezoned for two new buildings, ~150 MW and a new substation; VA-8 at 11530 Elevate Dr is planned as a two-story ~165,000 sq ft building). Identified by location; the OSM footprint carries no name or operator tag.",
+    "source": "claude",
+    "classified_on": "2026-09-24"
   }
 }
