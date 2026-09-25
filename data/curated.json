@@ -4900,7 +4900,7 @@
     },
     {
       "id": "curated/news/brookwood-al-applied-digital-246",
-      "name": "Applied Digital AI campus — Brookwood (Tuscaloosa County)",
+      "name": "Applied Digital 'Delta Forge 2' AI campus — Brookwood (Tuscaloosa County)",
       "operator": "Applied Digital",
       "lat": 33.25567,
       "lng": -87.32083,
@@ -4908,14 +4908,18 @@
       "state": "AL",
       "status": "planned",
       "capacity_mw": null,
-      "area_sqft": 2000000,
+      "area_sqft": 1260000,
       "operator_type": "hyperscaler",
       "purpose": "purpose_built",
       "workload": "ai",
-      "confidence": "medium",
-      "summary": "A ~2 million sq ft hyperscale data center planned on Brookwood Industrial Parkway in Brookwood, Alabama (Tuscaloosa County). An ADEM stormwater permit effective July 20, 2026 was issued to APLD BHM-01 LLC — linked in public records to Dallas-based AI data center developer Applied Digital, which has assembled just under 1,300 acres in the town — with initial land disturbance of ~137 acres and construction authorized through March 2031. Residents have raised transparency and Hurricane Creek watershed concerns. Early-stage; coordinates approximate (Brookwood).",
+      "confidence": "high",
+      "summary": "Applied Digital's 'Delta Forge 2' (its second campus after Delta Forge 1 in Louisiana) — a $3.2B+ AI data center campus of ~1.26 million sq ft on ~160 acres of a nearly 1,300-acre tract north of the 17,000 block of Brookwood Parkway in Brookwood, Alabama (Tuscaloosa County), with Kayvens LLC as the long-term tenant. The Dallas-based developer formally announced the project on Sept 24, 2026 after months of speculation: an ADEM stormwater permit effective July 20, 2026 issued to APLD BHM-01 LLC had described a ~2 million sq ft hyperscale build with ~137 acres of initial land disturbance and construction authorized through March 2031. Construction is scheduled to start Oct 1, 2026 with completion by Dec 31, 2028, and ~101 permanent jobs are projected. Billed as the first Alabama data center to pay 'community benefits' — about $270M over 20 years, including ~$131.5M for area schools. Residents had earlier raised transparency and Hurricane Creek watershed concerns. Capacity not disclosed; coordinates approximate (Brookwood).",
       "website": null,
       "sources": [
+        "https://www.wbrc.com/2026/09/24/applied-digital-confirms-32-billion-data-center-campus-brookwood/",
+        "https://abc3340.com/newsletter-daily/alabama-32-billion-ai-data-center-campus-announced-in-brookwood-brookwood-mayor-joe-barger-september-2026",
+        "https://businessalabama.com/3-2-billion-data-center-planned-for-brookwood/",
+        "https://yellowhammernews.com/tuscaloosa-county-lands-3-2-billion-data-center-first-in-alabama-to-pay-community-benefits-270-million-over-20-years/",
         "https://tuscaloosathread.com/applied-digital-brookwood-data-center/",
         "https://abc3340.com/news/local/2-million-square-foot-brookwood-project-appears-linked-to-applied-digital-ai-campus",
         "https://www.fox10tv.com/2026/08/07/adem-approved-permit-massive-hyperscale-data-center-brookwood/"
@@ -7264,6 +7268,30 @@
         "https://wjactv.com/news/local/not-welcome-indiana-county-residents-voice-concerns-over-proposed-amazon-data-centers-homer-city-power-plant-site-pennsylvania-aws-ai",
         "https://hoodline.com/2026/09/indiana-county-residents-grill-commissioners-over-amazon-data-center-secrecy/",
         "https://www.constructiondive.com/news/amazon-pennsylvania-data-centers-invest/750284/"
+      ]
+    },
+    {
+      "id": "curated/news/fort-worth-tx-colovore-alliance-352",
+      "name": "Colovore Alliance — 14700 Heritage Parkway, AllianceTexas (north Fort Worth)",
+      "operator": "Colovore",
+      "lat": 32.99717,
+      "lng": -97.29995,
+      "city": "Fort Worth",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 156500,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "'Colovore Alliance' — a ~$430M, ~156,500 sq ft single-story data center with four data halls that California-based high-density, liquid-cooled colocation provider Colovore plans at 14700 Heritage Parkway in north Fort Worth, inside Hillwood's 27,000-acre AllianceTexas development (which spans north Fort Worth and southern Denton County). A Texas TDLR filing reported Sept 24, 2026 puts the construction start in December 2026; it is one of several Dallas–Fort Worth data center filings (Digital Realty, Hut 8, CoreSite, DataBank) totalling ~$1.2B in recent weeks. Colovore's second planned Texas site after Hutto. Local coverage notes the filing precedes Gov. Abbott's September 2026 freeze on new data center permits, which adds schedule risk to the December start. Capacity not disclosed; coordinates from geocoding the street address.",
+      "website": null,
+      "sources": [
+        "https://www.nbcdfw.com/news/business/430m-data-center-project-planned-for-fort-worth-state-filing-shows/4082200/",
+        "https://www.datacenterdynamics.com/en/news/digital-realty-colovore-hut-8-coresite-and-databank-file-to-build-data-centers-in-texas/",
+        "https://constructionreviewonline.com/430m-colovore-data-center-planned-in-north-fort-worths-alliancetexas-corridor/",
+        "https://hoodline.com/2026/09/fort-worth-data-center-deal-hits-430m-abbott-freezes-new-permits-before-december-groundbreaking/"
       ]
     }
   ]
