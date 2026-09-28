@@ -876,9 +876,10 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "Project Jupiter — a ~1,400-acre AI data center campus in Santa Teresa (Doña Ana County), New Mexico near El Paso, developed by Stack Infrastructure and BorderPlex Digital Assets with Oracle as the confirmed tenant and operator (18-year lease) as part of the OpenAI/Oracle Stargate initiative. Plans span four buildings with on-site gas generation, battery storage and a desalination plant, designed around ~2.45 GW of power with first capacity targeted for 2028; headline investment cited up to $165B. Approved by county commissioners in 2025; developers revised the power plan in 2026. The project hit serious headwinds during 2026: the State Land Commissioner denied the right-of-way for the natural gas pipeline meant to feed the on-site generation (pipeline filings now point to 2027), the New Mexico Department of Justice opened an investigation into fraudulent public-comment submissions, and the project's debt traded below 90 cents on the dollar. On Sept 24, 2026 Bloomberg reported that Oracle had sent a force majeure notice to financing partner Blue Owl tied to the project. Construction is reported to be continuing, but schedule and financing are now uncertain.",
+      "summary": "Project Jupiter — a ~1,400-acre AI data center campus in Santa Teresa (Doña Ana County), New Mexico near El Paso, developed by Stack Infrastructure and BorderPlex Digital Assets with Oracle as the confirmed tenant and operator (18-year lease) as part of the OpenAI/Oracle Stargate initiative. Plans span four buildings with on-site gas generation, battery storage and a desalination plant, designed around ~2.45 GW of power with first capacity targeted for 2028; headline investment cited up to $165B. Approved by county commissioners in 2025; developers revised the power plan in 2026. The project hit serious headwinds during 2026: the State Land Commissioner denied the right-of-way for the natural gas pipeline meant to feed the on-site generation (pipeline filings now point to 2027), the New Mexico Department of Justice opened an investigation into fraudulent public-comment submissions, and the project's debt traded below 90 cents on the dollar. On Sept 24, 2026 Bloomberg reported that Oracle had sent a force majeure notice to financing partner Blue Owl tied to the project. TechCrunch's same-day account says the notice went to the campus developer and that Oracle is not trying to exit its tenancy — the clause would let it delay payments if the facility misses its 2028 online target, which Oracle says it does not expect. With the on-site gas plant reportedly cancelled after state and federal land-use permits fell through, Oracle is pivoting to solid oxide fuel cells at a ~2.45 GW scale far beyond any prior deployment (the largest to date is ~80 MW, in South Korea) — a major schedule and technology risk. Construction is reported to be continuing, but schedule and financing are now uncertain.",
       "website": null,
       "sources": [
+        "https://techcrunch.com/2026/09/24/oracle-sends-force-majeure-notice-on-its-new-mexico-stargate-data-center/",
         "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNld4d2ROT0p3d05GLWNzZmdwTlJ1V2dIYmJwTERNTkFIWnA2dE45ekFtSmt1QzkxY2dxTzg2UnRXcTg2WE53bENzS1IyVGNOSHhZSWpEck1Oa1BjVGh2R2ZBbGtyOEp5VkVVS2lJSGNlTDFzRGdmbUlwT3hSeTJ3eG1qQlZLX3hTbU96MWJQMnVQeGdQd3FXRi1lUDM4cEkwQ05rdHVlRGhGbDJfaV8za2N2OXM?oc=5",
         "https://www.datacenterdynamics.com/en/news/oracle-revealed-as-tenant-of-project-jupiter-data-center-campus-in-new-mexico/",
         "https://247wallst.com/investing/2026/09/24/oracle-declares-force-majeure-on-165-billion-project-jupiter-data-center/",
@@ -6158,21 +6159,23 @@
     {
       "id": "curated/news/ferguson-mo-emerson-project-butterfly-302",
       "name": "Ferguson Tech Hub / 'Project Butterfly' — former Emerson campus (SSL Investments)",
-      "operator": "SSL Investments (developer)",
+      "operator": "Next Revolution Technologies LLC (James Onder)",
       "lat": 38.74471,
       "lng": -90.3039,
       "city": "Ferguson",
       "state": "MO",
       "status": "planned",
-      "capacity_mw": null,
+      "capacity_mw": 300,
       "operator_type": "unknown",
       "purpose": "speculative",
       "workload": "unknown",
-      "confidence": "low",
-      "summary": "'Project Butterfly' — attorney Jim Onder's SSL Investments proposes a ~$1.8–2B 'Ferguson Tech Hub' anchored by a data center on the 217-acre former Emerson Electric headquarters campus at 8000 West Florissant Avenue in Ferguson (St. Louis County), MO, pitched as a mixed-use innovation hub with offices, labs and advanced manufacturing. After two months of contentious debate the city council deadlocked 3–3 in May 2026 on the industrial-revenue-bond / PILOT incentive package (the school district projected ~$71M in forgone revenue over 15 years) and the city called for new ideas for the campus; in early September 2026 a council member moved to revive the incentives. No tenant, capacity or timeline has been disclosed; highly contested and early-stage. Coordinates are the Ferguson centroid (approximate — the campus is on the city's east side).",
+      "confidence": "medium",
+      "summary": "'Project Butterfly' / Ferguson Tech Hub — a ~$1.8–2B redevelopment of the 217-acre former Emerson Electric headquarters campus at 8000 West Florissant Avenue in Ferguson (St. Louis County), MO, anchored by a data center and pitched as a mixed-use innovation hub with offices, labs and advanced manufacturing. The developer is Next Revolution Technologies LLC, run by Onder Law founder James Onder (earlier reported under his SSL Investments), which bought the campus in 2026; the plan would expand the campus's existing ~18 MW data center to up to 300 MW. After the council deadlocked 3–3 in May 2026 on the incentive package (the school district projected ~$71M in forgone revenue over 15 years), a revised deal returned in September and on Sept 22, 2026 the council approved it 4–3 at a tense meeting where residents shouted down members: up to ~$1.5B in tax incentives and up to $22B in industrial revenue bonds, with the campus's assessed value frozen at its 2024 level and a 75% abatement for the first 10 years. No tenant or timeline has been disclosed; the 300 MW is the developer's ceiling, not committed load. Coordinates are the Ferguson centroid (approximate — the campus is on the city's east side).",
       "website": null,
       "sources": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1A3T1A3LWNXQVdOb1RrbV9ubVNvZDFVZXhUU3VkZW9kYi1idzdDM3BlZUFVb3ZVcDFIc0xfNEdzM1d3UFZrM19RX04xSVotS0VZT01oU1NGOVE5LU5md1Q1ZUhwUUE5OV9GQ2xMR1dUUFUxOE5DT3hOXzMtYy1TZTBXekk4eDRWUExnTjhkTUZaLURSUWpfZnctYnVEQXgtbVI0c0JIcGo?oc=5",
+        "https://www.stlpr.org/government-politics-issues/2026-09-23/ferguson-city-council-says-yes-to-tax-breaks-for-data-center-development",
+        "https://www.firstalert4.com/2026/09/23/ferguson-council-approves-tax-break-plan-former-emerson-property-after-prior-rejection/",
+        "https://www.stlpr.org/economy-business/2026-09-10/ferguson-tax-break-plan-data-center-emerson-redevelopment",
         "https://www.stlpr.org/economy-business/2026-05-05/ferguson-rejects-tax-breaks-for-emerson-redevelopment-and-data-center",
         "https://www.ksdk.com/article/news/local/ferguson-faces-critical-reset-in-1-point-8-billion-data-center-debate/63-379e8314-7f14-42a9-a395-4679def97f7c"
       ]
@@ -7292,6 +7295,98 @@
         "https://www.datacenterdynamics.com/en/news/digital-realty-colovore-hut-8-coresite-and-databank-file-to-build-data-centers-in-texas/",
         "https://constructionreviewonline.com/430m-colovore-data-center-planned-in-north-fort-worths-alliancetexas-corridor/",
         "https://hoodline.com/2026/09/fort-worth-data-center-deal-hits-430m-abbott-freezes-new-permits-before-december-groundbreaking/"
+      ]
+    },
+    {
+      "id": "curated/news/usk-wa-merkle-standard-353",
+      "name": "Merkle Standard data center — former Ponderay Newsprint mill, Usk (Pend Oreille County)",
+      "operator": "Merkle Standard Infrastructure (Allrise Capital)",
+      "lat": 48.31379,
+      "lng": -117.27966,
+      "city": "Usk",
+      "state": "WA",
+      "status": "planned",
+      "capacity_mw": 225,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "unknown",
+      "confidence": "low",
+      "summary": "A large data center that Merkle Standard Infrastructure — owned by Irvine, CA-based Allrise Capital, which in 2021–22 pursued a bitcoin-mining operation at the same site — is exploring at the former Ponderay Newsprint papermill in Usk, Pend Oreille County, in Washington's far northeast (the mill went bankrupt in 2020, eliminating ~140 jobs). Since 2024 Merkle has held private talks with the Pend Oreille County PUD on a power study and the cost of system upgrades (reported at ~$32M) that could eventually deliver ~225 MW to the mill; that figure is utility delivery capacity, not disclosed IT load. As of late Sept 2026 nothing had been formally presented to the county commissioners or to the Kalispel Tribe, whose reservation lies directly across the Pend Oreille River from the mill, and local leaders voiced concern about ratepayer risk and the county becoming a 'data center corridor'. Very early-stage; workload not disclosed. Coordinates are the Usk locality (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.spokesman.com/stories/2026/sep/25/large-data-center-proposed-for-former-papermill-in/",
+        "https://www.dnews.com/northwest/large-data-center-is-proposed-for-the-former-papermill-in-usk-aa74a083",
+        "https://www.spokesman.com/stories/2021/sep/16/massive-cryptocurrency-mining-operation-planned-at/"
+      ]
+    },
+    {
+      "id": "curated/news/spanish-fork-ut-volition-354",
+      "name": "Volition self-powered AI data center — Stockman Flats building, Spanish Fork",
+      "operator": "Volition Industries",
+      "lat": 40.11501,
+      "lng": -111.65478,
+      "city": "Spanish Fork",
+      "state": "UT",
+      "status": "planned",
+      "capacity_mw": 400,
+      "area_sqft": 440000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "A ~$1B (equipment value) off-grid AI data center proposed by Provo-based Volition Industries in Spanish Fork (Utah County), UT, designed to generate its own 250–400 MW from natural-gas solid oxide fuel cells plus renewables and microgrids with no draw on the local utility grid (400 MW is the top of the self-generation range, not disclosed IT load). Residents pushed back through hours of public comment in September 2026 over noise, water, air quality and proximity to homes at the original Canyon Logistics site near the mouth of Spanish Fork Canyon, and the mayor's support drew further criticism; the city council nonetheless approved a Title 15 ordinance amendment opening a path for the proposal. On about Sept 25, 2026 Volition moved the project to the existing ~440,000 sq ft Stockman Flats building just off SR-77 in western Spanish Fork, a relocation the city supports; construction is projected for late 2027 through 2029. Early-stage; coordinates are the Spanish Fork centroid (approximate — the building is on the city's west side).",
+      "website": null,
+      "sources": [
+        "https://www.ksl.com/article/51628847/volition-moves-proposed-spanish-fork-data-center-location-after-resident-concerns",
+        "https://www.ksl.com/article/51611520/residents-voice-concerns-over-proposed-data-center-regulations-in-spanish-fork",
+        "https://www.abc4.com/news/local-news/volition-proposes-sustainable-ai-data-centers/",
+        "https://www.abc4.com/news/wasatch-front/spanish-fork-approves-data-center-ordinance/"
+      ]
+    },
+    {
+      "id": "curated/news/evanston-il-hartrey-355",
+      "name": "Proposed 'computer processing center' — 1265 Hartrey Avenue, Evanston (Lark Management)",
+      "operator": "Lark Management (developer)",
+      "lat": 42.04042,
+      "lng": -87.70316,
+      "city": "Evanston",
+      "state": "IL",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 20000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "unknown",
+      "confidence": "low",
+      "summary": "A small-scale data center (filed as a 'computer processing center') that Reed Beidler of Lark Management proposes in a ~20,000 sq ft portion of an existing I2 general-industrial building at 1265 Hartrey Avenue in Evanston's 2nd Ward, with an 'innovation incubator' next door at 1245 Hartrey — pitched by the developer as 'a mouse, not an elephant'. A zoning analysis application was filed in September 2026; city staff concluded the use is not currently permitted and would need a zoning text amendment, with a decision due around Sept 30 and the Planning & Development Committee and City Council reviewing it on Sept 28, 2026. Residents have organised in opposition, the Environment Board asked the council to consider a data-center moratorium, and Mayor Daniel Biss opposes the project. Capacity and tenant not disclosed; coordinates from geocoding the street address.",
+      "website": null,
+      "sources": [
+        "https://evanstonroundtable.com/2026/09/25/proposed-data-center-would-likely-need-zoning-amendment-city-says/",
+        "https://evanstonnow.com/data-center-proposed-in-2nd-ward/",
+        "https://evanstonroundtable.com/2026/09/24/a-mouse-not-an-elephant-evanston-developer-pitches-small-scale-data-center-on-hartrey-avenue/",
+        "https://dailynorthwestern.com/2026/09/25/city/city-requests-further-details-on-data-center-proposal/"
+      ]
+    },
+    {
+      "id": "curated/news/lake-wylie-sc-qts-356",
+      "name": "QTS York County data center campus — Lake Wylie",
+      "operator": "QTS",
+      "lat": 35.11042,
+      "lng": -81.05381,
+      "city": "Lake Wylie",
+      "state": "SC",
+      "status": "under_construction",
+      "capacity_mw": null,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "general",
+      "confidence": "medium",
+      "summary": "QTS's nine-building data center campus near Lake Wylie in York County, SC (Charlotte metro), whose announced investment has grown from ~$1B to ~$8B; a 400+ acre land addition in December 2025 roughly doubled QTS's holdings there. Construction began in 2025 and was continuing in September 2026, when the county reported that permits for the QTS buildings had pushed York County's non-residential building-permit valuation up 123% year over year. Expected to create ~1,000 construction and ~100 permanent jobs. Contested locally — anti-data-center signs and residents protesting the QTS project are a fixture at York County Council meetings, and a February 2026 community meeting pressed QTS on the $8B plan. Capacity not disclosed; coordinates are the Lake Wylie community centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.wsoctv.com/news/local/data-center-drives-lake-wylie-property-values-up-123/GPERJ4XQTFHCRA36EK2NYLMEEQ/",
+        "https://www.postandcourier.com/york-county/news/qts-data-center-york-county-community-meeting/article_fb2c12f3-d1a8-41eb-bd58-d89d8dfb92d5.html",
+        "https://www.wbtv.com/2026/02/11/residents-share-concerns-new-data-center-being-built-york-county/"
       ]
     }
   ]

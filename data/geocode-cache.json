@@ -1,5 +1,9 @@
 {
   "11530 elevate drive, manassas, va": null,
+  "1265 hartrey ave, evanston, il": {
+    "lat": 42.04042,
+    "lng": -87.70316
+  },
   "13490 university boulevard, gainesville, va": {
     "lat": 38.7942,
     "lng": -77.58908
@@ -808,6 +812,10 @@
     "lat": 40.68078,
     "lng": -112.263
   },
+  "lake wylie, york county, sc": {
+    "lat": 35.11042,
+    "lng": -81.05381
+  },
   "lakeland, fl": {
     "lat": 28.03947,
     "lng": -81.9498
@@ -1333,6 +1341,10 @@
     "lat": 40.61001,
     "lng": -75.55559
   },
+  "spanish fork, utah county, ut": {
+    "lat": 40.11501,
+    "lng": -111.65478
+  },
   "spartanburg, sc": {
     "lat": 34.9498,
     "lng": -81.93202
@@ -1449,6 +1461,10 @@
   "urbana, oh": {
     "lat": 40.10839,
     "lng": -83.75243
+  },
+  "usk, pend oreille county, wa": {
+    "lat": 48.31379,
+    "lng": -117.27966
   },
   "van wert, oh": {
     "lat": 40.80147,
