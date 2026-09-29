@@ -136,10 +136,11 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "Meta's \"Prometheus\" AI cluster at its New Albany, Ohio campus — expected to be the world's first ~1 GW-class AI supercomputing campus, part of Meta's \"Titan Cluster\" push with total investment over $10B. Built as five rapid-deployment structures with a 20-acre on-site power yard; first phases were slated to come online in early-to-mid 2026 with the cluster still building out. Powered via nuclear agreements (Oklo, TerraPower, Vistra) plus a Meta-subsidiary 200 MW on-site gas project (Sidecat) authorized by Ohio in June 2026.",
+      "summary": "Meta's \"Prometheus\" AI cluster at its New Albany, Ohio campus — expected to be the world's first ~1 GW-class AI supercomputing campus, part of Meta's \"Titan Cluster\" push with total investment over $10B. Built as five rapid-deployment structures with a 20-acre on-site power yard; first phases were slated to come online in early-to-mid 2026 with the cluster still building out. Powered via nuclear agreements (Oklo, TerraPower, Vistra) plus a Meta-subsidiary 200 MW on-site gas project (Sidecat) authorized by Ohio in June 2026. Trade trackers (Measured AI, Compute Atlas) reported in mid-2026 that the initial phases were already operating with more than 500 MW of AI compute installed while the remaining phases build out toward 1 GW; as of late September 2026 Meta had not formally announced the full cluster live, so the campus is kept as under construction.",
       "website": "https://datacenters.atmeta.com/",
       "sources": [
         "https://www.datacenterdynamics.com/en/news/meta-prometheus-hyperion-ai-superclusters/",
+        "https://measuredai.substack.com/p/meta-prometheus-google-ohio",
         "https://www.nbc4i.com/news/local-news/new-albany/meet-prometheus-worlds-highest-capacity-data-center-slated-to-open-in-ohio-in-2026/",
         "https://www.nbc4i.com/news/local-news/new-albany/meta-will-use-nuclear-power-for-its-new-albany-a-i-data-center/"
       ]
@@ -2077,16 +2078,18 @@
       "lng": -82.13709,
       "city": "Point Pleasant",
       "state": "WV",
-      "status": "planned",
+      "status": "under_construction",
       "capacity_mw": 2000,
       "operator_type": "hyperscaler",
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "Nscale's 'Monarch Compute Campus' near Point Pleasant in Mason County, WV — on a ~2,380-acre site with 2,080 acres rezoned from agricultural to rural-industrial in May 2026 — is a planned 2 GW AI data center (scalable to 8 GW by 2031) with a state-certified on-site AI microgrid. Nscale's earlier letter of intent to provide the site's capacity to Microsoft reportedly fell through over summer 2026; on Aug 27, 2026 Gov. Morrisey touted a reported $45B, six-year agreement under which Anthropic will buy ~460 MW of computing capacity at the campus, with Nscale deploying NVIDIA's next-generation Vera Rubin systems. Coordinates approximate.",
+      "summary": "Nscale's 'Monarch Compute Campus' near Point Pleasant in Mason County, WV — on a ~2,380-acre site with 2,080 acres rezoned from agricultural to rural-industrial in May 2026 — is a 2 GW AI data center (scalable to 8 GW by 2031) with the first state-certified on-site AI microgrid in the US. Nscale bought the original developer in March 2026; site preparation began in April 2026, the builder said in July 2026 that vertical construction on the three-building first phase (backed by nearly 1,000 natural-gas and diesel engines) was weeks away, and the company targets first operations in January 2027 with ~700 permanent jobs, so the campus is carried as under construction. Nscale's earlier letter of intent to provide the site's capacity to Microsoft reportedly fell through over summer 2026; on Aug 27, 2026 Gov. Morrisey touted a reported $45B, six-year agreement under which Anthropic will buy ~460 MW of computing capacity at the campus, with Nscale deploying NVIDIA's next-generation Vera Rubin systems. Coordinates approximate.",
       "website": null,
       "sources": [
         "https://www.aol.com/articles/2-080-acres-rezoned-data-213734000.html",
+        "https://www.wsaz.com/2026/04/08/ai-data-center-aims-2027-launch-700-permanent-jobs/",
+        "https://www.herald-dispatch.com/business/mason-county-data-center-to-be-operational-in-early-2027-builder-says/article_7ae0b56d-64cc-4e69-8465-8f3926beb675.html",
         "https://www.wvgazettemail.com/news/point-pleasant-data-center-3-buildings-nearly-1-000-natural-gas-diesel-engines/article_47d6212b-2bcb-44f1-9238-f3b05a4ab717.html",
         "https://www.wvgazettemail.com/business/nscale-reaches-45-billion-deal-with-anthropic-to-lease-ai-capacity-at-monarch-campus/article_36502c7e-9869-497c-a6eb-0599614418cb.html",
         "https://wchstv.com/news/local/report-anthropic-reaches-45b-deal-for-computing-at-nscales-mason-county-data-center",
