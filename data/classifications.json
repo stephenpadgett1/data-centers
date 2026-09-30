@@ -5488,5 +5488,14 @@
     "summary": "A ~45,000 sq ft building under construction ~540 m south of Iron Mountain VA-6 on the southern edge of Iron Mountain's Manassas (Prince William County, VA) colocation campus — consistent with the VA-8/VA-9 expansion (a ~40-acre site rezoned for two new buildings, ~150 MW and a new substation; VA-8 at 11530 Elevate Dr is planned as a two-story ~165,000 sq ft building). Identified by location; the OSM footprint carries no name or operator tag.",
     "source": "claude",
     "classified_on": "2026-09-24"
+  },
+  "osm/way/1562274525": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "general",
+    "confidence": "high",
+    "summary": "NetSource Communications' owned-and-operated Naperville 1 data center at 2368 Corporate Lane, Suite 112, Naperville (DuPage County), IL — a ~16,000 sq ft SSAE18 / SOC 1 / SOC 2 audited, TIA-942-built facility about half a mile from I-88 that the company has run since 1995, selling colocation (single-U to full racks), dedicated and private-cloud hosting, managed hosting and disaster recovery to small businesses through Fortune 500 clients. The OSM way carries the name, operator and website tags, and colocation directories list the same address.",
+    "source": "claude",
+    "classified_on": "2026-09-30"
   }
 }

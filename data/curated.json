@@ -1216,7 +1216,7 @@
       "purpose": "purpose_built",
       "workload": "mixed",
       "confidence": "high",
-      "summary": "Part of Google's $40B commitment (announced Nov 2025, running through 2027) to expand cloud and AI infrastructure in Texas — its largest investment in any state. The plan spans three new data center hubs in ERCOT's West load zone: two in Haskell County and one in Armstrong County (Panhandle). One Haskell County campus will be paired with a new solar-plus-battery storage plant to limit grid impact.",
+      "summary": "Part of Google's $40B commitment (announced Nov 2025, running through 2027) to expand cloud and AI infrastructure in Texas — its largest investment in any state. The plan spans three new data center hubs in ERCOT's West load zone: two in Haskell County and one in Armstrong County (Panhandle). One Haskell County campus will be paired with a new solar-plus-battery storage plant to limit grid impact. The Armstrong County hub (Google's Crusoe-developed 'Goodnight Campus' near Claude, under construction since June 2025) is tracked as a separate entry.",
       "website": null,
       "sources": [
         "https://www.datacenterdynamics.com/en/news/google-commits-40bn-to-expand-cloud-and-ai-infrastructure-in-texas-through-2027/",
@@ -7390,6 +7390,120 @@
         "https://www.wsoctv.com/news/local/data-center-drives-lake-wylie-property-values-up-123/GPERJ4XQTFHCRA36EK2NYLMEEQ/",
         "https://www.postandcourier.com/york-county/news/qts-data-center-york-county-community-meeting/article_fb2c12f3-d1a8-41eb-bd58-d89d8dfb92d5.html",
         "https://www.wbtv.com/2026/02/11/residents-share-concerns-new-data-center-being-built-york-county/"
+      ]
+    },
+    {
+      "id": "curated/news/armstrong-county-tx-google-crusoe-goodnight-357",
+      "name": "Google 'Goodnight Campus' AI data center (developed by Crusoe) — Claude, Armstrong County",
+      "operator": "Google (developed by Crusoe)",
+      "lat": 35.10811,
+      "lng": -101.36274,
+      "city": "Claude",
+      "state": "TX",
+      "status": "under_construction",
+      "capacity_mw": null,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "ai",
+      "confidence": "high",
+      "summary": "Google's AI data center campus at 10001 Lima Road near Claude in Armstrong County, Texas (Panhandle, east of Amarillo) — the Armstrong County hub of Google's $40B Texas commitment — for which Crusoe on Sept 28, 2026 revealed itself as developer (the 'Goodnight Campus'). Construction broke ground in June 2025, with more than 5,500 workers on site daily as of late September 2026. The campus is directly connected to Serena's adjacent Goodnight 1 wind farm (265.5 MW, operational) and Goodnight 2 (265.5 MW, under construction) and uses closed-loop, non-evaporative liquid cooling that limits water use largely to domestic needs; Google's Energy Impact Fund is paying for efficiency upgrades in local public buildings and homes. IT capacity not disclosed (the ~531 MW figure is wind generation, not IT load). Coordinates are the Claude centroid (approximate; the Lima Road address did not geocode). The Haskell County hubs are tracked separately.",
+      "website": null,
+      "sources": [
+        "https://www.crusoe.ai/resources/newsroom/crusoe-developing-data-center-campus-in-armstrong-county-texas",
+        "https://www.globenewswire.com/news-release/2026/09/28/3370313/0/en/crusoe-developing-data-center-campus-in-armstrong-county-texas.html",
+        "https://www.datacenterdynamics.com/en/news/google-named-as-customer-for-crusoes-data-center-campus-in-amarillo-texas/",
+        "https://theenergymag.com/news/2026-09-29/crusoe-google-texas-ai-armstrong"
+      ]
+    },
+    {
+      "id": "curated/news/carroll-county-va-project-lightning-wildwood-358",
+      "name": "'Project Lightning' data center — Wildwood Commerce Park (Carroll / Grayson counties and Galax)",
+      "operator": "Undisclosed ('Project Lightning')",
+      "lat": 36.76625,
+      "lng": -80.73702,
+      "city": "Hillsville",
+      "state": "VA",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "A data center investment of 'north of $11 billion' by an undisclosed company, code-named 'Project Lightning', planned for Wildwood Commerce Park — a ~273-acre certified industrial park (within a ~1,400-acre tract) east of Interstate 77 at Exit 19 in Carroll County, jointly owned by Carroll County, Grayson County and the City of Galax through the Blue Ridge Crossroads Economic Development Authority. Grayson County publicly confirmed the project on Sept 29, 2026 after months of closed-door negotiations and a resident's records-request fight; the company secured an option on the land by January 2026, officials say the project is entirely company-funded, and they project roughly $1B in revenue to the three localities over ten years. Not final: all three localities must approve amendments to the Wildwood agreement, and Grayson County is pursuing local controls over AI data center development. Capacity and end user not disclosed. Coordinates are the Hillsville centroid (approximate; the park itself did not geocode).",
+      "website": "https://www.wildwoodva.com/",
+      "sources": [
+        "https://www.wdbj7.com/2026/09/30/grayson-county-confirms-11-billion-data-center-planned-wildwood-commerce-park/",
+        "https://www.wdbj7.com/2026/09/28/grayson-county-man-pays-nearly-2600-records-request-fight-over-data-center-project/",
+        "https://aeptransmission.com/virginia/Wildwood/"
+      ]
+    },
+    {
+      "id": "curated/news/canton-oh-corscale-midwest-digital-gateway-359",
+      "name": "Corscale 'Midwest Digital Gateway' hyperscale campus — Millerton St SE / Central Ave SE, southeast Canton",
+      "operator": "Corscale Data Centers",
+      "lat": 40.77176,
+      "lng": -81.35641,
+      "city": "Canton",
+      "state": "OH",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "colocation",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "A proposed ~$2.9B hyperscale data center campus, the 'Midwest Digital Gateway', that Texas-based developer Corscale Data Centers plans on roughly 162 acres near Millerton Street SE and Central Avenue SE in southeast Canton (Stark County), Ohio, to support cloud computing, storage and AI workloads; construction could begin within months and run 2026–2029, pending city approvals. Reported Sept 24, 2026, it is the third hyperscale project pitched inside Canton city limits since July 2026 (separate from Panattoni's 'Project Shelby' on the former Ford site), and residents have raised electricity, water, noise, traffic and property-value concerns. Capacity and tenant not disclosed. Coordinates from geocoding Millerton Street SE (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.yahoo.com/news/us/articles/2-9-billion-data-center-095648922.html",
+        "https://constructionreviewonline.com/2-9-billion-canton-data-center-plan-puts-jobs-power-and-community-concerns-in-spotlight/"
+      ]
+    },
+    {
+      "id": "curated/news/fort-meade-fl-stonebridge-360",
+      "name": "Stonebridge hyperscale data center campus — former phosphate mine west of US 98, Fort Meade",
+      "operator": "Stonebridge",
+      "lat": 27.75225,
+      "lng": -81.80175,
+      "city": "Fort Meade",
+      "state": "FL",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 4400000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "A ~$2.6B hyperscale AI data center campus proposed by Maryland-based Stonebridge on a ~1,300-acre former phosphate mine just west of US 98 in Fort Meade (Polk County), Florida — pitched as Florida's first hyperscale data center, starting at ~1.9 million sq ft and expandable to ~4.4 million sq ft. After a vote was delayed in spring 2026 amid heavy pushback (a ~500-signature petition; nearly every public-comment speaker opposed), Fort Meade city commissioners unanimously approved a developer agreement, and in June 2026 residents sued the city for negligence, alleging it skipped a state-mandated review process. Opposition continued with a rally outside city hall on Sept 22, 2026 over power, water, noise and pollution concerns. Capacity not disclosed. Coordinates are the Fort Meade centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.fox13news.com/news/fort-meade-data-center-project-community-opposition",
+        "https://www.wlrn.org/florida-news/2026-06-30/polk-dad-suing-fort-meade-over-ai-data-center-has-concerns-about-living-next-door",
+        "https://www.tampabay.com/news/environment/2026/06/04/florida-data-center-citrus-polk-fort-meade-desantis-petition/",
+        "https://www.wfla.com/news/polk-county/fort-meade-delays-ai-data-center-vote-following-massive-pushback/"
+      ]
+    },
+    {
+      "id": "curated/news/bradley-county-tn-project-river-wright-361",
+      "name": "'Project River' data center + 1.5 GW behind-the-meter power campus (Wright family) — Hiwassee River, Bradley County",
+      "operator": "Wright family (Wright Brothers Construction)",
+      "lat": 35.2991,
+      "lng": -84.77485,
+      "city": "Charleston",
+      "state": "TN",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "unknown",
+      "confidence": "low",
+      "summary": "A proposed ~$11.3B, ~850-acre private industrial campus anchored by a data center and an on-site, behind-the-meter power complex of ~1,500 MW (two natural-gas plants totalling ~1,000 MW plus a ~500 MW biomass plant burning locally grown Southern pine, pitched as reviving the regional forestry industry), on land the Wright family — owners of Charleston-based Wright Brothers Construction — holds along the Hiwassee River west of Interstate 75 and north of Old Lower River Road NW, near Charleston in Bradley County (about 45 minutes east of Chattanooga). Unveiled Aug 26, 2026 with claims of ~2,600 jobs and tax funding for schools and first responders; hundreds of residents packed opposition meetings on Sept 1 and in mid-September 2026, and on Sept 18 the family asked the City of Cleveland to delay action so third-party experts could review community concerns. Distinct from SDCL's 'Project MidSpan' at Walker Valley on the other side of Charleston. The 1,500 MW is generation, not disclosed IT load. Coordinates from geocoding Lower River Road NW (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.timesfreepress.com/news/2026/sep/18/wright-family-requests-project-river-delay-to/",
+        "https://www.timesfreepress.com/news/2026/aug/26/project-river-113b-bradley-county-campus-to/",
+        "https://www.timesfreepress.com/news/2026/sep/01/packed-bradley-county-crowd-opposes-project-river/",
+        "https://newschannel9.com/news/local/bradley-county-residents-get-their-turn-to-question-developers-behind-113b-project-river-pie-center-wright-brothers-cleveland-power-plant-public-meeting-data-center-debate",
+        "https://justthenews.com/nation/states/center-square/family-slows-proposed-tennessee-data-center-project"
       ]
     }
   ]

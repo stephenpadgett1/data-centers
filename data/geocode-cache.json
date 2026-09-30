@@ -1,4 +1,5 @@
 {
+  "10001 lima road, claude, tx": null,
   "11530 elevate drive, manassas, va": null,
   "1265 hartrey ave, evanston, il": {
     "lat": 42.04042,
@@ -330,6 +331,11 @@
     "lat": 41.97589,
     "lng": -91.67041
   },
+  "central avenue se and millerton street se, canton, oh": null,
+  "central avenue se, canton, oh": {
+    "lat": 40.77448,
+    "lng": -81.36988
+  },
   "central city, linn county, ia": {
     "lat": 42.20396,
     "lng": -91.52436
@@ -366,6 +372,10 @@
   "city of umatilla, umatilla county, or": {
     "lat": 45.9163,
     "lng": -119.34824
+  },
+  "claude, armstrong county, tx": {
+    "lat": 35.10811,
+    "lng": -101.36274
   },
   "cleveland, bradley county, tn": {
     "lat": 35.15952,
@@ -560,6 +570,10 @@
     "lat": 36.9424,
     "lng": -80.96231
   },
+  "fort meade, polk county, fl": {
+    "lat": 27.75225,
+    "lng": -81.80175
+  },
   "fort pierce, fl": {
     "lat": 27.44671,
     "lng": -80.32561
@@ -691,6 +705,10 @@
   "hillsboro, tx": {
     "lat": 32.01085,
     "lng": -97.13037
+  },
+  "hillsville, carroll county, va": {
+    "lat": 36.76625,
+    "lng": -80.73702
   },
   "hobbs, lea county, nm": {
     "lat": 32.7027,
@@ -852,6 +870,7 @@
     "lat": 39.24648,
     "lng": -94.41908
   },
+  "lima road, claude, tx": null,
   "limerick, pa": {
     "lat": 40.23093,
     "lng": -75.52212
@@ -867,6 +886,10 @@
   "lovejoy, ga": {
     "lat": 33.43622,
     "lng": -84.31437
+  },
+  "lower river road nw, charleston, tn": {
+    "lat": 35.2991,
+    "lng": -84.77485
   },
   "lowndes county, al": {
     "lat": 32.10881,
@@ -899,6 +922,10 @@
   "madison, in": {
     "lat": 40.16245,
     "lng": -85.72608
+  },
+  "malaga, chelan county, wa": {
+    "lat": 47.37235,
+    "lng": -120.20118
   },
   "manassas, va": {
     "lat": 38.75095,
@@ -971,6 +998,10 @@
   "mill creek corporate center, salem, or": {
     "lat": 44.88315,
     "lng": -122.96941
+  },
+  "millerton street se, canton, oh": {
+    "lat": 40.77176,
+    "lng": -81.35641
   },
   "mona, juab county, ut": {
     "lat": 39.81607,
@@ -1064,6 +1095,7 @@
     "lat": 37.80446,
     "lng": -122.27136
   },
+  "old lower river road nw, cleveland, tn": null,
   "olyphant, pa": {
     "lat": 41.46883,
     "lng": -75.60239
@@ -1530,6 +1562,13 @@
   "wheatland, wy": {
     "lat": 42.05442,
     "lng": -104.95273
+  },
+  "wildwood commerce park, carroll county, va": null,
+  "wildwood commerce park, grayson county, va": null,
+  "wildwood commerce park, virginia": null,
+  "wildwood, carroll county, va": {
+    "lat": 36.56444,
+    "lng": -80.73495
   },
   "wilmington, clinton county, oh": {
     "lat": 39.44534,
