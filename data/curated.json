@@ -1580,15 +1580,17 @@
       "lng": -89.28298,
       "city": "Christian County",
       "state": "IL",
-      "status": "planned",
+      "status": "unknown",
       "capacity_mw": 1000,
       "operator_type": "unknown",
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Real-estate developer Eagle Rock Partners' proposed ~1 GW, ~$8.8B data center campus on ~475 acres of rural Christian County, Illinois (Taylorville area) — ten 100 MW buildings. Eagle Rock preps sites for future operators rather than running facilities; no formal county application has been filed and construction would not begin before 2029-2030. The county imposed a temporary data-center restriction in 2025 and residents have organized opposition.",
+      "summary": "Real-estate developer Eagle Rock Partners' proposed ~1 GW, ~$8.8B data center campus on ~475 acres of rural Christian County, Illinois (Taylorville area) — ten 100 MW buildings. Eagle Rock preps sites for future operators rather than running facilities; no formal county application has been filed and construction would not begin before 2029-2030. The county imposed a temporary data-center restriction in 2025 and residents have organized opposition. ABANDONED: on Aug 12, 2026 Eagle Rock announced it was ending its pursuit of the Christian County campus (marketed as 'Meridian Technology Park', southwest of Taylorville), saying delivery of the power infrastructure the project depended on — the long-delayed Lincoln Land Energy Center gas plant near Pawnee in Sangamon County — was no longer certain under Illinois' Climate and Equitable Jobs Act. Status set to unknown (no 'cancelled' status in the schema); the row is kept so the headline does not resurface as a new project.",
       "website": null,
       "sources": [
+        "https://www.illinoistimes.com/news/data-center-developer-abandons-plans-for-christian-county/",
+        "https://www.wandtv.com/news/illinois/eagle-rock-halts-plans-for-data-center-in-christian-co/article_d2d128f4-15fb-4076-b03c-c6a62a8531fa.html",
         "https://www.datacenterdynamics.com/en/news/property-developer-eagle-rock-proposes-1gw-data-center-in-christian-county-illinois/",
         "https://www.wandtv.com/news/illinois/christian-co-residents-voice-concerns-over-proposed-eagle-rock-partners-data-center/article_616e4ba1-e406-4743-a4d5-bfcec81eaa8e.html"
       ]
@@ -7504,6 +7506,72 @@
         "https://www.timesfreepress.com/news/2026/sep/01/packed-bradley-county-crowd-opposes-project-river/",
         "https://newschannel9.com/news/local/bradley-county-residents-get-their-turn-to-question-developers-behind-113b-project-river-pie-center-wright-brothers-cleveland-power-plant-public-meeting-data-center-debate",
         "https://justthenews.com/nation/states/center-square/family-slows-proposed-tennessee-data-center-project"
+      ]
+    },
+    {
+      "id": "curated/news/jefferson-davis-county-ms-eagle-rock-big-woods-362",
+      "name": "Big Woods Technology Park (Eagle Rock Partners) — Jefferson Davis County",
+      "operator": "Eagle Rock Partners (developer)",
+      "lat": 31.5985,
+      "lng": -89.86702,
+      "city": "Prentiss",
+      "state": "MS",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 2000000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "Eagle Rock Partners' proposed ~$6B 'Big Woods Technology Park' — a three-building, ~2 million sq ft AI data center campus in Jefferson Davis County, one of the poorest counties in the US (reported Sept 30, 2026). The developer says it is in the design stage and working on submissions, will not seek tax abatements or incentives, and projects ~200 permanent and 1,000+ construction jobs, with construction possible as early as 2027; it held an informational meeting in Bassfield on Sept 29, 2026 where residents raised water, power-rate and noise concerns. Eagle Rock is a site developer rather than an operator and abandoned a similar ~1 GW campus in Christian County, IL in Aug 2026. No tenant or MW figure disclosed. Coordinates are the Prentiss (county seat) centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://mississippitoday.org/2026/09/30/6b-data-center-planned-for-jefferson-davis-one-of-the-poorest-counties-in-the-country/",
+        "https://www.wdam.com/2026/09/30/community-voices-concerns-ahead-new-ai-data-center-jefferson-davis-county/"
+      ]
+    },
+    {
+      "id": "curated/news/price-ut-valar-atomics-project-beehive-363",
+      "name": "'Project Beehive' SMR-powered data center campus (Valar Atomics) — BLM land near Price, Carbon County",
+      "operator": "Valar Atomics",
+      "lat": 39.59941,
+      "lng": -110.81071,
+      "city": "Price",
+      "state": "UT",
+      "status": "planned",
+      "capacity_mw": 9400,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "Nuclear startup Valar Atomics' 'Project Beehive' — a proposed data center campus on more than 9,000 acres of Bureau of Land Management land (plus ~650 acres of state land) near Price in Carbon County, to be powered by some 456 small modular reactors totalling ~9.4–9.6 GW of electrical output, with an on-site nuclear fuel production facility and waste storage (reported Sept 30 – Oct 1, 2026). BLM's Utah office confirmed it had received the application and was reviewing it for completeness; Valar says construction could start as soon as the end of 2026, with the first reactor live in 2028 and full build-out by 2032. The capacity figure is headline reactor output, not disclosed IT load; no data center tenant has been named and the reactor design is not yet licensed. Distinct from Wonder Valley (Box Elder County) and the Tooele Valley hub. Coordinates are the Price centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.npr.org/2026/09/30/nx-s1-5983482/valar-atomic-nuclear-data-center-project-beehive-utah",
+        "https://www.datacenterdynamics.com/en/news/94gw-smr-powered-data-center-campus-proposed-in-utah/"
+      ]
+    },
+    {
+      "id": "curated/news/hazle-township-pa-northpoint-364",
+      "name": "NorthPoint Development data center campus — Hazle Township (Luzerne County)",
+      "operator": "NorthPoint Development",
+      "lat": 40.95719,
+      "lng": -76.06007,
+      "city": "Hazle Township",
+      "state": "PA",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "unknown",
+      "confidence": "low",
+      "summary": "Kansas City-area industrial developer NorthPoint Development's proposed campus of up to 15 data center buildings on ~1,300 acres in Hazle Township, Luzerne County, in the Pocono foothills near Hazleton. Township officials rejected the project in fall 2025 on zoning grounds; NorthPoint sued to overturn the decision and lost, and the township then enacted a six-month moratorium on data center applications. In June 2026 NorthPoint began mailing letters offering ~$10,000 to each of roughly 4,500 nearby households, payable if the project is approved and the first building receives its certificate of occupancy (targeted for late 2027) — a tactic that drew national coverage in late Sept 2026 amid broad local opposition over property values, noise and distrust of local officials. Kept as planned (temporary moratorium, developer still pursuing). Distinct from 1778 Rich Pike LLC's 'Project Gold' in Clifton Township. Capacity undisclosed; coordinates are the Hazle Township centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.phillyvoice.com/data-centers-pennsylvania-poconos-payments-northpoint/",
+        "https://www.yahoo.com/news/us/articles/data-center-developer-offers-10-114000653.html"
       ]
     }
   ]

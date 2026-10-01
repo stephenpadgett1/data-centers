@@ -674,6 +674,10 @@
     "lat": 37.90006,
     "lng": -86.75499
   },
+  "hazle township, luzerne county, pa": {
+    "lat": 40.95719,
+    "lng": -76.06007
+  },
   "hazle township, pa": {
     "lat": 40.95719,
     "lng": -76.06007
@@ -1195,6 +1199,14 @@
   "port washington, wi": {
     "lat": 43.38855,
     "lng": -87.86928
+  },
+  "prentiss, jefferson davis county, ms": {
+    "lat": 31.5985,
+    "lng": -89.86702
+  },
+  "price, carbon county, ut": {
+    "lat": 39.59941,
+    "lng": -110.81071
   },
   "prichard, al": {
     "lat": 30.7388,
