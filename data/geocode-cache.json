@@ -48,6 +48,10 @@
     "lat": 33.61205,
     "lng": -84.55684
   },
+  "5615 ok-97, sand springs, ok": {
+    "lat": 36.2344,
+    "lng": -96.11548
+  },
   "614 prospect road, evans city, pa": {
     "lat": 40.787,
     "lng": -80.05647
@@ -72,6 +76,10 @@
   "7500 geoint drive, springfield, va": {
     "lat": 38.75353,
     "lng": -77.19659
+  },
+  "799 south pearl street, albany, ny": {
+    "lat": 42.62856,
+    "lng": -73.76693
   },
   "800 north 1st street, minneapolis, mn": {
     "lat": 44.99066,
@@ -100,6 +108,10 @@
   "adamstown, md": {
     "lat": 39.30889,
     "lng": -77.46673
+  },
+  "aerotropolis parkway, aurora, co": {
+    "lat": 39.7705,
+    "lng": -104.67827
   },
   "agua nueva, jim hogg county, tx": {
     "lat": 26.90172,
@@ -136,6 +148,11 @@
   "ames, ia": {
     "lat": 42.02676,
     "lng": -93.61704
+  },
+  "apex industrial park, north las vegas, nv": null,
+  "apex power parkway, north las vegas, nv": {
+    "lat": 36.42265,
+    "lng": -114.95585
   },
   "appling, columbia county, ga": {
     "lat": 33.5585,
@@ -225,6 +242,10 @@
   "boling, tx": {
     "lat": 29.26249,
     "lng": -95.9398
+  },
+  "boswell, choctaw county, ok": {
+    "lat": 34.02732,
+    "lng": -95.86914
   },
   "boulder city, clark county, nv": {
     "lat": 35.97876,
@@ -420,6 +441,10 @@
   "corpus christi, tx": {
     "lat": 27.76353,
     "lng": -97.40332
+  },
+  "county road 400 north, kokomo, in": {
+    "lat": 40.41932,
+    "lng": -86.09228
   },
   "daleville, va": {
     "lat": 37.40934,
@@ -762,6 +787,10 @@
     "lat": 39.76833,
     "lng": -86.15835
   },
+  "indiantown, martin county, fl": {
+    "lat": 27.02734,
+    "lng": -80.48209
+  },
   "inver grove heights, minnesota": {
     "lat": 44.8479,
     "lng": -93.04281
@@ -817,6 +846,10 @@
   "kiowa, pittsburg county, ok": {
     "lat": 34.72065,
     "lng": -95.89916
+  },
+  "kokomo, howard county, in": {
+    "lat": 40.48644,
+    "lng": -86.13364
   },
   "kuna, ada county, id": {
     "lat": 43.49183,
@@ -926,6 +959,10 @@
   "madison, in": {
     "lat": 40.16245,
     "lng": -85.72608
+  },
+  "mahomet, champaign county, il": {
+    "lat": 40.19514,
+    "lng": -88.40523
   },
   "malaga, chelan county, wa": {
     "lat": 47.37235,
@@ -1357,6 +1394,7 @@
     "lat": 32.51354,
     "lng": -93.74778
   },
+  "silver fox lane, indiantown, fl": null,
   "skiatook, ok": {
     "lat": 36.36852,
     "lng": -96.00134

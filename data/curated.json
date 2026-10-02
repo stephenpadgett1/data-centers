@@ -1919,9 +1919,9 @@
       "id": "curated/news/bethlehem-ny-kenwood-109",
       "name": "Kenwood Commons data center (former Doane Stuart site) — Bethlehem",
       "operator": "Guild Ventures",
-      "lat": 42.629,
-      "lng": -73.865,
-      "city": "Slingerlands",
+      "lat": 42.62856,
+      "lng": -73.76693,
+      "city": "Albany",
       "state": "NY",
       "status": "planned",
       "capacity_mw": 180,
@@ -1929,9 +1929,10 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "Proposed hyperscale/colocation data center on the former Doane Stuart School (Kenwood) campus in the Town of Bethlehem, Albany County, as part of Guild Ventures' ~76-acre 'Kenwood Commons' mixed-use redevelopment (housing, retail and the data-center component). The owner has requested up to 180 MW. Early-stage and contested; the Albany County executive has noted the county does not control the local approval process. Coordinates approximate.",
+      "summary": "Proposed data center on the former Doane Stuart School / Kenwood convent campus at 799 South Pearl Street in Albany's South End, at the city's border with the Town of Bethlehem (Albany County), as part of Guild Ventures / EKG Group's ~76-acre 'Kenwood Commons' mixed-use redevelopment (housing, retail and the data-center component). The owner has requested up to 180 MW. Early-stage and contested; the Albany County executive has noted the county does not control the local approval process. In an Oct 1, 2026 NEWS10 report the owners described the data-center portion as a ~4-acre 'boutique edge tech center' that would not approach the 180 MW requested and 'doesn't push AI', while the neighbouring Mount Hope Neighborhood Association said it opposes the project over electricity costs, emissions and water use. Coordinates from the South Pearl Street address (corrected Oct 2, 2026 from an earlier Slingerlands placement).",
       "website": null,
       "sources": [
+        "https://www.news10.com/top-stories/proposed-data-center-divides-neighbors/",
         "https://spectrumlocalnews.com/nys/capital-region/news/2026/05/28/albany-county-executive-proposed-data-center",
         "https://spectrumlocalnews.com/nys/capital-region/news/2026/05/22/data-center-proposed-for-former-doane-stuart-school-site"
       ]
@@ -4443,9 +4444,10 @@
       "purpose": "speculative",
       "workload": "unknown",
       "confidence": "low",
-      "summary": "A filing revealed (July 2026) plans for a data center campus of up to 23 buildings (~201,500 sq ft each, in three clusters) across ~753 acres of industrially zoned land in Upper Mount Bethel Township, Northampton County, Pennsylvania, next to Talen Energy's Martins Creek and Lower Mount Bethel power plants. The developer, Slate Belt Holdings, is a joint venture of Talen Energy and River Pointe Logistics. A ~450-acre parcel at Gravel Hill Road and Martins Creek Belvidere Highway would need rezoning from agricultural to industrial. Under a proposed memorandum of understanding the developer would drop its July 2026 zoning-validity challenge and provide up to ~$50M in community benefits if the campus reaches a full ~2 GW; supervisors tabled the MOU vote on Aug 10, 2026 before a packed hearing, then on Aug 24, 2026 voted 3–2 against abandoning it, so negotiations continue on a revised draft while the solicitor contests the validity challenge and strengthens the data center ordinance. No approval as of early Sept 2026. Faces organized local opposition (No Data Center LMBT). Early-stage; coordinates approximate (Martins Creek).",
+      "summary": "A filing revealed (July 2026) plans for a data center campus of up to 23 buildings (~201,500 sq ft each, in three clusters) across ~753 acres of industrially zoned land in Upper Mount Bethel Township, Northampton County, Pennsylvania, next to Talen Energy's Martins Creek and Lower Mount Bethel power plants. The developer, Slate Belt Holdings, is a joint venture of Talen Energy and River Pointe Logistics. A ~450-acre parcel at Gravel Hill Road and Martins Creek Belvidere Highway would need rezoning from agricultural to industrial. Under a proposed memorandum of understanding the developer would drop its July 2026 zoning-validity challenge and provide up to ~$50M in community benefits if the campus reaches a full ~2 GW; supervisors tabled the MOU vote on Aug 10, 2026 before a packed hearing, then on Aug 24, 2026 voted 3–2 against abandoning it, so negotiations continue on a revised draft while the solicitor contests the validity challenge and strengthens the data center ordinance. No approval as of early Sept 2026. Faces organized local opposition (No Data Center LMBT). In mid-Sept 2026 the supervisors voted to send the township's own engineer-drafted data center ordinance to the Lehigh Valley Planning Commission for review (a required step before adoption), while a motion to also forward Slate Belt Holdings' developer-written version died for lack of a second; the developer's rezoning request for the farmland parcel is next up for review. Sept 2026 coverage puts the property at 723 acres bounded by Route 611, Potomac Street and River Road, with 23 pads totalling ~4.6M sq ft. Early-stage; coordinates approximate (Martins Creek).",
       "website": null,
       "sources": [
+        "https://www.yahoo.com/news/us/articles/lehigh-valley-township-rejects-data-152308943.html",
         "https://www.wfmz.com/news/area/lehighvalley/northampton-county/slate-belt/after-a-confusing-and-frustrating-meeting-upper-mount-bethel-posts-new-version-of-data-center/article_708a3beb-55a3-4fdb-8625-5c464f2eed72.html",
         "https://www.thecentersquare.com/pennsylvania/article_5ab3d3a1-8849-444e-8acd-4ad9e090c706.html",
         "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbjVlVjRkYzZHUFB6U2dkai1JUHczb1gxcVJRbS1IaDllaDdCQW5SRjMtWnJoOENaejg2VnNJV1poeFRrWnFQS3M0Q05zemlYdV9RekhfNFV6cDRkMkxzMS03aFdycjE3MW5TNmFVQXZONGxLbmlOc2Q3dUsxUFlUTFpNcFBTWXdNM1paYTV1SUw1UU5mZXNZMXpnSVVIMVp0NUN0eVZINHI3SnlPN0kzOGJHUk5uWVhsR0FJdXMtUTJTUjMyblFZeklaMzZzZFhzd3c?oc=5",
@@ -5242,10 +5244,11 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "A ~300 MW AI data center campus in Vineland, New Jersey developed by DataOne for AI-cloud provider Nebius, supporting Nebius's ~$17B capacity deal with Microsoft. Phase 1 is under construction, and on Aug 17, 2026 the city Planning Board approved a ~600,000 sq ft Phase 2 expansion toward a planned ~2.6M sq ft total, after contentious hearings over noise, water use and emissions. The site plan relies on on-site Bloom Energy fuel cells fed by an existing gas pipeline, with a 1.5M-gallon LNG backup tank. In late Aug 2026 a Floodlight investigation using thermal drone footage found at least 45 of 62 tractor-trailer-sized gas generators running at the partly built site; NJ DEP confirmed no generator permits had been issued or applied for. DataOne withdrew its generator application and says it will rely on ~300 MW of Bloom fuel cells instead. Coordinates approximate (Vineland).",
+      "summary": "A ~300 MW AI data center campus in Vineland, New Jersey developed by DataOne for AI-cloud provider Nebius, supporting Nebius's ~$17B capacity deal with Microsoft. Phase 1 is under construction, and on Aug 17, 2026 the city Planning Board approved a ~600,000 sq ft Phase 2 expansion toward a planned ~2.6M sq ft total, after contentious hearings over noise, water use and emissions. The site plan relies on on-site Bloom Energy fuel cells fed by an existing gas pipeline, with a 1.5M-gallon LNG backup tank. In late Aug 2026 a Floodlight investigation using thermal drone footage found at least 45 of 62 tractor-trailer-sized gas generators running at the partly built site; NJ DEP confirmed no generator permits had been issued or applied for. DataOne withdrew its generator application and says it will rely on ~300 MW of Bloom fuel cells instead. On Sept 22, 2026 NJ DEP fined DataOne a record ~$1.07M under the Air Pollution Control Act for installing and operating 62 stationary 1,982 kW gas generators without preconstruction permits or operating certificates, based on a July 29, 2026 inspection — the largest enforcement action ever taken against a data center in New Jersey. Coordinates approximate (Vineland).",
       "website": null,
       "sources": [
         "https://whyy.org/articles/vineland-planning-board-approves-data-center-plan/",
+        "https://www.inquirer.com/consumer/technology/ai-data-center-vineland-south-jersey-generators-dep-20260922.html",
         "https://www.nbcphiladelphia.com/news/local/vineland-planning-board-votes-to-approve-phase-2-of-controversial-data-center/4449653/",
         "https://floodlightnews.org/new-jersey-data-center-federal-violation/",
         "https://www.yahoo.com/news/us/articles/jerseys-largest-planned-ai-data-014900334.html"
@@ -7572,6 +7575,160 @@
       "sources": [
         "https://www.phillyvoice.com/data-centers-pennsylvania-poconos-payments-northpoint/",
         "https://www.yahoo.com/news/us/articles/data-center-developer-offers-10-114000653.html"
+      ]
+    },
+    {
+      "id": "curated/news/kokomo-in-digital-realty-365",
+      "name": "Digital Realty three-building data center campus — Industrial Park North, Kokomo",
+      "operator": "Digital Realty",
+      "lat": 40.48644,
+      "lng": -86.13364,
+      "city": "Kokomo",
+      "state": "IN",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 3000000,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "mixed",
+      "confidence": "low",
+      "summary": "Digital Realty's proposed three-building data center campus on ~476 acres at Industrial Park North in northern Kokomo (Howard County), near U.S. 31 and County Road 400 North, with roughly 3 million sq ft of floor space (reported Oct 1, 2026). The city projects $44–55M a year in property tax revenue once the campus is complete in 2033, and Mayor Tyler Moore said no tax abatement is being offered; Kokomo has separately been weighing a zoning change to allow data centers on industrial sites. Early-stage proposal; capacity undisclosed. Coordinates are the Kokomo centroid (approximate; the site is north of the city).",
+      "website": null,
+      "sources": [
+        "https://www.kokomotribune.com/across_indiana/data-center-proposed-digital-realty-looks-to-bring-three-building-campus-to-kokomo/article_5385192e-23ca-4e19-a6ea-48b7a1ede68f.html",
+        "https://www.wrtv.com/i-team/kokomo-considers-zoning-change-allowing-data-centers-on-industrial-sites/"
+      ]
+    },
+    {
+      "id": "curated/news/mahomet-il-clean-cloud-energy-366",
+      "name": "Clean Cloud Energy 'Rising Edge' data center — Mahomet Township",
+      "operator": "Clean Cloud Energy",
+      "lat": 40.19514,
+      "lng": -88.40523,
+      "city": "Mahomet",
+      "state": "IL",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "unknown",
+      "confidence": "low",
+      "summary": "A proposed data center development, known in draft agreements as 'Rising Edge', that developer Clean Cloud Energy has floated for a ~340-acre farmland parcel in unincorporated Mahomet Township, Champaign County, west of Champaign-Urbana. The Village of Mahomet disclosed in late Sept 2026 that it had held ~10 months of NDA-covered 'preliminary and exploratory' talks (including a ~$17M draft agreement) and that no formal proposal has been filed. Because the parcel lies within the village's extraterritorial jurisdiction, Champaign County's year-long data center moratorium (adopted spring 2026) would not apply — which county board members criticised on Sept 30, 2026 while drafting a letter of concern over Mahomet Aquifer water use, noise and cooling. Early-stage and contested; capacity undisclosed. Coordinates are the Mahomet centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.wcia.com/news/champaign-county/its-baffling-to-me-county-board-officials-weigh-in-on-proposed-data-center-for-mahomet/",
+        "https://mahometdaily.com/mahomets-preliminary-data-center-talks-10-months-ndas-and-a-17-million-draft-deal-emails-included/",
+        "https://www.wandtv.com/2026/09/28/mahomet-approached-by-data-center-developer-future-location/"
+      ]
+    },
+    {
+      "id": "curated/news/aurora-co-aerotropolis-367",
+      "name": "Aerotropolis Industrial Development data center — Aerotropolis Logistics Center, Aurora Highlands",
+      "operator": "Aerotropolis Industrial Development",
+      "lat": 39.7705,
+      "lng": -104.67827,
+      "city": "Aurora",
+      "state": "CO",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 1000000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "unknown",
+      "confidence": "low",
+      "summary": "A development application from Aerotropolis Industrial Development for an 11-building, ~1 million sq ft data center on a ~500-acre site south of East 48th Avenue, north of 26th Avenue, east of Aerotropolis Parkway and west of Monaghan Road, next to The Aurora Highlands master-planned community in Aurora, Colorado (reported Oct 1, 2026). The data center site would form the industrial side of the 1,200+-acre Aerotropolis Logistics Center master plan. The city deemed the application incomplete and has not accepted it for review; power and water requirements are not yet disclosed. It is the second large data center proposed in the area after Vantage's 'Trident' campus at E-470 and East 48th Avenue, which is drawing organised opposition from Green Valley Ranch residents. Coordinates from Aerotropolis Parkway (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.denvergazette.com/2026/10/01/second-large-data-center-proposed-for-aurora-highlands-area/",
+        "https://sentinelcolorado.com/sentinel-biz-news/aurora-considers-second-massive-data-center-proposal-near-aurora-highlands/"
+      ]
+    },
+    {
+      "id": "curated/news/sand-springs-ok-google-project-spring-368",
+      "name": "Google 'Project Spring' hyperscale data center (White Rose Partners) — Sand Springs, Osage County",
+      "operator": "Google (via White Rose Partners)",
+      "lat": 36.2344,
+      "lng": -96.11548,
+      "city": "Sand Springs",
+      "state": "OK",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "'Project Spring' — a hyperscale data center for Google, fronted by Dallas developer White Rose Partners, on an ~827-acre site at 5615 OK-97 along rural state highway 97 northwest of Tulsa, in the Osage County portion of Sand Springs. The Sand Springs City Council approved the project 6–1 in February 2026 after nearly a year of opposition from neighbours over noise, traffic and water. Because the site sits inside the Osage Nation Reservation and overlaps the Osage Mineral Estate, it cannot proceed without a lease approved by the Osage Minerals Council and federal (BIA) authorisation; as of late Sept 2026 the developer had briefed the council with few details, and the Osage Nation Congress was considering a bill requiring legislative consultation before any data center approval. Capacity undisclosed; coordinates from the OK-97 site address (approximate).",
+      "website": null,
+      "sources": [
+        "https://osagenews.org/a-proposed-data-center-in-sand-springs-hinges-on-the-osage-minerals-council/",
+        "https://osagenews.org/proposed-sand-springs-data-center-raises-water-and-sovereignty-concerns/",
+        "https://tulsaflyer.org/2026/02/25/documenters/post/google-data-center-offers-few-details/"
+      ]
+    },
+    {
+      "id": "curated/news/indiantown-fl-silver-fox-369",
+      "name": "'Project Silver Fox' 1 GW data center campus (Panattoni / Ferreira) — Indiantown",
+      "operator": "Panattoni / Ferreira",
+      "lat": 27.02734,
+      "lng": -80.48209,
+      "city": "Indiantown",
+      "state": "FL",
+      "status": "planned",
+      "capacity_mw": 1000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "'Project Silver Fox' — a proposed ~1 GW data center campus on 606 acres off Silver Fox Lane near SW Warfield Boulevard in the Village of Indiantown, western Martin County, Florida, from developers Panattoni and Ferreira. The original application was withdrawn in April 2026 and resubmitted in Sept 2026 with changes, including a 'waterless' (closed-loop) cooling design that would not draw on Indiantown's water supply and a plan to build on only ~34% of the acreage; a developer open house on Sept 21, 2026 drew a large crowd with continuing concerns over traffic, noise and water. The 1,000 MW figure is the developers' stated continuous power requirement at full build-out, not a disclosed IT load. Early-stage; coordinates are the Indiantown centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://cbs12.com/news/local/crowd-gathers-in-indiantown-to-learn-about-proposed-project-silver-fox-data-center-florida-news-local-news",
+        "https://www.wptv.com/news/region-martin-county/indiantown/indiantown-project-silver-fox-data-center-plan-returns-with-changes-resident-concerns-remain"
+      ]
+    },
+    {
+      "id": "curated/news/north-las-vegas-nv-switch-apex-370",
+      "name": "Switch 'Core 2.0 Phase 1' campus — Apex Industrial Park, North Las Vegas",
+      "operator": "Switch",
+      "lat": 36.42265,
+      "lng": -114.95585,
+      "city": "North Las Vegas",
+      "state": "NV",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 486250,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "Switch's proposed 'Core 2.0 Phase 1 Campus' on ~175.8 acres (14 parcels) near Apex Power Parkway and US-93 in the Apex Industrial Park, North Las Vegas — a second Las Vegas-area campus beyond its existing Core Campus in the south valley. Documents filed with the city in August 2026 (reported Sept 23–25, 2026) describe two data center buildings totalling ~486,250 sq ft plus a substation with control house, a switching station, a fire pump house and a logistics office. Switch assembled ~316 acres at Apex through two purchases in 2026 ($85.5M for 176 acres in January and $95M for 140 acres in March). As of late Sept 2026 the plan had not been scheduled before the Planning Commission or City Council. Capacity undisclosed; coordinates from Apex Power Parkway (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.ktnv.com/news/switch-proposes-175-acre-data-center-campus-in-north-las-vegas",
+        "https://www.datacenterdynamics.com/en/news/switch-buys-176-acres-at-apex-industrial-park-las-vegas/",
+        "https://news3lv.com/news/local/southern-nevada-weighs-switch-data-center-plan-in-north-las-vegas-nye-county-project-falters"
+      ]
+    },
+    {
+      "id": "curated/news/boswell-ok-gas-plant-data-center-371",
+      "name": "Proposed gas-fired power plant + data center campus — Boswell (Choctaw / Bryan County line)",
+      "operator": "Undisclosed",
+      "lat": 34.02732,
+      "lng": -95.86914,
+      "city": "Boswell",
+      "state": "OK",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "unknown",
+      "confidence": "low",
+      "summary": "A proposed combined natural-gas power plant and data center campus along the Bryan County / Choctaw County line near Boswell in southeastern Oklahoma; the developer has not been publicly named. Reporting from a Sept 22, 2026 town hall describes up to 10 data center buildings that would eventually serve tech-company tenants, with groundbreaking possible as early as December 2026. News of the project began circulating in spring 2026, and Choctaw County commissioners adopted a one-year moratorium on data centers, server farms and similar facilities in May 2026; residents circulated an opposition petition at the town hall over water use in a drought year, noise, lighting and electricity demand. Early-stage and contested; capacity undisclosed. Coordinates are the Boswell centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.kxii.com/2026/09/23/boswell-residents-voice-concerns-over-proposed-data-center-gas-plant-town-hall/",
+        "https://www.govtech.com/artificial-intelligence/oklahoma-town-hall-probes-green-energy-data-center-impacts",
+        "https://www.hugonews.com/news/power-plant-project-be-subject-boswell-town-hall-thursday"
       ]
     }
   ]
