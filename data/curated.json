@@ -3197,10 +3197,13 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "low",
-      "summary": "The University of Michigan's planned AI research computing data center in the Ypsilanti area, developed in partnership with Los Alamos National Laboratory. Facing sustained community concern; in June 2026 Rep. Debbie Dingell pressed U-M and LANL leadership to respond directly to residents. Coordinates approximate (Ypsilanti).",
+      "summary": "The University of Michigan's planned ~$1.25B AI research computing center in Ypsilanti Township, developed in partnership with Los Alamos National Laboratory to support U-M researchers and students. Facing sustained community opposition: in June 2026 Rep. Debbie Dingell pressed U-M and LANL leadership to respond directly to residents; township officials and residents objected at an August 2026 meeting and a Sept 2026 town hall; and at a second U-M-hosted town hall on Oct 1, 2026 (Ann Arbor Marriott Ypsilanti) residents again said the township does not want the project, citing lack of transparency from the Board of Regents, environmental-justice concerns about the site choice and fears that the LANL link could make the area a target. Capacity undisclosed. Coordinates approximate (Ypsilanti).",
       "website": null,
       "sources": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SYTZtMWMxYjUtZHk1Y1pwZGx5WW9zS25yTG9nU3VqeHlLNVNrQVJiNDZIRWlhLVBjbG14bXprSWFIU0NRQjRQREg5Q0p3RENFTDdmX0tmMS1hd3pBOVFUdjRLeU82cjVaaHRyajFFU29LQXpRYUJwTU1tcGw?oc=5"
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SYTZtMWMxYjUtZHk1Y1pwZGx5WW9zS25yTG9nU3VqeHlLNVNrQVJiNDZIRWlhLVBjbG14bXprSWFIU0NRQjRQREg5Q0p3RENFTDdmX0tmMS1hd3pBOVFUdjRLeU82cjVaaHRyajFFU29LQXpRYUJwTU1tcGw?oc=5",
+        "https://www.michigandaily.com/news/administration/for-you-this-is-just-a-game-ypsilanti-township-residents-push-back-against-planned-data-center-at-umich-town-hall/",
+        "https://www.wxyz.com/news/data-centers/residents-and-officials-push-back-on-1-25b-university-of-michigan-data-center-plan",
+        "https://www.clickondetroit.com/news/local/2026/10/02/ypsilanti-township-residents-push-back-on-university-of-michigan-data-center-project/"
       ]
     },
     {
@@ -4921,7 +4924,7 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "Applied Digital's 'Delta Forge 2' (its second campus after Delta Forge 1 in Louisiana) — a $3.2B+ AI data center campus of ~1.26 million sq ft on ~160 acres of a nearly 1,300-acre tract north of the 17,000 block of Brookwood Parkway in Brookwood, Alabama (Tuscaloosa County), with Kayvens LLC as the long-term tenant. The Dallas-based developer formally announced the project on Sept 24, 2026 after months of speculation: an ADEM stormwater permit effective July 20, 2026 issued to APLD BHM-01 LLC had described a ~2 million sq ft hyperscale build with ~137 acres of initial land disturbance and construction authorized through March 2031. Construction is scheduled to start Oct 1, 2026 with completion by Dec 31, 2028, and ~101 permanent jobs are projected. Billed as the first Alabama data center to pay 'community benefits' — about $270M over 20 years, including ~$131.5M for area schools. Residents had earlier raised transparency and Hurricane Creek watershed concerns. Capacity not disclosed; coordinates approximate (Brookwood).",
+      "summary": "Applied Digital's 'Delta Forge 2' (its second campus after Delta Forge 1 in Louisiana) — a $3.2B+ AI data center campus of ~1.26 million sq ft on ~160 acres of a nearly 1,300-acre tract north of the 17,000 block of Brookwood Parkway in Brookwood, Alabama (Tuscaloosa County), with Kayvens LLC as the long-term tenant. The Dallas-based developer formally announced the project on Sept 24, 2026 after months of speculation: an ADEM stormwater permit effective July 20, 2026 issued to APLD BHM-01 LLC had described a ~2 million sq ft hyperscale build with ~137 acres of initial land disturbance and construction authorized through March 2031. Construction is scheduled to start Oct 1, 2026 with completion by Dec 31, 2028, and ~101 permanent jobs are projected. Billed as the first Alabama data center to pay 'community benefits' — about $270M over 20 years to the Tuscaloosa County Economic Development Authority (for Brookwood, Tuscaloosa, Northport, the county, the road improvement commission and DCH Health System), alongside ~$314.5M in county tax abatements approved unanimously by the county board; taxes plus benefit payments are projected at ~$440.7M over 20 years, including ~$131.5M for area schools, whose taxes are not abated. Residents had earlier raised transparency and Hurricane Creek watershed concerns, and grilled the company at a late-Sept 2026 Brookwood town hall over the site's proximity to a middle school. Capacity not disclosed; coordinates approximate (Brookwood).",
       "website": null,
       "sources": [
         "https://www.wbrc.com/2026/09/24/applied-digital-confirms-32-billion-data-center-campus-brookwood/",
@@ -5276,10 +5279,10 @@
     },
     {
       "id": "curated/news/greenfield-in-261",
-      "name": "Proposed 130-acre data center campus — Greenfield (Hancock County)",
-      "operator": null,
-      "lat": 39.78551,
-      "lng": -85.7682,
+      "name": "'Mt. Comfort Technology Campus' (EQT Real Estate) — Buck Creek Township, Hancock County",
+      "operator": "EQT Real Estate",
+      "lat": 39.84414,
+      "lng": -85.90111,
       "city": "Greenfield",
       "state": "IN",
       "status": "planned",
@@ -5288,10 +5291,13 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A developer filed a letter of intent for a ~130-acre, multi-billion-dollar data center campus in the Greenfield area of Hancock County, Indiana (east of Indianapolis), reported Aug 14–15, 2026. Letter-of-intent stage; the developer, end user and power arrangements have not been made public. Coordinates approximate (Greenfield).",
+      "summary": "A proposed multi-building, multi-billion-dollar data center campus on ~130 acres in Buck Creek Township, Hancock County, Indiana (east of Indianapolis) — northwest of county roads 500 North and 500 West, north of Walmart's IND3 distribution center and Indianapolis Regional Airport at Mt. Comfort. EQT Real Estate (the Swedish investment group's property arm, whose head of data centers Will Simpson is fronting the project) sent a letter of intent to the Hancock County Commissioners in August 2026 (reported Aug 14–15) and held a day-long open house at the Thrive Center in Greenfield on Sept 30, 2026 that drew ~100 residents. Still a proposal: it needs a rezone approved by the commissioners and an economic-development agreement approved by the county council, neither of which has been decided; the county plan commission's data center study group was due to report in October 2026. End user, capacity and power arrangements undisclosed. Coordinates from Indianapolis Regional Airport / Mt. Comfort; the site lies just north (approximate).",
       "website": null,
       "sources": [
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZWNIMm53RTVpMmg5MzNTcFR4ZElQZjJqczZLTmh3M3BmVVVDYVRySmdhbk1HbHE5TWpUbzFXVzI0UWNGZmNhcTNrVjc2MVlBTmNSTlRhTXlGVmhEWk8zY3lzM1pfTkxsNFA5dXpxbWw3ZF84S2diM2Fxbm9ZYzRZLUpBQ181WjlzOGY1SllldG5tZ3Z4Q2FUREFYeElacGRLRlh4eEROazhIbFh2Q2J3aHd5Um41VlpURWpFQUFKYmFLalZoRVVjTERmYTQ?oc=5"
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZWNIMm53RTVpMmg5MzNTcFR4ZElQZjJqczZLTmh3M3BmVVVDYVRySmdhbk1HbHE5TWpUbzFXVzI0UWNGZmNhcTNrVjc2MVlBTmNSTlRhTXlGVmhEWk8zY3lzM1pfTkxsNFA5dXpxbWw3ZF84S2diM2Fxbm9ZYzRZLUpBQ181WjlzOGY1SllldG5tZ3Z4Q2FUREFYeElacGRLRlh4eEROazhIbFh2Q2J3aHd5Um41VlpURWpFQUFKYmFLalZoRVVjTERmYTQ?oc=5",
+        "https://www.greenfieldreporter.com/2026/10/03/conversations-and-coloring-pages-developers-conduct-open-house-for-proposed-data-center-campus/",
+        "https://www.greenfieldreporter.com/2026/08/14/developer-files-letter-of-intent-for-130-acre-multi-billion-dollar-data-center-campus/",
+        "https://www.greenfieldreporter.com/2026/08/22/residents-speak-out-at-data-center-input-session/"
       ]
     },
     {
@@ -5567,11 +5573,13 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A two-story, ~120 MW data center with a ~65,000 sq ft footprint proposed at 2184 Industrial Drive, a six-acre former Crowder Service Center site in the LVIP I industrial park adjacent to Route 22 in Bethlehem, using closed-loop cooling. The development group pairs Lehigh Valley firms Boyle Construction and Paxos with Newark, DE data-center developer Tensor IQ, which touts the 'double-decker' design. Advanced by the city planning commission in late Aug 2026; a Bethlehem City Council public hearing is set for Oct 6, 2026, with planning/zoning, engineering, water/sewer and Lehigh Valley Planning Commission reviews to follow. In Sept 2026 West Bethlehem residents raised concerns about power and water demand, utility costs, waterways and air quality. Coordinates approximate (Bethlehem centroid).",
+      "summary": "A two-story, ~120 MW data center with a ~65,000 sq ft footprint proposed at 2184 Industrial Drive, a six-acre former Crowder Service Center site in the LVIP I industrial park adjacent to Route 22 in Bethlehem, using closed-loop cooling. The development group pairs Lehigh Valley firms Boyle Construction and Paxos with Newark, DE data-center developer Tensor IQ, which touts the 'double-decker' design. Advanced by the city planning commission in late Aug 2026; a Bethlehem City Council public hearing is set for Oct 6, 2026 with a first reading and vote that night and a second vote at the following meeting on Oct 20, after which planning/zoning, engineering, water/sewer and Lehigh Valley Planning Commission reviews follow. The city is separately drafting a data center ordinance (defining 'data center' and allowing it as a special exception in the Industrial district), but this project would be grandfathered under the earlier rules. In Sept 2026 West Bethlehem residents raised concerns about power and water demand, utility costs, waterways and air quality. Coordinates approximate (Bethlehem centroid).",
       "website": null,
       "sources": [
         "https://www.wfmz.com/business/developers-tout-industry-changing-double-decker-data-center-proposed-for-bethlehem/article_a646309b-3fc4-46e0-b374-fd4149a305c1.html",
-        "https://thebrownandwhite.com/2026/09/10/bethlehem-residents-voice-concerns-over-proposed-route-22-data-center/"
+        "https://thebrownandwhite.com/2026/09/10/bethlehem-residents-voice-concerns-over-proposed-route-22-data-center/",
+        "https://www.yahoo.com/news/articles/bethlehem-sets-public-hearing-date-100206923.html",
+        "https://www.lehighvalleypublicmedia.org/news/bethlehem/data-center-debate-moving-to-bethlehem-officials-to-review-latest-proposal-at-public-hearing/"
       ]
     },
     {
@@ -7158,9 +7166,10 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "The Western Virginia Regional Industrial Facility Authority voted in closed session in September 2026 to enter a purchase agreement for the 111-acre Wood Haven Technology Park near the I-81 / I-581 interchange in Roanoke County, and confirmed on Sept 22, 2026 that the buyer, Clearview Dynamics LLC, is evaluating the site for a data center that would draw water from the Spring Hollow reservoir. Clearview Dynamics is a newly formed entity (registered January 2026) using a Corporation Service Company registered agent — the kind of vehicle hyperscalers use to buy land anonymously — and the parties are under a nondisclosure agreement, which has drawn public backlash, an ethics debate at Roanoke City Council and calls from Virginia's US senators to end NDAs in data center deals. No operator, capacity or timeline has been disclosed. Very early-stage; coordinates from Wood Haven Road (approximate).",
+      "summary": "The Western Virginia Regional Industrial Facility Authority voted in closed session in September 2026 to enter a purchase agreement for the 111-acre Wood Haven Technology Park near the I-81 / I-581 interchange in Roanoke County, and confirmed on Sept 22, 2026 that the buyer, Clearview Dynamics LLC, is evaluating the site for a data center that would draw water from the Spring Hollow reservoir. Clearview Dynamics is a newly formed entity (registered January 2026) using a Corporation Service Company registered agent — the kind of vehicle hyperscalers use to buy land anonymously — and the parties are under a nondisclosure agreement, which has drawn public backlash, an ethics debate at Roanoke City Council and calls from Virginia's US senators to end NDAs in data center deals. No operator, capacity or timeline has been disclosed. On Oct 2, 2026 Roanoke Mayor Joe Cobb said he backs continuing with the project through its study phase — the city holds a 44% stake in Wood Haven through the regional authority and faces school budget cuts and a ~$30M Berglund Center bill — while saying he would reconsider if the study findings warrant it. Very early-stage; coordinates from Wood Haven Road (approximate).",
       "website": null,
       "sources": [
+        "https://www.wdbj7.com/2026/10/02/heres-why-roanokes-mayor-is-backing-proposed-data-center/",
         "https://www.wdbj7.com/2026/09/22/who-wants-buy-wood-haven-tech-park-digging-into-proposed-data-center/",
         "https://cardinalnews.org/2026/09/22/wood-haven-project-in-roanoke-county-confirmed-as-data-center-will-use-spring-hollow-water/",
         "https://www.wdbj7.com/2026/09/22/data-center-being-considered-roanoke-wood-haven-technology-park-authority-says/",
@@ -7244,15 +7253,19 @@
       "city": "Aurora",
       "state": "CO",
       "status": "planned",
-      "capacity_mw": null,
-      "area_sqft": 1500000,
+      "capacity_mw": 334,
+      "area_sqft": 862000,
       "operator_type": "colocation",
       "purpose": "multi_tenant",
       "workload": "mixed",
       "confidence": "medium",
-      "summary": "A proposed two-story, ~1.5 million sq ft hyperscale data center on 108 acres at the northwest corner of E-470 and East 48th Avenue in Aurora, Colorado, submitted by Vantage Data Centers on Aug 25, 2025 — which would be Colorado's largest data center by square footage. The site is zoned industrial, where data centers are a permitted use that can be approved administratively without a public hearing; the plan has been through two formal city reviews with a third under way as of late September 2026. Residents of the neighboring Green Valley Ranch and The Reserve (55+) communities said in September 2026 they were blindsided, having heard nothing from the city or developer Oakwood Homes until early September, and have urged the Aurora council to halt the project. Capacity not disclosed. Coordinates from the E-470 / East 48th Avenue intersection (approximate).",
+      "summary": "A proposed pair of two-story hyperscale data center buildings totalling ~862,000 sq ft (earlier reports cited ~1.5 million sq ft) on 108 acres at the northwest corner of E-470 and East 48th Avenue in Aurora, Colorado, submitted by Vantage Data Centers on Aug 25, 2025 — designed for 334 MW of IT capacity and roughly 500 MW of total electrical demand with 28 emergency diesel generators, which would make it Colorado's largest data center (more than twice the 160 MW QTS site, also in Aurora). The site's Airport District / industrial zoning allows data centers by right, so the plan can be approved administratively without a public hearing; it has been through two formal city reviews with a third under way as of late September 2026. Residents of the neighboring Green Valley Ranch and The Reserve (55+) communities said in September 2026 they were blindsided, having heard nothing from the city or developer Oakwood Homes until early September, and packed the Sept 28, 2026 council meeting in opposition. On Oct 1, 2026 Mayor Mike Coffman said the project 'must be stopped', demanded a public hearing and council vote, and said he would support a temporary pause on new data center applications if the council cannot agree new standards quickly — while acknowledging a stop could invite a legal challenge. Coordinates from the E-470 / East 48th Avenue intersection (approximate).",
       "website": null,
       "sources": [
+        "https://www.axios.com/local/arapahoe/2026/09/28/neighbors-seek-trident-data-center-review",
+        "https://www.westword.com/news/aurora-mayor-lambasts-incoming-trident-data-center-40942272/",
+        "https://www.cbsnews.com/colorado/news/aurora-mayor-says-trident-data-center-should-be-stopped/",
+        "https://www.coloradopolitics.com/2026/09/29/residents-flood-aurora-council-chambers-to-oppose-new-data-center/",
         "https://www.denvergazette.com/2026/09/23/aurora-residents-gather-to-share-data-center-concerns/",
         "https://coloradonewsline.com/2026/09/21/colorado-largest-data-center/",
         "https://www.denver7.com/news/local-news/in-your-community/aurora-arapahoe-county/denver-aurora-residents-say-they-were-kept-in-the-dark-about-massive-data-center-planned-near-homes",
@@ -7729,6 +7742,50 @@
         "https://www.kxii.com/2026/09/23/boswell-residents-voice-concerns-over-proposed-data-center-gas-plant-town-hall/",
         "https://www.govtech.com/artificial-intelligence/oklahoma-town-hall-probes-green-energy-data-center-impacts",
         "https://www.hugonews.com/news/power-plant-project-be-subject-boswell-town-hall-thursday"
+      ]
+    },
+    {
+      "id": "curated/news/encinal-tx-project-star-related-digital-372",
+      "name": "Related Digital 5 GW campus + 'Project Star' 6.47 GW gas energy campus — Encinal (La Salle County)",
+      "operator": "Related Digital / Related Companies (tenants undisclosed)",
+      "lat": 28.04063,
+      "lng": -99.35521,
+      "city": "Encinal",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": 5000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "On Sept 30, 2026 the US Department of Commerce and the Government of the Republic of Korea announced a strategic investment — made under the July 2025 US–Korea trade deal and the Nov 2025 Strategic Investment MOU — in 'Project Star', a $22.3B energy infrastructure campus at Encinal, Texas (La Salle County, on I-35 between Laredo and Cotulla), to be developed, built and operated by Related Companies and NextEra Energy Resources in partnership with Lewis Energy Group, which is supplying the land, natural gas and produced water. Project Star would add 6.47 GW of natural-gas generation (initial operations as early as 2029) to directly power an adjacent ~5 GW digital infrastructure campus being developed by Related Digital, with surplus generation sold back to the grid; ~8,400 jobs are projected at peak construction. capacity_mw is the stated size of the data center campus, not the generation figure. No data center tenants, phasing or construction start have been disclosed. Coordinates are the Encinal centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://newsroom.nexteraenergy.com/2026-09-30-The-United-States-Department-of-Commerce-and-the-Government-of-the-Republic-of-Korea-Announce-Strategic-Investment-in-Project-Star,-a-22-3-billion-Energy-Infrastructure-Campus-in-Encinal,-Texas,-being-jointly-developed-by-Related-Companies-and",
+        "https://www.blackridgeresearch.com/news-releases/us-commerce-department-and-korea-back-usd-22-3-billion-project-star-energy-campus-in-encinal-texas",
+        "https://www.tradingview.com/news/seekingalpha:5174e3949094b:0-nextera-energy-partners-tapped-to-develop-22b-texas-power-plant-for-data-center/"
+      ]
+    },
+    {
+      "id": "curated/news/casa-grande-az-grande-valley-lky-373",
+      "name": "Grande Valley Industrial Data Center Campus (LKY Development) — Maricopa-Casa Grande Hwy & Montgomery Rd, Casa Grande",
+      "operator": "LKY Development Company",
+      "lat": 32.94031,
+      "lng": -111.86057,
+      "city": "Casa Grande",
+      "state": "AZ",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "A 954-acre, nine-building data center campus with on-site natural-gas generation — including Bloom Energy solid-oxide fuel cells, billed as the first such installation in Arizona — and battery energy storage, proposed by LKY Development Company (application filed by Colliers Energy) southwest of the Maricopa-Casa Grande Highway near Montgomery Road, about 8 miles northwest of central Casa Grande in Pinal County. The Casa Grande Planning and Zoning Commission approved a conditional use permit at its Oct 1, 2026 meeting after a lengthy hearing in which residents raised water, power and environmental concerns; it is the first project reviewed under the city's new data center permitting rules, and the permit caps the site at 300 acre-feet of water per year for server cooling and on-site generation. Capacity, tenants and timeline have not been disclosed. Coordinates from Montgomery Road (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.pinalcentral.com/casa_grande_dispatch/cg-planning-panel-oks-permit-for-954-acre-data-center-campus/article_61e23806-0d06-4ece-b0ed-480e30131317.html",
+        "https://www.kjzz.org/business/2026-10-02/as-casa-grande-commission-approves-massive-data-center-residents-ask-why-are-we-here",
+        "https://www.kjzz.org/business/2026-10-01/casa-grande-is-about-to-have-its-first-official-test-of-citys-new-data-center-permitting-rules"
       ]
     }
   ]

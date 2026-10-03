@@ -316,6 +316,10 @@
     "lat": 34.16523,
     "lng": -84.79976
   },
+  "casa grande, pinal county, az": {
+    "lat": 32.87728,
+    "lng": -111.75368
+  },
   "cascade, virginia": {
     "lat": 36.56458,
     "lng": -79.66975
@@ -446,6 +450,7 @@
     "lat": 40.41932,
     "lng": -86.09228
   },
+  "county road 500 w and county road 500 n, hancock county, in": null,
   "daleville, va": {
     "lat": 37.40934,
     "lng": -79.92048
@@ -546,6 +551,10 @@
   "emporia, ks": {
     "lat": 38.40401,
     "lng": -96.18162
+  },
+  "encinal, la salle county, tx": {
+    "lat": 28.04063,
+    "lng": -99.35521
   },
   "enid, garfield county, ok": {
     "lat": 36.39676,
@@ -782,6 +791,10 @@
   "independence, mo": {
     "lat": 39.09248,
     "lng": -94.41379
+  },
+  "indianapolis regional airport, hancock county, in": {
+    "lat": 39.84414,
+    "lng": -85.90111
   },
   "indianapolis, in": {
     "lat": 39.76833,
@@ -1052,6 +1065,10 @@
     "lat": 35.6225,
     "lng": -79.07831
   },
+  "montgomery road, casa grande, az": {
+    "lat": 32.94031,
+    "lng": -111.86057
+  },
   "montgomery, al": {
     "lat": 32.37771,
     "lng": -86.30908
@@ -1067,6 +1084,10 @@
   "mount carmel road, walterboro, sc": {
     "lat": 32.93073,
     "lng": -80.68593
+  },
+  "mount comfort, hancock county, in": {
+    "lat": 39.83086,
+    "lng": -85.915
   },
   "mount shasta, ca": {
     "lat": 41.4092,
