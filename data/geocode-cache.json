@@ -9,6 +9,14 @@
     "lat": 38.7942,
     "lng": -77.58908
   },
+  "13600 w olive ave, glendale, az": {
+    "lat": 33.56578,
+    "lng": -112.35254
+  },
+  "14000 w olive ave, glendale, az": {
+    "lat": 33.56757,
+    "lng": -112.18462
+  },
   "145 chubb way, branchburg, nj": {
     "lat": 40.55662,
     "lng": -74.70468
@@ -648,6 +656,10 @@
     "lat": 37.00651,
     "lng": -121.56317
   },
+  "glen lyon, luzerne county, pa": {
+    "lat": 41.18353,
+    "lng": -76.07161
+  },
   "goochland, va": {
     "lat": 37.72043,
     "lng": -77.8838
@@ -723,6 +735,10 @@
   "henderson county, tx": {
     "lat": 32.1826,
     "lng": -95.78932
+  },
+  "henderson road, elizabeth township, allegheny county, pa": {
+    "lat": 40.28206,
+    "lng": -79.80505
   },
   "hereford, tx": {
     "lat": 34.82455,
@@ -949,6 +965,10 @@
     "lat": 31.33862,
     "lng": -94.72886
   },
+  "luke air force base, glendale, az": {
+    "lat": 33.54243,
+    "lng": -112.36627
+  },
   "lusby, md": {
     "lat": 38.36157,
     "lng": -76.44188
@@ -1158,6 +1178,7 @@
     "lng": -122.27136
   },
   "old lower river road nw, cleveland, tn": null,
+  "olive avenue and litchfield road, glendale, maricopa county, az": null,
   "olyphant, pa": {
     "lat": 41.46883,
     "lng": -75.60239
@@ -1427,6 +1448,10 @@
   "smarr, monroe county, ga": {
     "lat": 32.98893,
     "lng": -83.88758
+  },
+  "snyder, scurry county, tx": {
+    "lat": 32.71808,
+    "lng": -100.91823
   },
   "snyder, tx": {
     "lat": 32.71808,

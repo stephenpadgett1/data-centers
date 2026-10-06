@@ -2432,10 +2432,11 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "A speculative proposal by DeepGreen Western Passage SPV LLC (backed by Needham, MA real-estate agent Louis Wolfson) to sink subsea data-center pods and tidal turbines into Western Passage / Passamaquoddy Bay off Eastport, powering underwater AI server racks with tidal generation. FERC accepted the preliminary-permit filing on Aug 19, 2026, opening a 48-month study window for the ~$100M project (a ~27-acre footprint near Kendall Head; a study permit, not construction authorization); the updated application cut planned output from ~51 MW to a maximum of 15 MW. Residents and Passamaquoddy officials strongly oppose it — two citizen petitions are circulating and the Eastport city council unanimously enacted a 180-day moratorium. Very early-stage; coordinates approximate (Eastport).",
+      "summary": "A speculative proposal by DeepGreen Western Passage SPV LLC (backed by Needham, MA real-estate agent Louis Wolfson) to sink subsea data-center pods and tidal turbines into Western Passage / Passamaquoddy Bay off Eastport, powering underwater AI server racks with tidal generation. FERC accepted the preliminary-permit filing on Aug 19, 2026, opening a 48-month study window for the ~$100M project (a ~27-acre footprint near Kendall Head; a study permit, not construction authorization); the updated application cut planned output from ~51 MW to a maximum of 15 MW. Residents and Passamaquoddy officials strongly oppose it — two citizen petitions are circulating and the Eastport city council unanimously enacted a 180-day moratorium. In late September 2026 the Center for Biological Diversity filed motions to intervene in both FERC dockets — a step it described as a prelude to litigation — arguing the project would experiment in the summer feeding habitat of the endangered North Atlantic right whale; the National Marine Fisheries Service has also intervened. Very early-stage; coordinates approximate (Eastport).",
       "website": null,
       "sources": [
         "https://www.bangordailynews.com/2026/03/03/down-east/downeast-business/eastport-maine-ai-data-center-underwater-proposal/",
+        "https://www.commondreams.org/news/maine-data-center",
         "https://www.bangordailynews.com/2026/08/24/down-east/downeast-government/eastport-maine-ferc-underwater-data-center-preliminary-permit-approval/",
         "https://themainemonitor.org/eastport-adopts-moratorium-underwater-data-center-proposal/",
         "https://www.newscentermaine.com/article/news/local/eastport-residents-debate-proposed-underwater-data-center-passamaquoddy-bay/97-129901d8-ec9a-45dd-82bf-8efa1efec2c7",
@@ -6987,10 +6988,11 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A ~1 million sq ft data center with an on-site ~300 MW power generation facility (tied to a gas well pad, spread over ~10 acres), an ~80,000 sq ft wastewater treatment facility, a ~23,800 sq ft office building and a security building proposed on two parcels totaling ~274 acres at the former Misty Hollow dairy farm (the 232.4-acre property at 614 Prospect Road / PA Route 528 plus an adjacent 41.9-acre parcel) in Forward Township, Butler County, Pennsylvania, north of Pittsburgh; a further ~416,000 sq ft area is reserved for future expansion. Connoquenessing Creek wraps around the site, but the plans do not draw water from or discharge to it. Preliminary plans were filed by a Florida LLC together with a Coraopolis-based microgrid company; the plan was discussed at the Butler County Planning Commission in September 2026 and the Forward Township planning commission took it up on Sept 24, 2026, with review by its consulting engineer, Gannett Fleming. No end operator has been named publicly. Early-stage; coordinates from the site address (approximate).",
+      "summary": "A ~1 million sq ft data center with an on-site ~300 MW power generation facility (tied to a gas well pad, spread over ~10 acres), an ~80,000 sq ft wastewater treatment facility, a ~23,800 sq ft office building and a security building proposed on two parcels totaling ~274 acres at the former Misty Hollow dairy farm (the 232.4-acre property at 614 Prospect Road / PA Route 528 plus an adjacent 41.9-acre parcel) in Forward Township, Butler County, Pennsylvania, north of Pittsburgh; a further ~416,000 sq ft area is reserved for future expansion. Connoquenessing Creek wraps around the site, but the plans do not draw water from or discharge to it. Preliminary plans were filed by a Florida LLC together with a Coraopolis-based microgrid company; the plan was discussed at the Butler County Planning Commission in September 2026 and the Forward Township planning commission took it up on Sept 24, 2026, with review by its consulting engineer, Gannett Fleming. The applicant entity is 614 Prospect LLC, fronted by project developer Allen Sherwood; its first public presentation in late September 2026 was postponed when far more residents turned up than the venue could hold, and at the rescheduled Oct 1, 2026 meeting at a larger venue the crowd repeatedly booed the developer (CBS Pittsburgh, Oct 2, 2026). No end operator has been named publicly. Early-stage; coordinates from the site address (approximate).",
       "website": null,
       "sources": [
         "https://www.butlereagle.com/20260918/massive-data-center-proposed-in-forward-township/",
+        "https://www.wpxi.com/news/local/public-hearing-data-center-butler-county-postponed-because-high-volume-attendees/2GOQUFT6W5HCNPHEA6LTN3TT6A/",
         "https://www.butlereagle.com/20260924/forward-township-planning-commission-to-discuss-proposed-data-center-sept-24/",
         "https://www.wpxi.com/news/local/massive-data-center-proposed-butler-county/TEWUVIMG6ZFVJGEASBDSDRZCSE/",
         "https://marcellusdrilling.com/2026/09/butler-co-data-center-plans-300-mw-power-plant-tied-to-gas-well-pad/"
@@ -7786,6 +7788,98 @@
         "https://www.pinalcentral.com/casa_grande_dispatch/cg-planning-panel-oks-permit-for-954-acre-data-center-campus/article_61e23806-0d06-4ece-b0ed-480e30131317.html",
         "https://www.kjzz.org/business/2026-10-02/as-casa-grande-commission-approves-massive-data-center-residents-ask-why-are-we-here",
         "https://www.kjzz.org/business/2026-10-01/casa-grande-is-about-to-have-its-first-official-test-of-citys-new-data-center-permitting-rules"
+      ]
+    },
+    {
+      "id": "curated/news/elizabeth-township-pa-hendricks-374",
+      "name": "Proposed ~1 GW data center campus + gas plant — former U.S. Steel landfill, Henderson Road, Elizabeth Township (Hendricks Group Developers)",
+      "operator": "Hendricks Group Developers LLC",
+      "lat": 40.28206,
+      "lng": -79.80505,
+      "city": "Elizabeth Township",
+      "state": "PA",
+      "status": "planned",
+      "capacity_mw": 1000,
+      "area_sqft": 3700000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Email records obtained by Pittsburgh's Public Source through a Right-to-Know request (published Oct 5, 2026) show that Hendricks Group Developers LLC — led by Tim Hendricks of New Hope, Bucks County — wants to build a ~1 GW, ~3.7 million sq ft data center campus with an on-site combined-cycle natural-gas plant on a 549-acre former U.S. Steel landfill parcel on Henderson Road near the Youghiogheny River in rural Elizabeth Township, Allegheny County, south of Pittsburgh. Scenarios presented to municipal officials over summer 2026 ranged from 11 to 28 two-story data center buildings. Township commission president Josh Walls disclosed on Sept 15, 2026 that the township had been approached about a data center project, and a town hall is scheduled for Oct 13, 2026. The township was previously the site of Invenergy's abandoned 689 MW Allegheny Energy Center gas plant proposal. No formal land-development application, tenant or timeline has been made public. Coordinates from Henderson Road (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.publicsource.org/elizabeth-township-data-center-gas-plant/",
+        "https://www.power-eng.com/gas/turbines/invenergy-scraps-plan-for-natural-gas-fired-plant-near-pittsburgh/"
+      ]
+    },
+    {
+      "id": "curated/news/newport-township-pa-fit-energy-375",
+      "name": "Newport Township data center campus (15 buildings + on-site fuel-cell power) — Glen Lyon / Lee sections, Newport Township (Fit Energy)",
+      "operator": "Fit Energy",
+      "lat": 41.18353,
+      "lng": -76.07161,
+      "city": "Newport Township",
+      "state": "PA",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Newport Township (Luzerne County, southwest of Nanticoke) issued zoning permits on Aug 10, 2026 for 15 data center buildings and three gas-fueled power plants on roughly 1,386 acres between the township's Glen Lyon and Lee sections. The developer, initially undisclosed, has since identified itself as Fit Energy and describes the project as a fuel-cell power generation and data center campus to be supplied by a mix of utility-grid electricity and on-site fuel cells (newportdatacenter.com); land negotiations with the property owner were still ongoing when the permits issued, and engineering and remaining permitting work are under way ahead of any construction, with further approvals still required. Residents packed township commissioners' meetings in September 2026 raising water-supply, environmental and transparency concerns. No capacity, tenant or timeline has been disclosed. Coordinates from Glen Lyon (approximate).",
+      "website": "https://newportdatacenter.com/",
+      "sources": [
+        "https://www.audacy.com/wilknews/news/local/newporttownshipdatacenter",
+        "https://www.wnep.com/article/news/local/luzerne-county/residents-voice-concerns-after-zoning-permits-issued-for-data-centers-in-newport-township-luzerne-county-ai/523-15190330-bc3f-44cb-87a3-38ee4b2a8322",
+        "https://www.yahoo.com/news/articles/newport-township-residents-voice-concerns-033047009.html",
+        "https://morethanjustparks.com/data-center-tracker/newport-township-data-center-campus-glen-lyon-lee-section-pa--b71854b4-9fa1-4869-ba31-553e8d47d06c"
+      ]
+    },
+    {
+      "id": "curated/news/scurry-county-tx-sb-energy-376",
+      "name": "SB Energy 'Scurry County Data Center' (~900 MW site) — Scurry County, near Snyder",
+      "operator": "SB Energy",
+      "lat": 32.71808,
+      "lng": -100.91823,
+      "city": "Snyder",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": 900,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "SB Energy — the SoftBank-controlled renewables and data-center developer that is OpenAI's Stargate build partner in Milam County — lists a 'Scurry County Data Center' site of approximately 900 MW total capacity in its digital-infrastructure portfolio and is negotiating a development agreement with Scurry County. It hosted a come-and-go community open house on Oct 1, 2026 at the Scurry County Museum in Snyder to present the proposed project and the terms of the county agreement, with a Q&A with the project team. The 900 MW figure is SB Energy's stated total site capacity, not a confirmed IT load; no site location, tenant, phasing or construction timeline has been published. This is separate from Energy Vault's small modular 'SnyderAI' campus with Crusoe in the same county (mapped from OSM). Coordinates are the Snyder city centroid (approximate — the site's actual location within the county is undisclosed).",
+      "website": "https://sbenergy.com/digital-infrastructure/",
+      "sources": [
+        "https://www.kcbd.com/2026/09/29/sb-energy-is-hosting-community-open-house-proposed-scurry-county-data-center/",
+        "https://sbenergy.com/digital-infrastructure/",
+        "https://lubbocklights.com/ledger-2026-09-30/"
+      ]
+    },
+    {
+      "id": "curated/news/glendale-az-takanock-project-eagle-377",
+      "name": "Takanock 'Project Eagle' (formerly 'Project Baccara') — north of Olive Ave, west of Litchfield Rd, near Luke AFB (Glendale / unincorporated Maricopa County)",
+      "operator": "Takanock",
+      "lat": 33.56578,
+      "lng": -112.35254,
+      "city": "Glendale",
+      "state": "AZ",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "colocation",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "Takanock LLC (a Michigan-based data center developer) proposes a 160-acre data center campus with on-site natural-gas generation on land north of Olive Avenue about half a mile west of Litchfield Road, roughly a mile north of Luke Air Force Base in the West Valley — currently unincorporated Maricopa County, to be annexed into Glendale. Early-2026 filings under the name 'Project Baccara' described a ~$36B development with two 1-million-sq-ft data center buildings and a 700 MW generating station; the Maricopa County Board of Supervisors voted 4-1 on May 6, 2026 to issue the military-compatibility permit despite opposition over groundwater, air quality (Maricopa County ranks among the most ozone-polluted areas in the US) and noise. The current plan, renamed 'Project Eagle', calls for three ~330,000 sq ft data center buildings and 18 natural-gas turbines on a 23.7-acre power-plant parcel; the Glendale Planning Commission voted 4-2 on Sept 24, 2026 to recommend rezoning the site from heavy industrial to planned area development, and the city council is expected to vote on the rezoning and annexation at the end of October 2026. Arizona's attorney general has called for a statewide pause on new data centers, with this project cited as a likely target. capacity_mw is left blank: the 700 MW figure is on-site generation, not a disclosed IT load. Coordinates from the Olive Avenue / Litchfield Road intersection (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.bisnow.com/news/phoenix/data-center/glendale-arizona-recommends-rezoning-for-controversial-data-center-project",
+        "https://www.azfamily.com/2026/05/07/massive-data-center-approved-near-luke-air-force-base-despite-opposition/",
+        "https://www.kjzz.org/politics/2026-05-06/controversial-data-center-project-in-west-valley-near-luke-air-force-base-clears-regulatory-hurdle",
+        "https://www.datacenterdynamics.com/en/news/160-acre-project-baccara-is-recommended-for-approval-in-maricopa-county-arizona/",
+        "https://abc15.com/news/region-west-valley/glendale/arizona-ag-calls-for-statewide-pause-on-new-data-centers-a-glendale-project-could-be-in-the-crosshairs",
+        "https://www.fox10phoenix.com/news/new-data-centers-planned-glendale-spark-concerns-among-residents"
       ]
     }
   ]
