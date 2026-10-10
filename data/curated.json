@@ -1320,10 +1320,12 @@
       "purpose": "purpose_built",
       "workload": "general",
       "confidence": "low",
-      "summary": "Southeast colocation operator DC Blox's proposed data center next to the Nashville Zoo in south Nashville, TN. Revised mid-2026 site plans show the ~24-acre first building could be joined by a larger second building and an on-site substation. Heavy community pushback continues (150,000+ petition signatures, zoo opposition); on Aug 5, 2026 Metro Council approved using eminent domain to buy the proposed site, moving to block the project outright. Early-stage and now in serious doubt; coordinates approximate.",
+      "summary": "Southeast colocation operator DC Blox's proposed data center next to the Nashville Zoo in south Nashville, TN. Revised mid-2026 site plans show the ~24-acre first building could be joined by a larger second building and an on-site substation. Heavy community pushback continues (150,000+ petition signatures, zoo opposition); on Aug 5, 2026 Metro Council approved using eminent domain to buy the proposed site, moving to block the project outright. On Aug 12, 2026 DC Blox sued Metro in federal court, arguing the city unlawfully stopped processing its permits under the temporary data center moratorium (in effect through December 2026) after the zoning administrator had found the applications vested; it seeks an order letting the permits proceed plus damages and fees. Metro must still obtain an appraisal before any eminent-domain purchase. As of Oct 9, 2026 local coverage frames the next steps as Metro's court response, the appraisal, and the moratorium's December expiry. Early-stage and now in serious doubt; coordinates approximate.",
       "website": null,
       "sources": [
         "https://www.datacenterdynamics.com/en/news/dc-bloxs-proposed-24-acre-data-center-near-nashville-zoo-could-be-blocked-by-moratorium/",
+        "https://www.wsmv.com/2026/08/12/dc-blox-sues-metro-over-nashville-zoo-area-data-center-moratorium-heres-what-we-know/",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTE5EYUpmUFdTMjlZWEYyX2RkUEFncnRmOHlUV2VlQ29TTEVJTEFWeFNuSmc1VnRaMzFqQV9xNU5nNUx6YTIyRjBaTWhuLThqdm1lV3VMVF85bVAyM3ZOUE9ZWXhSaEZUVzEyN19kYWp1RUZuU1ByYVBGSmI4NkVjSld3Q2xrdm5WVUZJb0V6OEplUm8x?oc=5",
         "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWplSERKUHpQTi0xcHFibHhqZ2cwYTU4ZkRpdnNocXJBbHlHcTNWNFhDMHhOWWo5U1h6bjlCLWVGbkZWN0hEZEhSWGktV0ZuZDNuTDhWZUpRXzE5aDhQLXVzVkxuUmQxMk9TZ1BNMXAxTUNsVzBUYkxhWHNsdGNKczJmZmxsX0l6cXd4MjBjT3ZuNjZhRFZ2TEYyQXNPRm82VXRmbVEyelLSAa4BQVVfeXFMTWp5Uk91T3p0STMyc1ZRRXgwejkwOUdCYThPZlFZSGV6RnBxUmlYaE1abHFzTm1SUjNNYTdHaWlOZk94V0ZOaldXMjVxMHpwdVA0MEd0dEtfendCdDBLZFdTLU9BYzlNNFEwNFhjcUsyZ1A4U3dJSUtRZVVUQjROVVlvLTZMMFB5YVdfVUxYQ1d3MDhLUlF6WmkzYXE0ci01aXJhaGM2OGhRYVFjbnRR?oc=5"
       ]
     },
@@ -1429,21 +1431,23 @@
     },
     {
       "id": "curated/news/tysons-va-86",
-      "name": "Proposed data center buildings — near Tysons",
-      "operator": null,
+      "name": "Serverfarm 'Vienna Cloud' data center campus — 7980/7990 Quantum Drive, Tysons (on hold)",
+      "operator": "Serverfarm",
       "lat": 38.91913,
       "lng": -77.22296,
       "city": "Tysons",
       "state": "VA",
       "status": "planned",
       "capacity_mw": null,
-      "operator_type": "unknown",
-      "purpose": "speculative",
-      "workload": "general",
-      "confidence": "low",
-      "summary": "\"Bespoke\" data center buildings proposed near residential areas of Tysons, VA (Fairfax County), drawing neighborhood opposition. Early-stage.",
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "Serverfarm's proposed 'Vienna Cloud' data center complex on a 14.4-acre office site at 7980 and 7990 Quantum Drive in Tysons (Providence District, Fairfax County), replacing existing office buildings with 'bespoke' data center buildings. The buildings would sit 107 ft from the Reserve at Tysons Corner apartments and 131 ft from the Heritage Point townhouses — short of the county's 200-ft residential buffer — and Providence District Supervisor Dalia Palchik said she would not support a setback exception, citing environmental effects and proximity to homes. On Oct 6–7, 2026 Serverfarm asked the county to postpone the public hearings on its special-exception application indefinitely; the proposal is on hold rather than withdrawn and can be reactivated, but no hearings are scheduled. Coordinates are the Tysons centroid (the Quantum Drive address did not geocode).",
       "website": null,
       "sources": [
+        "https://www.fox5dc.com/news/tysons-expanded-data-center-proposal-hold",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYW9HbGc5VXRSaEhiRU5rNUVuWFVxcWplVTE0am0tNENsa3dwRFk0V3l2UkVIa3g5bzZkUThIMktqUjhKSXpXbDAwWHNFcmo3M1NFOXdOb2F6YXk3cTNqSURnQ2hvQ0dBWFowdXg0UXZ0Wm5SeE9nNVh3MlZHa3BzYjJaUktIUUVDWEhJc2d6V24?oc=5",
         "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk1UeHNITzBsTGpvc0NwdFJDRFY5d1Q4czJFQ3lmaDBpbWwwc2FCQWJ2N0N4cFoxZ3p5ZWVaVjZpNUZTbmJpVVBjSTFkNGlKSnVSSTdmdnhPOUduSV9fZ0h2MjF3WHpTR0xqTjU5NUptRFdkSS1lLURpM0drZ0FYRmFqdVJvV1FiWGF1WkR2R0l2YVExckhWQ2YtNjE?oc=5"
       ]
     },
@@ -1462,10 +1466,13 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Real-estate developer Thor Equities plans a ~460,000 sq ft data center campus near Urbana, in Champaign County, Ohio. Early-stage / speculative build.",
+      "summary": "Real-estate developer Thor Equities plans a ~460,000 sq ft, ~$1B data center campus on a ~230-acre assemblage near Urbana, in Champaign County, Ohio; it submitted a complete site plan in February 2026. After the city adopted a 12-month data center moratorium and rezoned the land, Thor sued the city, its council and its zoning appeals board in federal court in June 2026 (S.D. Ohio, 3:26-cv-00196), saying the actions violated the charter, zoning code, state law and constitutional protections and that it had already spent ~$19.6M on preliminary work. Residents responded with a charter-amendment petition to ban hyperscale data centers and a recall petition against Mayor Bill Bean. On Oct 5, 2026 the mayor revealed a proposed settlement of the dispute (Springfield News-Sun); settlement terms were not available in syndicated coverage, so the campus remains unresolved rather than cancelled.",
       "website": null,
       "sources": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjAweHpWYVB5Mmx6STh0LWZLMmxFckNTRFkxRzJiU2JUMzRNOFUzX2g4UHJPaXVMRy1jekoyWWZHVVE3dzBXQS1RbmZwVXB0Qk0wdVlTMHpMOUQxQnFKZXZlOURMc0dFcy1Md1MxUVdXd3dvSHVRLVVRNDkwWlRyTEhEcDNCb3k5cEcxR1EzVXJld3Y3QWQ4RGtIRlN2S0JXbnJmTno1SE82TGkyN3pCQTZNRERDR01Md3Z4V1d3?oc=5"
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjAweHpWYVB5Mmx6STh0LWZLMmxFckNTRFkxRzJiU2JUMzRNOFUzX2g4UHJPaXVMRy1jekoyWWZHVVE3dzBXQS1RbmZwVXB0Qk0wdVlTMHpMOUQxQnFKZXZlOURMc0dFcy1Md1MxUVdXd3dvSHVRLVVRNDkwWlRyTEhEcDNCb3k5cEcxR1EzVXJld3Y3QWQ4RGtIRlN2S0JXbnJmTno1SE82TGkyN3pCQTZNRERDR01Md3Z4V1d3?oc=5",
+        "https://www.datacenterdynamics.com/en/news/thor-equities-files-lawsuit-against-ohios-urbana-after-data-center-moratorium-disrupts-project/",
+        "https://www.wyso.org/news/2026-07-15/two-urbana-residents-start-petitions-in-response-to-data-center-dispute",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLTVsNWhFTmpZSWY1X0tBU1Npb29ET1ZFMW1mZGRudHhsSmFONUltZWtsVERDcTZVQ2xIMlJfYjdXUjYwNUFqaUh1YklHOW82Y3pHRWxpVUN2YVk4Qk1kUURZYzluTDdrZ3RhWjhDeTBNcGpoLXlTcTQzNlpYZERjSndQNE9pRktEOGI1eURndW0zMnk2LURjNQ?oc=5"
       ]
     },
     {
@@ -4624,10 +4631,13 @@
       "purpose": "purpose_built",
       "workload": "general",
       "confidence": "medium",
-      "summary": "Amazon filed a site plan application with Loudoun County on July 28, 2026 seeking by-right approval for four two-story data centers totaling about 800,000 sq ft — branded the Bridgefield Tech Center — on the 122-acre former George Washington University Virginia Science & Technology Campus in Ashburn. An Amazon subsidiary bought the campus for $427M in March 2026; under the sale agreement GWU may keep using the property for up to five years while it relocates operations. Coordinates approximate (Ashburn).",
+      "summary": "Amazon filed a site plan application with Loudoun County on July 28, 2026 seeking by-right approval for four two-story data centers totaling about 800,000 sq ft — branded the Bridgefield Tech Center — on the 122-acre former George Washington University Virginia Science & Technology Campus in Ashburn. An Amazon subsidiary bought the campus for $427M in March 2026; under the sale agreement GWU may keep using the property for up to five years while it relocates operations. The by-right claim rested on the Route 28 tax district's 1972-era zoning ordinance and a 2000 zoning-administrator opinion classifying data centers as office use; Supervisor Juli Briskman argued the filing was an attempt to skip planning-commission review, public hearings and a board vote, and the Board of Supervisors unanimously ordered a study of data center redevelopment of the campus. On Oct 7, 2026 Loudoun's zoning administrator determined that Amazon cannot build data centers on the campus by right and needs Board of Supervisors approval (Loudoun Times-Mirror; GW Hatchet), pushing the project into a legislative approval process. Coordinates approximate (Ashburn).",
       "website": null,
       "sources": [
         "https://www.datacenterdynamics.com/en/news/aws-looks-to-build-800000-sq-ft-data-center-campus-at-gwu-site-in-ashburn-virginia/",
+        "https://news.google.com/rss/articles/CBMipgJBVV95cUxQY0s3MzdjaDhwRzVnLTBDVFJLd2l3dWluU1Q0MjhyRnR3Qm1uSXFaQkdtNkNZRUpDTXJkUGtSU09NSTN5d0ItazJxNnNyXzVjcWJpMFFWcGNpM3pfZlU5RXg2UFBmdWx0UVozZF9tMUt2X1dBUDdYWmRhQ2pkVVk1Q3RIU3p2VEVqU1VxNWUtbGRJVnNCNEd5MFBrdzQ3QmZYUE5zODE3dWI0eGlkRXJYYnA4TjRZR3BiNlpOdTZPMHRwejRFbFl3bkJDdEY1Y3lJQXd0MTZUWTBoeTJkanBfcDZGY2VHbEUyNEdGamJRR1dIMUZscWRJRUxaVkFtUU5hcW5WNm81azAxOWtGVDJzc2FNc0c5ZUhZOHFjYUphdnVqNWNaUlE?oc=5",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLWI2ZHFqdVlqT09VQmhSVXAxTmU5Yi11UHlSWmVjYnNhdXBPdXY3ek1NeXI3dGQyampMTGpfQjVWZ2ZJZmVyaEVNdk91NjNDQlJvZVlLc1RrenJLQ0ZWZjcybjJvelZUQnVIemE2R28tQjBPYW9aOVZiNDJncFVtWVpfZzMwQTBGUXBLYko1SkItRzRreEdOUTZRSnh2SnoyQ21oc1BKQ3hkbzQ0U1pIQlZ5NmpMb3QwTnhJOXVR?oc=5",
+        "https://wtop.com/loudoun-county/2026/08/concrete-jungle-as-amazon-details-plans-for-new-ashburn-data-centers-some-residents-are-fed-up/",
         "https://www.loudountimes.com/news/business_and_economy/real_estate_and_development/amazon-proposes-4-data-centers-on-gwus-loudoun-campus/article_2413712d-48d3-4f70-b3d4-cd08a18b1e2b.html",
         "https://virginiabusiness.com/gw-sells-ashburn-campus-to-amazon-subsidiary-for-427m/"
       ]
@@ -5394,15 +5404,19 @@
       "city": "Taylor",
       "state": "TX",
       "status": "planned",
-      "capacity_mw": 477,
+      "capacity_mw": 500,
       "operator_type": "colocation",
       "purpose": "speculative",
       "workload": "general",
-      "confidence": "low",
-      "summary": "A proposed ~665-acre data center campus dubbed 'Project Mustang' between FM 112 and US 79 immediately east of Taylor's city limits (Williamson County) — Taylor's fourth proposed data center, from South Dakota-based Big Watt Digital and Virginia-based PowerHouse Data Centers, separate from the Blueprint Projects and KDC 'Project Comal' sites. Plans include at least two data center buildings and a ~477 MW on-site gas-fired generation plant; the city is negotiating voluntary annexation so it can impose binding noise, setback, air-quality and water rules. Facing organized resident pushback, Taylor's Planning & Zoning Commission postponed action ~90 days in August 2026 while the city drafts data-center-specific zoning. Coordinates approximate (Taylor city center).",
+      "confidence": "medium",
+      "summary": "A ~664-acre data center campus, originally dubbed 'Project Mustang' and now the 'Taylor Technology Campus', between FM 112 and US 79 immediately east of Taylor's city limits (Williamson County) — from South Dakota-based Big Watt Digital and Virginia-based PowerHouse Data Centers, separate from the Blueprint Projects and KDC 'Project Comal' sites. Plans include at least two data center buildings and a ~477 MW on-site gas-fired generation plant. After the Planning & Zoning Commission tabled the case ~90 days in August 2026 amid organized resident pushback, the developers withdrew their annexation/zoning application in September, but the city kept negotiating a binding development agreement, and on Oct 8, 2026 the Taylor City Council approved the deal 5-0 (KVUE): the site is annexed into the city and bound to water, noise, setback and lighting rules, with $28.2M in community investments and nonprofit support and a developer-commissioned estimate of $1.38B in gross tax revenue over 20 years. Full buildout is planned at 500 MW with potential for a further 500 MW later; capacity_mw records the 500 MW first-buildout figure (the 477 MW is on-site generation). Gov. Abbott's temporary halt on grid connections and state environmental approvals for new Texas data centers leaves the construction timeline uncertain. Coordinates approximate (Taylor city center).",
       "website": null,
       "sources": [
         "https://www.kvue.com/article/news/local/williamson-county/data-center-taylor-residents-push-back-proposed-665-acre-project-mustang/269-8285111e-fa2a-4808-bc56-d40fe3645125",
+        "https://news.google.com/rss/articles/CBMihAJBVV95cUxOekZJUnpJc3R3SDRvcDBCMS1uVnJrTmVGMm5TSXJzMEpJZVg2RFQ3S25tM1V1ZkU4NG5hU2I2enVKdTFWU2UwU3FyX0NMSFZkLXhzU3dTVFZPQV81QlpUdG52cDRVekowRW9vNlc0T2tlc0hCbmFxZndyWWpKUU5DWXhwdGp3WEhCVFFzTUZmQXBxSk9BeklNaW9jMGp4eG9SMDJnaDQ0c09IN3dDUUF1eDZtbk1mT2FoVDJOOG9NVi1BSWczQ0pBSmxGYWNCb3h1d2pYLWZQVEFEOUJGMV9RTmVfRVAzRWpvSTdoNTBSM2dGVHBkSjBlenhLX0REbFFobnBvWg?oc=5",
+        "https://www.kut.org/energy-environment/2026-10-02/taylor-annexing-data-center-development",
+        "https://www.axios.com/local/austin/2026/10/07/data-center-taylor-austin-big-watt-digital-powerhouse",
+        "https://cbsaustin.com/news/local/taylor-city-council-set-to-vote-on-664-acre-technology-campus",
         "https://taylortx.gov/CivicAlerts.aspx?AID=2077",
         "https://austinfreepress.org/corralling-mustang/"
       ]
@@ -6590,9 +6604,11 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "Google's $17B+ 'Project Tembo' — a 716-acre data center campus in the Switchgrass Industrial Park along U.S. Highway 85 about 8 miles south of Cheyenne in unincorporated Laramie County, on former seasonal cattle-grazing land. Originally 'Project Jade' led by Crusoe; Google was revealed as the owner/operator in July 2026 and has since taken the lead, renaming the project. Plans outlined to the county on Sept 9-10, 2026 call for four data center buildings, two core network buildings, a logistics center, evaporative wastewater lagoons and a two-story Google office building (approved by the county in Sept 2026), with 2.7 GW of compute capacity powered by an on-site natural-gas generation hub; full operation is targeted by the end of 2031. Some reports cite a $50B total investment. Coordinates are the Cheyenne centroid (approximate; the site is ~8 miles south).",
+      "summary": "Google's $17B+ 'Project Tembo' — a 716-acre data center campus in the Switchgrass Industrial Park along U.S. Highway 85 about 8 miles south of Cheyenne in unincorporated Laramie County, on former seasonal cattle-grazing land. Originally 'Project Jade' led by Crusoe; Google was revealed as the owner/operator in July 2026 and has since taken the lead, renaming the project. Plans outlined to the county on Sept 9-10, 2026 call for four data center buildings, two core network buildings, a logistics center, evaporative wastewater lagoons and a two-story Google office building (approved by the county in Sept 2026), with 2.7 GW of compute capacity powered by an on-site natural-gas generation hub; full operation is targeted by the end of 2031. Some reports cite a $50B total investment. On Oct 6, 2026 utility Black Hills Corp. signed definitive agreements running through 2048 to serve the campus: it will invest ~$1.8B in 2027–2029 in new generation at its Cheyenne Prairie Generating Station, provide up to 590 MW of grid-connected service and manage ~2.1 GW of third-party contracted resources through a private microgrid (a ~2.7 GW resource mix including reserves), with energy delivery starting in late 2027 and peak capacity by 2030; Google bears all costs of serving the data center. Coordinates are the Cheyenne centroid (approximate; the site is ~8 miles south).",
       "website": null,
       "sources": [
+        "https://www.sec.gov/Archives/edgar/data/0001130464/000119312526415597/bkh-ex99_1.htm",
+        "https://www.thestar.com.my/tech/tech-news/2026/10/07/black-hills-plans-18-billion-investment-to-power-google039s-data-center",
         "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQkxzTzJINEp5QzJ5VEM1VnRRU3l4X1NWSnhiN0piSnI5NHdDY2tqWHh0YUJON2FxU1U0bTUySUpoaHp5cHQwVnEyT0JCa19qUmJpb3R6eDJrSEI1N3ptdEVOOWVmdG1xMnkzdHl0TDlmLXBha3RKVVJCXzByQ2I4SXhsblhJNTVKc0dqejFiT0VkWEktVkZoRjlNYjBYRzZrSVZfOVJnUzBlaG5jU0VsTHpoQmNVMEw0U0MyYXFHdWVhVjJOTEs3OXEyX0VvS2ZuUVMxdXUyRUlJRnJQZkVUT2hxSVNrYXoyRmJ6MHJWQ1dKWGE4OTZqUVFrVWJYVlEwTzNZ?oc=5",
         "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
         "https://capcity.news/community/county-community/2026/09/10/google-stepping-in-for-crusoe-pitches-700-acre-data-center-campus-to-laramie-county-on-wednesday/",
@@ -7826,9 +7842,10 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Newport Township (Luzerne County, southwest of Nanticoke) issued zoning permits on Aug 10, 2026 for 15 data center buildings and three gas-fueled power plants on roughly 1,386 acres between the township's Glen Lyon and Lee sections. The developer, initially undisclosed, has since identified itself as Fit Energy and describes the project as a fuel-cell power generation and data center campus to be supplied by a mix of utility-grid electricity and on-site fuel cells (newportdatacenter.com); land negotiations with the property owner were still ongoing when the permits issued, and engineering and remaining permitting work are under way ahead of any construction, with further approvals still required. Residents packed township commissioners' meetings in September 2026 raising water-supply, environmental and transparency concerns. No capacity, tenant or timeline has been disclosed. Coordinates from Glen Lyon (approximate).",
+      "summary": "Newport Township (Luzerne County, southwest of Nanticoke) issued zoning permits on Aug 10, 2026 for 15 data center buildings and three gas-fueled power plants on roughly 1,386 acres between the township's Glen Lyon and Lee sections. The developer, initially undisclosed, has since identified itself as Fit Energy and describes the project as a fuel-cell power generation and data center campus to be supplied by a mix of utility-grid electricity and on-site fuel cells (newportdatacenter.com); land negotiations with the property owner were still ongoing when the permits issued, and engineering and remaining permitting work are under way ahead of any construction, with further approvals still required. Residents packed township commissioners' meetings in September 2026 and again in early October raising water-supply, environmental and transparency concerns. Documents obtained by The Citizens' Voice / Scranton Times-Tribune (Oct 8, 2026) put the full plan at roughly $35 billion and identify the specific building locations within the township. No capacity, tenant or timeline has been disclosed. Coordinates from Glen Lyon (approximate).",
       "website": "https://newportdatacenter.com/",
       "sources": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdWVTR2t5Sk5mY1g2OHBBaE8za20wR2Fza1U0MFlSdkJLM0d5TDhnakh6SkxHRVBIMmFCbGNrV1VFZFd4NmtsUUtmZmlUcFA4VV9OSnkwU01uX0xiaGM2aW5DNlQybmVqdXZleWxVWjcxQ2xKWUFEUmxhelFRREdZb2RiMWwwTk8xRF9jdjVTWVdnNldYb2Q0VzJDcmRwUDdIVVlZV3JYVkcxbmxvNVlzd1c1bnFYaGY4Z05N?oc=5",
         "https://www.audacy.com/wilknews/news/local/newporttownshipdatacenter",
         "https://www.wnep.com/article/news/local/luzerne-county/residents-voice-concerns-after-zoning-permits-issued-for-data-centers-in-newport-township-luzerne-county-ai/523-15190330-bc3f-44cb-87a3-38ee4b2a8322",
         "https://www.yahoo.com/news/articles/newport-township-residents-voice-concerns-033047009.html",
@@ -7880,6 +7897,142 @@
         "https://www.datacenterdynamics.com/en/news/160-acre-project-baccara-is-recommended-for-approval-in-maricopa-county-arizona/",
         "https://abc15.com/news/region-west-valley/glendale/arizona-ag-calls-for-statewide-pause-on-new-data-centers-a-glendale-project-could-be-in-the-crosshairs",
         "https://www.fox10phoenix.com/news/new-data-centers-planned-glendale-spark-concerns-among-residents"
+      ]
+    },
+    {
+      "id": "curated/news/palo-ia-google-378",
+      "name": "Google data center — Palo (near the Duane Arnold Energy Center), Linn County",
+      "operator": "Google",
+      "lat": 42.06608,
+      "lng": -91.79638,
+      "city": "Palo",
+      "state": "IA",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "Google's proposed data center campus near Palo in Linn County, Iowa, sited for proximity to NextEra's Duane Arnold Energy Center nuclear plant (slated for restart), which Google says will power the facility. Google first negotiated with Linn County, then in March 2026 switched to the City of Palo to annex the site after the county adopted its own data center ordinance; Palo held a town hall on March 24, 2026 and wrote a data center ordinance that passed its second reading 4-1 on July 13, 2026 and its final reading later in the summer, without a water-use study or incentive package. The project is expected to draw more than 10 million gallons of water a day, with water regulation deferred to the Iowa DNR. On Oct 9, 2026 the Corridor Business Journal reported Google is moving ahead with the proposal and has set a public meeting to present the plan. Capacity and acreage are undisclosed; separate from QTS's Cedar Rapids campus. Coordinates are the Palo centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNV9HbVEya2t6VlJBb2dYVGVkN2pTMndBVGx0bmtSNWlnWmoybzBXeTN2SDhxR2R1VVV5VnM4Q09VMUpuZngxLURlVTlGZlJuVkdabWhhY0hZSHQtQ3VFZDFkQkxvenYzbndrenIyOTlOUTlIX0tWRzJLcWwtRmc4UFJOYmYxMm9TUG9BVWdfVlBONm82S2tXUmxlbE5hS2ZiWTNtaUt1Z0FTZU9kblBKb0xWV2o?oc=5",
+        "https://corridorbusiness.com/palo-town-hall-on-proposed-google-data-center-draws-pointed-questions/",
+        "https://www.kcrg.com/2026/06/02/palo-city-council-advances-google-data-center-ordinance",
+        "https://www.kwwl.com/news/palo-residents-question-googles-plan-to-build-data-center-near-nuclear-facility/article_14bfc314-9ef0-4471-9f30-b4684b5be1ee.html"
+      ]
+    },
+    {
+      "id": "curated/news/clarksville-ar-serverfarm-379",
+      "name": "Serverfarm data center campus (~135 acres, north of I-40) — Clarksville, Johnson County",
+      "operator": "Serverfarm",
+      "lat": 35.47131,
+      "lng": -93.46648,
+      "city": "Clarksville",
+      "state": "AR",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "Serverfarm's proposed data center campus on ~135 acres north of Interstate 40 near Johnson Regional Medical Center in Clarksville (Johnson County), in the Arkansas River Valley — reported at $6.6B–$8B and described as one of six data center projects announced across Arkansas in 2026. The city council has weighed up to $5.5B in industrial development revenue bonds (resolutions were tabled in July 2026 amid resident questions about environmental impact and utility costs); state Rep. Aaron Pilkington says the site will use closed-loop water cooling. On Oct 8, 2026 the Arkansas Division of Environmental Quality approved the project's planned 40 on-site gas turbines (Arkansas Democrat-Gazette), pointing to substantial behind-the-meter generation. No IT capacity has been disclosed. Coordinates are the Clarksville centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZnNDdUtrWkVBQ0NsOU5oREtZdXNFalc0MERTVEFBMkt1SnZkUG1rUl9qVUd5T2pPQW1DMWptZ2JQMEZVWEprUFhScUJ4YjZlbGFTMEhxdkFBSm9pc3BSVzJrOE1NV2Q1WjBSaEYzY0dqZ1YzdkxBTXdTc04tbjVsSUlUWTdublJuZDB6YlNyazhlNDBTaEpGQmhXODJLMTQ?oc=5",
+        "https://www.datacenterdynamics.com/en/news/serverfarm-targets-135-acre-data-center-campus-in-arkansas/",
+        "https://arkadelphian.com/2026/07/20/arkansas-advocate-mixed-opinions-limited-information-about-6-6-billion-data-center-in-arkansas-river-valley/",
+        "https://baxtel.com/campus/serverfarm-clarksville-arkansas"
+      ]
+    },
+    {
+      "id": "curated/news/bryan-tx-thisway-global-rellis-380",
+      "name": "ThisWay Global 73 MW AI/HPC data center — former bankrupt RELLIS Campus data center shell, Bryan",
+      "operator": "ThisWay Global",
+      "lat": 30.63415,
+      "lng": -96.47843,
+      "city": "Bryan",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": 73,
+      "area_sqft": 230000,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "ThisWay Global Inc. plans a 73 MW AI and high-performance-computing data center in the partially built data center building on 25 acres at the Texas A&M University System's RELLIS Campus in Bryan (Brazos County), offering compute to researchers, public-sector and industry users (DCD / Data Center Knowledge, Oct 9, 2026). The ~230,000 sq ft building — originally a ~$300M–$700M data and research center whose first developer went bankrupt with the exterior largely complete — passed to ThisWay Global in 2026: Brazos County commissioners approved a replacement tax agreement on Aug 18, 2026 (50% of taxable value for the first 10 years of a 40-year lease) and the Bryan City Council approved a tax abatement agreement with the new owner. Utility BTU has not disclosed load projections. Coordinates from geocoding the RELLIS Campus (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.datacenterdynamics.com/en/news/thisway-global-plans-73mw-ai-and-hpc-data-center-in-bryan-texas/",
+        "https://www.datacenterknowledge.com/ai-data-centers/thisway-global-to-convert-bankrupt-rellis-site-into-73-mw-ai-hub",
+        "https://www.kbtx.com/2026/08/18/brazos-county-commissioners-approve-new-owner-rellis-data-center-heres-what-it-means-your-wallet/",
+        "https://www.kbtx.com/2026/05/01/new-owner-old-deal-bryan-council-eyes-tax-abatement-rellis-campus-data-center/"
+      ]
+    },
+    {
+      "id": "curated/news/taylor-township-pa-terawatt-381",
+      "name": "Proposed data center near the former Appvion paper mill — Taylor Township / Roaring Spring, Blair County (Terawatt)",
+      "operator": "Terawatt",
+      "lat": 40.33591,
+      "lng": -78.39085,
+      "city": "Roaring Spring",
+      "state": "PA",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "A proposed data center on wooded land near the former Appvion paper mill in Roaring Spring, in Taylor Township (Blair County), south of Altoona. Township supervisors said in September 2026 that they had recently met with developer Terawatt about the site but that no plans had been submitted and no permits issued; residents packed the municipal building in September and again on Oct 8, 2026 objecting to noise, light, grid impact and the site's proximity to a YMCA, grade school and athletic fields. Very early-stage with no disclosed size, capacity or tenant. Coordinates are the Roaring Spring centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOW1Odkp4Z3N6Z01XNUVocFN3eng4dmNKbXZMc0ZJRWxfRHVFLV96a2JMREctNkEteTB5N0tPTHkzOGx4UE40b0dZQmFBVExFN0I2T2t1OFhvc2paNnRzRFhjZEZORG5teGZ3VGFpd2lja1p1cDVHTzFLMjUyc3M2WW5FY1BRZVlueDVnLUF1clJ5alg0VkVYLU9mZ3JvQ2dhdjhXc1lrVTlHb1d1?oc=5",
+        "https://www.altoonamirror.com/news/local-news/2026/09/taylortwp-supervisors-datacenter-appvion-site-proposal-quizzed/"
+      ]
+    },
+    {
+      "id": "curated/news/watts-township-pa-mrp-industrial-382",
+      "name": "MRP Industrial data center campus (ten ~138,000 sq ft buildings on 288 acres) — Amity Road / US 22-322, Watts Township, Perry County",
+      "operator": "MRP Industrial",
+      "lat": 40.4579,
+      "lng": -76.99147,
+      "city": "Watts Township",
+      "state": "PA",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 1380000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "East Coast industrial developer MRP Industrial is weighing a data center campus — ten 138,000 sq ft buildings (~1.38M sq ft) per a site plan submitted to Watts Township — on a 288-acre parcel between Amity Road, the Susquehanna Trail and US 22/322 in Watts Township, Perry County, northwest of Harrisburg, where it had previously planned a logistics hub. Watts Township is drafting a zoning ordinance that would add data centers as a permitted use; more than 125 residents, largely opposed, attended a supervisors' meeting and the full ordinance hearing was delayed. On Oct 9, 2026 PennLive reported the developer has proposed a multi-million-dollar community agreement with the township. No approvals, capacity or tenant yet. Coordinates are the Watts Township centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeU1ycWk1NVREUmh0YWduTEN6a1UzSGN0Wkp6MTV5eUlBMFVwOUZwRmlhZzZCYXlLdDNzbTByTU5ybk1MNk1KVnVmNEpDV1pHWG1qMEg5ZnUzYWlEV0M5dlZEakJsWXBQX2I2Vks2RzRneTNBdEFzTXZlY3E3MFhfWHhkSUd0Q1VYcm4xZE1FV1lEQjg3aFJoelBZcHpzaVZEdzVZeThiOF80b3c5NldqUFNicVpxOERCVEl6eFRUMGl1WEFFX2JyME5uTWU1ZGfSAeMBQVVfeXFMTnBMUTJLNVhNdUtfeWRWTEUwdmF3VWt3b1pMVWZZS2xCcGNlSmliSXd0Q0FTMl9pWE1GMklKcWNuWjBodTd0S3pZcldTWTlONF9qTFZlbkR5RW9EUm5FVTE5NngwQ1RSdDhPOVFWNTM4YmRSSGhLTUY5dWEzNU5uR3lFZ2l",
+        "https://www.datacenterdynamics.com/en/news/developer-may-build-data-center-instead-of-warehouse-in-perry-county-pennsylvania/",
+        "https://penncapital-star.com/energy-environment/perry-county-community-gets-delay-in-data-center-ordinance/"
+      ]
+    },
+    {
+      "id": "curated/news/van-buren-township-mi-google-383",
+      "name": "Google ~1 GW data center — Van Buren Township (near Detroit Metro Airport), Wayne County",
+      "operator": "Google",
+      "lat": 42.2208,
+      "lng": -83.48415,
+      "city": "Van Buren Township",
+      "state": "MI",
+      "status": "planned",
+      "capacity_mw": 1000,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "mixed",
+      "confidence": "low",
+      "summary": "Google's planned hyperscale data center in DTE Energy's service territory in Van Buren Township (Wayne County), near Detroit Metropolitan Airport, reported by Bridge Michigan as a ~1-gigawatt facility. DTE announced the transaction in March 2026; Google says the site will be supported by ~2.7 GW of new resources for the grid, including solar, advanced storage and demand flexibility, and DTE has told investors it is in advanced talks with multiple hyperscalers for more than 3 GW of new load with a further ~4 GW in discussion. In October 2026 The Detroit News reported DTE hinting at yet another, still-unnamed Michigan data center development. Separate from the Oracle/OpenAI Saline Township campus. capacity_mw reflects the reported ~1 GW figure, not a confirmed IT load. Coordinates are the township centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://bridgemi.com/?p=73881",
+        "https://www.lw.com/en/news/2026/03/latham-advises-dte-energy-on-transaction-with-google-to-develop-a-new-michigan-data-center",
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRTRoOFFlcWw0NVhoZ1B1QURkYk9YSzl3RmJMcTR1UG1VWF9VQzA0a1hpTnFiOFpTSEd6UjVZMml2N1NPRUwybXRIcm1CcnA5RFBxUUxBRVZmbDhfX1pMRHlzRFRPYlJNWVdHWjdVX2NzVVdDODVrWUNXWS1BdFltdGVDeU5rY2djUm5BX1UxbkZKcnJQQ28zbTBtMHhMZTcwd1BBeGJ4QnZ4UVhXZXY5OXZwMkxNQUM2T3E0d2xQSXAydjVyNWVr?oc=5"
       ]
     }
   ]

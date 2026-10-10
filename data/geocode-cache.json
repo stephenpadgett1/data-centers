@@ -85,10 +85,12 @@
     "lat": 38.75353,
     "lng": -77.19659
   },
+  "7980 quantum drive, vienna, va": null,
   "799 south pearl street, albany, ny": {
     "lat": 42.62856,
     "lng": -73.76693
   },
+  "7990 quantum dr, vienna, va 22182": null,
   "800 north 1st street, minneapolis, mn": {
     "lat": 44.99066,
     "lng": -93.27664
@@ -405,6 +407,10 @@
   "city of umatilla, umatilla county, or": {
     "lat": 45.9163,
     "lng": -119.34824
+  },
+  "clarksville, johnson county, ar": {
+    "lat": 35.47131,
+    "lng": -93.46648
   },
   "claude, armstrong county, tx": {
     "lat": 35.10811,
@@ -1207,6 +1213,10 @@
     "lat": 26.62798,
     "lng": -80.44942
   },
+  "palo, linn county, ia": {
+    "lat": 42.06608,
+    "lng": -91.79638
+  },
   "pampa, tx": {
     "lat": 35.5363,
     "lng": -100.96016
@@ -1295,6 +1305,7 @@
     "lat": 33.23716,
     "lng": -96.7977
   },
+  "quantum drive, vienna, va": null,
   "raleigh, nc": {
     "lat": 35.7804,
     "lng": -78.6391
@@ -1319,6 +1330,10 @@
     "lat": 32.51439,
     "lng": -96.80666
   },
+  "rellis campus, bryan, tx": {
+    "lat": 30.63415,
+    "lng": -96.47843
+  },
   "riesel, tx": {
     "lat": 31.47488,
     "lng": -96.92433
@@ -1336,6 +1351,10 @@
     "lng": -120.93549
   },
   "riverplex megapark, ascension parish, la": null,
+  "roaring spring, blair county, pa": {
+    "lat": 40.33591,
+    "lng": -78.39085
+  },
   "rochester hills, mi": {
     "lat": 42.65837,
     "lng": -83.14993
@@ -1594,6 +1613,10 @@
     "lat": 48.31379,
     "lng": -117.27966
   },
+  "van buren township, wayne county, mi": {
+    "lat": 42.2208,
+    "lng": -83.48415
+  },
   "van wert, oh": {
     "lat": 40.80147,
     "lng": -84.60099
@@ -1622,6 +1645,10 @@
   "walterboro, colleton county, sc": {
     "lat": 32.90214,
     "lng": -80.66726
+  },
+  "watts township, perry county, pa": {
+    "lat": 40.4579,
+    "lng": -76.99147
   },
   "west columbia, mason county, wv": {
     "lat": 38.98313,

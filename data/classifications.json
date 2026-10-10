@@ -1,4 +1,58 @@
 {
+  "osm/way/1450422488": {
+    "operator_type": "crypto",
+    "purpose": "purpose_built",
+    "workload": "mixed",
+    "confidence": "high",
+    "summary": "Riot Platforms' Corsicana facility in Navarro County, TX — a ~1 GW-capable site on ~265 acres that is the largest bitcoin-mining campus in the world, with Riot developing several hundred MW of the site for AI/HPC colocation. The OSM landuse polygon is named 'Riot Corsicana' and tagged data_center=crypto; Riot Platforms is already a row in pipeline/operators.json but the footprint carries no operator tag, hence this per-facility entry.",
+    "source": "claude",
+    "classified_on": "2026-10-10"
+  },
+  "osm/way/1450418654": {
+    "operator_type": "crypto",
+    "purpose": "purpose_built",
+    "workload": "general",
+    "confidence": "high",
+    "summary": "Riot Platforms' Rockdale facility in Milam County, TX (the former Whinstone site at the Alcoa smelter) — a ~700 MW bitcoin-mining campus, among the largest in North America. Named 'Riot Rockdale' in OSM and tagged data_center=crypto with no operator tag.",
+    "source": "claude",
+    "classified_on": "2026-10-10"
+  },
+  "osm/way/1450788161": {
+    "operator_type": "crypto",
+    "purpose": "purpose_built",
+    "workload": "general",
+    "confidence": "high",
+    "summary": "Riot Platforms' Kentucky bitcoin-mining site near Paducah (McCracken County), acquired with Block Mining in 2024 and expanded toward ~100+ MW. Named 'Riot Kentucky' in OSM and tagged data_center=crypto with no operator tag.",
+    "source": "claude",
+    "classified_on": "2026-10-10"
+  },
+  "osm/relation/12893102": {
+    "operator_type": "enterprise",
+    "purpose": "purpose_built",
+    "workload": "general",
+    "confidence": "high",
+    "summary": "Verisign's data center at 22340 Dresden Street in Dulles (Loudoun County), VA — a company-operated facility (OSM records an 8 MW electrical input) supporting the .com/.net registry and Verisign's DNS root-server infrastructure, near its Reston headquarters. The OSM multipolygon is named 'VeriSign Incorporated' but carries no operator tag.",
+    "source": "claude",
+    "classified_on": "2026-10-10"
+  },
+  "osm/way/1566676867": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "mixed",
+    "confidence": "low",
+    "summary": "Unnamed ~239,000 sq ft building at 33.7826,-84.4221 in Atlanta's Westside industrial corridor, about 550 m north of the OSM footprints tagged QTS Atlanta Data Center 1 and 2 (1033 Jefferson St NW). QTS holds ~76 acres adjacent to its Atlanta-Metro mega-campus for expansion and reported ~140 MW under construction across its Atlanta campuses after a $1.2B financing in Q1 2026, so this is most likely a QTS Atlanta-Metro expansion hall; identified by proximity only (the way carries no name, address or operator tag), hence low confidence.",
+    "source": "claude",
+    "classified_on": "2026-10-10"
+  },
+  "osm/way/1566676868": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "mixed",
+    "confidence": "low",
+    "summary": "Unnamed ~179,000 sq ft building at 33.7821,-84.4202, adjacent to the ~239,000 sq ft footprint osm/way/1566676867 and about 500 m north of the OSM footprints tagged QTS Atlanta Data Center 1 and 2 (1033 Jefferson St NW). Most likely part of QTS's Atlanta-Metro campus expansion (QTS holds ~76 adjacent acres and has ~140 MW under construction in Atlanta as of 2026); identified by proximity only, so low confidence.",
+    "source": "claude",
+    "classified_on": "2026-10-10"
+  },
   "osm/node/14189562575": {
     "operator_type": "colocation",
     "purpose": "multi_tenant",
