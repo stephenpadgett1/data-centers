@@ -8034,6 +8034,97 @@
         "https://www.lw.com/en/news/2026/03/latham-advises-dte-energy-on-transaction-with-google-to-develop-a-new-michigan-data-center",
         "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRTRoOFFlcWw0NVhoZ1B1QURkYk9YSzl3RmJMcTR1UG1VWF9VQzA0a1hpTnFiOFpTSEd6UjVZMml2N1NPRUwybXRIcm1CcnA5RFBxUUxBRVZmbDhfX1pMRHlzRFRPYlJNWVdHWjdVX2NzVVdDODVrWUNXWS1BdFltdGVDeU5rY2djUm5BX1UxbkZKcnJQQ28zbTBtMHhMZTcwd1BBeGJ4QnZ4UVhXZXY5OXZwMkxNQUM2T3E0d2xQSXAydjVyNWVr?oc=5"
       ]
+    },
+    {
+      "id": "curated/news/colchester-ct-renew-384",
+      "name": "Renew Developers proposed data center — Old Amston Road, Colchester",
+      "operator": "Renew Developers",
+      "lat": 41.59519,
+      "lng": -72.3292,
+      "city": "Colchester",
+      "state": "CT",
+      "status": "planned",
+      "capacity_mw": 10,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Renew Developers has proposed two buildings on wooded land off Old Amston Road in Colchester, Connecticut: one offering rack space at 5 MW and a second data center building of more than 20,000 sq ft, also at 5 MW (~10 MW combined). The Planning and Zoning Commission must first approve a zoning change and the Connecticut Siting Council would also have a say; the developer says any construction is years away. Commissioners raised traffic, noise, water, lighting and permitting questions, and residents packed a town hall on Oct 7, 2026 to oppose the project, with a petition under discussion. Early-stage and contested. Coordinates from geocoding Old Amston Road (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.wfsb.com/2026/10/06/developer-proposes-data-centers-colchester-drawing-concern-residents/",
+        "https://www.wfsb.com/2026/10/07/colchester-data-center-proposal-draws-resident-pushback-ahead-town-hall-meeting/",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPczR3WjNoOUIwT01VSm9kcTU0Um9wcHpuN2JRU3FtSVo0TWZEc1pCamNJcC10a1EyQmxGYXA3a2xrN2plVFd5OXZTZnFPdGV2WUNjMlFRUGp1b3pZRlpSczgzMDRmQ3JuejFyLTRueFdKeGNBZVU4bW5wSjFJNGJhLWZORVVBdmcyclRQbFV6bEdvMVZHTWFUTG94b2tRZy1kSmdCNnQtUDhqNklBVTlhb05n0gHGAUFVX3lxTE1YWXBqVmE5MkMtVTRLWGJSWFdoNDFzOVNlWEt6UXU1M3JobURvbWI1aFctZm1lMGVZLWNJdE5WemtTVHNpSHEzZWU1UWpvMXNMcEhjbkc4NkhBeGFfdXo4ZWtWUUt6QWw2UEREN05qeU9PUWtQWnl5Ny1mMUhYa2dhMGJWRnhvbDd6WVlFQjAxNFlFcU05cFpfc1FxbGdlWnB"
+      ]
+    },
+    {
+      "id": "curated/news/cheyenne-wy-cox-ranch-385",
+      "name": "Skybox Datacenters / ViaWest 'Cox Ranch' data center — west Cheyenne (Roundtop Road / Happy Jack Road)",
+      "operator": "Skybox Datacenters / ViaWest Group",
+      "lat": 41.16376,
+      "lng": -104.88001,
+      "city": "Cheyenne",
+      "state": "WY",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "colocation",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Skybox Datacenters and ViaWest Group plan a data center on the ~1,200–1,260-acre Cox Ranch on the west side of Cheyenne, Wyoming — near Happy Jack Road, west of Roundtop Road and north of the North Range Business Park that holds Microsoft's CYS campus. The conceptual plan calls for two to three data center buildings on the south-west portion of the property. After a unanimous postponement in April 2026 for more community engagement, the City Council approved the annexation (8–2 on third and final reading) and the agricultural-to-business-park rezoning on Sept 28, 2026 amid vocal opposition. The developers say groundbreaking is at least a year away, construction would run five to seven years with 1,000–1,500 workers at peak, the land purchase has not closed, and no end user or capacity has been disclosed. Coordinates are the geocoded Roundtop Road reference point (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQY3NMM2FmcnhkcE1OcE1iNkwtb3c0Q1lhc1lkcUg1YnR6OUdSMkpYWDR1MUhpUUxPME1QaF85cXhjV05nTnFHei1PWm1KZ1Jac2dJVmNnZ3BiSXlpQTlQZ01aY3FqeTl5UFVPcGxKeWM5aXdmVUxjaGJvWGhLSkJ3R2I2Mk9mRHNKZjFQMTlLSFNWSW00M1poakxwSlQtMUJnYnBxNENIamVPSXdfMXd5TG9XRWM3X2MtbWtxQkd2Y1lERDJ3R1dUal8yZDNqV2VHeEUxYXU0dXNrd2tGaVZWS3B6S2QtQXhTQVZPVzBrRG9xQzRFTloycFNOVE8wYTZNclZYV2NsVWk?oc=5",
+        "https://cowboystatedaily.com/2026/09/29/cheyenne-approves-another-annexation-for-data-center-during-contentious-meeting/",
+        "https://www.cheyennecity.org/News-articles/Council-to-hold-work-session-on-Cox-Ranch-annexation-Aug-2026",
+        "https://www.wyomingnews.com/news/local_news/cox-ranch-data-center-developers-outline-project-commitments-at-council-work-session/article_2436cc57-2c13-452d-a089-df88ea6915e3.html"
+      ]
+    },
+    {
+      "id": "curated/news/topeka-ks-forbes-field-386",
+      "name": "Proposed data center at Forbes Field / SW 85th Street (Compass Datacenters application) — south of Topeka",
+      "operator": "Compass Datacenters (unconfirmed)",
+      "lat": 38.96169,
+      "lng": -95.68116,
+      "city": "Topeka",
+      "state": "KS",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "colocation",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "On Oct 12, 2026 the Topeka Capital-Journal published details of a proposed data center at Forbes Field (Topeka Regional Airport) south of Topeka, Kansas. In July 2026 the Metropolitan Topeka Airport Authority called talks about a data center near the airport 'very preliminary', with landowners between US-75 and Burlingame Road approached by a developer's representative; the same month Compass Datacenters filed a conditional use permit with Shawnee County (case CU-26-203, July 24, 2026) for a campus on SW 85th Street in the Wakarusa area just south-west of the airfield, pitching ~650 local jobs and ~$150M in property taxes. Shawnee County imposed a six-month moratorium on new data center applications on Aug 13, 2026 (to Feb 17, 2027) and agreed to take no final action on the Compass application while it runs; a July open house drew 100+ residents and opposition over water and power use. Whether the Capital-Journal's Forbes Field project is the Compass filing or a separate airport-land proposal is not confirmed from available coverage. Coordinates are the Forbes Field airport reference point (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeTJfbzBlMFVlQVNyb3JKcWpfUVN1ZFJlVmpZUmppR1dIbHg2TnlQV3JYM0ZWMEx3dy1PSkJ6WWVUTmZfSWktUU84a3NrU2RuaV9IX1ZBRWR1UG5yY0FOcE9xMEI2dGh2NEpzLUtLcjc1MzQ1cWc3ellOaHhQUVgyWHB2eF94bUQ4Yi10Y2VnbTV2dGFwRmRXOHpib0taRjF5YmphRlY5YzlKMVd4MTJzUHp3NDdUVm1iWEZmWUUwdUtEd1hKc0E?oc=5",
+        "https://www.wibw.com/2026/07/13/mtaa-data-center-talks-near-topeka-regional-airport-are-preliminary/",
+        "https://www.ksnt.com/news/local-news/company-submits-data-center-proposal-in-shawnee-county/amp/",
+        "https://www.ksnt.com/news/local-news/six-month-moratorium-approved-for-new-data-center-applications-in-shawnee-county/amp/",
+        "https://www.snco.gov/ludev/data_center.php"
+      ]
+    },
+    {
+      "id": "curated/news/metter-ga-candler-387",
+      "name": "Proposed multi-building data center campus — Metter / Candler County (near Metter Municipal Airport, I-16)",
+      "operator": "Unknown developer",
+      "lat": 32.37357,
+      "lng": -82.07952,
+      "city": "Metter",
+      "state": "GA",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Data Center Dynamics reported on Oct 12, 2026 that a five-building data center campus has been proposed in Metter (Candler County), Georgia. Local coverage since mid-September 2026 describes two separate groups approaching officials: one site in the county beside the Metter Municipal Airport adjacent to I-16 (the county has received an application, though fees were unpaid as of Oct 6, and commissioners describe a smaller-footprint, multi-building site rather than a large campus), and a second inside Metter city limits west of US-129 off East Hiawatha Street, for which the city — now with a data center task force — says it has no formal application. Developer, capacity and acreage not disclosed in available coverage. Pinned at the airport site; coordinates approximate.",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2hjYkg2RjR5aWl1R2JHdTh4WkEzN2pzYlQzRmlKX3FqQTdGV2NoX3ZDNmxubHNRMXl4YWxfTHdQUWJOaWFpY083TGZmcDFIM1lkWnpZSFYzMExyUEt4TVVoc1IybVJuWm5GQTVsR0V0d3RoWk40SzJPOU5qWWZxRWhoM0hGWnV6UmxBV2ZlaVVvRXJRY3NIaXV3dGgxcFhpZlhmd3ZB?oc=5",
+        "https://www.wtoc.com/2026/09/15/two-groups-propose-data-centers-metter-candler-county/",
+        "https://www.wtoc.com/2026/10/06/candler-county-commissioners-discuss-possible-data-center-near-metter-airport/"
+      ]
     }
   ]
 }

@@ -240,6 +240,10 @@
     "lat": 33.52068,
     "lng": -86.80243
   },
+  "bishop blvd, cheyenne, wy": {
+    "lat": 41.18335,
+    "lng": -104.83921
+  },
   "blacks creek bird reserve, ada county, id": null,
   "blacks creek road, ada county, id": {
     "lat": 43.47835,
@@ -436,6 +440,7 @@
     "lat": 32.34106,
     "lng": -90.3216
   },
+  "colchester, new london county, ct": null,
   "colorado springs, colorado": {
     "lat": 38.83396,
     "lng": -104.82535
@@ -606,6 +611,10 @@
     "lat": 33.98397,
     "lng": -101.33446
   },
+  "forbes field, topeka, ks": {
+    "lat": 38.96169,
+    "lng": -95.68116
+  },
   "forest hill, tx": {
     "lat": 32.67208,
     "lng": -97.26918
@@ -713,6 +722,10 @@
   "hanford, ca": {
     "lat": 36.3278,
     "lng": -119.64616
+  },
+  "happy jack rd, cheyenne, wy": {
+    "lat": 41.13143,
+    "lng": -104.83698
   },
   "harmony, fillmore county, mn": {
     "lat": 43.55519,
@@ -1071,6 +1084,10 @@
     "lat": 40.60186,
     "lng": -74.68511
   },
+  "metter municipal airport, metter, ga": {
+    "lat": 32.37357,
+    "lng": -82.07952
+  },
   "midland, pa": {
     "lat": 40.63257,
     "lng": -80.44645
@@ -1175,6 +1192,7 @@
     "lat": 27.04422,
     "lng": -82.23593
   },
+  "north range business park, cheyenne, wy": null,
   "north slope borough, alaska": {
     "lat": 69.53351,
     "lng": -153.82207
@@ -1183,6 +1201,11 @@
     "lat": 37.80446,
     "lng": -122.27136
   },
+  "old amston rd, colchester, ct": {
+    "lat": 41.59519,
+    "lng": -72.3292
+  },
+  "old amston road, colchester, new london county, ct": null,
   "old lower river road nw, cleveland, tn": null,
   "olive avenue and litchfield road, glendale, maricopa county, az": null,
   "olyphant, pa": {
@@ -1375,6 +1398,16 @@
     "lat": 31.7185,
     "lng": -97.11917
   },
+  "round top road, cheyenne, wy": null,
+  "roundtop rd, cheyenne, wy": {
+    "lat": 41.16541,
+    "lng": -104.78315
+  },
+  "roundtop rd, laramie county, wy": {
+    "lat": 41.16376,
+    "lng": -104.88001
+  },
+  "roundtop road, cheyenne, laramie county, wy": null,
   "rural hall, nc": {
     "lat": 36.24042,
     "lng": -80.29338
@@ -1524,6 +1557,7 @@
     "lat": 38.98873,
     "lng": -78.36228
   },
+  "sw 85th st, topeka, shawnee county, ks": null,
   "swatara township, dauphin county, pa": {
     "lat": 40.23858,
     "lng": -76.81275
@@ -1632,6 +1666,10 @@
   "waco, tx": {
     "lat": 31.54919,
     "lng": -97.14746
+  },
+  "wakarusa, shawnee county, ks": {
+    "lat": 38.88584,
+    "lng": -95.69582
   },
   "walker valley high school, charleston, tn": null,
   "walla walla county, wa": {
