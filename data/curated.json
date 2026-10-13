@@ -3153,10 +3153,10 @@
     },
     {
       "id": "curated/news/stafford-county-va-163",
-      "name": "Proposed data center — Stafford County",
+      "name": "'Potomac Creek Campus' data center (99 acres, Seddon Family Cemetery site) — Stafford County",
       "operator": null,
-      "lat": 38.41673,
-      "lng": -77.45798,
+      "lat": 38.35384,
+      "lng": -77.38278,
       "city": "Stafford",
       "state": "VA",
       "status": "planned",
@@ -3165,10 +3165,13 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A data center proposed in Stafford County, Virginia on a site containing centuries-old graves, drawing preservation concerns in July 2026. Early-stage; operator undisclosed. Coordinates approximate (Stafford).",
+      "summary": "A ~99-acre data center project ('Potomac Creek Campus') in Stafford County, Virginia whose site holds the Seddon Family Cemetery — four marked headstones plus an adjacent area with 18 or more unmarked graves of people enslaved by the family, which county staff call one of the county's most significant historic cemeteries. The Planning Commission recommended denial in late May 2026 after two meetings of questions about the site's history; in July 2026 the Board of Supervisors voted 4–3 to defer the comprehensive-plan amendment, rezoning and building-height approvals so the developer (represented by attorney Mark Looney, who said the cemetery could be preserved in place or relocated if a judge ordered it) can complete cemetery and cultural-resource studies, with a separate 5–2 vote granting a six-week-to-two-month application extension; the board was expected to revisit it around September 2026 and no outcome was found in available coverage. Operator undisclosed. This is a different project from the Route 3 / Kings Highway 'Kings Corridor' cluster near the Rappahannock (separate entry). Coordinates are the Potomac Creek area (approximate).",
       "website": null,
       "sources": [
-        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTXRVLTVMS3hLbFhwdVNDSEdsY2NmeG9TODNfNWFJLUh6LWJTVXNfUElnMG5pSF82T25BdXdneEVkdkVEUTlBU3hPWjFydWFNMU9KelV3Zll5UkdwNFhBSk1INnhpZjZaVks2c2lWd1MtaEV3TE5HVnZaZ01RZ0t1Sld2ZFVmY2s5Y3dCSi1rWjEzSkJtMWtxLTZ6S3VQcWd1akIxVFVwY011T0VkMDZpQkZhZzVNZEdGYjFJUnN1aHFWTU5sQUgxMkRxQkoxYnpBbUozbUFBX1JPQdIB4gFBVV95cUxQcVMyRmY3Zi1jcmFqRWdpUGhCOFQyZm5LZ3B4eXdYaTgwV2hUMjJYRkZhQ2FTbms5bTExU3c5M2IxdWZQUTc2M0VmYUI2NUhTZ2tQZl9PdFh0U2NEZE50b2laMFZfV1BqR0ZoXy1mR2o5OEc1a1UtWk5qOGJGZWNvZ0otNjNYcFVlZ2VqbGpyWHhXNEUtWmotYnl6UkZoUWphNjVNNk15THNlc2lZYjF5V01PbU8yLVhOY2Fvd3ZhMWI2aG9FT0hZZVl0bHRRMWxPWHVINVA0YkZZeFE5VzVYeWxB?oc=5"
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTXRVLTVMS3hLbFhwdVNDSEdsY2NmeG9TODNfNWFJLUh6LWJTVXNfUElnMG5pSF82T25BdXdneEVkdkVEUTlBU3hPWjFydWFNMU9KelV3Zll5UkdwNFhBSk1INnhpZjZaVks2c2lWd1MtaEV3TE5HVnZaZ01RZ0t1Sld2ZFVmY2s5Y3dCSi1rWjEzSkJtMWtxLTZ6S3VQcWd1akIxVFVwY011T0VkMDZpQkZhZzVNZEdGYjFJUnN1aHFWTU5sQUgxMkRxQkoxYnpBbUozbUFBX1JPQdIB4gFBVV95cUxQcVMyRmY3Zi1jcmFqRWdpUGhCOFQyZm5LZ3B4eXdYaTgwV2hUMjJYRkZhQ2FTbms5bTExU3c5M2IxdWZQUTc2M0VmYUI2NUhTZ2tQZl9PdFh0U2NEZE50b2laMFZfV1BqR0ZoXy1mR2o5OEc1a1UtWk5qOGJGZWNvZ0otNjNYcFVlZ2VqbGpyWHhXNEUtWmotYnl6UkZoUWphNjVNNk15THNlc2lZYjF5V01PbU8yLVhOY2Fvd3ZhMWI2aG9FT0hZZVl0bHRRMWxPWHVINVA0YkZZeFE5VzVYeWxB?oc=5",
+        "https://www.nbcwashington.com/news/local/northern-virginia/data-center-proposed-in-stafford-county-could-disturb-centuries-old-graves/4128467/",
+        "https://wtop.com/stafford-county/2026/07/stafford-co-defers-data-center-project-on-property-with-historic-cemetery/",
+        "https://www.fox5dc.com/news/stafford-data-center-paused-over-concerns-enslaved-peoples-graves"
       ]
     },
     {
@@ -4206,9 +4209,11 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "Meta announced (July 28, 2026) a strategic venture with funds managed by BlackRock to develop a ~$14B data center in El Paso, one of Meta's largest financed AI-infrastructure deals. Early-stage; coordinates are the El Paso city center (approximate).",
+      "summary": "Meta announced (July 28, 2026) a strategic venture with funds managed by BlackRock to develop a ~$14B data center in El Paso, one of Meta's largest financed AI-infrastructure deals (other outlets describe it as a ~$10B project). Power: El Paso Electric proposed the 366 MW 'McCloud' natural-gas plant (modular generators) to serve the data center after earlier saying existing infrastructure and a new solar farm would suffice, drawing opposition from city council members over Meta's renewable commitments (Jan 2026); in late September 2026 state administrative law judges issued a proposed decision finding the utility had only considered gas, had not adequately weighed alternatives and had not issued an RFP to contractors — the plant still awaits Public Utility Commission of Texas approval (Inside Climate News, Sept 24, 2026). Coordinates are the El Paso city center (approximate).",
       "website": null,
       "sources": [
+        "https://insideclimatenews.org/news/24092026/el-paso-electric-only-considered-gas-to-power-meta-data-center/",
+        "https://www.texastribune.org/2026/01/26/texas-el-paso-meta-data-center-natural-gas-power-plant/",
         "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMUVfYWxjWVFnZkkxREZUSjl2NG1YaGkwR1FUelRQall3MExWQkdhQTFoY25TUjhaRnY2dUUyeTFMR3lDN3VieVFKaEZsVkxTY2hTVVVWNWJUVGRqN3cyRFN4Tmk0elBINEx2SmprenNmVUpCZlFlZHRNbTdWbmdLeG5EejJDbEdLT0t4YkU3M2pMZlBYbHhnQ3hJc2ZUb1BVYlNza0NNNnVaVWNJNmpKSDlDQ3c5V054UDR1NnQwQ0ZpRkNmbkR6UUpJbmdNMXNaaUlvRHJuOGxQa0NNbnpfbEowVGZIaDBGenh0X3Rpc0t6eDhOQm93c1owQQ?oc=5",
         "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMWpuMGFrU2NCMHJUMFl5aDREMDBSUlY5LS1WVzBuZzRWVkZUQU5yaHUyMkMtUVpzQkZKLUhidDdWSF9WOEhzeVR1UVJ2OW5jcGpQbS0xNFprZkUwZDRUZm5DU2J1Und2Qk5qaUJ2c21yMnRaS3poOS1JN3pkcTlIV084WWxfVVUxaWgyUFFQbURITV9TbS1pTNIBngFBVV95cUxNRFVCT05jU0JxYXF1RkZDTkxNcXJ6SG5meWdNNEhBUXRDdEJJeXRMeW9ZSGYtb1pjYU0zYTM2c194YzBJXzl6T1Jsa3V4Vy1XM1dBTWV5X1drZHBRTENnSzVJSWRnZzJieVJTVzQtWlhhTnlrYWpTSEh2MGV6ek5IVXpfUHdHZU5saUVoVDF2Skp2YlEyNmw5cmlXOW1YZw?oc=5"
       ]
@@ -8124,6 +8129,141 @@
         "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2hjYkg2RjR5aWl1R2JHdTh4WkEzN2pzYlQzRmlKX3FqQTdGV2NoX3ZDNmxubHNRMXl4YWxfTHdQUWJOaWFpY083TGZmcDFIM1lkWnpZSFYzMExyUEt4TVVoc1IybVJuWm5GQTVsR0V0d3RoWk40SzJPOU5qWWZxRWhoM0hGWnV6UmxBV2ZlaVVvRXJRY3NIaXV3dGgxcFhpZlhmd3ZB?oc=5",
         "https://www.wtoc.com/2026/09/15/two-groups-propose-data-centers-metter-candler-county/",
         "https://www.wtoc.com/2026/10/06/candler-county-commissioners-discuss-possible-data-center-near-metter-airport/"
+      ]
+    },
+    {
+      "id": "curated/news/huntingdon-county-pa-trough-creek-lancer-388",
+      "name": "Proposed Lancer Resources data center campus — Trough Creek Valley, Huntingdon County",
+      "operator": "Lancer Resources LP",
+      "lat": 40.31265,
+      "lng": -78.03526,
+      "city": "Huntingdon County",
+      "state": "PA",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "WTAJ reported (Oct 6, 2026) that Huntingdon County residents raised concerns over a data center proposed in the Trough Creek Valley, a rural valley in southern Huntingdon County, Pennsylvania (Cass / Todd / Penn townships, near Trough Creek State Park). A data-center tracker lists the project as the 'Lancer Resources Data Center Campus' with Lancer Resources LP as the proponent; no capacity, acreage, filings or hearing dates were found in available coverage, and the county planning commission had earlier judged data centers infeasible locally for lack of reliable broadband and a sustainable water source. Very early-stage. Coordinates are the Trough Creek Valley geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOanBDM185cFhNamtIcjE0bWZlczJEZWJBaC1qU2dyZUhfVWkwX1BJMkN6T1NNUm5nNERScWxJRWNrSW1VR0RtQVE2M0dyb0dpbmtILVhKU19QX2Q2SkFjZzM4ZzVtcDN5UXFtc3N6N3FUNHJSV2dwbXIyUlhIUVhxMFdjMUdHT2NWTFVEVktZUkNOZ3MzN2o2SzI4bjROOWUxMUwxVkhUVmh4aDU3eWtrZ2pDQ21ISnp3aGh6b0VxQ1ZMMVdlNnNEbNIBzgFBVV95cUxPb3BrR0ZFajU4U0RFWjBTaERfM1RiV1UxOTdDQm9paUVScjFuU3NmSXRNeDFWUlhzQXZkZG9wNnhWWEcwWGVHZ1Vub0ZRWExGNFZMaWFfTUZZazFJU2FGQlh2TXYxajVKM3ByZ0dYYkJVbVpaZnZWdWpteDhwLWpxNEs3R19kR3YxQjN",
+        "https://morethanjustparks.com/data-center-tracker/lancer-resources-data-center-campus-trough-creek-valley-pa--48fabfb1-a88f-4c7d-a4e0-faf7bb900260"
+      ]
+    },
+    {
+      "id": "curated/news/brandon-ms-avaio-taurus-389",
+      "name": "AVAIO Digital 'Taurus' $6B data center hub — Brandon (Rankin County)",
+      "operator": "AVAIO Digital Partners",
+      "lat": 32.27315,
+      "lng": -89.98681,
+      "city": "Brandon",
+      "state": "MS",
+      "status": "under_construction",
+      "capacity_mw": 116,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "AVAIO Digital Partners' ~$6B 'Taurus Data Center Hub' in Brandon, Mississippi (Rankin County, east of Jackson), announced in Aug/Sept 2025 as an AI-ready campus of 600,000+ sq ft of data center buildings with 116 MW in its first phase, served by Entergy under an executed Agreement for Electric Service and approved by the Mississippi Development Authority for the state's Data Center Enterprises tax exemption, with Rankin County and the City of Brandon providing infrastructure upgrades and incentives. Site work began in September 2025 with Yates Construction as general contractor; first occupancy is targeted for the first half of 2027 and the company committed to at least 60 direct jobs. Coverage disagrees on the site size (175 acres in the announcement, 329 acres at groundbreaking). The Clarion-Ledger ran a progress check on Oct 11, 2026 (text not retrievable in this run). capacity_mw is the first-phase figure. Coordinates are the Brandon centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaE16Y3JCbV9teHNiU2dhOVVTY09ob2RvdnREQjFHZ0NzWEdtaXgzbTJxVm1CRjkxYW5EZEdZWkpROVhKbnJraDFGME10V1BIRlN2Rkd4LVc4OF9GYzlRSkJQWXhjUVZGanRQcElyOEI1V0k5bGNYR08tajhsQTJMdEFqRGNxcFVqbmtvNDRxV1R4SUItemdkbGZBUFFxSXNsT3NIelU5NHZhWmpiQXlyd2JGcUk5ekRDZzBpTHA0X2d6eWN2c3N5TkxkSXY3bFU?oc=5",
+        "https://datacenterdynamics.com/en/news/avaio-digital-partners-breaks-ground-on-6bn-data-center-in-mississippi",
+        "https://datacenterdynamics.com/en/news/avaio-targets-6bn-mississippi-data-center-campus-outside-jackson"
+      ]
+    },
+    {
+      "id": "curated/news/stafford-county-va-kings-corridor-390",
+      "name": "'Kings Corridor' / Project Sisson data center cluster — Route 3 (Kings Highway) near the Rappahannock, Stafford County",
+      "operator": "Real Estate Pursuits 2 LC (Peterson Cos. affiliate) — inferred",
+      "lat": 38.29356,
+      "lng": -77.44896,
+      "city": "Stafford",
+      "state": "VA",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "WJLA reported (Oct 9, 2026) that Stafford County residents in a Rappahannock-side neighborhood oppose a developer's 'Kings Corridor' plan: four sites along Route 3 (Kings Highway) east of Fredericksburg for large data center complexes plus a substation, each abutting homes, with concerns over shadows, night-time glare, noise and farmland loss. The developer's attorney Charles Payne projects ~$245M/yr in county revenue at full build-out (just over 20% of the county budget), $80M+ of county water infrastructure, 55% open space and treated wastewater for cooling. The cluster appears to match the DCD-reported filings by Real Estate Pursuits 2 LC (a Peterson Cos.-linked affiliate): 'Project Sisson' — 16 two-story data center buildings totaling ~3.8M sq ft with four substations off Kings Highway around Albion Lane on the river — and a separate ~850-acre Forest Lane rezoning from agricultural/light-industrial to heavy industrial; the link between the WJLA story and the Peterson filings is inferred from the shared Route 3 location, not confirmed. Separate from the Potomac Creek Campus cemetery-site project. Coordinates are the Ferry Farm / Route 3 geocode (approximate; the four parcels are not pinpointed).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlBHOHdnQzB3VGNSU2kzUGNYQkVOZS1tMHk2emF3dENqR1dFOVlxaHN0YlhnVG9Uc0lfSWpQMmRnekkwZFByMmdxVE9UNHUyblBtNjR1aS1la3FJdWR2cG1BVGRJdENoVDdZMHJBcFJwTjBtY0ZNVlY0TXRDM2lnWm1UZlZhU3BYTnNnT3J0TQ?oc=5",
+        "https://wjla.com/news/local/stafford-residents-massive-data-centers-rappahannock-river",
+        "https://www.datacenterdynamics.com/en/news/peterson-co-files-for-16-building-data-center-campus-in-stafford-county-virginia/",
+        "https://www.datacenterdynamics.com/en/news/data-center-proposed-for-850-acres-of-land-in-stafford-county-virginia/"
+      ]
+    },
+    {
+      "id": "curated/news/desoto-ks-digital-realty-astra-391",
+      "name": "Digital Realty hyperscale campus ('Project Jayhawk', Astra North phase) — Astra Enterprise Park, De Soto",
+      "operator": "Digital Realty",
+      "lat": 38.94238,
+      "lng": -94.9832,
+      "city": "De Soto",
+      "state": "KS",
+      "status": "planned",
+      "capacity_mw": 600,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "Digital Realty acquired a ~1,440-acre powered-land site for ~$474M in Astra Enterprise Park (the former Sunflower Army Ammunition Plant) at De Soto, Johnson County, Kansas, with an Evergy energy-service agreement for 600 MW scalable to 2 GW, delivery expected by early 2028 and an on-site substation. The first phase, 'Astra North', covers ~280 acres at W 103rd St and Lexington Ave with nine buildings totaling ~3M sq ft, using outside-air cooling with evaporative assist; local documents refer to it as 'Project Jayhawk'. Presented to De Soto on June 4, 2026 as the city's second hyperscale campus (nearly four times the footprint of Beale Infrastructure's ~300-acre campus nearby, which has its own entry), it has applied for a tax-increment-financing district for phase one and was advancing in mid-2026 amid a petition drive to ban further data center development. KCTV reported on Oct 12, 2026 that a proposed De Soto data center would pay households $1,000 annually; which project that refers to was not confirmed from available coverage. capacity_mw is the initial Evergy ESA figure. Coordinates are the 103rd St / Lexington Ave intersection (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRl91UU1kclVJQjdHMTk4MjBNaV9xR2JpN1lJa25rWUJqNWROdWZqWEFaNTBqY1JrRndpa0ZvaGZJemdSX045eXFJZWdmUGhvVHBUT0hZTkstckZaSG4zaXZFdURQQUgxX1JwNkFMUkxESHk4Z3hjWGdlLUdHeHVuWHZ6S3Bkd3JFMGZzOV9ZTm5OdURneWpqaNIBrAFBVV95cUxNdTlWZ0E0U2puVHBUSzYwTVByaW9hazdycy1nSVJfYlFwb3hFU1RqRUNuYTJIN3l6VjZOLWlrNjJwQ0lVSUFvczYzSWg1c01SV3F0YjhWSWRjSWdCU25sU1pYSlJRVWdDa3dySkJaMUNRNzRNRzdiWTJ2d0RzYmVlR2FtR0haYUJPYkcyRl9BMVBXeTg5T3FXdXV0M2J3ZzVUNlF3M2h6dnNzU0xl?oc=5",
+        "https://johnsoncountypost.com/2026/06/29/de-soto-digital-realty-data-center-289786/",
+        "https://www.kshb.com/news/local-news/kansas/johnson-county/second-hyper-scale-data-center-moves-forward-in-de-soto-amid-petition-efforts-to-ban-development",
+        "https://www.commercialsearch.com/news/digital-realty-enters-kansas-city-to-build-600mw-campus/"
+      ]
+    },
+    {
+      "id": "curated/news/covington-ga-serverfarm-392",
+      "name": "Serverfarm data center + VoltaGrid gas power plant — Hazelbrand Road, Covington (Newton County)",
+      "operator": "Serverfarm",
+      "lat": 33.59879,
+      "lng": -83.8354,
+      "city": "Covington",
+      "state": "GA",
+      "status": "under_construction",
+      "capacity_mw": 90,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "Serverfarm's data center on a ~97-acre parcel at 10835 Hazelbrand Road (some coverage says 20835), annexed into the City of Covington by a 5–1 council vote and zoned M2 heavy industrial as the city's first data center. Power comes initially from an on-site VoltaGrid natural-gas plant (33 reciprocating engines, ~90 MW per Global Energy Monitor; Cleanview lists the data center at 109 MW) that Serverfarm said would be the primary source for up to three years until Georgia Power builds a substation. On July 2, 2026 the Georgia EPD issued notices of violation and halted the installation after a June 25 Southern Environmental Law Center complaint (for Altamaha Riverkeeper and Sustainable Newton) showed eight engines installed before a construction permit was issued; consent orders published Sept 30, 2026 fined VoltaGrid $11,500 and Serverfarm $31,000, and the revised permit treats the plant and data center as a single emissions source and caps operation at 30 of the 33 generators at once. capacity_mw is the on-site generation figure, used as a proxy for the campus. Coordinates are the Hazelbrand Road address geocode.",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxONVMtQ09oZ2M1TTBIUmJGckxFWTFyM2RrYzFSV3l3MEc5SUI1NUpqOGEyQ1hheDlFaGQxWnBmWllmZDJXMGtOMWRIbEMwUm90bzYteEdjdVV5Z0RjRHNZaktNVmFxWGlRSHZHVGFRZFRvcDlaNHZ2OGhteVl6bWtlUExENHJKRDBKX1AzYnlxSHdvZDRSM1A5MVdxNzFYeGJpU3fSAbYBQVVfeXFMT0l2X1BENGxEU1RPMlNGSVJVYllWczdEVjFoU3ZhZmlfU2wxQXZmNGl0RS1vajRLZDdJcFdHanU5RzhubHdZY0RvYktBS0FZWHJZOUllWTZZUHFlcHNROTMtbVhzUXlDQk1JUUtLc2xVZTZXOGlEUEFVdXpob3hoU0V2NTlMYTNaWlc2dDE4UkN0Q21Zbk1Pb3JlRDhiSWFwcHdwUDRaRjBrOVR5eHJRMmV",
+        "https://www.atlantanewsfirst.com/2026/10/06/georgia-fines-2-companies-over-data-center-power-plant-permit-violations/",
+        "https://www.datacenterdynamics.com/en/news/serverfarm-plans-natural-gas-powered-data-center-in-georgia/",
+        "https://www.gpb.org/node/1503321"
+      ]
+    },
+    {
+      "id": "curated/news/upper-burrell-pa-tecfusions-keystone-connect-393",
+      "name": "TECfusions 'Keystone Connect' campus (former Alcoa Technical Center, up to 3 GW) — Upper Burrell Township (Westmoreland County)",
+      "operator": "TECfusions",
+      "lat": 40.54603,
+      "lng": -79.64496,
+      "city": "Upper Burrell Township",
+      "state": "PA",
+      "status": "planned",
+      "capacity_mw": 3000,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "TECfusions closed on Dec 2, 2024 on the ~1,395-acre former Alcoa Technical Center (Alcoa R&D campus) in Upper Burrell Township, Westmoreland County, northeast of Pittsburgh, to redevelop it as 'Keystone Connect', an adaptive-reuse data center campus using ~500,000 sq ft of existing buildings. The company says ~12 MW is immediately available and targets 3 GW over six years (final phase 2031) with on-site natural-gas generation for dual utility/microgrid capability, subject to local, state and federal permits; it received a $2M state grant. Upper Burrell approved a 180-day moratorium on new data center applications in 2026 while it drafts an ordinance — work in Building J may continue but other buildings cannot be used for data center operations until the ordinance is adopted — and community groups have pushed back (July 2026). capacity_mw is the stated long-term target, not built capacity. Coordinates are the Alcoa Technical Center geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://datacenterdynamics.com/en/news/tecfusions-acquires-former-manufacturing-site-outside-pittsburgh-pennsylvania-for-3gw-data-center-site",
+        "https://www.wpxi.com/news/local/tecfusions-buys-former-alcoa-research-facility-data-center-campus/2EWEPOPRMNCJTGS5XABVT7UPUM/",
+        "https://pennbizreport.com/?p=30016",
+        "https://hoodline.com/2026/07/westmoreland-residents-push-back-as-data-center-fight-heats-up/"
       ]
     }
   ]

@@ -1,5 +1,10 @@
 {
+  "100 technical dr, new kensington, pa 15068": null,
   "10001 lima road, claude, tx": null,
+  "10835 hazelbrand road, covington, ga": {
+    "lat": 33.59879,
+    "lng": -83.8354
+  },
   "11530 elevate drive, manassas, va": null,
   "1265 hartrey ave, evanston, il": {
     "lat": 42.04042,
@@ -135,6 +140,17 @@
     "lat": 32.72807,
     "lng": -99.2946
   },
+  "albion lane, fredericksburg, va": null,
+  "albion lane, stafford county, va": {
+    "lat": 38.25169,
+    "lng": -77.38937
+  },
+  "albion ln, fredericksburg, va 22405": null,
+  "alcoa technical center, 100 technical drive, new kensington, pa": null,
+  "alcoa technical center, upper burrell, pa": {
+    "lat": 40.54603,
+    "lng": -79.64496
+  },
   "allentown, pa": {
     "lat": 40.60226,
     "lng": -75.47161
@@ -191,6 +207,10 @@
   "ashland, ky": {
     "lat": 38.47841,
     "lng": -82.63794
+  },
+  "astra enterprise park, de soto, ks": {
+    "lat": 38.91549,
+    "lng": -95.01024
   },
   "atascosa county, tx": {
     "lat": 28.85544,
@@ -276,6 +296,10 @@
   "boyce, la": {
     "lat": 31.39046,
     "lng": -92.66931
+  },
+  "brandon, rankin county, ms": {
+    "lat": 32.27315,
+    "lng": -89.98681
   },
   "bridgeport, al": {
     "lat": 34.94752,
@@ -470,6 +494,10 @@
     "lng": -86.09228
   },
   "county road 500 w and county road 500 n, hancock county, in": null,
+  "covington, newton county, ga": {
+    "lat": 33.5966,
+    "lng": -83.85987
+  },
   "daleville, va": {
     "lat": 37.40934,
     "lng": -79.92048
@@ -607,6 +635,10 @@
     "lat": 38.74471,
     "lng": -90.3039
   },
+  "ferry farm, stafford county, va": {
+    "lat": 38.29356,
+    "lng": -77.44896
+  },
   "floydada, tx": {
     "lat": 33.98397,
     "lng": -101.33446
@@ -619,6 +651,7 @@
     "lat": 32.67208,
     "lng": -97.26918
   },
+  "forest lane, fredericksburg, va 22405": null,
   "fort bliss, el paso, texas": {
     "lat": 32.24638,
     "lng": -106.37426
@@ -883,6 +916,10 @@
     "lat": 42.58468,
     "lng": -87.82123
   },
+  "kings highway, stafford county, va": {
+    "lat": 38.30546,
+    "lng": -77.45378
+  },
   "kingston, bartow county, ga": {
     "lat": 34.23672,
     "lng": -84.94503
@@ -950,6 +987,10 @@
   "lewistown, pa": {
     "lat": 40.59924,
     "lng": -77.57138
+  },
+  "lexington ave, de soto, ks": {
+    "lat": 38.96441,
+    "lng": -94.9832
   },
   "liberty, mo": {
     "lat": 39.24648,
@@ -1312,6 +1353,10 @@
     "lat": 43.38855,
     "lng": -87.86928
   },
+  "potomac creek, stafford county, va": {
+    "lat": 38.35384,
+    "lng": -77.38278
+  },
   "prentiss, jefferson davis county, ms": {
     "lat": 31.5985,
     "lng": -89.86702
@@ -1557,6 +1602,7 @@
     "lat": 38.98873,
     "lng": -78.36228
   },
+  "sunflower army ammunition plant, de soto, ks": null,
   "sw 85th st, topeka, shawnee county, ks": null,
   "swatara township, dauphin county, pa": {
     "lat": 40.23858,
@@ -1615,6 +1661,10 @@
     "lat": 39.48089,
     "lng": -84.45772
   },
+  "trough creek valley, huntingdon county, pa": {
+    "lat": 40.31265,
+    "lng": -78.03526
+  },
   "tupman, ca": {
     "lat": 35.29919,
     "lng": -119.3584
@@ -1634,6 +1684,10 @@
   "umatilla, or": {
     "lat": 45.6417,
     "lng": -118.76711
+  },
+  "upper burrell township, westmoreland county, pa": {
+    "lat": 40.54704,
+    "lng": -79.67201
   },
   "upper merion township, pennsylvania": {
     "lat": 40.08602,
@@ -1662,6 +1716,11 @@
   "vineland, nj": {
     "lat": 39.48628,
     "lng": -75.02543
+  },
+  "w 103rd st and lexington ave, de soto, ks": null,
+  "w 103rd st, de soto, ks": {
+    "lat": 38.94238,
+    "lng": -94.9939
   },
   "waco, tx": {
     "lat": 31.54919,
