@@ -469,10 +469,15 @@
     "lat": 38.83396,
     "lng": -104.82535
   },
+  "columbiana, shelby county, al": {
+    "lat": 33.17817,
+    "lng": -86.60721
+  },
   "columbus, ga": {
     "lat": 32.46107,
     "lng": -84.98804
   },
+  "concord township, hancock county, ia": null,
   "conshohocken, pa": {
     "lat": 40.07388,
     "lng": -75.30625
@@ -527,6 +532,10 @@
     "lat": 38.97917,
     "lng": -94.96858
   },
+  "desert haven, hudspeth county, tx": {
+    "lat": 31.82625,
+    "lng": -105.91805
+  },
   "desoto county, mississippi": {
     "lat": 34.87029,
     "lng": -89.97787
@@ -546,6 +555,10 @@
   "dowagiac, mi": {
     "lat": 41.98247,
     "lng": -86.10888
+  },
+  "dresden, yates county, ny": {
+    "lat": 42.68396,
+    "lng": -76.9558
   },
   "dubuque county, ia": {
     "lat": 42.4693,
@@ -700,6 +713,10 @@
     "lat": 43.10215,
     "lng": -93.60201
   },
+  "germantown road, maysville, ky": {
+    "lat": 38.67087,
+    "lng": -83.79204
+  },
   "gilroy, ca": {
     "lat": 37.00651,
     "lng": -121.56317
@@ -759,6 +776,10 @@
   "happy jack rd, cheyenne, wy": {
     "lat": 41.13143,
     "lng": -104.83698
+  },
+  "harmony township, cass county, nd": {
+    "lat": 46.92729,
+    "lng": -97.11547
   },
   "harmony, fillmore county, mn": {
     "lat": 43.55519,
@@ -916,6 +937,10 @@
     "lat": 42.58468,
     "lng": -87.82123
   },
+  "kewanee, henry county, il": {
+    "lat": 41.24559,
+    "lng": -89.92483
+  },
   "kings highway, stafford county, va": {
     "lat": 38.30546,
     "lng": -77.45378
@@ -964,6 +989,7 @@
     "lat": 42.48514,
     "lng": -76.48562
   },
+  "las majadas wind farm, willacy county, tx": null,
   "lawrence county, pa": {
     "lat": 41.00142,
     "lng": -80.35007
@@ -1073,6 +1099,10 @@
     "lat": 33.69523,
     "lng": -80.21078
   },
+  "mapleton, cass county, nd": {
+    "lat": 46.88914,
+    "lng": -97.05259
+  },
   "maquoketa, ia": {
     "lat": 42.06909,
     "lng": -90.66547
@@ -1100,6 +1130,10 @@
   "mason, mi": {
     "lat": 43.97788,
     "lng": -86.24629
+  },
+  "maysville, mason county, ky": {
+    "lat": 38.64746,
+    "lng": -83.76448
   },
   "mcalester, ok": {
     "lat": 34.9335,
@@ -1394,6 +1428,10 @@
     "lat": 36.89792,
     "lng": -104.43548
   },
+  "raymondville, willacy county, tx": {
+    "lat": 26.48146,
+    "lng": -97.78305
+  },
   "red oak, tx": {
     "lat": 32.51439,
     "lng": -96.80666
@@ -1561,6 +1599,10 @@
   "south elgin, il": {
     "lat": 41.99419,
     "lng": -88.2923
+  },
+  "south huntingdon township, westmoreland county, pa": {
+    "lat": 40.17256,
+    "lng": -79.69861
   },
   "south whitehall township, pa": {
     "lat": 40.61001,
@@ -1801,6 +1843,10 @@
   "wood haven road, roanoke county, va": {
     "lat": 37.33213,
     "lng": -80.00611
+  },
+  "woodward, dallas county, ia": {
+    "lat": 41.85693,
+    "lng": -93.9219
   },
   "wrightsville, ar": {
     "lat": 34.60232,

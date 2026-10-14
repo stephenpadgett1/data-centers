@@ -605,11 +605,11 @@
   "osm/way/253670255": {
     "operator_type": "crypto",
     "purpose": "purpose_built",
-    "workload": "general",
+    "workload": "mixed",
     "confidence": "high",
-    "summary": "Greenidge Generation site in Dresden, NY — a natural-gas power plant co-located with a behind-the-meter Bitcoin-mining data center.",
+    "summary": "Greenidge Generation site in Dresden (Town of Torrey), Yates County, NY, on the west shore of Seneca Lake — a ~106 MW natural-gas power plant co-located with a behind-the-meter Bitcoin-mining data center. In July 2026 the owner rebranded as Vulcan Infrastructure and Power (Nasdaq: VIP) after a ~$39.4M raise and is seeking to convert the site to an AI/HPC data center: it has asked NYISO for ~200 MW of additional grid power (opponents cite 260 MW and tripled electricity use plus continued lake-water cooling), and says ~104 MW of energized capacity and 654 MW of development opportunity exist across its sites. Whether New York's 2026 moratorium on new 50 MW+ data centers covers the conversion is unresolved; Seneca Lake Guardian rallied in Geneva on Aug 24, 2026, Yates County residents pressed the Legislature in August, and Torrey residents held a public forum on Oct 13, 2026 (RochesterFirst, Oct 14). Mining continues for now.",
     "source": "claude",
-    "classified_on": "2026-05-31"
+    "classified_on": "2026-10-14"
   },
   "osm/way/1092757323": {
     "operator_type": "crypto",

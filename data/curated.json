@@ -2226,9 +2226,11 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "TeraWulf acquired the ~285-acre 'Muskie' site within the 1,000-acre EastPark Industrial Park in northeastern Kentucky (near Ashland, Boyd County) for an HPC/AI hosting campus targeting more than 1 GW. The first 500 MW is slated for H2 2028 with a further 500 MW by H2 2030; it is TeraWulf's second Kentucky campus. Site acquired May 2026. Coordinates approximate (nearest city).",
+      "summary": "TeraWulf acquired the ~285-acre 'Muskie' site within the 1,000-acre EastPark Industrial Park in northeastern Kentucky (near Ashland, Boyd County) in May 2026 for an HPC/AI hosting campus targeting more than 1 GW; it is TeraWulf's second Kentucky campus. Kentucky Power (AEP) is building a 345 kV substation tied to the 765 kV network, with ~94% of transmission upgrade costs allocated outside Kentucky. On Oct 5, 2026 TeraWulf signed an amended electric service agreement with Kentucky Power raising contracted capacity from 500 MW to 1 GW and pulling the second 500 MW phase forward from H2 2030 to 2029, subject to Kentucky PSC approval and the utility's construction schedule; the first 500 MW still ramps from H2 2028, and the company is evaluating the campus for up to 2 GW over time. Coordinates approximate (nearest city).",
       "website": null,
       "sources": [
+        "https://www.sec.gov/Archives/edgar/data/0001083301/000162828026064757/muskieexpansionpr.htm",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUW1xaDJlTXlpS0FRT0hTLTlHclVRaDYtV19KS2hPV0Y0LUxtbXotLXdHNm54dzBXUFlhaWczY0Ywa2x0VVFzWGlXS3VURXV4bWdBR1NBVk5lMEFRMXJuM1ZfX2FFRVZHVVVlckNHR1dsRnRrM3F1YWNWcnpBRkwyZWFEZU4yTVo1RFkyUXFGRVYxbTZMbkQ4dFZlWm_SAawBQVVfeXFMTmxnbjZ4TFlLSHhpdHNBTUd2SnRVVkdGNU9aRkR0eDlzWmJORXZqc3E3dXBLN05mVDhOcURNLWRtTkxRVnE3Y3BRUnZvZ0hENFpENEJmUG1nR0plVU9QRi1xZ2lrYm82bEpjcTk5ZVh6V0R4SkI4SXlFSWI0SVhBTTh4UnQ0aXpISzNJci1zaGlyOFFDWGdET2ZhMFZaTGxZcW1sSkJPaUF6Z2VabA?oc=5",
         "https://investors.terawulf.com/news-events/press-releases/detail/141/terawulf-expands-infrastructure-platform-with-acquisition-of-1-gw-eastern-kentucky-hpc-campus",
         "https://www.datacenterdynamics.com/en/news/terawulf-acquires-site-in-kentucky-for-1gw-data-center-campus/"
       ]
@@ -3133,8 +3135,8 @@
     },
     {
       "id": "curated/news/cass-county-ne-162",
-      "name": "Proposed data center — Cass County",
-      "operator": null,
+      "name": "Proposed Tenaska data center — Highway 75 corridor (Cass County)",
+      "operator": "Tenaska (land option)",
       "lat": 41.0112,
       "lng": -95.88622,
       "city": "Cass County",
@@ -3145,9 +3147,13 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A proposed data center in Cass County, Nebraska (south of Omaha) drawing resident pushback over water use and farmland conversion as of July 2026. Early-stage; operator undisclosed. Coordinates approximate (Plattsmouth).",
+      "summary": "Omaha-based energy company Tenaska has optioned more than 1,300 acres of Cass County, Nebraska farmland along Highway 75 (south of Omaha) for a proposed data center, drawing resident pushback over water use, utility load and farmland conversion since July 2026; the group Cass County Data Center Watch sought an 18-month permitting pause. The county Planning Commission recommended a moratorium plus draft rules (industrial-zoned land only, closed-loop cooling where feasible) in July 2026, the Village of Nehawka voted to ban data centers on Aug 27, 2026, and the county commissioners subsequently voted for a 12-month pause on new data centers while postponing the regulating resolution (KMTV; a Sept 22 vote had been scheduled). Status stays planned because the pause is temporary; no capacity has been disclosed. Coordinates approximate (Plattsmouth).",
       "website": null,
       "sources": [
+        "https://www.wowt.com/2026/07/13/cass-county-residents-push-back-proposed-data-center-amid-water-farmland-concerns",
+        "https://nebraskapublicmedia.org/en/news/news-articles/cass-county-moves-closer-to-moratorium-on-data-centers/",
+        "https://www.3newsnow.com/news/local-news/cass-county-commissioners-pause-new-data-centers-for-a-year-amid-neighbor-concerns",
+        "https://www.wowt.com/2026/08/27/village-nehawka-votes-ban-data-centers/",
         "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbXZSSHpqb0MwajlIc3BydHdjMVcxc0x2XzNCUC0tUHBDNTZWWkFINXRERjl2T0Jrd0pkVkxXMU5nYWMtekM0UU51eW9RaW9JaVVaWlJQcXYyRFB4aVpkcFo1b1pvXzAzWmhuWWtGZ05FRzdMUmJIamJqZ1pfbzltcGJ6WFRZVUlxa09pY0NWbFkxV0lZRS1qa3BGcU5PMEhFVnA4dUg0OWlPaUJ4TlU0ZGdBMXHSAcgBQVVfeXFMT2hJUmwyblp5cnhqSjNiazRrWEJwRVFEWmV0blR3V3llSGh0Zk42dTl4bkhvU2VqQmRpNkl0Q2hBZENFWkhYazIzM2QtVUlORHZlS0tCdVktYjl6a1ZSR0NGVUNma3JZX19DUnFlSG1kSTNxZXJYYThyS0pyLUVjLThvUHJ3Mm5aUkU2d3p6QndZZUpNNVlJcXB0UXJtWl8xazBqMjE1Q2hjZXdlRkRYeUx0ZFJ3akhzNkRxd1pLcTVSMGxsUTJXaE0?oc=5"
       ]
     },
@@ -5414,9 +5420,10 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "medium",
-      "summary": "A ~664-acre data center campus, originally dubbed 'Project Mustang' and now the 'Taylor Technology Campus', between FM 112 and US 79 immediately east of Taylor's city limits (Williamson County) — from South Dakota-based Big Watt Digital and Virginia-based PowerHouse Data Centers, separate from the Blueprint Projects and KDC 'Project Comal' sites. Plans include at least two data center buildings and a ~477 MW on-site gas-fired generation plant. After the Planning & Zoning Commission tabled the case ~90 days in August 2026 amid organized resident pushback, the developers withdrew their annexation/zoning application in September, but the city kept negotiating a binding development agreement, and on Oct 8, 2026 the Taylor City Council approved the deal 5-0 (KVUE): the site is annexed into the city and bound to water, noise, setback and lighting rules, with $28.2M in community investments and nonprofit support and a developer-commissioned estimate of $1.38B in gross tax revenue over 20 years. Full buildout is planned at 500 MW with potential for a further 500 MW later; capacity_mw records the 500 MW first-buildout figure (the 477 MW is on-site generation). Gov. Abbott's temporary halt on grid connections and state environmental approvals for new Texas data centers leaves the construction timeline uncertain. Coordinates approximate (Taylor city center).",
+      "summary": "A ~664-acre data center campus, originally dubbed 'Project Mustang' and now the 'Taylor Technology Campus', between FM 112 and US 79 immediately east of Taylor's city limits (Williamson County) — from South Dakota-based Big Watt Digital and Virginia-based PowerHouse Data Centers, separate from the Blueprint Projects and KDC 'Project Comal' sites. Plans include at least two data center buildings and a ~477 MW on-site gas-fired generation plant. After the Planning & Zoning Commission tabled the case ~90 days in August 2026 amid organized resident pushback, the developers withdrew their annexation/zoning application in September, but the city kept negotiating a binding development agreement, and on Oct 8, 2026 the Taylor City Council approved the deal 5-0 (KVUE): the site is annexed into the city and bound to water, noise, setback and lighting rules, with $28.2M in community investments and nonprofit support and a developer-commissioned estimate of $1.38B in gross tax revenue over 20 years. Full buildout is planned at 500 MW with potential for a further 500 MW later; capacity_mw records the 500 MW first-buildout figure (the 477 MW is on-site generation). CommercialSearch (Oct 12, 2026, citing the Statesman) puts construction at 2027–2029 with initial power in H1 2028; under the agreement the city provides 500 MW with an option for a further 500 MW, while the developers fund reclaimed-water upgrades and reduce discharges to Mustang Creek. Gov. Abbott's temporary halt on grid connections and state environmental approvals for new Texas data centers leaves the construction timeline uncertain. Coordinates approximate (Taylor city center).",
       "website": null,
       "sources": [
+        "https://www.commercialsearch.com/news/1-gw-data-center-project-advances-near-austin/",
         "https://www.kvue.com/article/news/local/williamson-county/data-center-taylor-residents-push-back-proposed-665-acre-project-mustang/269-8285111e-fa2a-4808-bc56-d40fe3645125",
         "https://news.google.com/rss/articles/CBMihAJBVV95cUxOekZJUnpJc3R3SDRvcDBCMS1uVnJrTmVGMm5TSXJzMEpJZVg2RFQ3S25tM1V1ZkU4NG5hU2I2enVKdTFWU2UwU3FyX0NMSFZkLXhzU3dTVFZPQV81QlpUdG52cDRVekowRW9vNlc0T2tlc0hCbmFxZndyWWpKUU5DWXhwdGp3WEhCVFFzTUZmQXBxSk9BeklNaW9jMGp4eG9SMDJnaDQ0c09IN3dDUUF1eDZtbk1mT2FoVDJOOG9NVi1BSWczQ0pBSmxGYWNCb3h1d2pYLWZQVEFEOUJGMV9RTmVfRVAzRWpvSTdoNTBSM2dGVHBkSjBlenhLX0REbFFobnBvWg?oc=5",
         "https://www.kut.org/energy-environment/2026-10-02/taylor-annexing-data-center-development",
@@ -5857,21 +5864,24 @@
     },
     {
       "id": "curated/news/garner-ia-hancock-county-287",
-      "name": "Proposed data center — near Garner (Hancock County)",
-      "operator": null,
+      "name": "Proposed MCNI data center — Concord Township, near Garner (Hancock County)",
+      "operator": "MCNI, LLC",
       "lat": 43.10215,
       "lng": -93.60201,
       "city": "Garner",
       "state": "IA",
-      "status": "planned",
+      "status": "unknown",
       "capacity_mw": null,
       "operator_type": "unknown",
       "purpose": "speculative",
       "workload": "unknown",
       "confidence": "low",
-      "summary": "A data center has been proposed near Garner in Hancock County, Iowa; the county Planning and Zoning Commission scheduled a public hearing on it for Sept 9, 2026, after the Board of Supervisors met in early August 2026 with a full room of concerned residents to discuss an ordinance covering data centers, crypto mining, solar and battery storage. Developer, site size and capacity have not been made public. Very early-stage; coordinates are the Garner centroid (approximate).",
+      "summary": "A data center proposed by MCNI, LLC in Hancock County, Iowa: the applicant petitioned to rezone ~724 acres in Sections 16 and 21 of Concord Township from agricultural to industrial, and the county Planning and Zoning Commission held a public hearing on Sept 9, 2026, after the Board of Supervisors met in early August 2026 with a full room of concerned residents to discuss an ordinance covering data centers, crypto mining, solar and battery storage. A data-center tracker (citing KIOW) lists the rezoning as denied and the project as cancelled, and Radio Iowa reported on Oct 13, 2026 that the proposal had hit a 'major roadblock'. Status is set to unknown because the rezoning was reportedly denied; whether the developer will revise or appeal is not known. Capacity was never made public. Coordinates are the Garner centroid (approximate).",
       "website": null,
       "sources": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVdpTUtDY2lMQzM3TzYyV0FaejNJUGNkRWN4bjBabk1McmVCaWwzZ3ZQbW5JSWtUZU1lRGxLXzJxYU9uUF9yczJsczVNaUVjMUlJMXNFbVRRUjZ5QWxpV1EteHotRUdlRnJSSzFnMDQxc2tkVU1pSzkyUXdzNXBhME1MMnl1d082Ry1RTHBlZHVZZ2o1N1ZuWDdR?oc=5",
+        "https://hancockcountyia.gov/files/zoning/public_notice_aug2026_41796.pdf",
+        "https://morethanjustparks.com/data-center-tracker/mcni-concord-township-data-center-rezoning-denied-ia--819c4f17-8646-4ce8-9ac0-2f33a6a661f8",
         "https://kiow.com/2026/08/05/hancock-county-board-discusses-data-center-possibilities/",
         "https://hancockcountyia.gov/news/",
         "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeWxQbnF6cUZGTURnVThEUTZvTHRBWElxRm1jb1k1aFVnNUlrOXRKYzBIYU8zdmhsTmNJYWYwZGx2OHU2dU84clBuQ0pHcURqYnF0R1IyNnNPdE40QWxxQ3l2SktYNVZrZUFrem80YzBVTzBzUndfY1hDNWZvWWJNbkRNUi1uSHFtWVJ1eHNVbWt1SmVEYUhialNMNUIyQnJHb2hVRUhkU18tSmlFeFE?oc=5"
@@ -6666,8 +6676,8 @@
     },
     {
       "id": "curated/news/harmony-mn-geronimo-323",
-      "name": "Proposed data center — Harmony (Fillmore County), Geronimo Power exploratory site",
-      "operator": "Geronimo Power (exploratory)",
+      "name": "Proposed data center site — Harmony (Fillmore County)",
+      "operator": null,
       "lat": 43.55519,
       "lng": -92.01018,
       "city": "Harmony",
@@ -6678,7 +6688,7 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "The city of Harmony (pop. ~1,000) in Fillmore County, southeastern Minnesota, annexed 60 acres north of town on County Road 22, next to the Dairyland Power service center, as a possible data center site, and in Aug-Sept 2026 is drafting a data-center ordinance (a 60,000 gal/month water cap, berms/sound barriers, no expansion without city approval) after 40+ written public comments. Minnesota-based Geronimo Power says it is working with Harmony Township stakeholders on a potential data center powered by new generation (renewables, storage and/or gas); no formal project, developer or size has been filed. Coordinates are the city center (approximate).",
+      "summary": "The city of Harmony (pop. ~1,000) in Fillmore County, southeastern Minnesota, annexed 60 acres north of town on County Road 22, next to the Dairyland Power service center, as a possible data center site, and in Aug-Sept 2026 is drafting a data-center ordinance (a 60,000 gal/month water cap, berms/sound barriers, no expansion without city approval) after 40+ written public comments. No formal project, developer or size has been filed. An earlier version of this entry attributed the site to Geronimo Power; that company's 'Harmony Energy Park' filing is in Harmony Township, Cass County, North Dakota (which has its own entry), not Harmony, Minnesota. Coordinates are the city center (approximate).",
       "website": "https://harmonymn.gov/eda/ongoing-projects/harmony-eda-project-data-center/",
       "sources": [
         "https://www.kttc.com/2026/08/27/harmony-city-leaders-face-flood-feedback-over-proposed-data-center/",
@@ -8264,6 +8274,185 @@
         "https://www.wpxi.com/news/local/tecfusions-buys-former-alcoa-research-facility-data-center-campus/2EWEPOPRMNCJTGS5XABVT7UPUM/",
         "https://pennbizreport.com/?p=30016",
         "https://hoodline.com/2026/07/westmoreland-residents-push-back-as-data-center-fight-heats-up/"
+      ]
+    },
+    {
+      "id": "curated/news/maysville-ky-meta-mason-county-394",
+      "name": "Meta (reported) hyperscale campus — Germantown Road, Maysville (Mason County)",
+      "operator": "Meta (reported by WCPO, Oct 13, 2026)",
+      "lat": 38.64746,
+      "lng": -83.76448,
+      "city": "Maysville",
+      "state": "KY",
+      "status": "planned",
+      "capacity_mw": 2200,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "A ~2,080-acre hyperscale data center campus north of Germantown Road in Maysville, Mason County, Kentucky (on the Ohio River, northeast of Lexington). The Mason County Fiscal Court voted on May 22, 2026 to rezone 28 properties totaling 2,080 acres from agricultural to rural industrial for the project, led by the Maysville-Mason County Industrial Authority; listings describe six ~718,740 sq ft data center buildings and three substations, earlier reports cited a potential of ~2.2 GW, the City of Maysville and Fleming-Mason Energy say they can supply water and power, and the end user has committed to cover electrical and water infrastructure costs. Through summer 2026 the county would describe the end user only as a Fortune 100 technology company; WCPO reported on Oct 13, 2026 that Meta was announced as the partner (that report's text was not retrievable in this run, so the Meta attribution is carried at low confidence). Residents have objected over displacement and transparency and asked for a moratorium; the next fiscal court meeting is Nov 12, 2026. capacity_mw is the reported ~2.2 GW potential, not contracted IT load. Coordinates are the Maysville centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNGdCOVQwSUNTYjFwYi1ZWE1XdS1XY2JaWC04czItQjBqZmNjSWRGV3pmX1l1bE9BbWtORVlNVHV5a3M2YjQtWlEzYjU0cWJQb2lWNGVuZU85TXhPODZKNTFTQlhWemU5VENoUm9MeVlqVEJRVmpWRy1MbUNENEpKUzRjMDJfQXgtWGpidzRRamF3TlhQZGI2QlNMMDZ2RURnaWpYMko2eTJrX2o4RWo0LVpScUZwOHBpUGV3?oc=5",
+        "https://www.datacenterdynamics.com/en/news/2000-acre-land-parcel-rezoned-for-data-center-use-in-mason-county-kentucky/",
+        "https://www.lex18.com/news/covering-kentucky/mason-county-residents-weigh-billion-dollar-data-center-proposal-amid-growing-concerns",
+        "https://www.wcpo.com/news/northern-kentucky/im-being-ran-out-of-mason-county-neighbors-voice-concerns-over-northern-kentucky-data-center",
+        "https://maysville-online.com/news/213279/mason-county-economic-director-provides-update-on-potential-data-center",
+        "https://www.datacentermap.com/usa/kentucky/maysville/mason-county-campus/"
+      ]
+    },
+    {
+      "id": "curated/news/harmony-township-nd-geronimo-harmony-energy-park-395",
+      "name": "Geronimo Power 'Harmony Energy Park' data center — Harmony Township, near Bison Substation (Cass County)",
+      "operator": "Geronimo Power",
+      "lat": 46.92729,
+      "lng": -97.11547,
+      "city": "Harmony Township",
+      "state": "ND",
+      "status": "planned",
+      "capacity_mw": 540,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Minnesota-based Geronimo Power (formerly National Grid Renewables) has applied to Cass County for a conditional use permit for a data center it calls Harmony Energy Park in Harmony Township, near the Bison Substation north of Mapleton, west of Fargo. The company says the project would draw 540 MW at peak demand — roughly double Applied Digital's 280 MW Polaris Forge II campus near Harwood — supplied by new generation (a solar farm under construction next to the substation, wind, and potentially natural gas) with Otter Tail Power as the area utility; Minnkota Power's separately planned gas plant in Harmony Township is not being built for it. In early Sept 2026 the company had not yet filed; by late Sept/early Oct 2026 the CUP was on file, Harmony Township's board (chaired since Sept 22 by resident Dustin Burchill) faced questions over zoning changes already made, Casselton-area residents objected to covering prime farmland and raised noise, water and rate concerns, and Valley News Live reported on Oct 14, 2026 on residents learning more about the proposal. End user not named. capacity_mw is the stated peak power demand, not IT load. Coordinates are the Harmony Township geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTjJkMXpBUFhiWnZJcGRleEpNRGVFOTA2ZXJFTWlZbWhGSmxtVVhKTXdoUzdlVU03UmFYakhyTkNFTjlLQmVoQ1AxSzRoa2JiNzdGeGttbXU0T3BJSVowMFh2UjlUNjM3OUpkWnFHTTdQM0hoUUZRclFpMmswMjhWQ1ZTcHNsTk9FM2RqN1RLRkhjNUx5Nm5zTXhoSVRjeG80bVRRN255bEItb1lUMjc3V3FEd2d3ajR3c09VRlVyTdIB0wFBVV95cUxQMWhjTFB3ZTd6dHdBVHduaUkwSHVDUnZMS0Jkei02ZzJQQ0dSaUVwb1h1MHRzb0FoblhBcU5vZ21iWVllVWFoYlJlczFQWGhzZXBJYkRCMzNTWGx3amRMLXlKR08yZjFWZ0d6YzlrNUFEQ3FZNTdfYzFmX2h3czJvNXdHM3gtYV9yRmd6ZF9aSm1GZ3o",
+        "https://www.valleynewslive.com/2026/09/30/2nd-fargo-area-data-center-would-use-double-power-harwood-site/",
+        "https://www.valleynewslive.com/2026/10/05/casselton-area-residents-question-data-center-location-prime-farmland/",
+        "https://www.valleynewslive.com/2026/09/10/geronimo-power-eyes-possible-data-center-project-cass-county/",
+        "https://www.valleynewslive.com/2026/10/07/minnkota-plans-gas-fired-power-plant-cass-county-adding-energy-development/"
+      ]
+    },
+    {
+      "id": "curated/news/hudspeth-county-tx-serverdomes-hueco-ranch-396",
+      "name": "ServerDomes Global / Kaufman & Company 'Hueco Ranch' $15B dome campus — Desert Haven (Hudspeth County)",
+      "operator": "ServerDomes Global / Kaufman & Company",
+      "lat": 31.82625,
+      "lng": -105.91805,
+      "city": "Desert Haven",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": 350,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "Kaufman & Company and ServerDomes Global held a groundbreaking on Oct 7, 2026 for 'Hueco Ranch', a geodesic-dome data center campus they value at ~$15B on roughly 24,000 acres near Desert Haven in Hudspeth County, Texas, east of El Paso; KTSM reported the campus is planned to generate 350 MW (an on-site generation figure, used here as capacity_mw). Hudspeth County officials said no one told them before work began: County Judge Joanna MacKenzie confirmed the project after an Oct 9 site visit (KVIA, Oct 9, 2026), said construction could start as early as 2027, and asked that local government be included in power and water discussions — Texas counties have no zoning authority over private land, so the county's leverage is disclosure. Project representatives apologized, began grading private roads in Desert Haven, are not seeking county tax abatements, are still negotiating road-use agreements, and are due to present to the Commissioners Court on Oct 27, 2026. Water would be a one-time well draw during setup, then closed-loop cooling fed by roof catchment; the developers project ~800 construction and 200–300 permanent jobs. Kaufman's July 2026 release said construction had already begun, while the county judge put it at 2027, so the row is carried as planned. Coordinates are the Desert Haven geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOS1wVzZRWXZqX013LUkwVDlBb2Fsd3NyTVVkenZ5T1BFT1RZWGRPYnA1bG9ud1RJYjg4NUVvNEVDQk1GUjRYcm9vRmJtMlVRaGRtZW5kTjRYTjFiZE1idWF4SkRvUEFzN2Z2RUZ6YS1xNDA0eWNmbFRmbUxrVFFCdEZxS3RJVWdyQjVJb0xIeThBYmhuM0gzSlpwY0lYUmFUanJv?oc=5",
+        "https://baxtel.com/news/serverdomes-global-breaks-ground-on-350mw-hueco-ranch-campus-near-el-paso",
+        "https://baxtel.com/data-center/serverdomes-global-hueco-ranch",
+        "https://morethanjustparks.com/data-center-tracker/desert-haven-data-center-kaufman-and-company-serverdomes-hudspeth-county-tx--bbae55e3-2165-4218-9850-07ae7ccfed29"
+      ]
+    },
+    {
+      "id": "curated/news/willacy-county-tx-soluna-kati-397",
+      "name": "Soluna 'Project Kati' wind-powered campus (Las Majadas wind farm) — Willacy County",
+      "operator": "Soluna Holdings",
+      "lat": 26.48146,
+      "lng": -97.78305,
+      "city": "Raymondville",
+      "state": "TX",
+      "status": "under_construction",
+      "capacity_mw": 166,
+      "operator_type": "crypto",
+      "purpose": "purpose_built",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "Soluna Holdings' Project Kati, a 166 MW data center campus on ~50 acres in Willacy County in the Rio Grande Valley, powered by the adjacent Las Majadas wind farm (co-owned by EDF Renewables North America and Masdar) and designed to absorb otherwise-curtailed wind output. Ground was broken in September 2025; phase 1 (83 MW) is for bitcoin hosting and phase 2 ('Project Kati 2', ~83 MW) for AI/high-performance computing, to be developed through a project company with Metrobloks leading design, development, leasing and operations. Soluna's 2026 updates describe civil work and substation upgrades as under way, with ~18 permanent jobs expected in the first phase. DCD reported on Oct 14, 2026 that Soluna filed to build a single 112 MW data center building of 471,884 sq ft at Willacy. Soluna also lists a separate planned 120 MW 'Project Hedy' in the county. capacity_mw is the stated 166 MW peak for Kati. Coordinates are the Raymondville centroid (approximate; the wind farm did not geocode).",
+      "website": null,
+      "sources": [
+        "https://www.datacenterdynamics.com/en/news/soluna-files-to-build-112mw-data-center-building-in-willacy-texas/",
+        "https://www.ksat.com/news/texas/2025/10/21/a-new-south-texas-data-center-will-rely-on-untapped-renewable-energy/",
+        "https://cleanview.co/data-centers/texas/2055/soluna-project-kati",
+        "https://morethanjustparks.com/data-center-tracker/project-kati-soluna-las-majadas-wind-farm-tx--26000bb6-941c-4069-a965-818c3b5e71d3"
+      ]
+    },
+    {
+      "id": "curated/news/columbiana-al-digi-power-x-398",
+      "name": "Digi Power X modular AI data center — Columbiana (Shelby County)",
+      "operator": "Digi Power X",
+      "lat": 33.17817,
+      "lng": -86.60721,
+      "city": "Columbiana",
+      "state": "AL",
+      "status": "under_construction",
+      "capacity_mw": 40,
+      "operator_type": "colocation",
+      "purpose": "purpose_built",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "Digi Power X (Nasdaq: DGXX, formerly Digihost) is building a modular AI/HPC data center in Columbiana, Shelby County, Alabama, south of Birmingham: phase 1 is 15 MW of IT load targeted for December 2026 and phase 2 adds 25 MW by March 2027, for up to 40 MW (a mid-2026 permit report described a 55 MW two-phase plan, superseded by the company's own 40 MW figures). Building permits were pulled in June 2026, the city is to receive ~$3.5M under its development agreement (WBRC, July 24, 2026), and after reporting $142M of cash and no long-term debt at June 30, 2026 the company engaged Goldman Sachs to syndicate project-level debt; DCD reported on Oct 14, 2026 that it secured $200M of debt financing for the project. Coordinates are the Columbiana centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.datacenterdynamics.com/en/news/digi-power-x-secures-200m-in-debt-financing-for-alabama-data-center-project/",
+        "https://www.wbrc.com/2026/07/24/columbiana-receive-35m-data-center-deal-heres-how-it-could-change-your-neighborhood/",
+        "https://bhamnow.com/2026/06/29/data-center-columbiana-building-permits/",
+        "https://www.sec.gov/Archives/edgar/data/0001854368/000121390026089450/ea030173001ex99-1.htm"
+      ]
+    },
+    {
+      "id": "curated/news/woodward-ia-microsoft-399",
+      "name": "Microsoft proposed data center — Woodward (Dallas County)",
+      "operator": "Microsoft",
+      "lat": 41.85693,
+      "lng": -93.9219,
+      "city": "Woodward",
+      "state": "IA",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "The Des Moines Register reported (Oct 13, 2026) that a Woodward, Iowa meeting 'erupted' as Microsoft unveiled plans for a data center in the Dallas County town northwest of Des Moines; the article text could not be retrieved in this run and three searches found no other coverage, so acreage, capacity, site and timeline are unknown. Separate from Microsoft's existing West Des Moines campuses and its planned Van Meter campus elsewhere in Dallas County. Coordinates are the Woodward centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcmNFUnROT3U3anBBNHVaLXN4TlNwTmRRSWUtOXRmQmctbFlucjdkM0lGN2o0X2RuUjFJT2U5aHczLVlJcW9TV3BJWHFCejhncFNQUjl5VmFURkpOZlVqOGhfTE5oTi15V2RzdjNjV202cUEyRktBWGwwa2xIb1VKWWR0MVZBMlhsbzVqb3k2RmVqNEdCUGlQeUd2R25ueTZPOUVJQXVHbmd6U2V0cURmaWtCR0VxYTdjak40aDUxcUpKNGVxUzhiQTU2cGVGeGktVWMxdDFaNUQxZw?oc=5"
+      ]
+    },
+    {
+      "id": "curated/news/kewanee-il-400",
+      "name": "Proposed data center — Kewanee (Henry County)",
+      "operator": null,
+      "lat": 41.24559,
+      "lng": -89.92483,
+      "city": "Kewanee",
+      "state": "IL",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "The Kewanee Voice reported (Oct 14, 2026) that a data center has been proposed in Kewanee, Henry County, in north-central Illinois; the article text could not be retrieved in this run and two searches found no other coverage, so developer, site, size and capacity are unknown. Very early-stage. Coordinates are the Kewanee centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84ck40a0JRTXBOcXROUjBVdUNJVVZnY0tYZnFZQkFJZEtJa1JrQ2oyekEzQUtsb2IyZ25teG5GTmFzcjA2bk1HWmM2NHR1ZXM1dm02OVVRRnhmbkQ5cnc5UzZUMDJQXzVC?oc=5"
+      ]
+    },
+    {
+      "id": "curated/news/south-huntingdon-pa-401",
+      "name": "Proposed data center — South Huntingdon Township (Westmoreland County)",
+      "operator": null,
+      "lat": 40.17256,
+      "lng": -79.69861,
+      "city": "South Huntingdon Township",
+      "state": "PA",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "TribLive reported (Oct 14, 2026) that a data center has been proposed for South Huntingdon Township in southwestern Westmoreland County, Pennsylvania (near West Newton and Smithton, southeast of Pittsburgh), described as 'still in early stages'; the article text could not be retrieved in this run and two searches found no other coverage, so developer, site, size and capacity are unknown. A separate Oct 2026 report of a ~$25M data center planned somewhere in Westmoreland County could not be tied to a municipality and may refer to the same proposal. Westmoreland County has floated county-level data center rules for the roughly half of its municipalities that lack zoning. Coordinates are the township geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbkdtVFdWVGJxN2FSZkNfWEl4VDBNNjdRX05jeC12UFBpQUFvNUFkUWZKSTFLdGl6cWpPVlp3V2RfUXJLMXcwamlaQUItdE9jU1YzN0RQZTBnVjJaeUdvSmtheEFCaUtBdkVmdm5TSFBKbXpoUUNqLUd1cm5MZUlCWDJlTHAtYXhaQzhldjdVSzdjTUlPaEJlVFVQVkpTVy1WVGhGazNodw?oc=5",
+        "https://www.dailycourier.com/mt_pleasant_journal/county-level-data-center-regulation-may-be-on-horizon/article_7b111217-c095-4e0c-85db-db78b1a81258.html"
       ]
     }
   ]
