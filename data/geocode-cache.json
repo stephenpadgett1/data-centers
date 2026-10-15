@@ -5,6 +5,10 @@
     "lat": 33.59879,
     "lng": -83.8354
   },
+  "1108 west 1600 south, st. george, ut": {
+    "lat": 37.08088,
+    "lng": -113.5866
+  },
   "11530 elevate drive, manassas, va": null,
   "1265 hartrey ave, evanston, il": {
     "lat": 42.04042,
@@ -46,6 +50,10 @@
   "2800 summit avenue, plano, tx": {
     "lat": 33.00918,
     "lng": -96.67656
+  },
+  "2883 gordon highway, augusta, ga": {
+    "lat": 33.43774,
+    "lng": -82.155
   },
   "301 virginia street, seattle, wa": {
     "lat": 47.61235,
@@ -1166,6 +1174,10 @@
   "midland, pa": {
     "lat": 40.63257,
     "lng": -80.44645
+  },
+  "mike padgett highway, augusta, richmond county, ga": {
+    "lat": 33.40565,
+    "lng": -82.00622
   },
   "mill creek corporate center, salem, or": {
     "lat": 44.88315,

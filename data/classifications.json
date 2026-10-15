@@ -5551,5 +5551,59 @@
     "summary": "NetSource Communications' owned-and-operated Naperville 1 data center at 2368 Corporate Lane, Suite 112, Naperville (DuPage County), IL — a ~16,000 sq ft SSAE18 / SOC 1 / SOC 2 audited, TIA-942-built facility about half a mile from I-88 that the company has run since 1995, selling colocation (single-U to full racks), dedicated and private-cloud hosting, managed hosting and disaster recovery to small businesses through Fortune 500 clients. The OSM way carries the name, operator and website tags, and colocation directories list the same address.",
     "source": "claude",
     "classified_on": "2026-09-30"
+  },
+  "osm/way/1567486005": {
+    "operator_type": "hyperscaler",
+    "purpose": "purpose_built",
+    "workload": "mixed",
+    "confidence": "medium",
+    "summary": "Unnamed ~312,000 sq ft building ~1.8 km east of the OSM way named 'Meta Data Center' in Kansas City's Northland (Clay County, MO, Golden Plains Technology Park off NW 128th St) — part of the cluster of five large new footprints (175k–312k sq ft) mapped between the original Meta buildings and N Brighton Ave, consistent with the expansion of Meta's ~$1B Kansas City campus (live since 2025; Building 3 at ~48 MW came online in 2026, with GPU-ready next-generation buildings announced for 2026). Identified by proximity; the OSM footprint carries no name or operator tag.",
+    "source": "claude",
+    "classified_on": "2026-10-15"
+  },
+  "osm/way/1567485997": {
+    "operator_type": "hyperscaler",
+    "purpose": "purpose_built",
+    "workload": "mixed",
+    "confidence": "medium",
+    "summary": "Unnamed ~302,000 sq ft building immediately south of osm/way/1567486005 on the eastern side of Meta's Kansas City data center campus (Clay County, MO, Golden Plains Technology Park) — one of five large new footprints mapped east of the original 'Meta Data Center' way, consistent with the campus expansion (Building 3 online 2026, GPU-ready buildings announced for 2026). Identified by proximity; no name or operator tag.",
+    "source": "claude",
+    "classified_on": "2026-10-15"
+  },
+  "osm/way/1567486004": {
+    "operator_type": "hyperscaler",
+    "purpose": "purpose_built",
+    "workload": "mixed",
+    "confidence": "medium",
+    "summary": "Unnamed ~274,000 sq ft building at the north-eastern corner of Meta's Kansas City data center campus (Clay County, MO, Golden Plains Technology Park), ~2.2 km east of the OSM way named 'Meta Data Center' — one of five large new footprints mapped in Oct 2026 consistent with the campus expansion (Building 3 online 2026, GPU-ready buildings announced for 2026). Identified by proximity; no name or operator tag.",
+    "source": "claude",
+    "classified_on": "2026-10-15"
+  },
+  "osm/way/1567478346": {
+    "operator_type": "hyperscaler",
+    "purpose": "purpose_built",
+    "workload": "mixed",
+    "confidence": "medium",
+    "summary": "Unnamed ~175,000 sq ft building ~650 m east of the OSM way named 'Meta Data Center' and adjacent to the already-classified Meta building osm/way/1433936352 in Kansas City's Northland (Clay County, MO, Golden Plains Technology Park) — paired with its twin osm/way/1567478347 directly to the east. Part of Meta's Kansas City campus expansion; identified by proximity, no name or operator tag.",
+    "source": "claude",
+    "classified_on": "2026-10-15"
+  },
+  "osm/way/1567478347": {
+    "operator_type": "hyperscaler",
+    "purpose": "purpose_built",
+    "workload": "mixed",
+    "confidence": "medium",
+    "summary": "Unnamed ~175,000 sq ft building, the twin of osm/way/1567478346 directly to its west, ~700 m east of the OSM way named 'Meta Data Center' in Kansas City's Northland (Clay County, MO, Golden Plains Technology Park). Part of Meta's Kansas City campus expansion; identified by proximity, no name or operator tag.",
+    "source": "claude",
+    "classified_on": "2026-10-15"
+  },
+  "osm/node/14277390413": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "general",
+    "confidence": "high",
+    "summary": "ValorC3 Data Centers' St. George, Utah colocation facility (formerly Tonaquint Data Center, rebranded Jan 2025 after CVC DIF acquired the company) at 1108 West 1600 South — a ~28,000–30,000 sq ft, ~4 MW concurrently-maintainable (Tier III-design) site operating since Oct 2008 with N+1 generators and UPS, serving enterprise and regional colocation, cloud and disaster-recovery customers. ValorC3 also runs sites in Oklahoma City and Boise. The OSM node carries the name and operator tags; the street address geocodes ~1.8 km east of the node, so the pin is approximate.",
+    "source": "claude",
+    "classified_on": "2026-10-15"
   }
 }

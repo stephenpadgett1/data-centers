@@ -793,10 +793,13 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A data center campus proposed in Archbald, Pennsylvania (Lackawanna County). The project was removed from the state's fast-track permitting program in 2026 but remains under development. Early-stage.",
+      "summary": "A cluster of data center campus proposals in Archbald, Pennsylvania (Lackawanna County) — reported as the most of any municipality in the state, with more than 10 million sq ft of proposed buildings in limbo. One project was removed from the state's fast-track permitting program in 2026. On March 27, 2026 the borough council voted 5–0 at a special meeting, before 200+ residents, to deny Archbald I LLC's conditional-use application for an 18-building campus next to a borough park; the developer then sued to overturn the denial, alleging due-process violations and predetermined opposition. A separate proposal, the Wildcat Ridge Data Center, had its final council hearing on Sept 10, 2026 (council declined to recuse members), with a written decision due within 45 days. Organized opposition (Stop Archbald Data Centers). Early-stage; this row stands for the borough's proposals collectively, and the TriBoro/Olyphant project is a separate entry.",
       "website": null,
       "sources": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZmNxNEQ4VTRidDFFSEtaMHhNdUZwWkVBX2lGd0Q2ZUNhX0puREJCclphR0t2SVR0VkJVYjV0VDFoaHdLRHp3T1lHNHBOTXg1Y1ZJWUwwTTM4NDV4cjZBUjBNbWNfeTZPczdDaU9XS01uMTBXVk5lMHlxaktSWWRlUUNjREtmOU9SU1lESzV0RmprN0VoTmhraWFwNDlLWGx3NDlfYndqUWRNakpRQm9YTV9yNmlfaWR4?oc=5"
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZmNxNEQ4VTRidDFFSEtaMHhNdUZwWkVBX2lGd0Q2ZUNhX0puREJCclphR0t2SVR0VkJVYjV0VDFoaHdLRHp3T1lHNHBOTXg1Y1ZJWUwwTTM4NDV4cjZBUjBNbWNfeTZPczdDaU9XS01uMTBXVk5lMHlxaktSWWRlUUNjREtmOU9SU1lESzV0RmprN0VoTmhraWFwNDlLWGx3NDlfYndqUWRNakpRQm9YTV9yNmlfaWR4?oc=5",
+        "https://www.wvia.org/news/local/2026-03-27/archbald-denies-18-building-data-center-campus-during-special-friday-afternoon-meeting",
+        "https://www.wvia.org/news/local/2026-09-10/archbald-borough-council-decides-against-recusal-listens-to-final-testimony-on-wildcat-ridge-data-center",
+        "https://www.desmog.com/2026/03/31/archbald-pennsylvania-residents-vote-no-data-center-provident-realty-advisors/"
       ]
     },
     {
@@ -1112,9 +1115,11 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "'Project Red Clay' — a proposed ~800-acre AI data-center campus at the intersection of US-80 and Route 21 in rural Lowndes County, AL, developed by Cloverleaf Infrastructure. Plans call for four 720,000 sq ft buildings, a 100,000 sq ft warehouse and a 30,000 sq ft office; Cloverleaf has requested ~1,500 MW from Alabama Power and up to 100,000 gallons/day of water from the Pintlala system. The site sits just over a mile from the Robert Gardner farm on the historic Selma-to-Montgomery trail (US-80 here is the Robert Mants Memorial Highway), drawing significant community and civil-rights opposition. Packed a county meeting in April 2026; early-stage / speculative. Opposition escalated in August 2026: 150+ residents filled the county courthouse on Aug 24 demanding transparency from the county commission (a ~350-signature petition), the site is now described in coverage as ~1,050 acres, and Democratic gubernatorial nominee Doug Jones called for a one-year statewide freeze on new data center construction, making the project a state election issue.",
+      "summary": "'Project Red Clay' — a proposed ~800-acre AI data-center campus at the intersection of US-80 and Route 21 in rural Lowndes County, AL, developed by Cloverleaf Infrastructure. Plans call for four 720,000 sq ft buildings, a 100,000 sq ft warehouse and a 30,000 sq ft office; Cloverleaf has requested ~1,500 MW from Alabama Power and up to 100,000 gallons/day of water from the Pintlala system. The site sits just over a mile from the Robert Gardner farm on the historic Selma-to-Montgomery trail (US-80 here is the Robert Mants Memorial Highway), drawing significant community and civil-rights opposition. Packed a county meeting in April 2026; early-stage / speculative. Opposition escalated in August 2026: 150+ residents filled the county courthouse on Aug 24 demanding transparency from the county commission (a ~350-signature petition), the site is now described in coverage as ~1,050 acres, and Democratic gubernatorial nominee Doug Jones called for a one-year statewide freeze on new data center construction, making the project a state election issue. In mid-October 2026 the Lowndes County Commission approved a tax abatement package for the project reported at $1.15 billion, despite continued pushback (Alabama Reflector, Oct 15, 2026); opponents had collected more than 1,000 signatures ahead of the commission meeting. Timing was driven by state law: a data center abatement must be granted before Jan 1, 2027 to qualify for the 30-year term (2026's HB399 caps later abatements at 20 years). Cloverleaf has still not named the end-user/operator.",
       "website": null,
       "sources": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaGRiazViRi0ydUpFVHpleW9xM2p4cThxTWhBMUVQcnpoeDlNWmFmQ3Q4SnY4YjRvUDA0aU1UR2pBQkg3d2wzalc2YXBPdFlOYXpEc3FPZks0UXJZOUVqYjBId3JETkdQeXlfYVE2QndFUzc4dFg2N21TRy1uUWhNVmhiaUM1eWlQTUtzS1gta1VyTWJNemNyd3d0RjhXOWJrX0pkZkQwZjZmTnVGLVZIbGNHYlc0NHAxcjE5UHUtMUpyN3o3?oc=5",
+        "https://1819news.com/news/item/over-1-000-signatures-collected-against-lowndes-county-data-center-ahead-of-tuesday-commission-meeting",
         "https://www.route-fifty.com/artificial-intelligence/2026/06/historic-route-selma-montgomery-ai-cloud-looms/414145/",
         "https://insideclimatenews.org/news/10062026/rural-alabama-community-opposes-hyperscale-data-center/",
         "https://alabamareflector.com/2026/08/25/lowndes-county-residents-demand-transparency-in-hyperscale-data-center-development/",
@@ -4308,21 +4313,25 @@
     },
     {
       "id": "curated/news/westfield-ma-218",
-      "name": "Proposed $4B data center — Westfield",
-      "operator": null,
+      "name": "Servistar hyperscale data center (special permit lapsed) — Westfield",
+      "operator": "Servistar (developer)",
       "lat": 42.12054,
       "lng": -72.74892,
       "city": "Westfield",
       "state": "MA",
-      "status": "planned",
+      "status": "unknown",
       "capacity_mw": null,
       "operator_type": "unknown",
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A ~$4B data center proposed in Westfield, MA facing strong resident opposition (July 2026). Early-stage and contested; coordinates are the city center (approximate).",
+      "summary": "A hyperscale data center proposed in Westfield (Hampden County), MA by developer Servistar — reported at ~$2.7B when the Planning Board granted the phase-1 special permit and site plan on Oct 19, 2021, and at ~$4B in 2026 coverage. With the state's two-year extension the permit's lapse date for pulling a building permit was Oct 19, 2026; as of mid-2026 the city planner described the project as not shovel-ready (no wetlands permits sought), and a Dec 2025 public-records investigation found it apparently abandoned, with a mailed copy of the permit returned as 'refused' and no contact between the developers and the city. The project drew strong resident opposition in 2026, and on July 7, 2026 the City Council unanimously passed a one-year moratorium on new data center applications (which did not reach the already-permitted project). In a decision reported Oct 14, 2026 (NEPM), the Planning Board denied the developer's request to extend the special permit, so the 2021 approval lapses on Oct 19, 2026 — status set to unknown. Coordinates are the city center (approximate).",
       "website": null,
       "sources": [
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY0l1azYzaTcyUVJHRXJBS2k2c1Y0WjktNlp1SGZOMkN0S0N5S3d0aUUzQTNfaHU4cnA2a1g2cTJrV1hvUExXYjlaZ09wRkwzNkd3bEo0X2tSdjdhYU9lMU04LXpCc3hCcnlFajJCb1NwZXd2ZExGWWFnUDlEQzludGJ2RW1kYlZsSVFSNHZhczR1d1I4aE16SWNLU3Bmc1NOU0NSbmNUa1cyWFJBdDM5WWtBNnFrSUY4WlZqQjYwNXR5V2N3V2t4NWRqUWhzUnNnVEVpSlBn?oc=5",
+        "https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/",
+        "https://www.westernmassnews.com/2026/07/07/westfield-votes-moratorium-data-centers/",
+        "https://thewestfieldnews.com/tag/westfield-data-center/",
         "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVDJiQ09nSUpkM09DUFIwd1BqVG94MTNkMk1tVVRqdDJPZ3Y5b1I1M3ItaGQtZjdnMHIwRS0zeWljNVByR2pPazNWV0xqWDBnRWZsZEpwR1AyU1pGdDZxUUJsdXpiaThEc05FOUxHR1k3SEFEeFVxLVhzdF8ybkJTUmRrNFBfVHNManI5a082dw?oc=5"
       ]
     },
@@ -4461,14 +4470,15 @@
       "city": "Upper Mount Bethel Township",
       "state": "PA",
       "status": "planned",
-      "capacity_mw": 2000,
+      "capacity_mw": 2100,
       "operator_type": "unknown",
       "purpose": "speculative",
       "workload": "unknown",
       "confidence": "low",
-      "summary": "A filing revealed (July 2026) plans for a data center campus of up to 23 buildings (~201,500 sq ft each, in three clusters) across ~753 acres of industrially zoned land in Upper Mount Bethel Township, Northampton County, Pennsylvania, next to Talen Energy's Martins Creek and Lower Mount Bethel power plants. The developer, Slate Belt Holdings, is a joint venture of Talen Energy and River Pointe Logistics. A ~450-acre parcel at Gravel Hill Road and Martins Creek Belvidere Highway would need rezoning from agricultural to industrial. Under a proposed memorandum of understanding the developer would drop its July 2026 zoning-validity challenge and provide up to ~$50M in community benefits if the campus reaches a full ~2 GW; supervisors tabled the MOU vote on Aug 10, 2026 before a packed hearing, then on Aug 24, 2026 voted 3–2 against abandoning it, so negotiations continue on a revised draft while the solicitor contests the validity challenge and strengthens the data center ordinance. No approval as of early Sept 2026. Faces organized local opposition (No Data Center LMBT). In mid-Sept 2026 the supervisors voted to send the township's own engineer-drafted data center ordinance to the Lehigh Valley Planning Commission for review (a required step before adoption), while a motion to also forward Slate Belt Holdings' developer-written version died for lack of a second; the developer's rezoning request for the farmland parcel is next up for review. Sept 2026 coverage puts the property at 723 acres bounded by Route 611, Potomac Street and River Road, with 23 pads totalling ~4.6M sq ft. Early-stage; coordinates approximate (Martins Creek).",
+      "summary": "A filing revealed (July 2026) plans for a data center campus of up to 23 buildings (~201,500 sq ft each, in three clusters) across ~753 acres of industrially zoned land in Upper Mount Bethel Township, Northampton County, Pennsylvania, next to Talen Energy's Martins Creek and Lower Mount Bethel power plants. The developer, Slate Belt Holdings, is a joint venture of Talen Energy and River Pointe Logistics. A ~450-acre parcel at Gravel Hill Road and Martins Creek Belvidere Highway would need rezoning from agricultural to industrial. Under a proposed memorandum of understanding the developer would drop its July 2026 zoning-validity challenge and provide up to ~$50M in community benefits if the campus reaches a full ~2 GW; supervisors tabled the MOU vote on Aug 10, 2026 before a packed hearing, then on Aug 24, 2026 voted 3–2 against abandoning it, so negotiations continue on a revised draft while the solicitor contests the validity challenge and strengthens the data center ordinance. No approval as of early Sept 2026. Faces organized local opposition (No Data Center LMBT). In mid-Sept 2026 the supervisors voted to send the township's own engineer-drafted data center ordinance to the Lehigh Valley Planning Commission for review (a required step before adoption), while a motion to also forward Slate Belt Holdings' developer-written version died for lack of a second; the developer's rezoning request for the farmland parcel is next up for review. Sept 2026 coverage puts the property at 723 acres bounded by Route 611, Potomac Street and River Road, with 23 pads totalling ~4.6M sq ft. On Oct 14, 2026 LehighValleyLive reported that the developer had submitted two options to the township for a campus now described at 2.1 GW (the article text was not retrievable in this run, so the two alternatives are not yet detailed here; capacity_mw updated to the 2.1 GW headline figure). Early-stage; coordinates approximate (Martins Creek).",
       "website": null,
       "sources": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc1ExdGtZb0poeWpUZkZtaDRPTmJtWUhvcER5cWNDQmVGUWk0M0RwQkQwS1pzNndjZnQ5TlIyTkFYSlR3QVN2dzJQMU56aE4ycmlOd2JzRUFTdmZWd0p0NFhoZWNVMy10c3RQVlRVNGFFaGFkUDFWaVpjWjRtbXpFZzZMTE5xVmZNdzlLOGYzTzhDQkl2enQyTEZhR2ZoLUtrVGJoNVVWZWdZZ3lSdXduMzJRRVBXNXdIMUtVZlZQVERvbUstdjZUcUp3?oc=5",
         "https://www.yahoo.com/news/us/articles/lehigh-valley-township-rejects-data-152308943.html",
         "https://www.wfmz.com/news/area/lehighvalley/northampton-county/slate-belt/after-a-confusing-and-frustrating-meeting-upper-mount-bethel-posts-new-version-of-data-center/article_708a3beb-55a3-4fdb-8625-5c464f2eed72.html",
         "https://www.thecentersquare.com/pennsylvania/article_5ab3d3a1-8849-444e-8acd-4ad9e090c706.html",
@@ -8453,6 +8463,53 @@
       "sources": [
         "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbkdtVFdWVGJxN2FSZkNfWEl4VDBNNjdRX05jeC12UFBpQUFvNUFkUWZKSTFLdGl6cWpPVlp3V2RfUXJLMXcwamlaQUItdE9jU1YzN0RQZTBnVjJaeUdvSmtheEFCaUtBdkVmdm5TSFBKbXpoUUNqLUd1cm5MZUlCWDJlTHAtYXhaQzhldjdVSzdjTUlPaEJlVFVQVkpTVy1WVGhGazNodw?oc=5",
         "https://www.dailycourier.com/mt_pleasant_journal/county-level-data-center-regulation-may-be-on-horizon/article_7b111217-c095-4e0c-85db-db78b1a81258.html"
+      ]
+    },
+    {
+      "id": "curated/news/augusta-ga-mike-padgett-402",
+      "name": "Proposed 383-acre data center campus — Mike Padgett Highway, south Augusta (Richmond County)",
+      "operator": null,
+      "lat": 33.40565,
+      "lng": -82.00622,
+      "city": "Augusta",
+      "state": "GA",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "WRDW reported (Oct 14, 2026) that a 383-acre data center campus has been proposed off Mike Padgett Highway (GA-56) in south Augusta, Richmond County, Georgia; the article text could not be retrieved in this run and two searches found no other coverage, so the developer, exact parcel, building count and capacity are unknown. It is distinct from the QTS campus under construction at 2883 Gordon Highway in west Augusta (separate entry) and from the existing ~106,000 sq ft data center building marketed for lease at 3464 Mike Padgett Highway (~82 acres plus ~156 acres of expansion land). Augusta paused new data center applications while drafting a data center ordinance (final draft released Sept 9, 2026, adoption expected Nov–Dec 2026), so this proposal would be reviewed under the new rules. Coordinates are a point on Mike Padgett Highway in south Augusta (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbC0yMTBwalVXdXhGT2x5eU04VlN3X1RTRmxMelZ0aXBtT1pVMnZfcm8wbU9jTlZpRkVSdGx1Q1VFT294UUdleXNMSHgwYnhKUEcxSGhNaGktVkVPaXU5MjNLYTA1WTZJNy1nVjRiaUNWVGxvVzRzam9LcHZTOWJscVg3d2tkMHJCYTZhUUxHa2NCcklZTUdaN1lB?oc=5",
+        "https://www.wrdw.com/2026/09/09/augusta-releases-final-draft-proposed-data-center-ordinance/"
+      ]
+    },
+    {
+      "id": "curated/news/augusta-ga-qts-gordon-highway-403",
+      "name": "QTS Augusta 'Project Eisenhower' — 2883 Gordon Highway, west Augusta (Richmond County)",
+      "operator": "QTS Data Centers",
+      "lat": 33.43774,
+      "lng": -82.155,
+      "city": "Augusta",
+      "state": "GA",
+      "status": "under_construction",
+      "capacity_mw": null,
+      "area_sqft": 2100000,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "QTS's ~$2.2B data center campus on a ~165–200-acre site at 2883 Gordon Highway in west Augusta, Richmond County, GA, wedged between the Haynes Station and Captain's Corner subdivisions near the Fort Eisenhower (formerly Fort Gordon) main gate and a Georgia Power substation — described in 2026 coverage as Georgia's largest data center project and Augusta's first. First pitched in 2022 as a T5 Data Centers 140-acre campus; a 2024 state filing called it 'Project Eisenhower'. The Augusta Planning Commission recommended rezoning of the 165.21-acre parcel and approvals predate the city's 2026 pause on new data center applications, so the pause does not apply. Plans call for six two-story buildings totalling ~2.1 million sq ft, built in phases from 2027 through 2033; grading and clear-cutting were well underway by June 2026. Water use is capped at 18,000 gallons/day; 160–220 permanent jobs projected. Residents have questioned water use, generator noise and notification at June 2026 community meetings. No tenant or MW figure disclosed. Coordinates are the geocoded street address.",
+      "website": null,
+      "sources": [
+        "https://theaugustapress.com/qts-unveils-more-about-gordon-highway-data-project/",
+        "https://theaugustapress.com/augusta-planning-commission-vote-to-recommend-rezoning-for-data-center-on-gordon-highway",
+        "https://www.wrdw.com/2026/07/13/records-raise-questions-about-georgias-largest-data-center-its-water-use/",
+        "https://www.wrdw.com/2026/06/22/meeting-set-this-week-data-center-near-haynes-station/",
+        "https://www.wrdw.com/2025/12/26/flying-under-radar-new-data-center-will-twice-big-augusta-mall/",
+        "https://www.yahoo.com/news/articles/2-billion-augusta-data-center-100556100.html"
       ]
     }
   ]
