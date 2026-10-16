@@ -8511,6 +8511,75 @@
         "https://www.wrdw.com/2025/12/26/flying-under-radar-new-data-center-will-twice-big-augusta-mall/",
         "https://www.yahoo.com/news/articles/2-billion-augusta-data-center-100556100.html"
       ]
+    },
+    {
+      "id": "curated/news/cedar-creek-tx-blackchamber-pacifico-404",
+      "name": "BlackChamber / Pacifico Energy 'Project Longhorn' campus (Anthropic-linked) — Cedar Creek (Bastrop County)",
+      "operator": "BlackChamber Group (Black Chamber Partners) / Pacifico Energy",
+      "lat": 30.0802,
+      "lng": -97.49329,
+      "city": "Cedar Creek",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": 490,
+      "area_sqft": 498165,
+      "operator_type": "colocation",
+      "purpose": "purpose_built",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "An off-grid, gas-powered AI data center campus ('Project Longhorn') on a ~2,842-acre site (eight parcels) near Earl Callahan Road and Walter Hoffman Road at 382 Earl Callahan Rd, Cedar Creek, Bastrop County, ~26 miles southeast of Austin. Black Chamber Partners (an affiliate of Washington DC-based BlackChamber Group) is developing the data centers and Pacifico Energy (the energy arm of Pacifico Group) a 710 MW behind-the-meter gas plant that would run independently of ERCOT; public documents describe the plant's site-rated redundant output as supporting roughly 490 MW of data center load, and the total campus is estimated at ~$2.2B. Anthropic is reportedly in talks to lease the campus, but no tenant is named in the filings. On Oct 7, 2026 a TDLR filing was lodged for Building One — a $366M, 498,165 sq ft single-story building, the first of two planned — with construction scheduled Nov 30, 2026 to Jan 31, 2028 (Community Impact, Oct 9, 2026). The developers reportedly withdrew their county and school-district tax abatement applications, and Gov. Abbott's September 2026 directive pausing state data center approvals covers the gas plant's air-permit registration. Separate from EdgeConneX's two Cedar Creek campuses. Coordinates approximate (Cedar Creek centroid; the street address did not geocode).",
+      "website": null,
+      "sources": [
+        "https://datacenterdynamics.com/en/news/anthropic-linked-366m-data-center-project-filed-for-in-cedar-creek-texas",
+        "https://baxtel.com/news/project-longhorn-files-366m-first-building-at-anthropic-linked-texas-campus",
+        "https://baxtel.com/campus/blackchamber-project-longhorn-campus"
+      ]
+    },
+    {
+      "id": "curated/news/pacific-mo-beltline-energy-405",
+      "name": "Beltline Energy 'Meramec Valley Tech Park' (up to 1.2 GW) — Highway O south of Pacific (Franklin County)",
+      "operator": "Beltline Energy",
+      "lat": 38.43853,
+      "lng": -90.75018,
+      "city": "Pacific",
+      "state": "MO",
+      "status": "planned",
+      "capacity_mw": 1200,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Beltline Energy's proposed ~$16B, 16-building 'Meramec Valley Tech Park' on ~490–500 acres (12 parcels around 684 Phelan Road at Highway O, the McLaren property, plus the Alt property on Denton Road) south of Pacific in Franklin County, Missouri, west of St. Louis; county officials said the campus could have 10–15 buildings and draw up to 1.2 GW if fully built. The county Planning & Zoning Commission recommended denial by one vote in April 2026 (opponents raised environmental concerns and a conflict of interest, since landowner William McLaren sat on the P&Z when the application was filed). After the City of Pacific adopted a 12-month moratorium on new data center applications, Beltline's BLE Landholdings withdrew its city rezoning on Aug 7, 2026 — but on Sept 15, 2026 the Franklin County Commission unanimously approved county rezoning for both this site and Provident's Gateway Digital Campus near Villa Ridge despite heavy opposition. On Oct 15, 2026 Spectrum News reported that local coalitions (the Pacific ROOT Coalition and Franklin County Rural Coalition had said they would sue) had filed suit against Franklin County and the developers over the approvals; details of the suit were not confirmed. Beltline is also pursuing sites in Luther and Piedmont, OK. Coordinates from the Phelan Road geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://spectrumlocalnews.com/mo/st-louis/news/2026/09/16/franklin-county-beltline-gateway-digital-campus-data-centers",
+        "https://www.datacenterdynamics.com/en/news/beltline-energy-withdraws-data-center-proposal-in-pacific-missouri/",
+        "https://www.datacenterdynamics.com/en/news/planning-commission-in-franklin-county-missouri-recommends-approval-of-one-data-center-denies-another/",
+        "https://themercury.com/news/officials-proposed-data-center-could-have-10-15-buildings-use-up-to-1-2-gigawatts/article_b99db552-9317-453c-b189-2f51f608dbbc.html"
+      ]
+    },
+    {
+      "id": "curated/news/villa-ridge-mo-provident-gateway-406",
+      "name": "Provident Data Centers 'Gateway Digital Campus' (13 buildings, 575 acres) — Diamond Farms, Villa Ridge / Gray Summit (Franklin County)",
+      "operator": "Provident Data Centers",
+      "lat": 38.45925,
+      "lng": -90.83195,
+      "city": "Villa Ridge",
+      "state": "MO",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "colocation",
+      "purpose": "purpose_built",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "Dallas-based Provident Data Centers' proposed multi-billion-dollar hyperscale 'Gateway Digital Campus' on ~575 acres of agricultural land at Diamond Farms on Robertsville Road near the Shaw Nature Reserve along I-44, between Villa Ridge and Gray Summit in Franklin County, Missouri, west of St. Louis. Plans call for 13 two-story buildings designed for high-density AI and cloud workloads, with over half the site left as green space including a 1,000-ft buffer; a phased 10–15-year build with a first building in 2028 and expansions through the 2030s, projected by the developer at ~$50M a year in local tax revenue and 3,000+ jobs. The county Planning & Zoning Commission recommended approval by one vote in April 2026, and on Sept 15, 2026 the Franklin County Commission unanimously approved the rezoning (alongside Beltline Energy's site south of Pacific) despite heavy opposition from the Pacific ROOT Coalition and Franklin County Rural Coalition. On Oct 15, 2026 Spectrum News reported local coalitions had sued Franklin County and the data center developers over the approvals; details not confirmed. No tenant or MW figure disclosed. Coordinates from the Robertsville Road geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://spectrumlocalnews.com/mo/st-louis/news/2026/09/16/franklin-county-beltline-gateway-digital-campus-data-centers",
+        "https://baxtel.com/campus/provident-gateway-digital-campus",
+        "https://www.datacenterdynamics.com/en/news/planning-commission-in-franklin-county-missouri-recommends-approval-of-one-data-center-denies-another/",
+        "https://spectrumlocalnews.com/mo/st-louis/news/2026/04/22/st-louis-franklin-county-planning-zoning-recommends-data-center"
+      ]
     }
   ]
 }

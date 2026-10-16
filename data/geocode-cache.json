@@ -60,6 +60,7 @@
     "lng": -122.34043
   },
   "3500 west county road 0 north, frankfort, in": null,
+  "382 earl callahan road, cedar creek, tx": null,
   "50 northwest point boulevard, elk grove village, il": null,
   "52 locke road, concord, nh": {
     "lat": 43.23988,
@@ -81,6 +82,7 @@
     "lat": 40.25148,
     "lng": -76.86441
   },
+  "684 phelan road, pacific, mo": null,
   "707 sw washington street, portland, or": {
     "lat": 45.52117,
     "lng": -122.67928
@@ -588,6 +590,8 @@
     "lat": 40.30935,
     "lng": -112.01198
   },
+  "earl callahan road, bastrop county, tx": null,
+  "earl callahan road, cedar creek, tx": null,
   "east 48th avenue and e-470, aurora, co": {
     "lat": 39.7838,
     "lng": -104.72599
@@ -1311,6 +1315,10 @@
     "lat": 36.26597,
     "lng": -95.85486
   },
+  "pacific, franklin county, mo": {
+    "lat": 38.48181,
+    "lng": -90.74159
+  },
   "page, coconino county, az": {
     "lat": 36.91483,
     "lng": -111.45729
@@ -1355,6 +1363,11 @@
     "lat": 37.22793,
     "lng": -77.40193
   },
+  "phelan road, franklin county, mo": {
+    "lat": 38.43853,
+    "lng": -90.75018
+  },
+  "pheland road, pacific, mo": null,
   "piedmont, ok": {
     "lat": 35.642,
     "lng": -97.74643
@@ -1473,6 +1486,11 @@
     "lat": 40.33591,
     "lng": -78.39085
   },
+  "robertsville road, gray summit, mo": {
+    "lat": 38.45925,
+    "lng": -90.83195
+  },
+  "robertsville road, villa ridge, mo": null,
   "rochester hills, mi": {
     "lat": 42.65837,
     "lng": -83.14993
@@ -1767,6 +1785,10 @@
     "lat": 40.5556,
     "lng": -74.70588
   },
+  "villa ridge, franklin county, mo": {
+    "lat": 38.46307,
+    "lng": -90.87913
+  },
   "vineland, nj": {
     "lat": 39.48628,
     "lng": -75.02543
@@ -1793,6 +1815,7 @@
     "lat": 36.29541,
     "lng": -80.14171
   },
+  "walter hoffman road, cedar creek, tx": null,
   "walterboro, colleton county, sc": {
     "lat": 32.90214,
     "lng": -80.66726

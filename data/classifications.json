@@ -5605,5 +5605,23 @@
     "summary": "ValorC3 Data Centers' St. George, Utah colocation facility (formerly Tonaquint Data Center, rebranded Jan 2025 after CVC DIF acquired the company) at 1108 West 1600 South — a ~28,000–30,000 sq ft, ~4 MW concurrently-maintainable (Tier III-design) site operating since Oct 2008 with N+1 generators and UPS, serving enterprise and regional colocation, cloud and disaster-recovery customers. ValorC3 also runs sites in Oklahoma City and Boise. The OSM node carries the name and operator tags; the street address geocodes ~1.8 km east of the node, so the pin is approximate.",
     "source": "claude",
     "classified_on": "2026-10-15"
+  },
+  "osm/way/1568581817": {
+    "operator_type": "hyperscaler",
+    "purpose": "purpose_built",
+    "workload": "mixed",
+    "confidence": "medium",
+    "summary": "Unnamed ~131,000 sq ft data center building at 38.9206,-77.4838, ~180 m east of the OSM way 'Amazon IAD-156' (43920 Lone Cedar Lane, Chantilly/Arcola, Loudoun County VA) and ~500 m north-west of IAD-150/151/152 — inside AWS's Lone Cedar Lane campus south-west of Dulles airport, with the same ~130k sq ft footprint as IAD-156. Ten named AWS ways and no other operator within 1 km. Identified by proximity; no name or operator tag.",
+    "source": "claude",
+    "classified_on": "2026-10-16"
+  },
+  "osm/way/1568581818": {
+    "operator_type": "hyperscaler",
+    "purpose": "purpose_built",
+    "workload": "mixed",
+    "confidence": "medium",
+    "summary": "Unnamed ~127,000 sq ft data center building at 38.9219,-77.4836, immediately north of osm/way/1568581817 and ~190 m east of the OSM way 'Amazon IAD-156' (43920 Lone Cedar Lane, Chantilly/Arcola, Loudoun County VA) — inside AWS's Lone Cedar Lane campus south-west of Dulles airport, matching the ~130k sq ft footprint of the neighbouring IAD-15x buildings. Identified by proximity; no name or operator tag.",
+    "source": "claude",
+    "classified_on": "2026-10-16"
   }
 }
