@@ -912,26 +912,6 @@
       ]
     },
     {
-      "id": "curated/news/san-antonio-tx-706ac-61",
-      "name": "Approved 706-acre data center — near San Antonio",
-      "operator": null,
-      "lat": 29.4246,
-      "lng": -98.49514,
-      "city": "San Antonio",
-      "state": "TX",
-      "status": "planned",
-      "capacity_mw": null,
-      "operator_type": "unknown",
-      "purpose": "speculative",
-      "workload": "general",
-      "confidence": "low",
-      "summary": "A 706-acre data center development approved on the outskirts of San Antonio, Texas (reported May 2026). Operator/tenant not yet confirmed; approved but not yet under construction. Coordinates approximate.",
-      "website": null,
-      "sources": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlYzWFVjOFV0NjFQUWtaMHQ0N0hzdHZYTG54M2hoc0NZX3RkbkVlcW50c3lsbjI4NURaN3N3QzZuOFp2aGR2ZXZPVzk3M21ubGFueEJRN3RiSjF0WnRtTU1RSU1JdzFnV3dQMTk0cTMyMHRjc1ZJVUE2djM2eFhubkt1VVB2Z0VRQlZ3UE9sWGhtX1BHTXhFV09xZWk5ZDNSNlNTeVpNZmV5WkNtOGNEYV9kUC1Edw?oc=5"
-      ]
-    },
-    {
       "id": "curated/news/st-louis-mo-armory-62",
       "name": "Armory 'Innovation District' data center — St. Louis",
       "operator": "TerraWatt",
@@ -1242,11 +1222,13 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "TeraWulf's Lake Mariner campus — a 500 MW AI 'factory' built on ~180 acres of an 1,800-acre retired coal-plant site near Barker (Town of Somerset), New York, north of Buffalo. ~60 critical-IT MW are operational for Core42 as of early 2026, with long-term leases for 380 MW to Fluidstack; buildings CB-4 and CB-5 are slated to energize in 2026, and the site is planned to scale toward 750 MW.",
+      "summary": "TeraWulf's Lake Mariner campus — a 500 MW AI 'factory' built on ~180 acres of an 1,800-acre retired coal-plant site near Barker (Town of Somerset), New York, north of Buffalo. ~60 critical-IT MW are operational for Core42 as of early 2026, with long-term 10-year leases for ~360 MW to Fluidstack across buildings CB-3, CB-4 and CB-5 (CB-5 alone ~160 MW), backstopped by Google (~$3.2B of project-debt support in exchange for TeraWulf warrants). TeraWulf guided CB-3 for mid-May 2026 delivery and CB-5 for delivery to Fluidstack by year-end 2026; as of mid-October 2026 no public confirmation of CB-4/CB-5 energization had surfaced. The site is planned to scale toward 750 MW.",
       "website": null,
       "sources": [
         "https://www.datacenterknowledge.com/ai-data-centers/how-a-coal-plant-in-buffalo-became-terawulf-s-500-mw-ai-campus",
-        "https://www.datacenterfrontier.com/site-selection/article/55379784/terawulfs-lake-mariner-campus-how-a-retired-coal-plant-became-an-ai-factory-prototype"
+        "https://www.datacenterfrontier.com/site-selection/article/55379784/terawulfs-lake-mariner-campus-how-a-retired-coal-plant-became-an-ai-factory-prototype",
+        "https://www.barchart.com/story/news/34218778/terawulf-announces-fluidstack-expansion-with-160-mw-cb-5-lease-at-lake-mariner",
+        "https://www.marketbeat.com/instant-alerts/terawulf-q4-earnings-call-highlights-2026-02-27/"
       ]
     },
     {
@@ -2779,8 +2761,8 @@
       "id": "curated/cloudburst-san-marcos-tx",
       "name": "CloudBurst San Marcos Data Center I",
       "operator": "CloudBurst Data Centers / Evolve Holdings",
-      "lat": 29.88264,
-      "lng": -97.94058,
+      "lat": 29.76329,
+      "lng": -97.99056,
       "city": "San Marcos",
       "state": "TX",
       "status": "under_construction",
@@ -2789,11 +2771,14 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "AI/HPC campus in the San Marcos-New Braunfels corridor (Guadalupe/Hays counties) master-planned for up to 1.2 GW, developed by CloudBurst Data Centers with Evolve Holdings. Ground broken November 2025; first 50 MW phase targeted for late 2026. Powered on-site via a long-term natural gas supply deal with Energy Transfer's Oasis Pipeline (enough for ~1.8 GW of generation). Tenants not yet announced.",
+      "summary": "AI/HPC campus on 706 acres at 2955 Francis Harris Lane, straddling the Guadalupe/Hays county line between San Marcos and New Braunfels, master-planned for up to 1.2 GW (three ~400 MW phases, 10–12 buildings, ~$14.5B) and developed by CloudBurst Data Centers with Evolve Holdings. Ground broken November 2025; the first 50 MW phase is targeted for Q4 2026. Powered behind the meter by gas turbines under a long-term natural gas supply deal with Energy Transfer's Oasis Pipeline (enough for ~1.8 GW of generation), which is contingent on CloudBurst reaching a final investment decision with a customer; water use is put at ~24,000 gallons/day on a closed loop. Guadalupe County commissioners rejected a Chapter 312 tax abatement in February 2026, then approved a ~$500M, 10-year abatement and development agreement 3-2 on April 21, 2026 over a 1,200-signature petition; on July 20, 2026 the Data Center Action Coalition and residents sued the commissioners court to halt the project, alleging inadequate notice and conflicts of interest (lawsuit status not confirmed). No tenant had been named as of mid-October 2026. Earlier 'approved 706-acre data center near San Antonio' coverage (May 2026) refers to this site.",
       "website": "https://cloudburstdc.com/data-centers/",
       "sources": [
         "https://www.datacenterdynamics.com/en/news/cloudburst-breaks-ground-on-gigawatt-scale-data-center-campus-in-texas/",
-        "https://evolveincorporated.com/company-news/cloudburst-and-evolve-break-ground-on-1-2gw-flagship-ai-data-center-campus-incentral-texas"
+        "https://evolveincorporated.com/company-news/cloudburst-and-evolve-break-ground-on-1-2gw-flagship-ai-data-center-campus-incentral-texas",
+        "https://www.datacenterdynamics.com/en/news/706-acre-data-center-approved-for-development-outside-san-antonio-texas/",
+        "https://seguingazette.com/alert/guadalupe-county-oks-data-center-tax-abatements-development-agreement/article_145b1c67-afbd-4fca-ab70-197665e8fad3.html",
+        "https://newsletter.communityimpact.com/p/new-post-f57e"
       ]
     },
     {
@@ -3373,9 +3358,10 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "Galaxy Digital's 2,200+ acre Helios campus in Dickens County, West Texas — a former bitcoin mine converted to AI/HPC hosting. Phase I (133 MW of critical IT load, ~200 MW gross) was completed and handed to CoreWeave in July 2026 under a 15-year lease; CoreWeave has committed 526 MW of IT load across Phases I-III (the full 800 MW gross currently contracted). ERCOT-approved capacity totals ~1.63 GW and the site could scale to ~3.6 GW.",
+      "summary": "Galaxy Digital's 2,200+ acre Helios campus in Dickens County, West Texas — a former bitcoin mine converted to AI/HPC hosting. Phase I (133 MW of critical IT load, ~200 MW gross) was completed and handed to CoreWeave in July 2026 under a 15-year lease, with Phase I rent commencing in Q2 2026; CoreWeave has committed 526 MW of IT load across Phases I-III (the full 800 MW gross currently contracted). Greenfield construction of Phase II (~260 MW of critical IT load) is underway, with data-hall deliveries expected to begin in the first half of 2027. ERCOT-approved capacity totals ~1.63 GW and the site could scale to ~3.6 GW.",
       "website": "https://www.galaxy.com/data-centers",
       "sources": [
+        "https://investor.galaxy.com/news-releases/news-release-details/galaxy-announces-commitment-coreweave-host-additional-artificial",
         "https://blockspace.media/insight/galaxy-delivers-helios-to-coreweave/",
         "https://convergedigest.com/coreweave-locks-in-800-mw-at-galaxys-helios-campus-in-texas/",
         "https://www.kcbd.com/2026/07/10/galaxy-completes-phase-i-its-helios-data-center-campus-delivering-133-megawatts-critical-it-load-coreweave/"
@@ -6764,12 +6750,13 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "Raeden proposes redeveloping the former glass bottling plant at 4202 Fidelity St in Jacinto City, TX (east Houston, Harris County) — one of the city's largest employers from the 1960s until it closed in July 2024, latterly supplying Budweiser — into what the company calls an 'inference' data center, with work potentially starting in October 2026. City leaders came out against the project in September 2026 while conceding they may have limited authority to block it, and are weighing a bond requirement in the ~$1M range; City Hall logged more than 150 calls and emails, reportedly none in support. Raeden says the site would draw about 200,000 gallons of water once and then recirculate it. Scale, capacity and timeline are otherwise undisclosed. Distinct from Raeden's Project Taurus in Colorado Springs. Coordinates are the city center (approximate).",
+      "summary": "Raeden proposes redeveloping the former glass bottling plant at 4202 Fidelity St in Jacinto City, TX (east Houston, Harris County) — one of the city's largest employers from the 1960s until it closed in July 2024, latterly supplying Budweiser — into what the company calls an 'inference' data center, with work potentially starting in October 2026. City leaders came out against the project in September 2026 while conceding they may have limited authority to block it, and are weighing a bond requirement in the ~$1M range; City Hall logged more than 150 calls and emails, reportedly none in support. Raeden says the site would draw about 200,000 gallons of water once and then recirculate it. The council had already adopted Resolution 2026-10R on July 2, 2026, stating that no data center construction, expansion or approval should proceed until the city completes further analysis of electrical, water, wastewater, drainage, transportation and emergency-services impacts — a position statement rather than a legal ban, and the Fidelity Street parcel is zoned heavy industrial. As of mid-October 2026 no completed property sale, development approval or construction start had been reported; one aggregator cites ~50 MW of inference capacity, unconfirmed by primary outlets, so capacity_mw is left blank. Distinct from Raeden's Project Taurus in Colorado Springs. Coordinates are the city center (approximate).",
       "website": null,
       "sources": [
         "https://www.khou.com/article/news/community/jacinto-city-data-center-water-concerns/285-a845a2c7-7ef6-45fb-a0e1-de9bf743efb7",
         "https://www.click2houston.com/news/local/2026/09/11/jacinto-city-leaders-oppose-proposed-ai-data-center-as-company-eyes-october-redevelopment/",
-        "https://www.chron.com/texas/article/texas-data-center-fight-22359255.php"
+        "https://www.chron.com/texas/article/texas-data-center-fight-22359255.php",
+        "https://www.northchannelstar.com/?p=12354"
       ]
     },
     {
@@ -7913,7 +7900,7 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "Takanock LLC (a Michigan-based data center developer) proposes a 160-acre data center campus with on-site natural-gas generation on land north of Olive Avenue about half a mile west of Litchfield Road, roughly a mile north of Luke Air Force Base in the West Valley — currently unincorporated Maricopa County, to be annexed into Glendale. Early-2026 filings under the name 'Project Baccara' described a ~$36B development with two 1-million-sq-ft data center buildings and a 700 MW generating station; the Maricopa County Board of Supervisors voted 4-1 on May 6, 2026 to issue the military-compatibility permit despite opposition over groundwater, air quality (Maricopa County ranks among the most ozone-polluted areas in the US) and noise. The current plan, renamed 'Project Eagle', calls for three ~330,000 sq ft data center buildings and 18 natural-gas turbines on a 23.7-acre power-plant parcel; the Glendale Planning Commission voted 4-2 on Sept 24, 2026 to recommend rezoning the site from heavy industrial to planned area development, and the city council is expected to vote on the rezoning and annexation at the end of October 2026. Arizona's attorney general has called for a statewide pause on new data centers, with this project cited as a likely target. capacity_mw is left blank: the 700 MW figure is on-site generation, not a disclosed IT load. Coordinates from the Olive Avenue / Litchfield Road intersection (approximate).",
+      "summary": "Takanock LLC (a Michigan-based data center developer) proposes a 160-acre data center campus with on-site natural-gas generation on land north of Olive Avenue about half a mile west of Litchfield Road, roughly a mile north of Luke Air Force Base in the West Valley — currently unincorporated Maricopa County, to be annexed into Glendale. Early-2026 filings under the name 'Project Baccara' described a ~$36B development with two 1-million-sq-ft data center buildings and a 700 MW generating station; the Maricopa County Board of Supervisors voted 4-1 on May 6, 2026 to issue the military-compatibility permit despite opposition over groundwater, air quality (Maricopa County ranks among the most ozone-polluted areas in the US) and noise. The current plan, renamed 'Project Eagle', calls for three ~330,000 sq ft data center buildings and 18 natural-gas turbines on a 23.7-acre power-plant parcel; the Glendale Planning Commission voted 4-2 on Sept 24, 2026 to recommend rezoning the site from heavy industrial to planned area development; the city council has unanimously approved a pre-annexation development agreement, and the final vote on the annexation and rezoning applications is scheduled for the Oct 27, 2026 council meeting. In a March 2026 letter Luke AFB said the project is not compatible with the base's high-noise and accident-potential zones unless specified conditions are met. Arizona's attorney general has called for a statewide pause on new data centers, with this project cited as a likely target. capacity_mw is left blank: the 700 MW figure is on-site generation, not a disclosed IT load. Coordinates from the Olive Avenue / Litchfield Road intersection (approximate).",
       "website": null,
       "sources": [
         "https://www.bisnow.com/news/phoenix/data-center/glendale-arizona-recommends-rezoning-for-controversial-data-center-project",

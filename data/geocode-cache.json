@@ -55,6 +55,10 @@
     "lat": 33.43774,
     "lng": -82.155
   },
+  "2955 francis harris lane, san marcos, tx": {
+    "lat": 29.76329,
+    "lng": -97.99056
+  },
   "301 virginia street, seattle, wa": {
     "lat": 47.61235,
     "lng": -122.34043
@@ -709,6 +713,7 @@
     "lat": 40.78382,
     "lng": -76.23039
   },
+  "francis harris lane, guadalupe county, tx": null,
   "frankfort, clinton county, in": {
     "lat": 40.27977,
     "lng": -86.51082
