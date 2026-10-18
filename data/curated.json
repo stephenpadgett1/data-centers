@@ -925,9 +925,11 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A ~$3.1B, ~120 MW data center planned by TerraWatt (partner David Lambiaso) in the old Famous-Barr warehouse at 3728 Market St, within the redeveloped Armory 'Innovation District' in midtown St. Louis, Missouri. The Board of Public Service approved a conditional use permit in April 2026; on July 30, 2026 the city Board of Adjustment denied a resident appeal after a nearly 11-hour hearing, upholding the permit while attaching additional conditions. The project is now contested from both sides: in late August 2026 the Missouri Coalition for the Environment and co-plaintiffs sued the city and the developer arguing the use permit was granted illegally, and in mid-September 2026 TerraWatt itself sued the Board of Adjustment, alleging two of the conditions it imposed — an on-site renewable energy requirement and aldermanic sign-off on a community benefits agreement — exceed the board's authority and are 'practically impossible' to meet.",
+      "summary": "A ~$3.1B, ~120 MW data center planned by TerraWatt (partner David Lambiaso) in the old Famous-Barr warehouse at 3728 Market St, within the redeveloped Armory 'Innovation District' in midtown St. Louis, Missouri. The Board of Public Service approved a conditional use permit in April 2026; on July 30, 2026 the city Board of Adjustment denied a resident appeal after a nearly 11-hour hearing, upholding the permit while attaching additional conditions. The project is now contested from both sides: in late August 2026 the Missouri Coalition for the Environment and co-plaintiffs sued the city and the developer arguing the use permit was granted illegally, and in mid-September 2026 TerraWatt itself sued the Board of Adjustment, alleging two of the conditions it imposed — an on-site renewable energy requirement and aldermanic sign-off on a community benefits agreement — exceed the board's authority and are 'practically impossible' to meet. Separately, in September 2026 the city's Land Clearance for Redevelopment Authority gave final approval to TerraWatt's community benefits plan, with the developers projecting roughly $445M in tax revenue over the life of the project; construction is now expected to begin around August 2027 and finish in late 2029. As of mid-October 2026 neither lawsuit had been resolved (Realtor.com feature on the backlash, Oct 16, 2026).",
       "website": null,
       "sources": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUk5RbGd2Yk9wSFdtZE5TeE55QTh6WEwzeWtROW5JY0I2cTVweVRnanBzS1hXVVEwbV83MHI1WXQtY3VlYldDVjBoNlNybWUxa3gzNmdkTjV0NVpkNmtFaW5HTnd0MW80VnQzdWk2Z29nWHJKbkI3dmpLVHVFQ2hnUW9zZ29QeFh1OXI0OFRZVjA?oc=5",
+        "https://www.stlpr.org/government-politics-issues/2026-09-15/st-louis-okays-midtown-data-center-445m-tax-revenue",
         "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdHk3UjNUVkhPSTRoLVNXVXRsWENwblJCbTVtcmRLR3V6enlaTXpfX2VhZW5nSWtZbUhJcjJ2WkJZMGNSdkR5NU5YXzVFaEhSMW1pbUZIODYyZ1lzelZVdGRpcW02ZW9uRlF6VUNIbDdzV2p4OENQMmxBTG45VzlWYnQ1YUZpdkU3YkZXZW9KZEtIZnA5QVQxMnVrdHJmQ21iZXpudVBtRTFvRVlKOXVwVXBPV3VXaGJoZVc4WWdSR01uUjRLb09aWkNRTURJWUw4R1l1d2JET0hMZw?oc=5",
         "https://fox2now.com/news/missouri/3b-midtown-data-center-permit-upheld-after-long-hearing/",
         "https://www.stlpr.org/health-science-environment/2026-07-30/st-louis-board-allows-data-center-near-armory-to-move-forward-with-new-rules",
@@ -4311,9 +4313,11 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A hyperscale data center proposed in Westfield (Hampden County), MA by developer Servistar — reported at ~$2.7B when the Planning Board granted the phase-1 special permit and site plan on Oct 19, 2021, and at ~$4B in 2026 coverage. With the state's two-year extension the permit's lapse date for pulling a building permit was Oct 19, 2026; as of mid-2026 the city planner described the project as not shovel-ready (no wetlands permits sought), and a Dec 2025 public-records investigation found it apparently abandoned, with a mailed copy of the permit returned as 'refused' and no contact between the developers and the city. The project drew strong resident opposition in 2026, and on July 7, 2026 the City Council unanimously passed a one-year moratorium on new data center applications (which did not reach the already-permitted project). In a decision reported Oct 14, 2026 (NEPM), the Planning Board denied the developer's request to extend the special permit, so the 2021 approval lapses on Oct 19, 2026 — status set to unknown. Coordinates are the city center (approximate).",
+      "summary": "A hyperscale data center proposed in Westfield (Hampden County), MA by developer Servistar — reported at ~$2.7B when the Planning Board granted the phase-1 special permit and site plan on Oct 19, 2021, and at ~$4B in 2026 coverage. With the state's two-year extension the permit's lapse date for pulling a building permit was Oct 19, 2026; as of mid-2026 the city planner described the project as not shovel-ready (no wetlands permits sought), and a Dec 2025 public-records investigation found it apparently abandoned, with a mailed copy of the permit returned as 'refused' and no contact between the developers and the city. The project drew strong resident opposition in 2026, and on July 7, 2026 the City Council unanimously passed a one-year moratorium on new data center applications (which did not reach the already-permitted project). On Oct 13, 2026 the Planning Board unanimously denied the developer's request to extend the special permit (reported Oct 14 by NEPM/WBUR and Oct 16 by Boston.com), citing slow progress since 2021 — Servistar never bought any of the land, let its LLC status lapse in late 2024 and never recorded the permit with the Hampden County Registry of Deeds — so the 2021 approval expires in late October 2026 (the city planner had earlier given Oct 19 as the lapse date). Servistar has 20 days to appeal; otherwise it could reapply only after the city's moratorium expires in July 2027. Status set to unknown. Coordinates are the city center (approximate).",
       "website": null,
       "sources": [
+        "https://www.boston.com/news/local-news/2026/10/16/westfield-planning-board-kills-3-billion-data-center-project/",
+        "https://www.wbur.org/news/2026/10/14/westfield-data-center-plan",
         "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY0l1azYzaTcyUVJHRXJBS2k2c1Y0WjktNlp1SGZOMkN0S0N5S3d0aUUzQTNfaHU4cnA2a1g2cTJrV1hvUExXYjlaZ09wRkwzNkd3bEo0X2tSdjdhYU9lMU04LXpCc3hCcnlFajJCb1NwZXd2ZExGWWFnUDlEQzludGJ2RW1kYlZsSVFSNHZhczR1d1I4aE16SWNLU3Bmc1NOU0NSbmNUa1cyWFJBdDM5WWtBNnFrSUY4WlZqQjYwNXR5V2N3V2t4NWRqUWhzUnNnVEVpSlBn?oc=5",
         "https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/",
         "https://www.westernmassnews.com/2026/07/07/westfield-votes-moratorium-data-centers/",
@@ -5309,7 +5313,7 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A proposed multi-building, multi-billion-dollar data center campus on ~130 acres in Buck Creek Township, Hancock County, Indiana (east of Indianapolis) — northwest of county roads 500 North and 500 West, north of Walmart's IND3 distribution center and Indianapolis Regional Airport at Mt. Comfort. EQT Real Estate (the Swedish investment group's property arm, whose head of data centers Will Simpson is fronting the project) sent a letter of intent to the Hancock County Commissioners in August 2026 (reported Aug 14–15) and held a day-long open house at the Thrive Center in Greenfield on Sept 30, 2026 that drew ~100 residents. Still a proposal: it needs a rezone approved by the commissioners and an economic-development agreement approved by the county council, neither of which has been decided; the county plan commission's data center study group was due to report in October 2026. End user, capacity and power arrangements undisclosed. Coordinates from Indianapolis Regional Airport / Mt. Comfort; the site lies just north (approximate).",
+      "summary": "A proposed multi-building, multi-billion-dollar data center campus on ~130 acres in Buck Creek Township, Hancock County, Indiana (east of Indianapolis) — northwest of county roads 500 North and 500 West, north of Walmart's IND3 distribution center and Indianapolis Regional Airport at Mt. Comfort. EQT Real Estate (the Swedish investment group's property arm, whose head of data centers Will Simpson is fronting the project) sent a letter of intent to the Hancock County Commissioners in August 2026 (reported Aug 14–15) and held a day-long open house at the Thrive Center in Greenfield on Sept 30, 2026 that drew ~100 residents. Still a proposal: it needs a rezone approved by the commissioners and an economic-development agreement approved by the county council, neither of which has been decided. The county's Citizens' Committee on Data Center Siting voted at an Aug 18, 2026 special meeting to recommend that the Hancock Area Plan Commission adopt a moratorium on data center projects while it finishes a draft overlay ordinance (setbacks, noise limits, architectural standards, utility plans, financial assurances); as of mid-October 2026 no decision on the rezone, the moratorium or the ordinance had been reported, and the developer has said it will seek a tax abatement, which the county council would have to approve. End user, capacity and power arrangements undisclosed. Coordinates from Indianapolis Regional Airport / Mt. Comfort; the site lies just north (approximate).",
       "website": null,
       "sources": [
         "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZWNIMm53RTVpMmg5MzNTcFR4ZElQZjJqczZLTmh3M3BmVVVDYVRySmdhbk1HbHE5TWpUbzFXVzI0UWNGZmNhcTNrVjc2MVlBTmNSTlRhTXlGVmhEWk8zY3lzM1pfTkxsNFA5dXpxbWw3ZF84S2diM2Fxbm9ZYzRZLUpBQ181WjlzOGY1SllldG5tZ3Z4Q2FUREFYeElacGRLRlh4eEROazhIbFh2Q2J3aHd5Um41VlpURWpFQUFKYmFLalZoRVVjTERmYTQ?oc=5",
@@ -7629,15 +7633,16 @@
       "city": "Kokomo",
       "state": "IN",
       "status": "planned",
-      "capacity_mw": null,
+      "capacity_mw": 1000,
       "area_sqft": 3000000,
       "operator_type": "colocation",
       "purpose": "multi_tenant",
       "workload": "mixed",
       "confidence": "low",
-      "summary": "Digital Realty's proposed three-building data center campus on ~476 acres at Industrial Park North in northern Kokomo (Howard County), near U.S. 31 and County Road 400 North, with roughly 3 million sq ft of floor space (reported Oct 1, 2026). The city projects $44–55M a year in property tax revenue once the campus is complete in 2033, and Mayor Tyler Moore said no tax abatement is being offered; Kokomo has separately been weighing a zoning change to allow data centers on industrial sites. Early-stage proposal; capacity undisclosed. Coordinates are the Kokomo centroid (approximate; the site is north of the city).",
+      "summary": "Digital Realty's proposed three-building data center campus on ~476 acres of greenfield land at Industrial Park North in northern Kokomo (Howard County), near U.S. 31 and County Road 400 North, with roughly 3 million sq ft of floor space (reported Oct 1, 2026). Data Center Dynamics (Oct 16, 2026) described it as a gigawatt-scale site — around 1 GW of IT capacity at full build-out by 2033 — and noted Digital Realty has no existing Indiana data centers; the city says the campus would use closed-loop cooling to limit water use. The city projects $44–55M a year in property tax revenue once complete, and Mayor Tyler Moore said no tax abatement is being offered; Kokomo has separately been weighing a zoning change to allow data centers on industrial sites. Early-stage proposal; capacity_mw is the reported ~1 GW potential, not contracted load. Coordinates are the Kokomo centroid (approximate; the site is north of the city).",
       "website": null,
       "sources": [
+        "https://www.datacenterdynamics.com/en/news/digital-realty-eyes-gigawatt-scale-data-center-site-outside-indianapolis-indiana/",
         "https://www.kokomotribune.com/across_indiana/data-center-proposed-digital-realty-looks-to-bring-three-building-campus-to-kokomo/article_5385192e-23ca-4e19-a6ea-48b7a1ede68f.html",
         "https://www.wrtv.com/i-team/kokomo-considers-zoning-change-allowing-data-centers-on-industrial-sites/"
       ]
@@ -8275,8 +8280,8 @@
     },
     {
       "id": "curated/news/maysville-ky-meta-mason-county-394",
-      "name": "Meta (reported) hyperscale campus — Germantown Road, Maysville (Mason County)",
-      "operator": "Meta (reported by WCPO, Oct 13, 2026)",
+      "name": "Meta hyperscale campus — Germantown Road, Maysville (Mason County)",
+      "operator": "Meta",
       "lat": 38.64746,
       "lng": -83.76448,
       "city": "Maysville",
@@ -8286,10 +8291,12 @@
       "operator_type": "hyperscaler",
       "purpose": "purpose_built",
       "workload": "ai",
-      "confidence": "low",
-      "summary": "A ~2,080-acre hyperscale data center campus north of Germantown Road in Maysville, Mason County, Kentucky (on the Ohio River, northeast of Lexington). The Mason County Fiscal Court voted on May 22, 2026 to rezone 28 properties totaling 2,080 acres from agricultural to rural industrial for the project, led by the Maysville-Mason County Industrial Authority; listings describe six ~718,740 sq ft data center buildings and three substations, earlier reports cited a potential of ~2.2 GW, the City of Maysville and Fleming-Mason Energy say they can supply water and power, and the end user has committed to cover electrical and water infrastructure costs. Through summer 2026 the county would describe the end user only as a Fortune 100 technology company; WCPO reported on Oct 13, 2026 that Meta was announced as the partner (that report's text was not retrievable in this run, so the Meta attribution is carried at low confidence). Residents have objected over displacement and transparency and asked for a moratorium; the next fiscal court meeting is Nov 12, 2026. capacity_mw is the reported ~2.2 GW potential, not contracted IT load. Coordinates are the Maysville centroid (approximate).",
+      "confidence": "medium",
+      "summary": "A ~2,080-acre hyperscale data center campus north of Germantown Road in Maysville, Mason County, Kentucky (on the Ohio River, northeast of Lexington). The Mason County Fiscal Court voted on May 22, 2026 to rezone 28 properties totaling 2,080 acres from agricultural to rural industrial for the project, led by the Maysville-Mason County Industrial Authority; listings describe six ~718,740 sq ft data center buildings and three substations, earlier reports cited a potential of ~2.2 GW, the City of Maysville and Fleming-Mason Energy say they can supply water and power, and the end user has committed to cover electrical and water infrastructure costs. Through summer 2026 the county would describe the end user only as a Fortune 100 technology company; in mid-October 2026 Meta was revealed as the company behind the project (WCPO, Oct 13; Kentucky Lantern, Oct 16), with later coverage describing the assembled site as nearly 3,000 acres. The county and Meta have a tentative agreement that would include a 40-year local property tax break; the Kentucky Center for Economic Policy estimated (Kentucky Lantern, Oct 16, 2026) that it would let the project avoid roughly $50 million a year in local property taxes while the county and schools would still receive about $59 million a year, and warned against it becoming a template for other Kentucky data centers. Residents (We Are Mason County) have objected over displacement and transparency and asked for a moratorium, and some have called for repeal of the state's 50-year sales-tax exemption on data center equipment; the next fiscal court meeting is Nov 12, 2026. capacity_mw is the reported ~2.2 GW potential, not contracted IT load. Coordinates are the Maysville centroid (approximate).",
       "website": null,
       "sources": [
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc3ZUSE85N1VDVUJNcHlOSlpteTRpekZFay00WWJQV05IbTQ2RjJ5aEswX0JfRnFtSUJYMXBBNUo1VVpyMGstMXRoakVSOF9UZnVrYTNJVkVPTEJLalNKbFBuczNMWERBVDZmOWo3Tkp1VWpGMzhMOWc3cFRZTWctVkZfQTI0QUNQMThJY3F0dmVHbEdwelY5UFFBRl9BSzlUUlJzSHh1RmlVVVVva3J3akctUVhqUHc0WFUyX0RiWGNIUWQwbjg3OWl6aEk?oc=5",
+        "https://www.newsfromthestates.com/node/433191",
         "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNGdCOVQwSUNTYjFwYi1ZWE1XdS1XY2JaWC04czItQjBqZmNjSWRGV3pmX1l1bE9BbWtORVlNVHV5a3M2YjQtWlEzYjU0cWJQb2lWNGVuZU85TXhPODZKNTFTQlhWemU5VENoUm9MeVlqVEJRVmpWRy1MbUNENEpKUzRjMDJfQXgtWGpidzRRamF3TlhQZGI2QlNMMDZ2RURnaWpYMko2eTJrX2o4RWo0LVpScUZwOHBpUGV3?oc=5",
         "https://www.datacenterdynamics.com/en/news/2000-acre-land-parcel-rezoned-for-data-center-use-in-mason-county-kentucky/",
         "https://www.lex18.com/news/covering-kentucky/mason-county-residents-weigh-billion-dollar-data-center-proposal-amid-growing-concerns",
@@ -8566,6 +8573,28 @@
         "https://baxtel.com/campus/provident-gateway-digital-campus",
         "https://www.datacenterdynamics.com/en/news/planning-commission-in-franklin-county-missouri-recommends-approval-of-one-data-center-denies-another/",
         "https://spectrumlocalnews.com/mo/st-louis/news/2026/04/22/st-louis-franklin-county-planning-zoning-recommends-data-center"
+      ]
+    },
+    {
+      "id": "curated/news/san-diego-ca-navwar-old-town-407",
+      "name": "Proposed AI data center — NAVWAR Old Town Campus (Manchester/Edgemoor), San Diego",
+      "operator": "Manchester Financial Group / Edgemoor Infrastructure & Real Estate (Navy master developer)",
+      "lat": 32.74782,
+      "lng": -117.19825,
+      "city": "San Diego",
+      "state": "CA",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "FOX 5 San Diego / KUSI reported on Oct 16–17, 2026 that plans for the Navy's ~70-acre NAVWAR Old Town Campus (4301 Pacific Highway at Naval Base Point Loma, beside I-5 and I-8 in Old Town San Diego) may shift from the long-planned mixed-use and housing redevelopment toward an AI data center. The Navy has been in exclusive negotiations with Manchester Financial Group and Edgemoor Infrastructure & Real Estate (selected as potential master developer in January 2026) to replace NAVWAR's World War II-era aircraft-factory headquarters and redevelop the rest of the site, with a draft EIS examining five alternatives. A third-party tracker lists a 'NAVWAR Old Town Data Center' by Manchester Financial Group at ~400 MW, status proposed, but that figure could not be confirmed against a primary source and the FOX 5 article text was not retrievable in this run. Highly speculative — no filed plan, capacity or tenant; coordinates are the Old Town Campus address.",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGF3UmdScE9IWG16aGppTTRkOFZBTlJXVlAyY3lPbWhjVnc4N0U2TENlclcydmVlRlJ0RHdiMWxfREx4aVd5ZFhDU1lCSHc4c3dPV2ZhMFJFZndBLXpicWhaSS1FTktmNjVib2FVNEZfaXNPYkF0UnpvNS05UGhzMGFOXzYyS1VSVDEzMDhGeVhhczhjRVRYbzBB0gGfAUFVX3lxTE8wdXNUTW9qRWVCZDdxemgzWk12UmFIMUJpWFhUMEhwbjMxZlQwOVgtVHNqQ0RCNV9fb09mTzVSNXRpZjJxZW1BNDBPN1Rsek9ydVltM1h0Nzdkd2JrV1FoVzgwbkVnc19SalVoNm9senVCVVJzLV96MDdmM2EyUGJtQlRRYzhiVkphOVNZOERKcVVZbndfcWVJMHVaTzlKQQ?oc=5",
+        "https://morethanjustparks.com/data-center-tracker/navwar-old-town-data-center-manchester-financial-group-ca--20f32ad6-04c2-4458-a332-50c6dea6c241",
+        "https://www.navwar.navy.mil/Media/Article/3690112/city-of-san-diego-fully-committed-to-redevelopment-of-navwars-headquarters"
       ]
     }
   ]
