@@ -164,6 +164,7 @@
     "lng": -77.38937
   },
   "albion ln, fredericksburg, va 22405": null,
+  "alcoa massena east, massena, ny": null,
   "alcoa technical center, 100 technical drive, new kensington, pa": null,
   "alcoa technical center, upper burrell, pa": {
     "lat": 40.54603,
@@ -1152,6 +1153,10 @@
     "lat": 43.97788,
     "lng": -86.24629
   },
+  "massena, st. lawrence county, ny": {
+    "lat": 44.93008,
+    "lng": -74.89224
+  },
   "maysville, mason county, ky": {
     "lat": 38.64746,
     "lng": -83.76448
@@ -1297,6 +1302,7 @@
     "lat": 69.53351,
     "lng": -153.82207
   },
+  "nw 248th street & frisco road, piedmont, canadian county, ok": null,
   "oakland, ca": {
     "lat": 37.80446,
     "lng": -122.27136

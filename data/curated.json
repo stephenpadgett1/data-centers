@@ -1635,7 +1635,7 @@
     },
     {
       "id": "curated/news/piedmont-ok-96",
-      "name": "Proposed data center — Piedmont (Cloverleaf / Beltline)",
+      "name": "Proposed data centers — Piedmont (Cloverleaf 'Project Open Sky' / Beltline)",
       "operator": null,
       "lat": 35.642,
       "lng": -97.74643,
@@ -1647,9 +1647,13 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Early-stage data center proposals in Piedmont, Oklahoma (northwest of Oklahoma City) — including the 'Cloverleaf' project and a separate 'Beltline' rezoning request — that drew resident pushback over municipal water supply and growth in spring 2026. Developers tout closed-loop cooling, but the city planning commission tabled the rezonings pending a deeper study of water capacity. Coordinates approximate.",
+      "summary": "Two separate early-stage data center proposals in and around Piedmont, Oklahoma (northwest of Oklahoma City, straddling Canadian and Kingfisher counties), both of which have drawn resident pushback over municipal water supply, traffic and growth since spring 2026; developers tout closed-loop cooling. (1) The 'Cloverleaf Data Center Campus' / 'Project Open Sky' — initially ~633 acres north of Piedmont to be annexed and rezoned from agricultural to a planned unit development, with the developer later securing options on additional land in neighbouring Kingfisher County; the city council postponed its rezoning decision five times in nearly five months (most recently in Sept 2026 after a 2–2 vote broken by the mayor) and was expected to take it up again in October 2026 — no outcome had been reported as of Oct 19, 2026. (2) A separate Beltline Energy campus near NW 248th Street and Frisco Road, tied to Beltline's proposed ~40-mile transmission line from its Luther site; on Oct 6, 2026 the Piedmont Planning Commission voted to forward Beltline's master design plan / rezoning application to the city council despite numerous objections, recommending no council action until the developer funds environmental, sound, power, water, traffic, housing and wastewater studies and meets landscaping and setback conditions, after which a separate rezoning hearing would still be required. No capacity figures disclosed for either project. Coordinates approximate (Piedmont).",
       "website": null,
       "sources": [
+        "https://www.news9.com/data-centers-in-oklahoma/piedmont-planning-commission-advances-proposed-data-center-rezoning",
+        "https://okcfox.com/news/local/piedmont-planning-commission-advances-beltline-data-center-plan",
+        "https://www.news9.com/data-centers-in-oklahoma/youve-dragged-your-feet-piedmont-delays-data-center-vote-for-fifth-time",
+        "https://okcfox.com/news/local/piedmont-residents-petition-data-center-as-developer-secures-alternate-site-option",
         "https://www.news9.com/oklahoma-city-news/piedmont-residents-raise-water-growth-concerns-over-proposed-massive-data-center-project",
         "https://nondoc.com/2026/04/22/establish-a-baseline-of-impact-piedmont-residents-raise-questions-about-possible-data-center/"
       ]
@@ -1689,9 +1693,10 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "Fleet Data Centers, a subsidiary of Tract Capital Management, broke ground in mid-2026 on two adjacent build-to-suit campuses — South Valley and Peru Ridge — along USA Parkway in the Tahoe Reno Industrial Center (Storey County), east of Reno, Nevada. Combined ~400 MW of critical compute, part of a reported ~$10B program; the capacity is 100% pre-leased to an unnamed AA-rated, $3T+ market-cap tenant on a long-term triple-net lease. In Sept 2026 Fleet asked the Public Utilities Commission of Nevada to approve two on-site methane-gas generation projects — a temporary ~144 MW plant for South Valley and the ~218 MW Peru Ridge Self-Generation Project (>360 MW combined) — which would be the first gas supply approved specifically for data-center use in Nevada; a PUCN decision was expected around Sept 8, 2026 amid objections that the plants sidestep the state's renewable portfolio standard. Coordinates approximate.",
+      "summary": "Fleet Data Centers, a subsidiary of Tract Capital Management, broke ground in mid-2026 on two adjacent build-to-suit campuses — South Valley and Peru Ridge — along USA Parkway in the Tahoe Reno Industrial Center (Storey County), east of Reno, Nevada. Combined ~400 MW of critical compute, part of a reported ~$10B program; the capacity is 100% pre-leased to an unnamed AA-rated, $3T+ market-cap tenant on a long-term triple-net lease. In Sept 2026 Fleet asked the Public Utilities Commission of Nevada to approve two on-site methane-gas generation projects — a temporary ~144 MW plant for South Valley and the ~218 MW Peru Ridge Self-Generation Project (>360 MW combined) — which would be the first gas supply approved specifically for data-center use in Nevada. On Sept 17, 2026 the PUCN approved both plants at a special meeting in Carson City, conditioned on environmental and local permits (Nevada Division of Environmental Protection review and Storey County approvals), over objections that the plants sidestep the state's renewable portfolio standard; Fleet says it expects to run them for roughly 2–3 years until NV Energy can deliver permanent service to the site. Coordinates approximate.",
       "website": null,
       "sources": [
+        "https://www.newsfromthestates.com/article/public-utility-commission-approves-gas-plants-power-data-centers",
         "https://www.datacenterdynamics.com/en/news/fleet-breaks-ground-on-data-center-outside-reno-nevada/",
         "https://www.nnbw.com/news/2026/jun/02/fleet-data-centers-breaks-ground-on-2-facilities/",
         "https://www.datacenterdynamics.com/en/news/fleet-seeks-approval-to-build-two-methane-power-plants-to-power-data-centers-in-nevada-report/",
@@ -4465,9 +4470,10 @@
       "purpose": "speculative",
       "workload": "unknown",
       "confidence": "low",
-      "summary": "A filing revealed (July 2026) plans for a data center campus of up to 23 buildings (~201,500 sq ft each, in three clusters) across ~753 acres of industrially zoned land in Upper Mount Bethel Township, Northampton County, Pennsylvania, next to Talen Energy's Martins Creek and Lower Mount Bethel power plants. The developer, Slate Belt Holdings, is a joint venture of Talen Energy and River Pointe Logistics. A ~450-acre parcel at Gravel Hill Road and Martins Creek Belvidere Highway would need rezoning from agricultural to industrial. Under a proposed memorandum of understanding the developer would drop its July 2026 zoning-validity challenge and provide up to ~$50M in community benefits if the campus reaches a full ~2 GW; supervisors tabled the MOU vote on Aug 10, 2026 before a packed hearing, then on Aug 24, 2026 voted 3–2 against abandoning it, so negotiations continue on a revised draft while the solicitor contests the validity challenge and strengthens the data center ordinance. No approval as of early Sept 2026. Faces organized local opposition (No Data Center LMBT). In mid-Sept 2026 the supervisors voted to send the township's own engineer-drafted data center ordinance to the Lehigh Valley Planning Commission for review (a required step before adoption), while a motion to also forward Slate Belt Holdings' developer-written version died for lack of a second; the developer's rezoning request for the farmland parcel is next up for review. Sept 2026 coverage puts the property at 723 acres bounded by Route 611, Potomac Street and River Road, with 23 pads totalling ~4.6M sq ft. On Oct 14, 2026 LehighValleyLive reported that the developer had submitted two options to the township for a campus now described at 2.1 GW (the article text was not retrievable in this run, so the two alternatives are not yet detailed here; capacity_mw updated to the 2.1 GW headline figure). Early-stage; coordinates approximate (Martins Creek).",
+      "summary": "A filing revealed (July 2026) plans for a data center campus of up to 23 buildings (~201,500 sq ft each, in three clusters) across ~753 acres of industrially zoned land in Upper Mount Bethel Township, Northampton County, Pennsylvania, next to Talen Energy's Martins Creek and Lower Mount Bethel power plants. The developer, Slate Belt Holdings, is a joint venture of Talen Energy and River Pointe Logistics. A ~450-acre parcel at Gravel Hill Road and Martins Creek Belvidere Highway would need rezoning from agricultural to industrial. Under a proposed memorandum of understanding the developer would drop its July 2026 zoning-validity challenge and provide up to ~$50M in community benefits if the campus reaches a full ~2 GW; supervisors tabled the MOU vote on Aug 10, 2026 before a packed hearing, then on Aug 24, 2026 voted 3–2 against abandoning it, so negotiations continue on a revised draft while the solicitor contests the validity challenge and strengthens the data center ordinance. No approval as of early Sept 2026. Faces organized local opposition (No Data Center LMBT). In mid-Sept 2026 the supervisors voted to send the township's own engineer-drafted data center ordinance to the Lehigh Valley Planning Commission for review (a required step before adoption), while a motion to also forward Slate Belt Holdings' developer-written version died for lack of a second; the developer's rezoning request for the farmland parcel is next up for review. Sept 2026 coverage puts the property at 723 acres bounded by Route 611, Potomac Street and River Road, with 23 pads totalling ~4.6M sq ft. On Oct 14, 2026 LehighValleyLive and The Morning Call reported that the developer had submitted two options (updated plans) to the township for a campus now described at 2.1 GW, with The Morning Call framing the choice as the township standing to receive up to $50M in community benefits if it approves the updated plans (the article texts were not retrievable, so the two alternatives are not yet detailed here; capacity_mw reflects the 2.1 GW headline figure). Early-stage; coordinates approximate (Martins Creek).",
       "website": null,
       "sources": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQlktSlRDQjRoSGdobXBUWTI2V0pEdE5FalJUY0RKSVNaeGhMM3U0Y3BHUHpZcS0zXzRUVzdzbEFhc3hZZFoxRVdabjgtd3BDVGJfSkhCQU1EakRmaWFLU3JuTFZDaFhhaXNabGV0LWMwT2pWdFUwR05Kc1V3SVRPQlljZVpURWZ0VXZud2xmRjlGaE92Y0F0UDZFbXN5cy1JRG44Mmd5VEJBNmRpVFlrM19takh0SF9ib3dYUm1vN1FUcVVx?oc=5",
         "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc1ExdGtZb0poeWpUZkZtaDRPTmJtWUhvcER5cWNDQmVGUWk0M0RwQkQwS1pzNndjZnQ5TlIyTkFYSlR3QVN2dzJQMU56aE4ycmlOd2JzRUFTdmZWd0p0NFhoZWNVMy10c3RQVlRVNGFFaGFkUDFWaVpjWjRtbXpFZzZMTE5xVmZNdzlLOGYzTzhDQkl2enQyTEZhR2ZoLUtrVGJoNVVWZWdZZ3lSdXduMzJRRVBXNXdIMUtVZlZQVERvbUstdjZUcUp3?oc=5",
         "https://www.yahoo.com/news/us/articles/lehigh-valley-township-rejects-data-152308943.html",
         "https://www.wfmz.com/news/area/lehighvalley/northampton-county/slate-belt/after-a-confusing-and-frustrating-meeting-upper-mount-bethel-posts-new-version-of-data-center/article_708a3beb-55a3-4fdb-8625-5c464f2eed72.html",
@@ -4972,7 +4978,7 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "A second hyperscale data-center campus proposed in Brookwood, Alabama (Tuscaloosa County), separate from the nearby Applied Digital tract. Project Brookwood LLC — acting for New York developer Youngwoo & Associates, which already owns ~200 acres on Brookwood Parkway across from Brookwood Middle School — petitioned to annex and rezone 374 acres under contract from residential to light industrial for a 'Data Center Campus'. The Planning and Zoning Commission unanimously recommended the rezoning on Aug 11, 2026 despite resident opposition; the city council's final vote is set for Sept 15, 2026, with a community meeting on the town's data-center projects scheduled for Sept 1. Early-stage; coordinates approximate (Brookwood town center; site just west of the Applied Digital tract).",
+      "summary": "A second hyperscale data-center campus proposed in Brookwood, Alabama (Tuscaloosa County), separate from the nearby Applied Digital tract. Project Brookwood LLC — acting for New York developer Youngwoo & Associates, which already owns ~200 acres on Brookwood Parkway across from Brookwood Middle School — petitioned to annex and rezone 374 acres under contract from residential to light industrial for a 'Data Center Campus'. The Planning and Zoning Commission unanimously recommended the rezoning on Aug 11, 2026 despite resident opposition; the city council's final vote was set for Sept 15, 2026, preceded by a Sept 1 community meeting at which the mayor confirmed the project is an AI data center. No report of the council's decision had surfaced as of mid-October 2026. Early-stage; coordinates approximate (Brookwood town center; site just west of the Applied Digital tract).",
       "website": null,
       "sources": [
         "https://www.alabamagazette.com/story/2026/08/11/news/not-just-one-but-two-hyperscale-data-centers-planned-for-brookwood/12144.html",
@@ -5812,10 +5818,11 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A developer is seeking a zoning change to allow a data center on parcels in Midland Borough, Beaver County, on the Ohio River near the Shippingport/Beaver Valley nuclear plant area (itself a data-center target). Residents packed an Aug 2026 borough council meeting; council referred the zoning change to the borough and county planning commissions with a public hearing set for Sept 10, 2026, and the borough solicitor noted detailed plans (including noise studies) would still be required before any approval. Developer not yet named. Coordinates approximate (Midland centroid).",
+      "summary": "A developer is seeking a zoning change to allow a data center on parcels in Midland Borough, Beaver County, on the Ohio River near the Shippingport/Beaver Valley nuclear plant area (itself a data-center target). Residents packed an Aug 2026 borough council meeting; council referred the zoning change to the borough and county planning commissions with a public hearing set for Sept 10, 2026, and the borough solicitor noted detailed plans (including noise studies) would still be required before any approval. The developer is not named in local coverage; a third-party tracker lists the project as a Fezzik Energy proposal (unconfirmed). No report of the Sept 10 hearing's outcome had surfaced as of mid-October 2026. Coordinates approximate (Midland centroid).",
       "website": null,
       "sources": [
-        "https://www.wpxi.com/news/local/residents-pack-midland-borough-meeting-over-proposed-data-center-zoning-change/7B7P7D7UF5DTNNN5S677QIHAZA/"
+        "https://www.wpxi.com/news/local/residents-pack-midland-borough-meeting-over-proposed-data-center-zoning-change/7B7P7D7UF5DTNNN5S677QIHAZA/",
+        "https://morethanjustparks.com/data-center-tracker/midland-borough-data-center-fezzik-energy-pa--47d57577-9f69-4f70-8dc3-4acbc6f37277"
       ]
     },
     {
@@ -8040,13 +8047,18 @@
       "state": "MI",
       "status": "planned",
       "capacity_mw": 1000,
+      "area_sqft": 1500000,
       "operator_type": "hyperscaler",
       "purpose": "purpose_built",
       "workload": "mixed",
-      "confidence": "low",
-      "summary": "Google's planned hyperscale data center in DTE Energy's service territory in Van Buren Township (Wayne County), near Detroit Metropolitan Airport, reported by Bridge Michigan as a ~1-gigawatt facility. DTE announced the transaction in March 2026; Google says the site will be supported by ~2.7 GW of new resources for the grid, including solar, advanced storage and demand flexibility, and DTE has told investors it is in advanced talks with multiple hyperscalers for more than 3 GW of new load with a further ~4 GW in discussion. In October 2026 The Detroit News reported DTE hinting at yet another, still-unnamed Michigan data center development. Separate from the Oracle/OpenAI Saline Township campus. capacity_mw reflects the reported ~1 GW figure, not a confirmed IT load. Coordinates are the township centroid (approximate).",
+      "confidence": "medium",
+      "summary": "Google's planned hyperscale data center in DTE Energy's service territory in Van Buren Township (Wayne County), near Detroit Metropolitan Airport, reported by Bridge Michigan as a ~1-gigawatt facility. DTE announced the transaction in March 2026; Google says the site will be supported by ~2.7 GW of new resources for the grid, including solar, advanced storage and demand flexibility, and DTE has told investors it is in advanced talks with multiple hyperscalers for more than 3 GW of new load with a further ~4 GW in discussion. The Michigan Public Service Commission approved Google's DTE contract on Oct 1, 2026, and on Oct 14, 2026 the Van Buren Township Planning Commission voted 5–1 to approve the final site plan for a ~1.5M sq ft campus on ~282 acres near I-94 and I-275, clearing developer Panattoni to begin utility installation and site work despite resident objections over noise, dust, property values and water use (the township had earlier approved ~$125M in tax incentives, and Wayne County commissioners overrode County Executive Warren Evans' veto to approve a county tax-incentive and community-benefits package). Google expects the facility to begin drawing power by late 2027. In October 2026 The Detroit News reported DTE hinting at yet another, still-unnamed Michigan data center development. Separate from the Oracle/OpenAI Saline Township campus. capacity_mw reflects the reported ~1 GW figure, not a confirmed IT load. Coordinates are the township centroid (approximate).",
       "website": null,
       "sources": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb2pvUThmQm5XLTBoeXpqYWtUM0d6VTNaV2hOSGJUMjN4aHhBSjZSYUZGcHlGSEQ2UWNBSTZrU3BBaE9vZHExcWg4UU9MN01fMndySkVrcFFDRWdieEdUOHdxWEtNNnU3NWt2QW5HMGlUYWF4LUQzTURqZk15Z1JVQVZmOGQwSk92dmkwYWs3dWROYnY5M3RWdS1HZnAtSlc4a05uVUVsQmJOaWVaaVJ0bXVRS1hRcFMxSnM4akVjOTJkVUhPTUJv?oc=5",
+        "https://www.michiganpublic.org/politics-government/2026-10-15/google-wins-zoning-approval-for-huge-data-center-near-detroit-airport",
+        "https://www.wxyz.com/news/van-buren-township-officials-approve-plans-for-controversial-google-data-center-campus",
+        "https://bridgemi.com/?p=81283",
         "https://bridgemi.com/?p=73881",
         "https://www.lw.com/en/news/2026/03/latham-advises-dte-energy-on-transaction-with-google-to-develop-a-new-michigan-data-center",
         "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRTRoOFFlcWw0NVhoZ1B1QURkYk9YSzl3RmJMcTR1UG1VWF9VQzA0a1hpTnFiOFpTSEd6UjVZMml2N1NPRUwybXRIcm1CcnA5RFBxUUxBRVZmbDhfX1pMRHlzRFRPYlJNWVdHWjdVX2NzVVdDODVrWUNXWS1BdFltdGVDeU5rY2djUm5BX1UxbkZKcnJQQ28zbTBtMHhMZTcwd1BBeGJ4QnZ4UVhXZXY5OXZwMkxNQUM2T3E0d2xQSXAydjVyNWVr?oc=5"
@@ -8595,6 +8607,28 @@
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGF3UmdScE9IWG16aGppTTRkOFZBTlJXVlAyY3lPbWhjVnc4N0U2TENlclcydmVlRlJ0RHdiMWxfREx4aVd5ZFhDU1lCSHc4c3dPV2ZhMFJFZndBLXpicWhaSS1FTktmNjVib2FVNEZfaXNPYkF0UnpvNS05UGhzMGFOXzYyS1VSVDEzMDhGeVhhczhjRVRYbzBB0gGfAUFVX3lxTE8wdXNUTW9qRWVCZDdxemgzWk12UmFIMUJpWFhUMEhwbjMxZlQwOVgtVHNqQ0RCNV9fb09mTzVSNXRpZjJxZW1BNDBPN1Rsek9ydVltM1h0Nzdkd2JrV1FoVzgwbkVnc19SalVoNm9senVCVVJzLV96MDdmM2EyUGJtQlRRYzhiVkphOVNZOERKcVVZbndfcWVJMHVaTzlKQQ?oc=5",
         "https://morethanjustparks.com/data-center-tracker/navwar-old-town-data-center-manchester-financial-group-ca--20f32ad6-04c2-4458-a332-50c6dea6c241",
         "https://www.navwar.navy.mil/Media/Article/3690112/city-of-san-diego-fully-committed-to-redevelopment-of-navwars-headquarters"
+      ]
+    },
+    {
+      "id": "curated/news/massena-ny-alcoa-east-408",
+      "name": "Data center at former Alcoa Massena East smelter (buyer reported as NYDIG) — Massena",
+      "operator": null,
+      "lat": 44.93008,
+      "lng": -74.89224,
+      "city": "Massena",
+      "state": "NY",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "unknown",
+      "confidence": "low",
+      "summary": "Alcoa said with its Q3 2026 results (mid-October 2026) that it has a definitive agreement to sell part of its long-idled Massena East aluminum smelter site in Massena, St. Lawrence County, New York, for up to $315M to a buyer that plans to build a data center there. Alcoa did not name the buyer, but in April 2026 Bloomberg and DCD reported it was in advanced talks with Bitcoin miner NYDIG, and DCD's Oct 19, 2026 report says the signs still point to NYDIG. Alcoa expects $50–65M at closing within about six months and the balance before 2030, and the agreement allows up to seven years for commissioning; CEO William Oplinger called it the first of roughly ten dormant Alcoa sites being marketed to data center developers under a $500M–$1B asset-monetization target. The former Reynolds Metals / Massena East smelter has been idle for over a decade and sits in the St. Lawrence-FDR hydropower area; no capacity, tenant or timeline for the data center has been disclosed, and the workload could be Bitcoin mining, AI or both if NYDIG is the buyer. Coordinates are the Massena town centroid (approximate; the East plant lies east of the village).",
+      "website": null,
+      "sources": [
+        "https://www.datacenterdynamics.com/en/news/alcoa-sells-new-york-aluminum-smelter-to-data-center-developer-for-315-million/",
+        "https://www.manufacturingdive.com/news/alcoa-sell-massena-east-assets-315-m-q3-2026-south32-progress/833226/",
+        "https://www.datacenterdynamics.com/en/news/alcoa-in-talks-to-sell-former-new-york-smelter-site-to-bitcoin-miner-nydig"
       ]
     }
   ]
