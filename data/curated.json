@@ -69,7 +69,7 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "Elon Musk's xAI training supercomputer on a former Electrolux site in South Memphis. Colossus 1 went live in 2024 and Colossus 2 came online in January 2026; xAI has since purchased a third building, making Colossus a three-building, ~2.6M sq ft cluster straddling the Tennessee–Mississippi line. As of spring 2026 the cluster carried roughly 1 GW of IT load (~770,000 GPUs per Wikipedia's tally); the ~2 GW / ~555,000-GPU figure announced in January 2026 is the full build-out target that Musk projects will be reached over the coming years. Still the largest single-site AI training installation in the world. Notable for on-site gas turbines drawing local controversy: the NAACP's Clean Air Act suit over the unpermitted turbines at the Southaven, MS power plant feeding Colossus 2 had a preliminary-injunction hearing set for Aug 24, 2026 (after the DOJ intervened on xAI's behalf in June 2026 seeking dismissal), but the hearing was postponed by a notice filed Aug 21, 2026 and had not been rescheduled as of early Sept 2026. The cluster is no longer solely xAI's own training estate: per Wikipedia's account (checked Sept 2026), Anthropic agreed in May 2026 to rent essentially all of Colossus 1's compute, and in June 2026 Google agreed to rent access to ~110,000 GPUs from Oct 2026 through June 2029.",
+      "summary": "Elon Musk's xAI training supercomputer on a former Electrolux site in South Memphis. Colossus 1 went live in 2024 and Colossus 2 came online in January 2026; xAI has since purchased a third building, making Colossus a three-building, ~2.6M sq ft cluster straddling the Tennessee–Mississippi line. As of spring 2026 the cluster carried roughly 1 GW of IT load (~770,000 GPUs per Wikipedia's tally); the ~2 GW / ~555,000-GPU figure announced in January 2026 is the full build-out target that Musk projects will be reached over the coming years. Still the largest single-site AI training installation in the world. Notable for on-site gas turbines drawing local controversy: the NAACP's Clean Air Act suit over the unpermitted turbines at the Southaven, MS power plant feeding Colossus 2 had a preliminary-injunction hearing set for Aug 24, 2026 (after the DOJ intervened on xAI's behalf in June 2026 seeking dismissal), but the hearing was postponed by a notice filed Aug 21, 2026 and had not been rescheduled as of early Sept 2026; no report of a rescheduled hearing or a ruling on the injunction motion (N.D. Miss. case 3:26-cv-00074) had surfaced as of Oct 20, 2026. The cluster is no longer solely xAI's own training estate: per Wikipedia's account (checked Sept 2026), Anthropic agreed in May 2026 to rent essentially all of Colossus 1's compute, and in June 2026 Google agreed to rent access to ~110,000 GPUs from Oct 2026 through June 2029.",
       "website": "https://x.ai/colossus",
       "sources": [
         "https://en.wikipedia.org/wiki/Colossus_(supercomputer)",
@@ -130,15 +130,16 @@
       "lng": -82.792,
       "city": "New Albany",
       "state": "OH",
-      "status": "under_construction",
+      "status": "operational",
       "capacity_mw": 1500,
       "operator_type": "hyperscaler",
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "Meta's \"Prometheus\" AI cluster at its New Albany, Ohio campus — expected to be the world's first ~1 GW-class AI supercomputing campus, part of Meta's \"Titan Cluster\" push with total investment over $10B. Built as five rapid-deployment structures with a 20-acre on-site power yard; first phases were slated to come online in early-to-mid 2026 with the cluster still building out. Powered via nuclear agreements (Oklo, TerraPower, Vistra) plus a Meta-subsidiary 200 MW on-site gas project (Sidecat) authorized by Ohio in June 2026. Trade trackers (Measured AI, Compute Atlas) reported in mid-2026 that the initial phases were already operating with more than 500 MW of AI compute installed while the remaining phases build out toward 1 GW; as of late September 2026 Meta had not formally announced the full cluster live, so the campus is kept as under construction.",
+      "summary": "Meta's \"Prometheus\" AI cluster at its New Albany, Ohio campus — the world's first ~1 GW-class AI supercomputing campus, part of Meta's \"Titan Cluster\" push with total investment over $10B. Built as rapid-deployment structures plus traditional and AI-optimized buildings and adjacent colocation space, linked by a backend-aggregation network across 2–100+ km, with a 20-acre on-site power yard. Powered via nuclear agreements (Oklo, TerraPower, Vistra) plus a Meta-subsidiary 200 MW on-site gas project (Sidecat) authorized by Ohio in June 2026. On Oct 19, 2026 Meta's engineering blog stated that the first phase of Prometheus is complete and has already been used to train its Muse models — hundreds of thousands of GPUs on NVIDIA GB200/GB300 NVL72 racks, with Vera Rubin racks arriving — and that Meta is scaling it toward ~1 million GPUs, so the campus is now marked operational with build-out continuing. Trade trackers had reported more than 500 MW of AI compute installed by mid-2026.",
       "website": "https://datacenters.atmeta.com/",
       "sources": [
+        "https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/",
         "https://www.datacenterdynamics.com/en/news/meta-prometheus-hyperion-ai-superclusters/",
         "https://measuredai.substack.com/p/meta-prometheus-google-ohio",
         "https://www.nbc4i.com/news/local-news/new-albany/meet-prometheus-worlds-highest-capacity-data-center-slated-to-open-in-ohio-in-2026/",
@@ -244,26 +245,6 @@
       "website": null,
       "sources": [
         "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeFRlNXRIeENYQUk0czFKOWwxcGlkSGZQdTNsSi1XZFVEbllzcURpSjhILWVZazdyUkQ1V0oxQUJSV1FaWF85QlJLLWtMUGxabXJUN0x5ekdOdjI2SWdwdVpaSzRaTGdCVzVFemVZeXBySDBFM3o0UHZzSlY0QVc3cFNVanBIZXc1azVoQXlYSUxwenVSZUNuYlpmWWM3YUtJZ0xZbm1LS1F0RzkxTGtaMmtBVk1QX0pCdWVTZFJ4NU9VNlNS?oc=5"
-      ]
-    },
-    {
-      "id": "curated/news/desoto-county-ms-9",
-      "name": "Proposed data center complex — DeSoto County",
-      "operator": null,
-      "lat": 34.87029,
-      "lng": -89.97787,
-      "city": "DeSoto County",
-      "state": "MS",
-      "status": "planned",
-      "capacity_mw": null,
-      "operator_type": "unknown",
-      "purpose": "speculative",
-      "workload": "general",
-      "confidence": "low",
-      "summary": "A massive data center complex pushed by developers in DeSoto County, Mississippi, amid community backlash. Early-stage.",
-      "website": null,
-      "sources": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWZuWk5MaklCSXJ5cFRENGtYN1JWSmtHclRhRTA0TEZnczBUb3lGalFoS3dxSjgzYXlFMUlUTmxTTWFoZmhMUUMzZVJyNEdWcllKdjhycllDWmw2VUUyZkRkdDBLVzhyVzBtT0t6V1RrdHg1X0hWVHQzVFpPZW5feGpjUWlxYjNZTGVWNVJVeVVXbm1fSGVkcmZ5aTBEUEpDYXdhd0F3bzZJY0VDLXJz0gHDAUFVX3lxTE44OHRJTzgtdWJyZlhrdWlnd2xVM1pXSjFidU95aFBRS2JudWVrVXk2UER2LWlhNU5XbHFhTWplNGNIZDhkajU2RERGeXgzUEJpOXd0SXExVTlFM2R2dU1sc3YxZlMtcm9vT0dkWnFubS1HSm81VHJsSXFUVmFZQktHb29sTk5pLU83WFc4aHU2SXB0am8zMUhaa1doTXpUV25NMTdXUTVRRnA1NF9sWmVfaVZKdnJLdUpndng2YjBjRDExaw?oc=5"
       ]
     },
     {
@@ -404,14 +385,16 @@
       "city": "Cascade",
       "state": "VA",
       "status": "planned",
-      "capacity_mw": null,
+      "capacity_mw": 3000,
       "operator_type": "colocation",
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "Denver-based developer Stack Infrastructure's AI data center campus at the Southern Virginia Megasite at Berry Hill (Pittsylvania County, southwest of Danville). In May 2026 the Danville-Pittsylvania Regional Industrial Facility Authority unanimously approved a performance agreement under which Stack will invest at least $73.5B (a ~$100B buildout over three decades) and create ~2,050 jobs across three construction phases, with land-sale closings between June 2027 and June 2031 on ~2,990 acres — the largest private investment ever announced in Virginia.",
+      "summary": "Denver-based developer Stack Infrastructure's AI data center campus (\"Project Crossroads\") at the Southern Virginia Megasite at Berry Hill (Pittsylvania County, southwest of Danville). In May 2026 the Danville-Pittsylvania Regional Industrial Facility Authority unanimously approved a performance agreement under which Stack will invest at least $73.5B (a ~$100B buildout over three decades) and create ~2,050 jobs across three construction phases, with land-sale closings between June 2027 and June 2031 on ~2,990 acres — the largest private investment ever announced in Virginia. Permit filings reported by Cardinal News on Oct 20, 2026 describe 21 buildings built in phases over 15 years, drawing up to ~3,000 MW at full build-out (mostly generated on-site; Appalachian Power has committed to at least 299 MW with no upper limit, and actual expected usage has not been made public) and up to 7 million gallons of water a day from Danville Utilities via a pipeline from Eden, NC. The first building is expected to be operational by July 2027. The 3,000 MW figure is the permit application's full-build power draw, not a confirmed IT load.",
       "website": "https://virginiabusiness.com/stack-100b-berry-hill-data-center-project/",
       "sources": [
+        "https://cardinalnews.org/2026/10/20/pittsylvania-countys-stack-data-center-project-to-include-21-buildings-use-up-to-3000-megawatts-of-power-and-7-million-gallons-a-day-of-water/",
+        "https://wset.com/news/local/gallery/berry-hill-data-center-expected-to-be-operational-by-july-2027-stack-infrastructure-pittsylvania-county-virginia",
         "https://virginiabusiness.com/stack-100b-berry-hill-data-center-project/",
         "https://www.datacenterdynamics.com/en/news/stack-commits-735bn-investment-into-data-center-campus-in-berry-hill-virginia/",
         "https://cardinalnews.org/2026/05/19/a-data-center-project-in-pittsylvania-was-approved-monday-with-higher-investment-and-jobs-than-previously-announced/"
@@ -5606,7 +5589,7 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A two-story, ~120 MW data center with a ~65,000 sq ft footprint proposed at 2184 Industrial Drive, a six-acre former Crowder Service Center site in the LVIP I industrial park adjacent to Route 22 in Bethlehem, using closed-loop cooling. The development group pairs Lehigh Valley firms Boyle Construction and Paxos with Newark, DE data-center developer Tensor IQ, which touts the 'double-decker' design. Advanced by the city planning commission in late Aug 2026; a Bethlehem City Council public hearing is set for Oct 6, 2026 with a first reading and vote that night and a second vote at the following meeting on Oct 20, after which planning/zoning, engineering, water/sewer and Lehigh Valley Planning Commission reviews follow. The city is separately drafting a data center ordinance (defining 'data center' and allowing it as a special exception in the Industrial district), but this project would be grandfathered under the earlier rules. In Sept 2026 West Bethlehem residents raised concerns about power and water demand, utility costs, waterways and air quality. Coordinates approximate (Bethlehem centroid).",
+      "summary": "A two-story, ~120 MW data center with a ~65,000 sq ft footprint proposed at 2184 Industrial Drive, a six-acre former Crowder Service Center site in the LVIP I industrial park adjacent to Route 22 in Bethlehem, using closed-loop cooling. The development group pairs Lehigh Valley firms Boyle Construction and Paxos with Newark, DE data-center developer Tensor IQ, which touts the 'double-decker' design. Advanced by the city planning commission in late Aug 2026; a Bethlehem City Council public hearing is set for Oct 6, 2026 with a first reading and vote that night and a second vote at the following meeting on Oct 20, after which planning/zoning, engineering, water/sewer and Lehigh Valley Planning Commission reviews follow. The city is separately drafting a data center ordinance (defining 'data center' and allowing it as a special exception in the Industrial district), but this project would be grandfathered under the earlier rules. In Sept 2026 West Bethlehem residents raised concerns about power and water demand, utility costs, waterways and air quality. No report of the Oct 6 hearing/first-reading outcome or of the Oct 20 second vote had surfaced as of Oct 20, 2026 (checked Oct 19 and Oct 20). Coordinates approximate (Bethlehem centroid).",
       "website": null,
       "sources": [
         "https://www.wfmz.com/business/developers-tout-industry-changing-double-decker-data-center-proposed-for-bethlehem/article_a646309b-3fc4-46e0-b374-fd4149a305c1.html",
@@ -6357,9 +6340,10 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "A ~167 MW data center that Townsite Solar 2 LLC — a joint venture of TS2 Investments (an affiliate of Houston hedge-fund manager Skylar Capital Management) and Arevon Energy — won BLM approval to build on federal public land near Boulder City (Clark County), Nevada, by amending a right-of-way originally granted for a solar farm. Billed as the first data center approved on BLM land in the US; its demand is roughly three times Boulder City's entire electrical load. Boulder City and environmental groups appealed, and on about Sept 1, 2026 the Interior Board of Land Appeals issued a stay halting construction while the appeal proceeds, finding the BLM likely violated NEPA by reusing the 2023 solar-project environmental review instead of studying the data center. Coordinates are the Boulder City centroid (approximate).",
+      "summary": "A ~167 MW data center that Townsite Solar 2 LLC — a joint venture of TS2 Investments (an affiliate of Houston hedge-fund manager Skylar Capital Management) and Arevon Energy — won BLM approval to build on federal public land near Boulder City (Clark County), Nevada, by amending a right-of-way originally granted for a solar farm. Billed as the first data center approved on BLM land in the US; its demand is roughly three times Boulder City's entire electrical load. Boulder City and environmental groups appealed, and on about Sept 1, 2026 the Interior Board of Land Appeals issued a stay halting construction while the appeal proceeds, finding the BLM likely violated NEPA by reusing the 2023 solar-project environmental review instead of studying the data center. On Oct 20, 2026 Nevada Current reported that the board had thrown out the BLM approval altogether — BLM itself asked for the dismissal so it could conduct a separate environmental review of the data center, the developer did not oppose, and Boulder City (which wanted a merits ruling on the approval's legality) still welcomed the outcome — so the project is back at square one pending a new NEPA review, with no timeline announced. Coordinates are the Boulder City centroid (approximate).",
       "website": null,
       "sources": [
+        "https://nevadacurrent.com/2026/10/20/data-center-project-proposed-on-federal-land-gets-sent-back-to-square-one/",
         "https://knpr.org/2026-09-08/in-nevada-a-data-center-planned-on-public-land-is-temporarily-halted",
         "https://lasvegassun.com/news/2026/sep/01/environmental-groups-win-stay-in-fight-over-data-c/",
         "https://www.enr.com/articles/63613-federal-board-halts-167-mw-nevada-data-center-approval",
@@ -8629,6 +8613,98 @@
         "https://www.datacenterdynamics.com/en/news/alcoa-sells-new-york-aluminum-smelter-to-data-center-developer-for-315-million/",
         "https://www.manufacturingdive.com/news/alcoa-sell-massena-east-assets-315-m-q3-2026-south32-progress/833226/",
         "https://www.datacenterdynamics.com/en/news/alcoa-in-talks-to-sell-former-new-york-smelter-site-to-bitcoin-miner-nydig"
+      ]
+    },
+    {
+      "id": "curated/news/lost-cabin-wy-aethel-etc-dc-409",
+      "name": "ETC DC OpCo / Aethel Energy '$66B' AI data center campus — Lost Cabin (Fremont County)",
+      "operator": "ETC DC OpCo LLC (Aethel Energy)",
+      "lat": 43.28672,
+      "lng": -107.63276,
+      "city": "Lost Cabin",
+      "state": "WY",
+      "status": "under_construction",
+      "capacity_mw": 500,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "A small data center nearing completion about 3 miles northeast of Lysite in unincorporated Fremont County, Wyoming — on the former Contango/Lost Cabin gas-field assets that Aethel Energy acquired in 2025 — is reported to be phase one of a much larger AI campus with a potential cost of ~$66 billion. The permit applicant is ETC DC OpCo LLC; its Wyoming DEQ filing sought eight gas-fired emergency generator engines (public comment closed Sept 14, 2026), and county officials say the full plan could involve several buildings phased as separate campuses with roughly 500 MW of on-site natural-gas generation. Inc.com reported on Oct 20, 2026 that public filings tie the LLC to venture firm General Catalyst (its general counsel signed the Delaware, Texas and Wyoming registrations in June) and to Aethel Energy, a startup founded by former Palantir employees; earlier local coverage had linked the entity to Related Digital. Fremont County has no zoning outside municipal boundaries and learned of the project through a courtesy notice; a project this size would likely need Industrial Siting Council approval. Capacity is the reported on-site generation, not a confirmed IT load; coordinates are the Lost Cabin locality (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.inc.com/sam-blum/mysterious-66-billion-wyoming-data-center-project-appears-backed-by-general-catalyst-powered-by-ex-palantir-energy-startup-aethel-energy/91420857",
+        "https://cowboystatedaily.com/2026/10/08/mind-boggling-fremont-county-coming-to-grips-with-66b-data-center-project/",
+        "https://cowboystatedaily.com/2026/08/19/plan-for-small-data-center-in-fremont-county-shines-light-on-permissive-zoning/",
+        "https://wyofile.com/fremont-county-data-center-part-of-larger-66b-plan/"
+      ]
+    },
+    {
+      "id": "curated/news/spartanburg-sc-lighthouse-jones-road-410",
+      "name": "LightHouse Data Centers AI campus (former Greenidge bitcoin-mining site, 300 Jones Road) — Spartanburg County",
+      "operator": "LightHouse Data Centers (Lightstone Group affiliate)",
+      "lat": 35.01881,
+      "lng": -81.88604,
+      "city": "Spartanburg County",
+      "state": "SC",
+      "status": "planned",
+      "capacity_mw": 60,
+      "operator_type": "colocation",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "LightHouse Data Centers (the data center platform of The Lightstone Group) plans a new AI data center to replace the Greenidge Generation bitcoin-mining facility at 300 Jones Road in Spartanburg County, SC (Post and Courier, Oct 13, 2026). Affiliates of Lightstone/LightHouse bought the ~152-acre site and its rights to 60 MW of electrical service from Greenidge in late 2025 for about $18M after an earlier buyer (Data Journey) forfeited its deposit; trackers describe an AI-ready facility fast-tracked for a September 2026 delivery, but local coverage in March 2026 said residents and county officials were unaware of the plans, and the county's data center moratorium was triggered by a land-development permit application for this site. Status conflicts across trackers (planned / uncertain / cancelled); capacity reflects the 60 MW of secured power rights, not an announced build size. Separate from the NorthMark/Valara campus and the withdrawn TigerDC Project Spero. Coordinates geocoded from the street address.",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLU1OamN1dUZsS3ptQ1NCbjVwbjdRRlhicEdwdEQzOTkyU1ctd01Ta2N5cThFd2RpR1pZdVRvWlBxMWFJcFpvOEZfc280bmF5dTF4YVJCN29FajB3RHlib09LM21EZjUxb1hHRHFzT2o2X2xqYnVBNlRRYTdpZXpKcDZYMUlYWExnYmEzblhYeVRtSnBya1JRblkzWGVYZTRfYm5LUjNDLUcxR21fcEYzblZPcE5XQ0JiZmdDeTV4eDB0TjdlQzdEUEFKb1RBV1ZJVWIxVmZJZw?oc=5",
+        "https://www.foxcarolina.com/2026/03/05/is-another-data-center-coming-spartanburg-county-documents-point-yes",
+        "https://baxtel.com/data-center/lighthouse-spartanburg-sc",
+        "https://www.datacenterdynamics.com/en/news/lighthouse-data-centers-launches-plans-2gw-pipeline/"
+      ]
+    },
+    {
+      "id": "curated/news/fayetteville-nc-dunn-road-ess-411",
+      "name": "Energy Storage Solutions 'NetZero' data center campus — Dunn Road, Fayetteville (Cumberland County)",
+      "operator": "Energy Storage Solutions LLC",
+      "lat": 35.04806,
+      "lng": -78.85564,
+      "city": "Fayetteville",
+      "state": "NC",
+      "status": "planned",
+      "capacity_mw": 300,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "Energy Storage Solutions LLC of Rocky Mount, NC has floated a ~300 MW data center on 50 acres of agricultural land along Dunn Road on the eastern edge of Fayetteville; the company's brochure values it at $6.4 billion (CityView; ABC11). A listing describes the 'Fayetteville NetZero Campus' as a 300 MW battery-storage system paired with four 25 MW AI data centers, so the IT load may be well under the headline 300 MW. The parcel falls under Cumberland County rules unless the owner seeks annexation. The proposal has driven Fayetteville's year-long fight over data center rules: the council paused a draft ordinance in April 2026, voted 7–3 in August to postpone regulations to late October, and on Oct 19, 2026 — a meeting ABC11 described as a council divided over the proposed data center — directed staff to draft a data center moratorium ordinance with further public hearings to be scheduled. No rezoning or site-plan approval has been reported. Coordinates geocoded to Dunn Road (approximate).",
+      "website": null,
+      "sources": [
+        "https://abc11.com/post/fayetteville-city-council-divided-proposed-data-center-schedules-hearings/19956555/",
+        "https://www.cityviewnc.com/stories/residents-push-for-clarity-as-data-centers-consider-fayetteville/",
+        "https://www.cbs17.com/news/local-news/cumberland-county-news/fayetteville-city-council-votes-to-draft-data-center-moratorium-ordinance/",
+        "https://www.cityviewnc.com/stories/fayetteville-punts-data-center-regulations-to-late-october/",
+        "https://www.datacentermap.com/usa/north-carolina/fayetteville/fayetteville-netzero-campus"
+      ]
+    },
+    {
+      "id": "curated/news/fayetteville-nc-custer-avenue-terra-nexus-412",
+      "name": "Terra Nexus Ventures data center — Custer Avenue, Fayetteville (Cumberland County)",
+      "operator": "Terra Nexus Ventures",
+      "lat": 35.10069,
+      "lng": -78.83068,
+      "city": "Fayetteville",
+      "state": "NC",
+      "status": "planned",
+      "capacity_mw": 200,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Charlotte private-equity real estate firm Terra Nexus Ventures submitted plans to the City of Fayetteville for a 200 MW data center on 180 acres on Custer Avenue, near the Fayetteville Public Works Commission's electrical generation plant and the town of Eastover (CityView, Jan 2026). It is one of two proposals (with the Dunn Road campus) behind Fayetteville's contested data center ordinance; on Oct 19, 2026 the council directed staff to draft a moratorium ordinance and scheduled further hearings. No approval has been reported; early-stage. Coordinates geocoded to Custer Avenue (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.cityviewnc.com/stories/residents-push-for-clarity-as-data-centers-consider-fayetteville/",
+        "https://www.cbs17.com/news/local-news/cumberland-county-news/fayetteville-city-council-votes-to-draft-data-center-moratorium-ordinance/",
+        "https://morethanjustparks.com/data-center-tracker/terra-nexus-custer-avenue-data-center-fayetteville-nc--c8e331b4-bd75-4396-a381-28760ed23f0b"
       ]
     }
   ]

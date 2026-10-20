@@ -59,6 +59,10 @@
     "lat": 29.76329,
     "lng": -97.99056
   },
+  "300 jones road, spartanburg county, sc": {
+    "lat": 35.01881,
+    "lng": -81.88604
+  },
   "301 virginia street, seattle, wa": {
     "lat": 47.61235,
     "lng": -122.34043
@@ -522,6 +526,10 @@
     "lat": 33.5966,
     "lng": -83.85987
   },
+  "custer avenue, fayetteville, cumberland county, nc": {
+    "lat": 35.10069,
+    "lng": -78.83068
+  },
   "daleville, va": {
     "lat": 37.40934,
     "lng": -79.92048
@@ -590,6 +598,10 @@
   "dumas, tx": {
     "lat": 35.86148,
     "lng": -101.97137
+  },
+  "dunn road, fayetteville, cumberland county, nc": {
+    "lat": 35.04806,
+    "lng": -78.85564
   },
   "durham, nc": {
     "lat": 35.99665,
@@ -1052,6 +1064,10 @@
   "little rock, ar": {
     "lat": 34.74651,
     "lng": -92.28963
+  },
+  "lost cabin, fremont county, wy": {
+    "lat": 43.28672,
+    "lng": -107.63276
   },
   "louisville, ky": {
     "lat": 38.25424,
@@ -1825,6 +1841,10 @@
   "walla walla county, wa": {
     "lat": 46.20552,
     "lng": -118.51743
+  },
+  "walls, desoto county, ms": {
+    "lat": 34.95787,
+    "lng": -90.15176
   },
   "walnut cove, stokes county, nc": {
     "lat": 36.29541,
