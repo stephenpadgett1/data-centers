@@ -67,6 +67,15 @@
     "lat": 47.61235,
     "lng": -122.34043
   },
+  "303 mason road, lancaster, tx": null,
+  "303 mason road, wilmer, tx": {
+    "lat": 32.58023,
+    "lng": -96.68844
+  },
+  "31800 w 196th st, edgerton, ks": {
+    "lat": 38.77374,
+    "lng": -94.95364
+  },
   "3500 west county road 0 north, frankfort, in": null,
   "382 earl callahan road, cedar creek, tx": null,
   "4301 pacific highway, san diego, ca": {
@@ -74,6 +83,10 @@
     "lng": -117.19825
   },
   "50 northwest point boulevard, elk grove village, il": null,
+  "501 west belt line road, wilmer, tx": {
+    "lat": 32.58723,
+    "lng": -96.70546
+  },
   "52 locke road, concord, nh": {
     "lat": 43.23988,
     "lng": -71.54229
@@ -111,6 +124,10 @@
   "7500 geoint drive, springfield, va": {
     "lat": 38.75353,
     "lng": -77.19659
+  },
+  "782 west belt line road, wilmer, tx": {
+    "lat": 32.58723,
+    "lng": -96.70546
   },
   "7980 quantum drive, vienna, va": null,
   "799 south pearl street, albany, ny": {
@@ -624,6 +641,10 @@
   "eastport, me": {
     "lat": 44.90504,
     "lng": -66.98464
+  },
+  "edgerton, johnson county, ks": {
+    "lat": 38.76473,
+    "lng": -95.00802
   },
   "edsall road, alexandria, va": {
     "lat": 38.80771,

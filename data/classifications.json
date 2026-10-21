@@ -1,4 +1,22 @@
 {
+  "osm/way/1570250230": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "mixed",
+    "confidence": "medium",
+    "summary": "A ~308-acre OSM landuse=construction polygon at 782 West Belt Line Road, Wilmer (southern Dallas County), TX, named 'DFW2-DC1 Project' — matching the building naming of QTS's DFW2 hyperscale-leasing campus on Mason Road in Wilmer (DC1, ~414k sq ft, filed Sept 2024 for a late-2025 completion; DC2–DC7 of 363k–560k sq ft filed since, DC7 on Sunrise Road in Lancaster). The way also carries Stream Data Centers' website tag: Stream's three-building, up-to-240 MW DFWC campus (501 W Belt Line Rd at Sunrise Road) adjoins the same block, so the polygon probably spans the QTS/Stream corridor; attributed to QTS by name. OSM tags it as under construction, but the pipeline derives 'operational' from landuse=construction (known derive_status gap).",
+    "source": "claude",
+    "classified_on": "2026-10-21"
+  },
+  "osm/way/1570250215": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "mixed",
+    "confidence": "low",
+    "summary": "A ~97-acre, coordinate-only OSM landuse=construction polygon (32.581,-96.733) on the Belt Line Road corridor between Lancaster and Wilmer in southern Dallas County, TX, mapped in the same edit as the QTS/Stream 'DFW2-DC1 Project' polygon 4 km east. The size and location match Stack Infrastructure's DFW02 campus — listed as ~102 acres near East Belt Line Road in Lancaster, six buildings totalling ~1.54M sq ft with a dedicated Oncor substation, planned for 2027 — so it is attributed to Stack by proximity and acreage, unconfirmed. OSM tags it as under construction, but the pipeline derives 'operational' from landuse=construction (known derive_status gap).",
+    "source": "claude",
+    "classified_on": "2026-10-21"
+  },
   "osm/way/1450422488": {
     "operator_type": "crypto",
     "purpose": "purpose_built",
