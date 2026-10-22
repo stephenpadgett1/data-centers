@@ -82,6 +82,10 @@
     "lat": 32.74782,
     "lng": -117.19825
   },
+  "5 cut street, alton, il": {
+    "lat": 38.88355,
+    "lng": -90.14224
+  },
   "50 northwest point boulevard, elk grove village, il": null,
   "501 west belt line road, wilmer, tx": {
     "lat": 32.58723,
@@ -119,6 +123,10 @@
   "7400 infantry ridge road, manassas, va": {
     "lat": 38.8034,
     "lng": -77.51058
+  },
+  "745 w new circle rd, lexington, ky": {
+    "lat": 38.07475,
+    "lng": -84.48762
   },
   "750 lauderdale memorial highway, cleveland, tn": null,
   "7500 geoint drive, springfield, va": {
@@ -1086,6 +1094,10 @@
     "lat": 34.74651,
     "lng": -92.28963
   },
+  "lordstown, trumbull county, oh": {
+    "lat": 41.16598,
+    "lng": -80.85743
+  },
   "lost cabin, fremont county, wy": {
     "lat": 43.28672,
     "lng": -107.63276
@@ -1654,6 +1666,10 @@
     "lng": -93.74778
   },
   "silver fox lane, indiantown, fl": null,
+  "silverton, briscoe county, tx": {
+    "lat": 34.47133,
+    "lng": -101.30465
+  },
   "skiatook, ok": {
     "lat": 36.36852,
     "lng": -96.00134

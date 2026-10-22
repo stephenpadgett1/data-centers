@@ -208,26 +208,6 @@
       ]
     },
     {
-      "id": "curated/news/broadview-mt-6",
-      "name": "Proposed AI data center — Broadview",
-      "operator": null,
-      "lat": 46.09773,
-      "lng": -108.8771,
-      "city": "Broadview",
-      "state": "MT",
-      "status": "planned",
-      "capacity_mw": null,
-      "operator_type": "unknown",
-      "purpose": "speculative",
-      "workload": "ai",
-      "confidence": "low",
-      "summary": "A proposed AI data center near Broadview, Montana that would use on-site natural gas for power. Early-stage proposal.",
-      "website": null,
-      "sources": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcG5SaFhtWmZ3WjZ1Y0RIeE5GNUk2OFVqc0pXYWp0ZjBYSHFMbXVxbHZwSVF5X01sRF9zQXVvWnA4d292bG9YVUVaMS11d2N6UHFmU1FvYVdsOUNKa1NJOWJhb0hfZmpNbGhPbmxEWjdUZXVDZThsODFYV0FvbWpuSUlZMzF0VmQ1dl91OVVPWEEzZUVwY2ZKLWVGcXFyME10aklxb2J3N2ZGdHd6RU93TlhPekdpQQ?oc=5"
-      ]
-    },
-    {
       "id": "curated/news/tonawanda-ny-8",
       "name": "Proposed $2B AI data center — Tonawanda",
       "operator": null,
@@ -928,17 +908,21 @@
       "lng": -86.95444,
       "city": "Bessemer",
       "state": "AL",
-      "status": "planned",
+      "status": "under_construction",
       "capacity_mw": 1200,
       "operator_type": "colocation",
       "purpose": "multi_tenant",
       "workload": "general",
       "confidence": "high",
-      "summary": "'Project Marvel' — a ~$14.5B, 18-building QTS campus on roughly 700 acres of former timberland near Bessemer (Jefferson County), AL, approved 5-2 by the Bessemer City Council amid fierce opposition after the developer's identity had been withheld since the project first surfaced in March 2025. QTS publicly identified itself as the company behind it on July 2, 2026. A later rezoning request for about 900 more acres would take the site to ~1,600 acres and up to ~1.2 GW across 18 buildings, on a roughly seven-year build. Alabama Power's filed service contract for the campus redacts nearly every major business term — project size, pricing, contract length, financial guarantees — which has driven a statewide push (July 2026) for more oversight of large data center power deals.",
+      "summary": "'Project Marvel' — a ~$14.5B, 18-building QTS campus on roughly 700 acres of former timberland near Bessemer (Jefferson County), AL, approved 5-2 by the Bessemer City Council amid fierce opposition after the developer's identity had been withheld since the project first surfaced in March 2025. QTS publicly identified itself as the company behind it on July 2, 2026. A later rezoning request for about 900 more acres would take the site to ~1,600 acres and up to ~1.2 GW across 18 buildings, on a roughly seven-year build. Alabama Power's filed service contract for the campus redacts nearly every major business term — project size, pricing, contract length, financial guarantees — which has driven a statewide push (July 2026) for more oversight of large data center power deals. A resident lawsuit over the zoning decision was dismissed by agreement in June 2026, and site clearing was under way by October 2026 under permits issued by the city. Newly elected Mayor Louise Alexander (who won the 2026 runoff pledging to review the project's contracts) said the city sent QTS a cease letter on Oct 19, 2026 asking it to pause work while her administration reviews the notice, procedures and documentation behind the approvals; clearing continued, residents of the Rock Mountain Lake community (outside city limits) packed the Oct 20 council meeting urging leaders to weigh impacts beyond the city, and on Oct 21 QTS pushed back, saying construction is proceeding under valid city permits, and postponed a meeting with the mayor. Status set to under_construction on the basis of permitted site work (Oct 22, 2026).",
       "website": null,
       "sources": [
         "https://www.datacenterdynamics.com/en/news/14bn-project-marvel-data-center-approved-by-bessemer-city-council-amidst-fierce-opposition/",
         "https://abc3340.com/news/local/qts-data-centers-behind-bessemer-project-marvel-plans",
+        "https://www.wvtm13.com/article/bessemer-data-center-dispute-qts-mayor-meeting/74208281",
+        "https://www.wvtm13.com/article/bessemer-cease-letter-qts-data-center-mayor/74197104",
+        "https://www.wvtm13.com/article/bessemer-lawsuit-over-zoning-decision-for-data-center-dismissed/71740823",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbmU4SXpJOHdDRUpYZk9laVBhaEczLXB0SGIwa3VUcjRKYXAxU0JvNXA1MFB2V2RKZHVqaGJlRWNXcmFWbldhM2lKRFZYN2pBa1c3dHh0UUNUOWpMQ1BiUXhjSlBxNG04WVlUNDJZc0QtZUNBb1p5ZkFydTBhYW1nLTJUZEYtU3lPQkxQcXk3ZlY1UQ?oc=5",
         "https://www.wbrc.com/2026/07/02/qts-confirms-plans-proposed-data-center-campus-bessemer/",
         "https://www.wbrc.com/2026/07/30/public-can-read-alabama-powers-data-center-contract-just-not-parts-that-could-affect-bill/",
         "https://insideclimatenews.org/news/11052025/bessemer-alabama-proposed-data-center/"
@@ -2657,10 +2641,14 @@
       "purpose": "multi_tenant",
       "workload": "mixed",
       "confidence": "low",
-      "summary": "Big Sky Campus — a ~5,100-acre, ~1 GW data center and on-site power generation development in Yellowstone County, Montana (about 3 miles south of Broadview and ~30 miles north of Billings), led by Quantica Infrastructure's EnCap-backed Big Sky Digital Infrastructure platform. In June 2026 Quantica signed a labor MOU with the Southeastern Montana Building and Construction Trades Council for union construction. Early-stage; coordinates approximate.",
+      "summary": "Big Sky Campus — a ~5,100-acre, ~1 GW data center and on-site power generation development in Yellowstone County, Montana (about 3 miles south of Broadview and ~30 miles north of Billings), led by Quantica Infrastructure's EnCap-backed Big Sky Digital Infrastructure platform. NorthWestern Energy has signed a letter of intent to supply up to 1,000 MW by 2031, and early coverage described on-site natural-gas generation. In June 2026 Quantica signed a labor MOU with the Southeastern Montana Building and Construction Trades Council for union construction. Opposition has grown through 2026 (resident group Just One Montanan; a county ballot initiative that would have required voter approval for data centers missed the ballot after the signature deadline changed), and residents have packed county commission meetings. As of Oct 20, 2026 (KBHB) the Montana DEQ was taking public comment through Oct 29 on a proposed ~4,500-ft well into the Madison aquifer for the campus, which is expected to use ~150,000 gallons/day during construction and ~20,000 gallons/day in operation; Montana Conservation Voters is calling for a moratorium until the 2027 Legislature sets data center rules. (An earlier vague 'proposed AI data center near Broadview' row harvested from a Google News headline was merged into this entry on Oct 22, 2026 — same ~5,100-acre site, same on-site generation.) Early-stage; coordinates approximate.",
       "website": "https://bigskydigitalinfra.com/",
       "sources": [
         "https://www.datacenterdynamics.com/en/news/encap-backed-quantica-details-plans-for-1gw-campus-in-montana/",
+        "https://kbhbradio.com/push-back-on-proposed-data-center-in-eastern-montana/",
+        "https://www.kulr8.com/news/proposed-5-000-acre-ai-data-center-near-broadview-raises-questions-from-residents/article_18781d68-ebc4-4d32-845c-38fe62de9e9c.html",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTVU5NDY1OV8wRW1pT21pYVkwR0hEV1hyZDdXM2hvakJtSFhJUVh6dk5ad2xfQ0VMY1d2Rkw4SWs0U1FDMk5XMHl2S0p3REZWYUVwc1F2dGxZRl85N01Qdm56X2lVRmdpZ0cySjZocHlWbW9QMXNteU1SRmp2WllDRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcG5SaFhtWmZ3WjZ1Y0RIeE5GNUk2OFVqc0pXYWp0ZjBYSHFMbXVxbHZwSVF5X01sRF9zQXVvWnA4d292bG9YVUVaMS11d2N6UHFmU1FvYVdsOUNKa1NJOWJhb0hfZmpNbGhPbmxEWjdUZXVDZThsODFYV0FvbWpuSUlZMzF0VmQ1dl91OVVPWEEzZUVwY2ZKLWVGcXFyME10aklxb2J3N2ZGdHd6RU93TlhPekdpQQ?oc=5",
         "https://datacenterpost.com/union-partnership-powers-the-big-sky-campus-quantica-and-montana-trades-council-forge-labor-framework/"
       ]
     },
@@ -4009,9 +3997,13 @@
       "purpose": "multi_tenant",
       "workload": "mixed",
       "confidence": "low",
-      "summary": "A colocation data center / 'tech campus' proposed in Fairfield, Alabama (Birmingham metro) by Missouri-based AI infrastructure company Patmos. At a packed Aug 12, 2026 town hall Patmos revealed the site — the former Walmart Supercenter, vacant for about a decade — described a ~20 MW AI-oriented colocation facility, and said it hopes to break ground as soon as September 2026 (~50 permanent jobs, ~120 construction workers). Residents raised concerns about health risks, utility bills and community benefit. Distinct from the Nebius Oxmoor Valley and QTS Bessemer projects nearby.",
+      "summary": "A colocation data center / 'tech campus' proposed in Fairfield, Alabama (Birmingham metro) by Missouri-based AI infrastructure company Patmos. At a packed Aug 12, 2026 town hall Patmos revealed the site — the former Walmart Supercenter, vacant for about a decade — described a ~20 MW AI-oriented colocation facility, and said it hopes to break ground as soon as September 2026 (~50 permanent jobs, ~120 construction workers). Residents raised concerns about health risks, utility bills and community benefit. Patmos later described an initial ~20 MW load rising to ~45 MW by 2028, with the company paying the upfront cost of the Alabama Power upgrades (which Alabama Power says it can serve without affecting residents); Mayor Herman Carnes Jr. toured Patmos's Kansas City campus in Sept 2026. The council passed a temporary moratorium on new data center proposals that does not apply to Patmos, and on Oct 20, 2026 (WBRC) leaders discussed adopting a C-PACE private-financing program under a new state law — the mayor and Patmos both stressed the city would not borrow, lend or guarantee anything for the data center — while the Fairfield Environmental Justice Alliance protested outside city hall demanding more transparency. No council vote approving the project had been reported as of Oct 22, 2026. Distinct from the Nebius Oxmoor Valley and QTS Bessemer projects nearby.",
       "website": null,
       "sources": [
+        "https://www.wbrc.com/2026/10/20/fairfield-leaders-discuss-c-pace-financing-tool-that-could-help-businesses-proposed-data-center/",
+        "https://www.wbrc.com/2026/09/11/fairfield-mayor-visits-patmos-campus-kansas-city-company-eyes-city-possible-data-center-development/",
+        "https://abc3340.com/news/local/jobs-power-and-water-fairfield-presses-data-center-developers",
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdHhGeV9iNFFuRE56T2t4RExCTjhua0tmSU0tZWZvNHdaakkwcEszak9ZS3pIZm1pYnVSdGNLNUNTUVlWQUFoMWJyd0hMN3BCeW1MMTRTTTdzNUd2ZWZhZlEzcnJHS2FVS0ZKQ3cyMjRxVGhBa2htYTdxUlBIVlNhc2dyMWFKemFTWk9jcHRjUlE5dHZSdnRBUjl3Skt3bXpsV0YtaXZ2eTREQ3NqaWFFbUoycVdueDBXcGF0UmY0ekJzWUhDb2g00gHbAUFVX3lxTE4tME0waGNubDRBYUY0M3hWaEdpamdCWHNoR1pQYUU0ZFVpb2UzdzRBZVphQUkxaEJiaGs5ZjhLY1hNUVVPdjlteUNJdGJxcl9Hb2RCcnhUMHVGVjctckw2cnhuZWdpNkQ2aFFEX20tbGVTdnJ6Y0dVeG8wbndVc0NVeFMyUE11TThZQ1J",
         "https://www.wbrc.com/2026/08/13/hundreds-pack-fairfield-town-hall-over-proposed-data-center-inside-former-walmart/",
         "https://www.wbhm.org/local-news/2026-08-14/new-data-center-plans-to-move-quickly-in-fairfield-residents-have-questions",
         "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcU5PSjVCUzFKQy0tVC1wcXhSRlhPYmlocER4RmdqYUQ2NXdMNkl4bE9VUkJiVktmT0tWbnhuR3dsZFB6TXRCaGl2dVpsdVRTbmVRZVVNNVBIR0UzSEl1NXktVU9HTl9DdW9RSkJ1aVJZOVE3ZDV4cS11aVU0S2hqU1ZEZU5QNEJuMG53OW45a05zWUtqb1plem1SaVM5WldwMHRlS1VSZDdnODk5dl9zNktqbzd5RUJrZDhERERLNmpBY2s3VWhVR0dB?oc=5",
@@ -5596,7 +5588,7 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A two-story, ~120 MW data center with a ~65,000 sq ft footprint proposed at 2184 Industrial Drive, a six-acre former Crowder Service Center site in the LVIP I industrial park adjacent to Route 22 in Bethlehem, using closed-loop cooling. The development group pairs Lehigh Valley firms Boyle Construction and Paxos with Newark, DE data-center developer Tensor IQ, which touts the 'double-decker' design. Advanced by the city planning commission in late Aug 2026; a Bethlehem City Council public hearing is set for Oct 6, 2026 with a first reading and vote that night and a second vote at the following meeting on Oct 20, after which planning/zoning, engineering, water/sewer and Lehigh Valley Planning Commission reviews follow. The city is separately drafting a data center ordinance (defining 'data center' and allowing it as a special exception in the Industrial district), but this project would be grandfathered under the earlier rules. In Sept 2026 West Bethlehem residents raised concerns about power and water demand, utility costs, waterways and air quality. No report of the Oct 6 hearing/first-reading outcome or of the Oct 20 second vote had surfaced as of Oct 20, 2026 (checked Oct 19 and Oct 20). Coordinates approximate (Bethlehem centroid).",
+      "summary": "A two-story, ~120 MW data center with a ~65,000 sq ft footprint proposed at 2184 Industrial Drive, a six-acre former Crowder Service Center site in the LVIP I industrial park adjacent to Route 22 in Bethlehem, using closed-loop cooling. The development group pairs Lehigh Valley firms Boyle Construction and Paxos with Newark, DE data-center developer Tensor IQ, which touts the 'double-decker' design. Advanced by the city planning commission in late Aug 2026; a Bethlehem City Council public hearing is set for Oct 6, 2026 with a first reading and vote that night and a second vote at the following meeting on Oct 20, after which planning/zoning, engineering, water/sewer and Lehigh Valley Planning Commission reviews follow. The city is separately drafting a data center ordinance (defining 'data center' and allowing it as a special exception in the Industrial district), but this project would be grandfathered under the earlier rules. In Sept 2026 West Bethlehem residents raised concerns about power and water demand, utility costs, waterways and air quality. No report of the Oct 6 hearing/first-reading outcome or of the Oct 20 second vote had surfaced as of Oct 22, 2026 (checked Oct 19, 20 and 22; WFMZ's coverage confirms only that council adopted the data center zoning amendments and that this plan, filed Aug 13, is being reviewed under the previous rules). Coordinates approximate (Bethlehem centroid).",
       "website": null,
       "sources": [
         "https://www.wfmz.com/business/developers-tout-industry-changing-double-decker-data-center-proposed-for-bethlehem/article_a646309b-3fc4-46e0-b374-fd4149a305c1.html",
@@ -6254,16 +6246,21 @@
       "lng": -89.82288,
       "city": "Wisconsin Rapids",
       "state": "WI",
-      "status": "planned",
+      "status": "unknown",
       "capacity_mw": null,
       "operator_type": "unknown",
       "workload": "general",
       "purpose": "speculative",
       "confidence": "low",
-      "summary": "A phased data center campus proposed by industrial developer PNK Group USA (with PCH WI Holdings LLC) on ~209 acres of the former paper/pulp mill at 950 Fourth Avenue N in Wisconsin Rapids (Wood County), WI — the north side of the mill property, where the pulp mill was demolished. The April 2026 conditional-use application describes purpose-built data center buildings totaling ~670,000 sq ft (about 1.2M sq ft of total construction). The project faces organized local opposition over environmental impacts and over PNK's Russian origins (the brand operated in Russia from ~2003 and says it withdrew in 2024; its owner faces fraud and racketeering suits in Pennsylvania and Utah). No tenant, power capacity or timeline disclosed. Coordinates are the city centroid (approximate — the mill is just north of downtown).",
+      "summary": "A phased data center campus proposed by industrial developer PNK Group USA (with PCH WI Holdings LLC) on ~209 acres of the former paper/pulp mill at 950 Fourth Avenue N in Wisconsin Rapids (Wood County), WI — the north side of the mill property, where the pulp mill was demolished. The April 2026 conditional-use application describes purpose-built data center buildings totaling ~670,000 sq ft (about 1.2M sq ft of total construction). The project faces organized local opposition over environmental impacts and over PNK's Russian origins (the brand operated in Russia from ~2003 and says it withdrew in 2024; its owner faces fraud and racketeering suits in Pennsylvania and Utah). No tenant, power capacity or timeline disclosed. On Sept 16, 2026 the city Plan Commission voted 7–0 to recommend denial of the conditional use permit (applicant listed as DC Rapids LLC), with staff citing 33 shortcomings including missing electric-utility approval, employment/shift projections, building orientation and construction-traffic details; on Oct 9, 2026 the city adopted a one-year data center moratorium (extendable to 18 months); and on Oct 20, 2026 the Common Council voted 7–0 to deny the permit after a months-long fight. PNK says it 'remains committed to working constructively with the city' and could reapply once the moratorium lifts; no reapplication or appeal had been reported as of Oct 22, 2026. Status set to unknown (permit denied, project not formally withdrawn). Coordinates are the city centroid (approximate — the mill is just north of downtown).",
       "website": "https://wisconsinrapids.pnk.group/",
       "sources": [
         "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRlo3Sl9xTTdTcWZjMTNUWUJKOXhmd3hSaDR0a3E0ay0tbXNPVWRxMU9yTXpBRUhGdW5rci1xTlJpOVU3V01HaENGTU9fS1VoVXBOV1RPOTAzR3A2SmhjVFJmZzAwaGo0N21uSmliMTd3Y3U5akpmNW1DRnZtTXozSk9tQy1uNUNjNjg3UDdITXRKcEN1c19hYkRPWEZwSkhIX1dVeFlzeEs0dw?oc=5",
+        "https://wsau.com/2026/10/21/wisconsin-rapids-common-council-says-no-to-data-center-permit/",
+        "https://www.wsaw.com/2026/10/21/wisconsin-rapids-denies-data-center-permit-after-months-long-battle/",
+        "https://www.waow.com/news/wisconsin-rapids-data-center-denied-but-not-finished/article_290c8bd2-cb4b-43d8-92a3-861ece444ff3.html",
+        "https://wsau.com/2026/09/16/wisconsin-rapids-plan-commission-rejects-permit-for-data-center/",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXp0WmRNVG9aelRHZGxFclNTUGNvckltc1NFTG9pMFVYRVJvU1loWFV5ZHV0c3g1WS1PNG9ZRjlmU1RNVzBzQ3BsM0ljNTk3dlctc3Y4ajhNNmxPZ1ZuRFZVd3BsSFE1LUdSQjhReXVpcmtScFd0czRpOUlGaTN5T0RldGtHQkdrUy1UODFTWF9NMlJocWsweVlKRk1DMEFrZnfSAbYBQVVfeXFMTkVGZFZTalVfdkhrTUhzSGRsTjNWSzdZOEF2VXZmSmNMV0JWdUNxZkoycjIzcExxd2NnRWlvWXd3Q2F3VVViUzlQZlVGU2RiWC1LX1E1X1E4NG9WM3VFNXRhbUMxRFpXaWhmZjJaanp4QXc4a1JmSDJHQjZmZlNOal91NGctN2hsekx4dE1lQ0FMZTVqZy1HN1pKWnYybk9KeTVBS0VuSjNOZTE0OEFwV3h",
         "https://wisconsinwatch.org/2026/08/wisconsin-rapids-data-center-objections-developers-russian-connections/",
         "https://wausaupilotandreview.com/2026/05/17/who-is-the-developer-of-the-proposed-wisconsin-rapids-data-center/"
       ]
@@ -6973,7 +6970,7 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A small 'micro data center' proposed at 52 Locke Road, a blighted property in Concord, NH. Concord-based Northpoint Engineering LLC has applied for major site plan and architectural design review for a single-story 136' x 60' building containing a 6,660 sq ft data center, a 900 sq ft security office and a 600 sq ft caretaker apartment, plus pads for seven dry cooler units and four backup generators. The planning board scheduled an Oct 21, 2026 public hearing and city staff recommended finding that the project does not meet the development-of-regional-impact threshold; residents have objected. End operator not disclosed. Statewide context: Gov. Kelly Ayotte has said she would back a multiyear moratorium on new New Hampshire data centers from July 2027. Coordinates are the site address.",
+      "summary": "A small 'micro data center' proposed at 52 Locke Road, a blighted property in Concord, NH. Concord-based Northpoint Engineering LLC has applied for major site plan and architectural design review for a single-story 136' x 60' building containing a 6,660 sq ft data center, a 900 sq ft security office and a 600 sq ft caretaker apartment, plus pads for seven dry cooler units and four backup generators. The planning board scheduled an Oct 21, 2026 public hearing and city staff recommended finding that the project does not meet the development-of-regional-impact threshold; residents have objected. No report of the hearing's outcome had surfaced as of Oct 22, 2026. End operator not disclosed. Statewide context: Gov. Kelly Ayotte has said she would back a multiyear moratorium on new New Hampshire data centers from July 2027. Coordinates are the site address.",
       "website": null,
       "sources": [
         "https://www.concordmonitor.com/2026/09/17/citizens-oppose-new-concord-datacenter/",
@@ -8276,13 +8273,17 @@
       "purpose": "multi_tenant",
       "workload": "ai",
       "confidence": "low",
-      "summary": "TECfusions closed on Dec 2, 2024 on the ~1,395-acre former Alcoa Technical Center (Alcoa R&D campus) in Upper Burrell Township, Westmoreland County, northeast of Pittsburgh, to redevelop it as 'Keystone Connect', an adaptive-reuse data center campus using ~500,000 sq ft of existing buildings. The company says ~12 MW is immediately available and targets 3 GW over six years (final phase 2031) with on-site natural-gas generation for dual utility/microgrid capability, subject to local, state and federal permits; it received a $2M state grant. Upper Burrell approved a 180-day moratorium on new data center applications in 2026 while it drafts an ordinance — work in Building J may continue but other buildings cannot be used for data center operations until the ordinance is adopted — and community groups have pushed back (July 2026). capacity_mw is the stated long-term target, not built capacity. Coordinates are the Alcoa Technical Center geocode (approximate).",
+      "summary": "TECfusions closed on Dec 2, 2024 on the ~1,395-acre former Alcoa Technical Center (Alcoa R&D campus) in Upper Burrell Township, Westmoreland County, northeast of Pittsburgh, to redevelop it as 'Keystone Connect', an adaptive-reuse data center campus using ~500,000 sq ft of existing buildings. The company says ~12 MW is immediately available and targets 3 GW over six years (final phase 2031) with on-site natural-gas generation for dual utility/microgrid capability, subject to local, state and federal permits; it received a $2M state grant. Upper Burrell approved a 180-day moratorium on new data center applications in 2026 while it drafts an ordinance — work in Building J may continue but other buildings cannot be used for data center operations until the ordinance is adopted — and community groups have pushed back (July 2026). Despite the May 2026 moratorium the supervisors approved a land development plan for TECfusions, and residents (Protect PT; co-plaintiffs in a lawsuit against the board) have complained of poor transparency — including a substantially rewritten draft ordinance that appeared after the Aug 18, 2026 planning commission meeting was cancelled (dropping, per Protect PT, an earlier requirement that TECfusions build its own power plant) and that proposes industrial-zone siting with a 1,000-ft residential buffer. On Oct 20, 2026 the township Planning Commission recommended the proposed data center ordinance (TribLIVE); the Board of Supervisors must still adopt it, with the moratorium due to expire in November 2026. capacity_mw is the stated long-term target, not built capacity. Coordinates are the Alcoa Technical Center geocode (approximate).",
       "website": null,
       "sources": [
         "https://datacenterdynamics.com/en/news/tecfusions-acquires-former-manufacturing-site-outside-pittsburgh-pennsylvania-for-3gw-data-center-site",
         "https://www.wpxi.com/news/local/tecfusions-buys-former-alcoa-research-facility-data-center-campus/2EWEPOPRMNCJTGS5XABVT7UPUM/",
         "https://pennbizreport.com/?p=30016",
-        "https://hoodline.com/2026/07/westmoreland-residents-push-back-as-data-center-fight-heats-up/"
+        "https://hoodline.com/2026/07/westmoreland-residents-push-back-as-data-center-fight-heats-up/",
+        "https://www.publicsource.org/upper-burrell-data-center-transparency-backlash/",
+        "https://penncapital-star.com/energy-environment/upper-burrell-residents-decry-transparency-as-data-center-progresses-despite-moratorium-and-a-lawsuit/",
+        "https://www.protectpt.org/post/residents-are-furious-as-upper-burrellleaders-silently-publish-new-data-centers-ordinance",
+        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMlVMc1NncThjTVBBRVZhNC01TXBPX2pUYnpDMFdrZTdOYXFXZUFBLWxSTUpqWDR0YVBBWl9CdDhJWTZQNjlKUV9uakNBTk9GTTRUVmxNZS1RbmR3eWd6SW1OZXppNEhDZlFQRlVpMTRmalpzZjdJeXI3bU83NEh1OEhSbndySzI2NHpOMFRFSzFCWVo0dFBfZjI1ZTdyZS1HWWNTTTJ3d0otU0gzTWJaTHR0NEVLTEh6UGxDSkNLMF9fd3MyRTNEQXhYeHhSVlZVeUJzeTBEaGd5djBNNEhRTFcwWDQ4Zw?oc=5"
       ]
     },
     {
@@ -8326,12 +8327,15 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Minnesota-based Geronimo Power (formerly National Grid Renewables) has applied to Cass County for a conditional use permit for a data center it calls Harmony Energy Park in Harmony Township, near the Bison Substation north of Mapleton, west of Fargo. The company says the project would draw 540 MW at peak demand — roughly double Applied Digital's 280 MW Polaris Forge II campus near Harwood — supplied by new generation (a solar farm under construction next to the substation, wind, and potentially natural gas) with Otter Tail Power as the area utility; Minnkota Power's separately planned gas plant in Harmony Township is not being built for it. In early Sept 2026 the company had not yet filed; by late Sept/early Oct 2026 the CUP was on file, Harmony Township's board (chaired since Sept 22 by resident Dustin Burchill) faced questions over zoning changes already made, Casselton-area residents objected to covering prime farmland and raised noise, water and rate concerns, and Valley News Live reported on Oct 14, 2026 on residents learning more about the proposal. The conditional use permit, filed with Harmony Township on Sept 15, 2026, describes two main data center buildings on ~640 acres (a footprint similar to the Harwood campus) kept at least a mile from any home, closed-loop cooling with ~20,000 gallons/day peak water demand, a two-to-four-year construction period, and new generation under a large-load tariff that the North Dakota Public Service Commission is reviewing. The township board has been weighing a 24-month moratorium on data centers and utility-scale projects (a vote was expected in the week after Oct 14, with a board meeting set for Oct 20); Geronimo responded with a petition drive and pledged more than $140M in local financial incentives. No report of the moratorium vote had surfaced as of Oct 21, 2026. End user not named. capacity_mw is the stated peak power demand, not IT load. Coordinates are the Harmony Township geocode (approximate).",
+      "summary": "Minnesota-based Geronimo Power (formerly National Grid Renewables) has applied to Cass County for a conditional use permit for a data center it calls Harmony Energy Park in Harmony Township, near the Bison Substation north of Mapleton, west of Fargo. The company says the project would draw 540 MW at peak demand — roughly double Applied Digital's 280 MW Polaris Forge II campus near Harwood — supplied by new generation (a solar farm under construction next to the substation, wind, and potentially natural gas) with Otter Tail Power as the area utility; Minnkota Power's separately planned gas plant in Harmony Township is not being built for it. In early Sept 2026 the company had not yet filed; by late Sept/early Oct 2026 the CUP was on file, Harmony Township's board (chaired since Sept 22 by resident Dustin Burchill) faced questions over zoning changes already made, Casselton-area residents objected to covering prime farmland and raised noise, water and rate concerns, and Valley News Live reported on Oct 14, 2026 on residents learning more about the proposal. The conditional use permit, filed with Harmony Township on Sept 15, 2026, describes two main data center buildings on ~640 acres (a footprint similar to the Harwood campus) kept at least a mile from any home, closed-loop cooling with ~20,000 gallons/day peak water demand, a two-to-four-year construction period, and new generation under a large-load tariff that the North Dakota Public Service Commission is reviewing. The township board has been weighing a 24-month moratorium covering data centers, solar and wind facilities, battery storage, transmission lines and gas-fired generation; Geronimo responded with a petition drive, pledged more than $140M in local financial incentives, and its president called for more dialogue. The vote was moved from the Oct 20 regular meeting to a special meeting on Thursday Oct 22, 2026 (7 p.m.), and an attorney filed a complaint with the North Dakota Attorney General alleging the township violated open-meetings and notice rules for that vote. The outcome had not been reported when this entry was checked on Oct 22, 2026 (the meeting was that evening). End user not named. capacity_mw is the stated peak power demand, not IT load. Coordinates are the Harmony Township geocode (approximate).",
       "website": null,
       "sources": [
         "https://www.newsfromthestates.com/node/429906",
         "https://kfgo.com/?p=1363270",
         "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTjJkMXpBUFhiWnZJcGRleEpNRGVFOTA2ZXJFTWlZbWhGSmxtVVhKTXdoUzdlVU03UmFYakhyTkNFTjlLQmVoQ1AxSzRoa2JiNzdGeGttbXU0T3BJSVowMFh2UjlUNjM3OUpkWnFHTTdQM0hoUUZRclFpMmswMjhWQ1ZTcHNsTk9FM2RqN1RLRkhjNUx5Nm5zTXhoSVRjeG80bVRRN255bEItb1lUMjc3V3FEd2d3ajR3c09VRlVyTdIB0wFBVV95cUxQMWhjTFB3ZTd6dHdBVHduaUkwSHVDUnZMS0Jkei02ZzJQQ0dSaUVwb1h1MHRzb0FoblhBcU5vZ21iWVllVWFoYlJlczFQWGhzZXBJYkRCMzNTWGx3amRMLXlKR08yZjFWZ0d6YzlrNUFEQ3FZNTdfYzFmX2h3czJvNXdHM3gtYV9yRmd6ZF9aSm1GZ3o",
+        "https://www.valleynewslive.com/2026/10/22/geronimo-power-pushes-back-ahead-vote-harmony-township-development-moratorium/",
+        "https://www.inforum.com/news/north-dakota/harmony-township-board-to-consider-2-year-data-center-moratorium",
+        "https://www.kvrr.com/homepage/complaint-filed-with-attorney-general-against-harmony-township-over-data-center/article_a55e8b27-d495-418e-831b-2799f7ce3eea.html",
         "https://www.valleynewslive.com/2026/09/30/2nd-fargo-area-data-center-would-use-double-power-harwood-site/",
         "https://www.valleynewslive.com/2026/10/05/casselton-area-residents-question-data-center-location-prime-farmland/",
         "https://www.valleynewslive.com/2026/09/10/geronimo-power-eyes-possible-data-center-project-cass-county/",
@@ -8593,15 +8597,18 @@
       "city": "San Diego",
       "state": "CA",
       "status": "planned",
-      "capacity_mw": null,
+      "capacity_mw": 400,
       "operator_type": "unknown",
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "FOX 5 San Diego / KUSI reported on Oct 16–17, 2026 that plans for the Navy's ~70-acre NAVWAR Old Town Campus (4301 Pacific Highway at Naval Base Point Loma, beside I-5 and I-8 in Old Town San Diego) may shift from the long-planned mixed-use and housing redevelopment toward an AI data center. The Navy has been in exclusive negotiations with Manchester Financial Group and Edgemoor Infrastructure & Real Estate (selected as potential master developer in January 2026) to replace NAVWAR's World War II-era aircraft-factory headquarters and redevelop the rest of the site, with a draft EIS examining five alternatives. A third-party tracker lists a 'NAVWAR Old Town Data Center' by Manchester Financial Group at ~400 MW, status proposed, but that figure could not be confirmed against a primary source and the FOX 5 article text was not retrievable in this run. Highly speculative — no filed plan, capacity or tenant; coordinates are the Old Town Campus address.",
+      "summary": "FOX 5 San Diego / KUSI reported on Oct 16–17, 2026 that plans for the Navy's ~70-acre NAVWAR Old Town Campus (4301 Pacific Highway at Naval Base Point Loma, beside I-5 and I-8 in Old Town San Diego) may shift from the long-planned mixed-use and housing redevelopment toward an AI data center. The Navy has been in exclusive negotiations with Manchester Financial Group and Edgemoor Infrastructure & Real Estate (selected as potential master developer in January 2026) to replace NAVWAR's World War II-era aircraft-factory headquarters and redevelop the rest of the site, with a draft EIS examining five alternatives. Voice of San Diego, KPBS (Oct 16, 2026) and DCD (Oct 19) subsequently reported that Manchester Financial Group is seeking investment for a potential 400 MW data center on the ~70-acre site under the Navy's 99-year-lease structure (Manchester/Edgemoor were selected in 2024 to replace the command's headquarters in exchange for development rights). Because the land is federal the project would need no city permits and no congressional appropriation, so opposition has come from elected officials rather than regulators: Rep. Scott Peters said he opposes the concept (the site suits housing and neighborhood amenities; a data center belongs somewhere remote and industrial), and CBS 8 reported on Oct 22, 2026 that San Diego city leaders also oppose the 400 MW proposal. capacity_mw is the reported 400 MW target, not a filed figure. Highly speculative — no filed plan or tenant; coordinates are the Old Town Campus address.",
       "website": null,
       "sources": [
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGF3UmdScE9IWG16aGppTTRkOFZBTlJXVlAyY3lPbWhjVnc4N0U2TENlclcydmVlRlJ0RHdiMWxfREx4aVd5ZFhDU1lCSHc4c3dPV2ZhMFJFZndBLXpicWhaSS1FTktmNjVib2FVNEZfaXNPYkF0UnpvNS05UGhzMGFOXzYyS1VSVDEzMDhGeVhhczhjRVRYbzBB0gGfAUFVX3lxTE8wdXNUTW9qRWVCZDdxemgzWk12UmFIMUJpWFhUMEhwbjMxZlQwOVgtVHNqQ0RCNV9fb09mTzVSNXRpZjJxZW1BNDBPN1Rsek9ydVltM1h0Nzdkd2JrV1FoVzgwbkVnc19SalVoNm9senVCVVJzLV96MDdmM2EyUGJtQlRRYzhiVkphOVNZOERKcVVZbndfcWVJMHVaTzlKQQ?oc=5",
+        "https://www.kpbs.org/news/military/2026/10/16/san-diego-lawmakers-oppose-data-center-concept-at-navwar-campus",
+        "https://datacenterdynamics.com/en/news/400mw-data-center-eyed-at-old-navy-cyber-site-in-san-diego-california",
+        "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdmNpaTdLbE5Wa3RKMDdHSVdMZmxHcUExeHZMOFNkYlh4elBhZWxfbmJEZkhkem9OVVl0OVRPdUFfWTZUallOMllqOS1IRVhYV0tVbHB0bWozYjFqOVZFV2RhVXVwUjkweFAtbUJHcVdheUhmLVZhTXRxbkZUM2FnUHFyQlZQaktOUUtCLWFTblBHQ1hQcUlZTDVXd0RSUVBWSzRzV0M1YnhWVWJlMG0wSjBLYmVqQ05ESXZpdnozWXFYaTcxSHAwQ1lPZXRhSUFpWlkzOE1DRnZCaEliUUV1VGZ5STZ2UDdPQjFUTlV4ZUV6ZjRGZlc5dlJSRTUxZU5TNWhNYQ?oc=5",
         "https://morethanjustparks.com/data-center-tracker/navwar-old-town-data-center-manchester-financial-group-ca--20f32ad6-04c2-4458-a332-50c6dea6c241",
         "https://www.navwar.navy.mil/Media/Article/3690112/city-of-san-diego-fully-committed-to-redevelopment-of-navwars-headquarters"
       ]
@@ -8745,6 +8752,104 @@
         "https://ingrams.com/article/dubai-company-860m-data-center-edgerton-ks/",
         "https://www.kshb.com/news/local-news/kansas/johnson-county/data-center-proposal-rejected-in-edgerton-kansas-following-community-pushback",
         "https://edgertonks.org/?p=43291"
+      ]
+    },
+    {
+      "id": "curated/news/alton-il-alton-steel-terrawatt-414",
+      "name": "Proposed data center campus — former Alton Steel mill, 5 Cut Street, Alton (Madison County)",
+      "operator": "TerraWatt (prospective buyer/developer)",
+      "lat": 38.88355,
+      "lng": -90.14224,
+      "city": "Alton",
+      "state": "IL",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Alton Steel announced on Oct 21, 2026 that it is advancing a possible sale of its former ~381-acre electric-arc-furnace mill at 5 Cut Street in Alton, Illinois (Madison County, on the Mississippi north of St. Louis) to data center developer TerraWatt — reported by the Alton Telegraph, RiverBender, First Alert 4 and Spectrum News. The mill stopped operating in January 2026 and the company's board is overseeing a voluntary dissolution; it says a sale to TerraWatt is the strongest available option to repay creditors and return the site to productive use, pitching the existing on-site electrical substation and distribution system, a 5 MW solar field, industrial natural-gas service, on-site wastewater treatment and rail access. The deal remains subject to contingencies and approvals tied to TerraWatt's intended use; the companies have contacted the city but no permit or zoning application has been filed, and Alton officials say their review will weigh economic impact, water use, energy consumption, noise and environmental effects. No size, capacity or tenant has been disclosed. TerraWatt is presumably the same St. Louis-area developer behind the Armory 'Innovation District' data center (not confirmed). Coordinates geocoded from the mill address.",
+      "website": null,
+      "sources": [
+        "https://www.thetelegraph.com/news/article/alton-steel-data-center-sale-il-22487615.php",
+        "https://www.riverbender.com/news/details/former-alton-steel-mill-considered-for-data-center-campus-97699.cfm",
+        "https://www.riverbender.com/news/details/alton-weighs-data-center-campus-at-former-steel-site-97698.cfm",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbHBxWGd1SXJxb2VmSUJlTkhONTNnQUZsWU9hM1poR3BLbklINkZNMmMyaWYwT3o2VU5NN3BWUk5iSlZFbHY2ZVpaVkd3ZTQtVDFqWTFhb19MZVlSQ1N1VkNNTEJrNGxVSU9tc3EwaE1hcHotemp4SG5yeUlVYmZOalRycWx0cEZZczNpbw?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDZvNC1YZERqMU1oMEU0aVBpNWZtUlFpeGVYUmlIZkgxTmFYRVAwVERWdG5kQzJCV2xGRkxjREE2c0xhS1BZamw1Tk9IQWlrTHlKbFBnTGRVVERxYmlNOEFIeURMT1J1blM4UWN1YzFWazZ5dWtscjVXZ3dWVVhfS21Ud2VqM19OMnpMTzBMLTBHV2RhY2o5c3lOYUs1SUoyaUJGMGM3VXlXVlRLSUZtRQ?oc=5"
+      ]
+    },
+    {
+      "id": "curated/news/briscoe-county-tx-soluna-applied-digital-dorothy-3-415",
+      "name": "Soluna / Applied Digital 'Dorothy 3' wind-powered AI data center JV (Briscoe Wind) — Briscoe County",
+      "operator": "Applied Digital (51%) / Soluna Holdings (49%) joint venture",
+      "lat": 34.47133,
+      "lng": -101.30465,
+      "city": "Silverton",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": 50,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "Soluna Holdings and Applied Digital announced on Oct 21, 2026 a transaction agreement to form a jointly owned project company — Applied 51%, Soluna 49% — to develop phase 1 of Soluna's 'Dorothy 3' site in Briscoe County, West Texas as a 50 MW (critical IT) AI/HPC data center. Soluna contributes the land and power-related assets (the site adjoins the 150 MW Briscoe Wind farm Soluna bought in 2025 and would draw on both the wind farm and a firm grid connection); Applied supplies the development capital. ChronoScale, an Applied majority-owned subsidiary, has signed a non-binding letter of intent to lease the facility. Closing, expected by the end of 2026, is conditioned on a Briscoe County tax abatement, title policies, corporate approvals and definitive power and lease agreements. Soluna has described Dorothy 3 as expandable to ~300 MW; capacity_mw is the phase-1 50 MW. Distinct from Soluna's existing Dorothy 1A/1B bitcoin-hosting sites nearby. Coordinates are the Silverton (county seat) geocode — approximate.",
+      "website": null,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/soluna-agrees-to-form-strategic-partnership-with-applied-digital-to-develop-wind-powered-ai-data-center-in-texas-302915005.html",
+        "https://www.tradingview.com/news/seekingalpha:115e939c9094b:0-soluna-to-partner-with-applied-digital-to-develop-wind-powered-ai-data-center-in-texas/",
+        "https://baxtel.com/news/soluna-buys-150mw-wind-farm-in-west-texas-for-300mw-data-center-project",
+        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNTBvOW10b3BXS1FTa1B4OEJnTXZhLWlLSnpHQ1BHVFBYWXhPc3FSakl3YUFBZkFXTzRHZF83U1lDOS05anpqRkRua01sT2w4RWZQcjNycUZ0ZkR0WU12UEJDV0M5bXltNVRPdnNtenRuZHNfMmgySzAycWxmckFyUldETW85ZjZpNE1KQ0ZES2tIU1JPWVFSLW1lTnp5dnJFRFNvUmVfRlFwb0dkWWR1OXlaaUxZWDh0bjd4TFQ0Y2NsYlVLSU8zVGl4anNvSnVhUWZ3NUFoTURZaDlHb3BxamNqUQ?oc=5"
+      ]
+    },
+    {
+      "id": "curated/news/lexington-ky-dartpoints-lexmark-416",
+      "name": "DartPoints data center — former Lexmark campus, 745 W New Circle Road, Lexington",
+      "operator": "DartPoints",
+      "lat": 38.07475,
+      "lng": -84.48762,
+      "city": "Lexington",
+      "state": "KY",
+      "status": "planned",
+      "capacity_mw": 30,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "Dallas-based colocation/edge operator DartPoints bought the former Lexmark campus at 745 W. New Circle Road in north Lexington, Kentucky in a ~$29M private sale that closed in May 2026 (reported at ~29.5 acres with 300,000–343,000 sq ft of buildings, ~81,000 sq ft of existing raised-floor data center space and an on-site Kentucky Utilities substation), planning to repurpose it for cloud and AI computing. Reported capacity is 20–30 MW with potential expansion to ~70 MW, and the site is already zoned for data center use. Mayor Linda Gorton said in June 2026 the city would not offer incentives. The proposal triggered a packed June 16 town hall, a city moratorium on data centers passed in early July 2026 (expiring Oct 31, 2026), Planning Commission recommendations capping new data centers at 40,000 sq ft, ~25 MW and 30 dB with larger residential setbacks (DartPoints had asked for 50 MW), a resident rally near Green Acres Park on Sept 27, 2026 (WKYT) and continued debate in October 2026 as council weighs the ordinance. DartPoints said in July it is repurposing the existing facility rather than building a hyperscale center, though that statement was later reported removed from its website. capacity_mw is the reported 20–30 MW initial capacity. Coordinates geocoded from the street address.",
+      "website": null,
+      "sources": [
+        "https://www.wkyt.com/2026/06/03/former-lexmark-property-sold-texas-data-center-developer/",
+        "https://www.wkyt.com/2026/06/08/dartpoints-data-center-coming-lexington-wont-get-city-incentives/",
+        "https://www.weku.org/lexington-richmond/2026-06-04/data-center-company-plans-to-expand-former-lexmark-property-for-cloud-ai-computing",
+        "https://www.wkyt.com/2026/09/08/lexingtons-data-center-debate-continues-planning-commission-reviews-revised-proposal/",
+        "https://spectrumnews1.com/ky/louisville/news/2026/10/13/lexington-data-center-debate",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMy1pU3BXV0FteVhnWFpYZVZHRmdkNE1YbVB4S1AxY2NIOFBqTGJZQlYwMndIZGFCeU1ZYnJmNURfYmIxR0hjRUZNQkVnS0p1SkZ6VldhQXVsUXBBQmF6dEtuUi02Ylc1X20yWWMyQmdSY2lEU1VEMVVuOTZfYnMtV2JCNmJiUmFOY0s5X010bDEzY04zck1IWHNEald1YzhfVDlodzItQWZvdTUxMmfSAcIBQVVfeXFMUDZLbnBUU0RVMDg2RzQyM3FyaFpUanU0MWFuV0NPWG9vTEVrcl9kMjhUdEwzc0dIVnJEdkdhZ0FOLVNvOExLSGtjY0dRV3FDTHI1VGZZVkpIc19vWTdkTnhhcURacmpLVXBYWm5XSHVjcEhTdkxycnoxOEc5S1BMTGZvVU1MZDhTa1VVZW1ZY1d4NmlzREtodFdESDRpc1dHWjU1UXd"
+      ]
+    },
+    {
+      "id": "curated/news/lordstown-oh-bristolville-25-417",
+      "name": "Proposed $3.6B AI data center campus (Bristolville 25 Developer LLC) — Lordstown (Trumbull County)",
+      "operator": "Bristolville 25 Developer LLC",
+      "lat": 41.16598,
+      "lng": -80.85743,
+      "city": "Lordstown",
+      "state": "OH",
+      "status": "unknown",
+      "capacity_mw": null,
+      "area_sqft": 1650000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "Bristolville 25 Developer LLC proposed in October 2025 a ~$3.6B, ~1.65 million sq ft AI data center campus on roughly 130–153 acres (reports vary) in the Village of Lordstown, Trumbull County, Ohio (Mahoning Valley, near the former GM Lordstown plant). The village's zoning administrator declined to accept the developer's site-plan materials on Oct 20, 2025 while council was considering a data center ban (enacted Nov 3, 2025, repealed Dec 1, 2025 and replaced in January 2026 by a six-month moratorium, since extended through the end of 2026 while permanent rules are drafted). The developer sued in the Ohio Supreme Court for a writ of mandamus (State ex rel. Bristolville 25 Developer v. Lordstown, No. 2025-1497); on Oct 20, 2026 the court unanimously ruled for the village, holding that the developer had not completed the preliminary steps for a zoning-permit application and that Lordstown may decline to process the proposal while its moratorium is in force (ENR: 'keeps proposed $3.6B data center on ice'). Neither side has said whether the project will continue. Status set to unknown — not withdrawn, but blocked until the moratorium ends. End user not named. Coordinates are the Lordstown centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.enr.com/articles/64025-ohio-high-court-keeps-proposed-36b-data-center-on-ice",
+        "https://businessjournaldaily.com/ohio-supreme-court-rules-lordstown-can-reject-plans-for-data-center/",
+        "https://www.wfmj.com/news/local-news/lordstown/ohio-supreme-court-allows-lordstown-to-reject-data-center-construction-following-moratorium/article_160924a1-f1d5-4e4a-88a0-7207a60c2c93.html",
+        "https://www.vindy.com/news/business-news/2025/10/developer-proposes-3-6b-data-center-in-lordstown/",
+        "https://businessjournaldaily.com/developers-petition-ohio-supreme-court-in-lordstown-data-center-project/",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzUybEliN2M5UG9mb2hxWGlLRkxEWXV1VEk1Q3RjNEdIbF9QNWxWVzgzY2x5b29yUnppUGFEU0tYdWIxM0JZS25naVRFdWFBbGtycVhqQnlZSXhkdDJla3llc0kzV1RiUU1lUjdPQ2laU09VOVk4VEJkYUZwZXNfUGxOOTFCZ2RaWHJRQ21IZ2NFQQ?oc=5"
       ]
     }
   ]
