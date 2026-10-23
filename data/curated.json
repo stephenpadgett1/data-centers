@@ -1760,10 +1760,10 @@
     },
     {
       "id": "curated/news/columbus-ga-103",
-      "name": "Proposed data center — Columbus",
-      "operator": null,
-      "lat": 32.46107,
-      "lng": -84.98804,
+      "name": "'Project Ruby' Technology Overlay District data center site (Development Authority of Columbus / Habitat Partners) — NE Muscogee County, Columbus",
+      "operator": "Development Authority of Columbus / Habitat Partners (site developer; end user unnamed)",
+      "lat": 32.56637,
+      "lng": -84.70523,
       "city": "Columbus",
       "state": "GA",
       "status": "planned",
@@ -1772,10 +1772,13 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "An early-stage data center proposed in Columbus, Georgia; the local Chamber of Commerce released a review of the project in spring 2026. Operator and scale not yet confirmed. Coordinates approximate.",
+      "summary": "'Project Ruby': in Feb 2026 the Development Authority of Columbus said it was partnering with Habitat Partners on a secure, privately developed site intended to attract a major corporate data center campus to the Columbus area, pitched as a ~$5B investment creating ~195 jobs paying $80,000–$120,000. The site is the Technology Overlay District in northeastern Muscogee County near Layfield Road, which Columbus Council subsequently approved. On May 29, 2026 the Greater Columbus Chamber of Commerce released an unofficial review with 23 recommended guardrails for the overlay district, and its president Jansen Tidmore said there was no data center project yet; mayoral candidates Isaiah Hugley (opposed unless 'zero environmental impact') and Joanne Cogle (enforcement concerns) weighed in, and on July 18, 2026 about 100 people rallied with Stop Hyperscale Data Centers in Muscogee County to demand a moratorium. No tenant, application or capacity had been reported as of Oct 2026. Distinct from Duos Edge AI's operating ~20 MW colocation campus elsewhere in Columbus. Coordinates geocoded from Layfield Road, Muscogee County (approximate).",
       "website": null,
       "sources": [
-        "https://www.wtvm.com/"
+        "https://www.wtvm.com/2026/02/12/proposed-5b-data-center-project-could-bring-195-new-jobs-columbus-area",
+        "https://www.wtvm.com/2026/05/29/columbus-mayoral-candidates-weigh-proposed-data-center/",
+        "https://www.wtvm.com/video/2026/03/08/project-ruby-sparks-questions-over-data-center-columbus",
+        "https://www.gpb.org/node/1509276"
       ]
     },
     {
@@ -6436,12 +6439,15 @@
       "purpose": "purpose_built",
       "workload": "mixed",
       "confidence": "medium",
-      "summary": "Google's proposed data center campus in Hermantown, MN (a city of ~10,000 next to Duluth), kept confidential by city officials for about a year until a Minnesota Star Tribune public-records request revealed the tenant. Power demand is expected to range from 300 to 600 MW. In Aug 2026 Google scaled the plan back from ~1.8M sq ft in four buildings to ~1.66M sq ft in three, reducing wetland and land disturbance in response to community concerns; the project has drawn a lawsuit, an organized grassroots opposition group and objections over tax subsidies and nondisclosure agreements, and the state DNR and others filed comments on the environmental review in early Sept 2026. Coordinates are the Hermantown centroid (approximate).",
+      "summary": "Google's proposed data center campus in Hermantown, MN (a city of ~10,000 next to Duluth), kept confidential by city officials for about a year until a Minnesota Star Tribune public-records request revealed the tenant. Power demand is expected to range from 300 to 600 MW. In Aug 2026 Google scaled the plan back from ~1.8M sq ft in four buildings to ~1.66M sq ft in three, reducing wetland and land disturbance in response to community concerns; the project has drawn a lawsuit, an organized grassroots opposition group and objections over tax subsidies and nondisclosure agreements, and the state DNR and others filed comments on the environmental review in early Sept 2026. Developer of record is Mortenson Development, which in July 2026 agreed to reimburse the city $200,000 for planning and consulting costs; the council tabled the tax-abatement and development agreement in May 2026 pending the environmental review. In early October 2026 (Northern News Now, Oct 5; WDIO) the city council unanimously adopted the Alternative Urban Areawide Review (AUAR) — the environmental review, covering ~278 acres across 26 parcels — with the city administrator stressing the vote was not an approval of the data center itself; the abatement and development agreement remain pending. Coordinates are the Hermantown centroid (approximate).",
       "website": null,
       "sources": [
         "https://www.startribune.com/google-hermantown-data-center/601880694",
         "https://www.startribune.com/google-is-behind-northeast-minnesota-data-center-thats-been-cloaked-in-secrecy/601591408",
-        "https://blandinonbroadband.org/2026/09/05/googles-proposal-for-data-enter-in-hermantown-gets-feedback-from-dnr-and-others-st-louis-county/"
+        "https://blandinonbroadband.org/2026/09/05/googles-proposal-for-data-enter-in-hermantown-gets-feedback-from-dnr-and-others-st-louis-county/",
+        "https://www.wdio.com/top-stories/hermantown-oks-data-center-review-plan/",
+        "https://www.northernnewsnow.com/2026/07/07/hermantown-city-council-approves-data-center-reimbursements/",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVVBYR3BkRWdyNFV1MzIzQ1dGMFlKajFOaHQtUmNmZk1wMnY4bTlRTHVySGc1dk5rZEt2OVktZGtITTZGUDlnUlRiVkt4UV84Um1pMVJKY240Rl9kcXUxWDhGNVV2dzNqcmk3c1VlWnVJNlM1VTB4MzV5MzNvWnNRWEZLbU53MXdlWmJ1WHhjOG0tRHZ3dHBHMlpJRjJVRF9YQ25OeVhWb1Ixc2hrbUVabmxaWGrSAcgBQVVfeXFMTXY3clBRWklLVnBOTzEzZFdoSTJpSUpDYlNQTzF0Z0dzWkpyUThSUGVfUjVfb0t5TzhBVVk3MDJWUVZGM2ZLeUxjdy1tbklxT2dtaE13dkJJeno2eHQ4MWM5cWF6U0VaX2lLMEpGQTFzR00xS3pCcEZLUjh6cHlSWHdaMGhPSWQwZlVsQnhiUTlfZ01CUTJtaHlrUkNLQ2F"
       ]
     },
     {
@@ -6970,11 +6976,12 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A small 'micro data center' proposed at 52 Locke Road, a blighted property in Concord, NH. Concord-based Northpoint Engineering LLC has applied for major site plan and architectural design review for a single-story 136' x 60' building containing a 6,660 sq ft data center, a 900 sq ft security office and a 600 sq ft caretaker apartment, plus pads for seven dry cooler units and four backup generators. The planning board scheduled an Oct 21, 2026 public hearing and city staff recommended finding that the project does not meet the development-of-regional-impact threshold; residents have objected. No report of the hearing's outcome had surfaced as of Oct 22, 2026. End operator not disclosed. Statewide context: Gov. Kelly Ayotte has said she would back a multiyear moratorium on new New Hampshire data centers from July 2027. Coordinates are the site address.",
+      "summary": "A small 'micro data center' proposed at 52 Locke Road, a blighted property in Concord, NH. Concord-based Northpoint Engineering LLC has applied for major site plan and architectural design review for a single-story 136' x 60' building containing a 6,660 sq ft data center, a 900 sq ft security office and a 600 sq ft caretaker apartment, plus pads for seven dry cooler units and four backup generators. The planning board scheduled an Oct 21, 2026 public hearing and city staff recommended finding that the project does not meet the development-of-regional-impact threshold; residents have objected. WMUR reported on Oct 22, 2026 that Concord residents spoke out against the proposal (consistent with the Oct 21 hearing having been held), but no report of a planning board decision had surfaced as of Oct 23, 2026. End operator not disclosed. Statewide context: Gov. Kelly Ayotte has said she would back a multiyear moratorium on new New Hampshire data centers from July 2027. Coordinates are the site address.",
       "website": null,
       "sources": [
         "https://www.concordmonitor.com/2026/09/17/citizens-oppose-new-concord-datacenter/",
-        "https://www.concordmonitor.com/2026/09/14/concord-plans-micro-data-center/"
+        "https://www.concordmonitor.com/2026/09/14/concord-plans-micro-data-center/",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdHFoWVVnTUMzRHJZTGxjOWtLMjM1VzR0MlpINHZrUXZ5dE1Nd2dOblFabUtvaVdidVN4ODFZQVN2cnozRFBQZnN6bFdabmprZEtlN2dhSXkwWGRmZUtRSFUtYmswUGtTNnFZTlkyaFhGRGE3RTZQRk8wV0RQZjJGT1REaGs1d0l1bm00TXpRWkhQZnpwU044bTJPaw?oc=5"
       ]
     },
     {
@@ -7104,12 +7111,14 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A data center campus (code-named 'Project MidSpan') that London-based investor SDCL, through a Tennessee property entity, intends to build on ~306 acres it bought in 2024 behind Walker Valley High School near Charleston, in unincorporated Bradley County north of Cleveland, TN. Rumors of the project drew resident opposition in April 2026, and that month the county commission unanimously adopted zoning rules — including a 3,000-ft setback from homes, schools and churches — that make data centers nearly impossible to build in unincorporated areas. On Sept 21, 2026 SDCL sued Bradley County, alleging the April vote did not follow the process required under Tennessee law and that the restrictions are arbitrary and discriminatory; the county mayor separately said the county had received a new, 'concerning' data center application for the site. Capacity not disclosed; contested and early-stage. Coordinates are Charleston, TN (approximate).",
+      "summary": "A data center campus (code-named 'Project MidSpan') that London-based investor SDCL, through a Tennessee property entity, intends to build on ~306 acres it bought in 2024 behind Walker Valley High School near Charleston, in unincorporated Bradley County north of Cleveland, TN. Rumors of the project drew resident opposition in April 2026, and that month the county commission unanimously adopted zoning rules — including a 3,000-ft setback from homes, schools and churches — that make data centers nearly impossible to build in unincorporated areas. On Sept 17, 2026 SDCL Tennessee Propco LLC sued Bradley County in Chancery Court (reported Sept 21), alleging the April vote did not follow the process required under Tennessee law and that the restrictions are arbitrary and discriminatory; the company says it took an option on the ~306 acres in the Hiwassee River Industrial Park (near I-75 Exit 33) in July 2024 and paid nearly $20M for the land before the rules changed, and asks the court to block enforcement. Mayor Gary Davis says the proposed building would sit ~1,700 ft from the school, short of the 3,000-ft rule; he separately said the county had received a new, 'concerning' data center application for the site, and told commissioners the county's insurer will not cover the legal fees, so the county is self-funding its defense — he directed the county attorney to fight the suit. No ruling had been reported as of Oct 23, 2026. Capacity not disclosed; contested and early-stage. Coordinates are Charleston, TN (approximate).",
       "website": null,
       "sources": [
         "https://www.timesfreepress.com/news/2026/sep/21/global-firm-sues-bradley-county-to-build-300-acre/",
         "https://newschannel9.com/news/local/lawsuit-company-behind-project-midspan-sues-bradley-county-over-data-center-rules-sdcl-tennessee-propco-project-midspan-walker-valley-high-school-data-center-bradley-county-lawsuit-zoning",
-        "https://www.chattanoogan.com/2026/9/21/523662/Bradley-Mayor-Says-County-Gets.aspx"
+        "https://www.chattanoogan.com/2026/9/21/523662/Bradley-Mayor-Says-County-Gets.aspx",
+        "https://newschannel9.com/news/local/bradley-county-faces-self-funded-legal-costs-in-data-center-zoning-lawsuit-project-midspanwalker-valley-high-school",
+        "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZ196dWc3SVM5STZJWGJrWi1GTFRzeGQyWGx4TTk0d0RodWd3Z19UWWs0VEV2ZFgtMHRRTHpiZVdtcjR3RjNidTdrUEJmM1RndTRtX0xFYndxWFIwX1JrM0hQZklqTG9WMWFVRW9RcW9qRDBHb01rRzktUU1UbWZvMzNnUFBzMDJTVnZERUpSaEhTZk9fMXJzbUxGRnJ0YlI4VFdrMGNUckhqVmw0clBRYnFjTUY5cTM5R1FvSHNoVG94RVR3SjZHUFEzVTZLZUI0VENZb3p3bFY4ZGQyVTVicVRWd2lHUTdReU9KV09LNDR1WW9naHg0TDFabkdIcFd3Y2ppbkZwSQ?oc=5"
       ]
     },
     {
@@ -8327,12 +8336,13 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Minnesota-based Geronimo Power (formerly National Grid Renewables) has applied to Cass County for a conditional use permit for a data center it calls Harmony Energy Park in Harmony Township, near the Bison Substation north of Mapleton, west of Fargo. The company says the project would draw 540 MW at peak demand — roughly double Applied Digital's 280 MW Polaris Forge II campus near Harwood — supplied by new generation (a solar farm under construction next to the substation, wind, and potentially natural gas) with Otter Tail Power as the area utility; Minnkota Power's separately planned gas plant in Harmony Township is not being built for it. In early Sept 2026 the company had not yet filed; by late Sept/early Oct 2026 the CUP was on file, Harmony Township's board (chaired since Sept 22 by resident Dustin Burchill) faced questions over zoning changes already made, Casselton-area residents objected to covering prime farmland and raised noise, water and rate concerns, and Valley News Live reported on Oct 14, 2026 on residents learning more about the proposal. The conditional use permit, filed with Harmony Township on Sept 15, 2026, describes two main data center buildings on ~640 acres (a footprint similar to the Harwood campus) kept at least a mile from any home, closed-loop cooling with ~20,000 gallons/day peak water demand, a two-to-four-year construction period, and new generation under a large-load tariff that the North Dakota Public Service Commission is reviewing. The township board has been weighing a 24-month moratorium covering data centers, solar and wind facilities, battery storage, transmission lines and gas-fired generation; Geronimo responded with a petition drive, pledged more than $140M in local financial incentives, and its president called for more dialogue. The vote was moved from the Oct 20 regular meeting to a special meeting on Thursday Oct 22, 2026 (7 p.m.), and an attorney filed a complaint with the North Dakota Attorney General alleging the township violated open-meetings and notice rules for that vote. The outcome had not been reported when this entry was checked on Oct 22, 2026 (the meeting was that evening). End user not named. capacity_mw is the stated peak power demand, not IT load. Coordinates are the Harmony Township geocode (approximate).",
+      "summary": "Minnesota-based Geronimo Power (formerly National Grid Renewables) has applied to Cass County for a conditional use permit for a data center it calls Harmony Energy Park in Harmony Township, near the Bison Substation north of Mapleton, west of Fargo. The company says the project would draw 540 MW at peak demand — roughly double Applied Digital's 280 MW Polaris Forge II campus near Harwood — supplied by new generation (a solar farm under construction next to the substation, wind, and potentially natural gas) with Otter Tail Power as the area utility; Minnkota Power's separately planned gas plant in Harmony Township is not being built for it. In early Sept 2026 the company had not yet filed; by late Sept/early Oct 2026 the CUP was on file, Harmony Township's board (chaired since Sept 22 by resident Dustin Burchill) faced questions over zoning changes already made, Casselton-area residents objected to covering prime farmland and raised noise, water and rate concerns, and Valley News Live reported on Oct 14, 2026 on residents learning more about the proposal. The conditional use permit, filed with Harmony Township on Sept 15, 2026, describes two main data center buildings on ~640 acres (a footprint similar to the Harwood campus) kept at least a mile from any home, closed-loop cooling with ~20,000 gallons/day peak water demand, a two-to-four-year construction period, and new generation under a large-load tariff that the North Dakota Public Service Commission is reviewing. The township board has been weighing a 24-month moratorium covering data centers, solar and wind facilities, battery storage, transmission lines and gas-fired generation; Geronimo responded with a petition drive, pledged more than $140M in local financial incentives, and its president called for more dialogue. The vote was moved from the Oct 20 regular meeting to a special meeting on Thursday Oct 22, 2026 (7 p.m.), and an attorney filed a complaint with the North Dakota Attorney General alleging the township violated open-meetings and notice rules for that vote. The proposal had grown to six separate 24-month moratoria (data centers, solar, wind, battery storage, gas generation and transmission lines), which regional utilities opposed at a contentious Oct 20 board meeting where the chairman refused public comment. On Oct 22, 2026 the township cancelled that evening's hearings and votes (KFGO): an affidavit showed the notice ran in The Forum on Oct 9, only 13 days before the hearing against the 15 days state law requires for township zoning restrictions; township attorney Sarah Aaberg confirmed the cancellation and said future dates will be publicly noticed. Geronimo CEO Blake Nixon offered to pause the data center application for six months so the township could study it, while declining to rule out litigation if the moratorium is enacted or the permit rejected. No rescheduled date had been reported as of Oct 23, 2026. End user not named. capacity_mw is the stated peak power demand, not IT load. Coordinates are the Harmony Township geocode (approximate).",
       "website": null,
       "sources": [
         "https://www.newsfromthestates.com/node/429906",
         "https://kfgo.com/?p=1363270",
         "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTjJkMXpBUFhiWnZJcGRleEpNRGVFOTA2ZXJFTWlZbWhGSmxtVVhKTXdoUzdlVU03UmFYakhyTkNFTjlLQmVoQ1AxSzRoa2JiNzdGeGttbXU0T3BJSVowMFh2UjlUNjM3OUpkWnFHTTdQM0hoUUZRclFpMmswMjhWQ1ZTcHNsTk9FM2RqN1RLRkhjNUx5Nm5zTXhoSVRjeG80bVRRN255bEItb1lUMjc3V3FEd2d3ajR3c09VRlVyTdIB0wFBVV95cUxQMWhjTFB3ZTd6dHdBVHduaUkwSHVDUnZMS0Jkei02ZzJQQ0dSaUVwb1h1MHRzb0FoblhBcU5vZ21iWVllVWFoYlJlczFQWGhzZXBJYkRCMzNTWGx3amRMLXlKR08yZjFWZ0d6YzlrNUFEQ3FZNTdfYzFmX2h3czJvNXdHM3gtYV9yRmd6ZF9aSm1GZ3o",
+        "https://kfgo.com/2026/10/22/geronimo-power-ceo-offers-six-month-data-center-pause-ahead-of-disputed-harmony-township-moratorium-vote/",
         "https://www.valleynewslive.com/2026/10/22/geronimo-power-pushes-back-ahead-vote-harmony-township-development-moratorium/",
         "https://www.inforum.com/news/north-dakota/harmony-township-board-to-consider-2-year-data-center-moratorium",
         "https://www.kvrr.com/homepage/complaint-filed-with-attorney-general-against-harmony-township-over-data-center/article_a55e8b27-d495-418e-831b-2799f7ce3eea.html",
@@ -8850,6 +8860,54 @@
         "https://www.vindy.com/news/business-news/2025/10/developer-proposes-3-6b-data-center-in-lordstown/",
         "https://businessjournaldaily.com/developers-petition-ohio-supreme-court-in-lordstown-data-center-project/",
         "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzUybEliN2M5UG9mb2hxWGlLRkxEWXV1VEk1Q3RjNEdIbF9QNWxWVzgzY2x5b29yUnppUGFEU0tYdWIxM0JZS25naVRFdWFBbGtycVhqQnlZSXhkdDJla3llc0kzV1RiUU1lUjdPQ2laU09VOVk4VEJkYUZwZXNfUGxOOTFCZ2RaWHJRQ21IZ2NFQQ?oc=5"
+      ]
+    },
+    {
+      "id": "curated/news/columbus-ga-duos-edge-ai-418",
+      "name": "Duos Edge AI colocation 'AI campus' — Columbus (Muscogee County)",
+      "operator": "Duos Edge AI (Duos Technologies Group)",
+      "lat": 32.46107,
+      "lng": -84.98804,
+      "city": "Columbus",
+      "state": "GA",
+      "status": "operational",
+      "capacity_mw": 20,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "Duos Edge AI — the edge data center subsidiary of Jacksonville-based Duos Technologies Group (Nasdaq: DUOT), which otherwise deploys modular edge pods such as its Dumas, TX site — bought its first brick-and-mortar data center in Columbus, Georgia in mid-2026 (per its Q2 2026 10-Q), funded in part by a ~$55M raise, and is building it out as a colocation 'AI campus' with up to 20 MW of critical IT load. Announced tenants: a five-year, 10 MW agreement (July 16, 2026) with an investment-grade hyperscaler worth more than $111M, with capacity available in Q4 2026, which later coverage identifies as Axe Compute Inc.; and a 2 MW deployment for neocloud Nistar (up to 1,024 Nvidia B200 GPUs). The company said ~12 MW was billing by the end of August 2026 and a further 10 MW would be installed in October–November 2026, taking the campus to 20 MW by year-end. Duos' separate Oct 20, 2026 announcement of a 10-year, 20 MW, $400M+ colocation agreement with an unnamed US cloud provider (deployment Q2 2027, ~100 MW of additional powered land being pursued) did not name a site, so it is not attributed to this campus. Distinct from the 'Project Ruby' Technology Overlay District proposal in NE Muscogee County. Street address not disclosed in coverage; coordinates are the Columbus centroid (approximate).",
+      "website": "https://www.duosedge.ai/",
+      "sources": [
+        "https://www.datacenterdynamics.com/en/news/duos-edge-ai-to-provide-10mw-of-capacity-for-five-years-to-investment-grade-hyperscaler/",
+        "https://www.datacenterdynamics.com/en/news/duos-edge-ai-to-provide-2mw-of-data-center-capacity-to-nistar/",
+        "https://inflect.com/blog/duos-edge-ai-hits-20mw-contracted-deployment-in-2026-with-columbus-georgia-colocation-expansion",
+        "https://www.sec.gov/Archives/edgar/data/0001396536/000107997326001151/duos_10q-063026.htm",
+        "https://datacenterdynamics.com/en/news/duos-secures-cloud-provider-as-customer-for-20mw-of-data-center-capacity",
+        "https://datacenterpost.com/duos-technologies-group-advances-edge-ai-expansion-with-20-mw-customer-agreement-and-plans-for-additional-sites/"
+      ]
+    },
+    {
+      "id": "curated/news/smithfield-ri-hanton-city-419",
+      "name": "Hanton City Investments business park / data center — near the Fidelity campus, Smithfield (Providence County)",
+      "operator": "Hanton City Investments LLC (Ryan Polumbo / Revity Energy, John Branca)",
+      "lat": 41.93445,
+      "lng": -71.53071,
+      "city": "Smithfield",
+      "state": "RI",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Hanton City Investments LLC — a partnership of developer Ryan Polumbo (of solar firm Revity Energy) and John Branca — filed an application with the Town of Smithfield on May 4, 2026 for a business park on an undeveloped site in the Hanton City area near Fidelity Investments' Smithfield campus, listing industrial and warehousing uses including data centers and 'digital/data processing' or data-storage facilities — one day before the Town Council voted 4–1 (May 5) to adopt an ordinance listing data centers as not permitted in every zoning district (drafted, a councilor said, before the developers' interest became public). The planning director says the application is reviewed under the prior zoning but would still need a use variance with 'a pretty high bar'; the company's lawyer argues the use was allowed by right when filed; the council president expects litigation and the dispute moved into the local appeal process. The application projects ~$59M in revenue to the town over 30 years (~$42M net). WJAR reported on Oct 7, 2026 that the council delayed its discussion of the proposal; no decision had been reported as of Oct 23, 2026. Acreage, capacity and end user not disclosed. Coordinates are the Fidelity campus address (900 Salem Street), so the pin is approximate.",
+      "website": null,
+      "sources": [
+        "https://www.oceanstatemedia.org/technology/2026-05-13/proposed-data-center-still-looms-over-smithfield-even-after-town-council-enacts-ban",
+        "https://www.wpri.com/news/local-news/northwest/smithfield-town-council-approves-ordinance-to-prevent-construction-of-data-centers/",
+        "https://ecori.org/this-cant-be-here-threat-of-massive-data-centers-triggers-local-alarm/",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcmxXRTE0S0RDWlZ1TkZIQkFPRENPV3RyMThFNjhoc3Ita2JudnR3VUh0dm85RzZGZG1lQVhDdVBrTUhkamkxZWNSN2VrY1RsMGQtdm1JcVF2V3FGcXF5N3dwcFU4bXpVM2hiRDJLZU9LaXhnUHJVX19qNlhWUnBrdzlUX012TUI4Y1lSYUJoSGV0Y09GaHc?oc=5"
       ]
     }
   ]

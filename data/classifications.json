@@ -5641,5 +5641,23 @@
     "summary": "Unnamed ~127,000 sq ft data center building at 38.9219,-77.4836, immediately north of osm/way/1568581817 and ~190 m east of the OSM way 'Amazon IAD-156' (43920 Lone Cedar Lane, Chantilly/Arcola, Loudoun County VA) — inside AWS's Lone Cedar Lane campus south-west of Dulles airport, matching the ~130k sq ft footprint of the neighbouring IAD-15x buildings. Identified by proximity; no name or operator tag.",
     "source": "claude",
     "classified_on": "2026-10-16"
+  },
+  "osm/node/14311071436": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "general",
+    "confidence": "high",
+    "summary": "HostDime's flagship data center and corporate headquarters at 980–1000 Wymore Road, Eatonville (Orange County, FL), just north of Orlando beside I-4: a ~95,000–100,000 sq ft, ~$35M purpose-built Tier IV-design colocation, cloud and hosting facility on the five-acre former Robert Hungerford Preparatory High School site bought from Orange County Public Schools, built 2021–2023 to replace the company's older east-Orlando facility. HostDime is an Orlando-founded hosting/colocation provider with sites in several countries. The OSM node carries brand, name and operator tags; West Kennedy Boulevard geocodes within ~200 m of the node.",
+    "source": "claude",
+    "classified_on": "2026-10-23"
+  },
+  "osm/node/14311071437": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "general",
+    "confidence": "medium",
+    "summary": "Atlantic.Net's Orlando headquarters facility at 440 West Kennedy Blvd, Suite 3 (the Signal Hill Telecom Center, Orlando FL 32810), ~100 m from HostDime's Eatonville campus. Atlantic.Net (founded 1994 in Gainesville as ICC Computers, HQ since moved to Orlando) is a hosting, cloud and HIPAA-compliant colocation provider; directories list a ~25,000 sq ft facility at this address, while the company's current marketing describes its Orlando colocation as space in a 129,000+ sq ft carrier-neutral building operated by CoreSite, so this node most likely marks the headquarters / legacy facility rather than a large data hall. The OSM node carries brand, name and operator tags; West Kennedy Boulevard geocodes within ~200 m. Identity is firm; the scale is the uncertain part.",
+    "source": "claude",
+    "classified_on": "2026-10-23"
   }
 }

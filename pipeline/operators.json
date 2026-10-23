@@ -58,6 +58,8 @@
     { "name": "Rowan Green Data", "aliases": ["rowan green"], "operator_type": "colocation", "workload": "mixed", "purpose": "multi_tenant" },
     { "name": "Skybox Datacenters", "aliases": ["skybox"], "operator_type": "colocation", "workload": "mixed", "purpose": "multi_tenant" },
     { "name": "Expedient", "aliases": ["expedient"], "operator_type": "colocation", "workload": "general", "purpose": "multi_tenant" },
+    { "name": "HostDime", "aliases": ["hostdime", "host dime"], "operator_type": "colocation", "workload": "general", "purpose": "multi_tenant" },
+    { "name": "Atlantic.Net", "aliases": ["atlantic.net", "atlantic net"], "operator_type": "colocation", "workload": "general", "purpose": "multi_tenant" },
     { "name": "Digital Fortress", "aliases": ["digital fortress"], "operator_type": "colocation", "workload": "general", "purpose": "multi_tenant" },
     { "name": "Evocative", "aliases": ["evocative"], "operator_type": "colocation", "workload": "general", "purpose": "multi_tenant" },
     { "name": "Element Critical", "aliases": ["element critical"], "operator_type": "colocation", "workload": "general", "purpose": "multi_tenant" },

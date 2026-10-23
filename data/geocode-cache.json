@@ -1,5 +1,9 @@
 {
   "100 technical dr, new kensington, pa 15068": null,
+  "1000 wymore road, eatonville, fl": {
+    "lat": 28.61977,
+    "lng": -81.38593
+  },
   "10001 lima road, claude, tx": null,
   "10835 hazelbrand road, covington, ga": {
     "lat": 33.59879,
@@ -82,6 +86,7 @@
     "lat": 32.74782,
     "lng": -117.19825
   },
+  "440 w kennedy blvd, orlando, fl": null,
   "5 cut street, alton, il": {
     "lat": 38.88355,
     "lng": -90.14224
@@ -150,6 +155,10 @@
   "853 kenwood avenue, slingerlands, ny": {
     "lat": 42.62911,
     "lng": -73.8652
+  },
+  "900 salem street, smithfield, ri": {
+    "lat": 41.93445,
+    "lng": -71.53071
   },
   "934 central street, kansas city, mo": {
     "lat": 39.1032,
@@ -522,6 +531,10 @@
     "lng": -86.60721
   },
   "columbus, ga": {
+    "lat": 32.46107,
+    "lng": -84.98804
+  },
+  "columbus, muscogee county, ga": {
     "lat": 32.46107,
     "lng": -84.98804
   },
@@ -1060,6 +1073,10 @@
   "lawrenceburg, tn": {
     "lat": 35.2423,
     "lng": -87.33474
+  },
+  "layfield road, muscogee county, ga": {
+    "lat": 32.56637,
+    "lng": -84.70523
   },
   "leavenworth county, ks": {
     "lat": 39.21471,
@@ -1682,6 +1699,10 @@
     "lat": 32.98893,
     "lng": -83.88758
   },
+  "smithfield, providence county, ri": {
+    "lat": 41.92204,
+    "lng": -71.54951
+  },
   "snyder, scurry county, tx": {
     "lat": 32.71808,
     "lng": -100.91823
@@ -1903,6 +1924,10 @@
   "west feliciana parish, la": {
     "lat": 30.88427,
     "lng": -91.40167
+  },
+  "west kennedy boulevard, eatonville, fl": {
+    "lat": 28.61853,
+    "lng": -81.39525
   },
   "west memphis, ar": {
     "lat": 35.14648,
