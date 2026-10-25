@@ -5594,13 +5594,15 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A two-story, ~120 MW data center with a ~65,000 sq ft footprint proposed at 2184 Industrial Drive, a six-acre former Crowder Service Center site in the LVIP I industrial park adjacent to Route 22 in Bethlehem, using closed-loop cooling. The development group pairs Lehigh Valley firms Boyle Construction and Paxos with Newark, DE data-center developer Tensor IQ, which touts the 'double-decker' design. Advanced by the city planning commission in late Aug 2026; a Bethlehem City Council public hearing is set for Oct 6, 2026 with a first reading and vote that night and a second vote at the following meeting on Oct 20, after which planning/zoning, engineering, water/sewer and Lehigh Valley Planning Commission reviews follow. The city is separately drafting a data center ordinance (defining 'data center' and allowing it as a special exception in the Industrial district), but this project would be grandfathered under the earlier rules. In Sept 2026 West Bethlehem residents raised concerns about power and water demand, utility costs, waterways and air quality. No report of the Oct 6 hearing/first-reading outcome or of the Oct 20 second vote had surfaced as of Oct 22, 2026 (checked Oct 19, 20 and 22; WFMZ's coverage confirms only that council adopted the data center zoning amendments and that this plan, filed Aug 13, is being reviewed under the previous rules). Coordinates approximate (Bethlehem centroid).",
+      "summary": "A two-story, ~120 MW data center with a ~65,000 sq ft footprint proposed at 2184 Industrial Drive, a six-acre former Crowder Service Center site in the LVIP I industrial park adjacent to Route 22 in Bethlehem, using closed-loop cooling. The development group pairs Lehigh Valley firms Boyle Construction and Paxos with Newark, DE data-center developer Tensor IQ, which touts the 'double-decker' design. Advanced by the city planning commission in late Aug 2026. Correction (Oct 25, 2026): the Oct 6, 2026 City Council public hearing and first reading, and the Oct 20 second reading, concerned the city's data center zoning ordinance — not this project, which faces no council vote; an earlier report that the hearing would consider the project was corrected by the outlet. Council adopted the ordinance on second reading (reported as unanimous; WFMZ): it defines 'data center', allows the use as a special exception in the Industrial district, and sets minimum setbacks of 200 ft from any right-of-way or lot outside the IN district and 1,000 ft from any residential-zoned lot; Planning and Zoning Director Cathy Fletcher said state law does not permit banning data centers. Because this plan was filed Aug 13, 2026, before the ordinance was introduced, it is reviewed under the previous rules and proceeds through planning/zoning, engineering, water/sewer and Lehigh Valley Planning Commission reviews rather than a council approval. A new electrical substation would supply ~80% of the ~120 MW load. In Sept 2026 West Bethlehem residents raised concerns about power and water demand, utility costs, waterways and air quality. No report of a land-development decision had surfaced as of Oct 25, 2026. Coordinates approximate (Bethlehem centroid).",
       "website": null,
       "sources": [
         "https://www.wfmz.com/business/developers-tout-industry-changing-double-decker-data-center-proposed-for-bethlehem/article_a646309b-3fc4-46e0-b374-fd4149a305c1.html",
         "https://thebrownandwhite.com/2026/09/10/bethlehem-residents-voice-concerns-over-proposed-route-22-data-center/",
         "https://www.yahoo.com/news/articles/bethlehem-sets-public-hearing-date-100206923.html",
-        "https://www.lehighvalleypublicmedia.org/news/bethlehem/data-center-debate-moving-to-bethlehem-officials-to-review-latest-proposal-at-public-hearing/"
+        "https://www.lehighvalleypublicmedia.org/news/bethlehem/data-center-debate-moving-to-bethlehem-officials-to-review-latest-proposal-at-public-hearing/",
+        "https://www.wfmz.com/news/local_government/city_township_county_councils/bethlehem-city-council-oks-data-center-amendments-second-plan-submitted-under-previous-rules/article_a611945d-eac9-4f42-9c9f-d4cb13821a3d.html",
+        "https://www.wfmz.com/news/area/lehighvalley/northampton-county/bethlehem-area/bethlehem-city-council-oks-data-center-regulations/article_177a2a02-709c-4fea-92d3-73ab678ebd1f.html"
       ]
     },
     {
@@ -6968,22 +6970,25 @@
     },
     {
       "id": "curated/news/concord-nh-locke-road-336",
-      "name": "Micro data center — 52 Locke Road, Concord",
-      "operator": null,
+      "name": "Levitate Inc. micro data center — 52 Locke Road, Concord",
+      "operator": "Levitate Inc.",
       "lat": 43.23988,
       "lng": -71.54229,
       "city": "Concord",
       "state": "NH",
       "status": "planned",
-      "capacity_mw": null,
+      "capacity_mw": 13.5,
       "area_sqft": 6660,
-      "operator_type": "unknown",
-      "purpose": "speculative",
-      "workload": "general",
-      "confidence": "low",
-      "summary": "A small 'micro data center' proposed at 52 Locke Road, a blighted property in Concord, NH. Concord-based Northpoint Engineering LLC has applied for major site plan and architectural design review for a single-story 136' x 60' building containing a 6,660 sq ft data center, a 900 sq ft security office and a 600 sq ft caretaker apartment, plus pads for seven dry cooler units and four backup generators. The planning board scheduled an Oct 21, 2026 public hearing and city staff recommended finding that the project does not meet the development-of-regional-impact threshold; residents have objected. WMUR reported on Oct 22, 2026 that Concord residents spoke out against the proposal (consistent with the Oct 21 hearing having been held), but no report of a planning board decision had surfaced as of Oct 23, 2026. End operator not disclosed. Statewide context: Gov. Kelly Ayotte has said she would back a multiyear moratorium on new New Hampshire data centers from July 2027. Coordinates are the site address.",
+      "operator_type": "enterprise",
+      "purpose": "purpose_built",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "A small 'micro data center' proposed at 52 Locke Road, a blighted property in Concord, NH. Concord-based Northpoint Engineering LLC has applied for major site plan and architectural design review for a single-story 136' x 60' building containing a 6,660 sq ft data center, a 900 sq ft security office and a 600 sq ft caretaker apartment, plus pads for seven dry cooler units and four backup generators. The planning board scheduled an Oct 21, 2026 public hearing and city staff recommended finding that the project does not meet the development-of-regional-impact threshold; residents have objected. The end user is Levitate Inc., an AI company that calls the immersion-cooled 'micro data center' design 'the way of the future' (NHPR, Oct 20, 2026); it estimates ~13.5 MW for servers alone and up to ~118,260 MWh/year if run continuously. At the Oct 21, 2026 marathon hearing the planning board deferred its decision, citing 'too many unanswered questions', and continued the public hearing to Nov 18, 2026, asking the applicant for firmer figures on electricity use, regional-grid impact and future growth and for an independent analysis by Unitil (the connecting utility) or a third party (Concord Monitor, Oct 23, 2026). No resident testified in support; objections included possible coolant leaks and the diesel backup generators. Because the city planner classified the facility as a permitted use earlier in 2026 the board has limited grounds to deny it, and one member warned a denial could draw a lawsuit; the board's 60-day deadline to act falls around Nov 20. Statewide context: Gov. Kelly Ayotte has said she would back a multiyear moratorium on new New Hampshire data centers from July 2027 and intends to include one in the next state budget. capacity_mw is the developer's ~13.5 MW server-load estimate. Coordinates are the site address.",
       "website": null,
       "sources": [
+        "https://www.concordmonitor.com/2026/10/23/concord-ai-data-center-hearing/",
+        "https://www.nhpr.org/nh-news/2026-10-20/ai-micro-data-center-proposal-concord-newhampshire",
+        "https://www.concordmonitor.com/2026/10/19/levitate-ai-micro-data-center-concord-immersion-cooling/",
         "https://www.concordmonitor.com/2026/09/17/citizens-oppose-new-concord-datacenter/",
         "https://www.concordmonitor.com/2026/09/14/concord-plans-micro-data-center/",
         "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdHFoWVVnTUMzRHJZTGxjOWtLMjM1VzR0MlpINHZrUXZ5dE1Nd2dOblFabUtvaVdidVN4ODFZQVN2cnozRFBQZnN6bFdabmprZEtlN2dhSXkwWGRmZUtRSFUtYmswUGtTNnFZTlkyaFhGRGE3RTZQRk8wV0RQZjJGT1REaGs1d0l1bm00TXpRWkhQZnpwU044bTJPaw?oc=5"
@@ -8343,11 +8348,12 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Minnesota-based Geronimo Power (formerly National Grid Renewables) has applied to Cass County for a conditional use permit for a data center it calls Harmony Energy Park in Harmony Township, near the Bison Substation north of Mapleton, west of Fargo. The company says the project would draw 540 MW at peak demand — roughly double Applied Digital's 280 MW Polaris Forge II campus near Harwood — supplied by new generation (a solar farm under construction next to the substation, wind, and potentially natural gas) with Otter Tail Power as the area utility; Minnkota Power's separately planned gas plant in Harmony Township is not being built for it. In early Sept 2026 the company had not yet filed; by late Sept/early Oct 2026 the CUP was on file, Harmony Township's board (chaired since Sept 22 by resident Dustin Burchill) faced questions over zoning changes already made, Casselton-area residents objected to covering prime farmland and raised noise, water and rate concerns, and Valley News Live reported on Oct 14, 2026 on residents learning more about the proposal. The conditional use permit, filed with Harmony Township on Sept 15, 2026, describes two main data center buildings on ~640 acres (a footprint similar to the Harwood campus) kept at least a mile from any home, closed-loop cooling with ~20,000 gallons/day peak water demand, a two-to-four-year construction period, and new generation under a large-load tariff that the North Dakota Public Service Commission is reviewing. The township board has been weighing a 24-month moratorium covering data centers, solar and wind facilities, battery storage, transmission lines and gas-fired generation; Geronimo responded with a petition drive, pledged more than $140M in local financial incentives, and its president called for more dialogue. The vote was moved from the Oct 20 regular meeting to a special meeting on Thursday Oct 22, 2026 (7 p.m.), and an attorney filed a complaint with the North Dakota Attorney General alleging the township violated open-meetings and notice rules for that vote. The proposal had grown to six separate 24-month moratoria (data centers, solar, wind, battery storage, gas generation and transmission lines), which regional utilities opposed at a contentious Oct 20 board meeting where the chairman refused public comment. On Oct 22, 2026 the township cancelled that evening's hearings and votes (KFGO): an affidavit showed the notice ran in The Forum on Oct 9, only 13 days before the hearing against the 15 days state law requires for township zoning restrictions; township attorney Sarah Aaberg confirmed the cancellation and said future dates will be publicly noticed. Geronimo CEO Blake Nixon offered to pause the data center application for six months so the township could study it, while declining to rule out litigation if the moratorium is enacted or the permit rejected. No rescheduled date had been reported as of Oct 23, 2026. End user not named. capacity_mw is the stated peak power demand, not IT load. Coordinates are the Harmony Township geocode (approximate).",
+      "summary": "Minnesota-based Geronimo Power (formerly National Grid Renewables) has applied to Cass County for a conditional use permit for a data center it calls Harmony Energy Park in Harmony Township, near the Bison Substation north of Mapleton, west of Fargo. The company says the project would draw 540 MW at peak demand — roughly double Applied Digital's 280 MW Polaris Forge II campus near Harwood — supplied by new generation (a solar farm under construction next to the substation, wind, and potentially natural gas) with Otter Tail Power as the area utility; Minnkota Power's separately planned gas plant in Harmony Township is not being built for it. In early Sept 2026 the company had not yet filed; by late Sept/early Oct 2026 the CUP was on file, Harmony Township's board (chaired since Sept 22 by resident Dustin Burchill) faced questions over zoning changes already made, Casselton-area residents objected to covering prime farmland and raised noise, water and rate concerns, and Valley News Live reported on Oct 14, 2026 on residents learning more about the proposal. The conditional use permit, filed with Harmony Township on Sept 15, 2026, describes two main data center buildings on ~640 acres (a footprint similar to the Harwood campus) kept at least a mile from any home, closed-loop cooling with ~20,000 gallons/day peak water demand, a two-to-four-year construction period, and new generation under a large-load tariff that the North Dakota Public Service Commission is reviewing. The township board has been weighing a 24-month moratorium covering data centers, solar and wind facilities, battery storage, transmission lines and gas-fired generation; Geronimo responded with a petition drive, pledged more than $140M in local financial incentives, and its president called for more dialogue. The vote was moved from the Oct 20 regular meeting to a special meeting on Thursday Oct 22, 2026 (7 p.m.), and an attorney filed a complaint with the North Dakota Attorney General alleging the township violated open-meetings and notice rules for that vote. The proposal had grown to six separate 24-month moratoria (data centers, solar, wind, battery storage, gas generation and transmission lines), which regional utilities opposed at a contentious Oct 20 board meeting where the chairman refused public comment. On Oct 22, 2026 the township cancelled that evening's hearings and votes (KFGO): an affidavit showed the notice ran in The Forum on Oct 9, only 13 days before the hearing against the 15 days state law requires for township zoning restrictions; township attorney Sarah Aaberg confirmed the cancellation and said future dates will be publicly noticed. Geronimo CEO Blake Nixon offered to pause the data center application for six months so the township could study it, while declining to rule out litigation if the moratorium is enacted or the permit rejected. No rescheduled date for the moratorium hearings or for action on the CUP had been reported as of Oct 25, 2026 (checked Oct 23 and Oct 25). Separately, the North Dakota Public Service Commission scheduled an Oct 23, 2026 hearing in Casselton on Geronimo's related battery-storage project (KFGO). End user not named. capacity_mw is the stated peak power demand, not IT load. Coordinates are the Harmony Township geocode (approximate).",
       "website": null,
       "sources": [
         "https://www.newsfromthestates.com/node/429906",
         "https://kfgo.com/?p=1363270",
+        "https://kfgo.com/?p=1365860",
         "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTjJkMXpBUFhiWnZJcGRleEpNRGVFOTA2ZXJFTWlZbWhGSmxtVVhKTXdoUzdlVU03UmFYakhyTkNFTjlLQmVoQ1AxSzRoa2JiNzdGeGttbXU0T3BJSVowMFh2UjlUNjM3OUpkWnFHTTdQM0hoUUZRclFpMmswMjhWQ1ZTcHNsTk9FM2RqN1RLRkhjNUx5Nm5zTXhoSVRjeG80bVRRN255bEItb1lUMjc3V3FEd2d3ajR3c09VRlVyTdIB0wFBVV95cUxQMWhjTFB3ZTd6dHdBVHduaUkwSHVDUnZMS0Jkei02ZzJQQ0dSaUVwb1h1MHRzb0FoblhBcU5vZ21iWVllVWFoYlJlczFQWGhzZXBJYkRCMzNTWGx3amRMLXlKR08yZjFWZ0d6YzlrNUFEQ3FZNTdfYzFmX2h3czJvNXdHM3gtYV9yRmd6ZF9aSm1GZ3o",
         "https://kfgo.com/2026/10/22/geronimo-power-ceo-offers-six-month-data-center-pause-ahead-of-disputed-harmony-township-moratorium-vote/",
         "https://www.valleynewslive.com/2026/10/22/geronimo-power-pushes-back-ahead-vote-harmony-township-development-moratorium/",
@@ -8940,6 +8946,79 @@
         "https://www.actionnews5.com/2025/05/08/new-ai-data-center-coming-memphis",
         "https://baxtel.com/data-center/5cdc-memphis-tn",
         "https://www.wsmv.com/2026/10/21/memphis-city-council-declines-pass-data-center-moratorium/"
+      ]
+    },
+    {
+      "id": "curated/news/south-bend-in-whp-prairie-avenue-421",
+      "name": "Western Hospitality Partners 'WHP South Bend' campus — Prairie Avenue, southwest South Bend",
+      "operator": "Western Hospitality Partners",
+      "lat": 41.64472,
+      "lng": -86.2911,
+      "city": "South Bend",
+      "state": "IN",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "New York-based developer Western Hospitality Partners (WHP) plans a ten-shell data center campus on ~300 industrially zoned acres on South Bend's southwest edge, northeast of the US 31/US 20 bypass and across Prairie Avenue from the Four Winds Casino (WVPE, Dec 12, 2025). Because the land was zoned industrial under the city's 2020 ordinance the project may not need a rezoning that would give the public a say, which drew criticism from council members and neighbouring farmers over aquifer impacts and transparency; city officials at the time called the idea 'speculative at best' and said no formal proposal had been filed. Third-party trackers list construction starting around late 2026 and operations around late 2027–2028, unconfirmed. WHP is reportedly the developer whose much larger (>1,000-acre) New Carlisle proposal along Chicago Trail was denied a rezoning 7–2 by the St. Joseph County Council amid Kankakee Aquifer concerns; it is unrelated to AWS's operating New Carlisle campus. On Oct 6, 2026 Mayor James Mueller unveiled a draft 'neighborhoods first' framework for hyperscale data centers in the city — projects over 70 MW or 15 acres: no NDAs with city officials, the city's share of data center tax revenue committed to neighbourhoods, local labour — with resident feedback taken through Oct 31, 2026; Mueller said no project was yet mature enough to measure against it, and no report has tied the framework to this site. No capacity, tenant or filing date disclosed. Coordinates are the geocoded Four Winds Casino address (3000 Prairie Avenue), so the pin is approximate.",
+      "website": null,
+      "sources": [
+        "https://www.wvpe.org/wvpe-news/2025-12-12/new-carlisle-data-center-developer-planning-one-in-south-bend",
+        "https://baxtel.com/data-center/western-hospitality-south-bend-campus",
+        "https://www.datacentermap.com/usa/indiana/south-bend/whp-south-bend/",
+        "https://wsbt.com/news/local/city-of-south-bend-announces-new-data-center-framework-press-conference-outline-proposed-draft-standards-hyperscale-data-center-neighborhoods-first-framework-labor-residents-south-bend-indiana",
+        "https://www.wvpe.org/wvpe-news/2026-10-06/mueller-south-bend-needs-big-data-centers-but-they-must-be-neighborhood-friendly"
+      ]
+    },
+    {
+      "id": "curated/news/chantilly-va-t5-project-charlie-422",
+      "name": "T5 Data Centers 'Project Charlie' fuel-cell data center — Stonecroft Blvd & Lee Rd, Westfields, Chantilly",
+      "operator": "T5 Data Centers",
+      "lat": 38.88,
+      "lng": -77.46029,
+      "city": "Chantilly",
+      "state": "VA",
+      "status": "planned",
+      "capacity_mw": 60,
+      "area_sqft": 312000,
+      "operator_type": "colocation",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "T5 Data Centers has applied to Fairfax County for a special exception to build a ~312,000 sq ft data center, dubbed 'Project Charlie', on a ~19-acre (18.64 acres per one report) I-3-zoned parcel at the Stonecroft Boulevard / Lee Road intersection in the Westfields International Center, Chantilly; the exception is needed because the building exceeds the 80,000 sq ft threshold for light-industrial sites. The formal application was submitted in mid-September 2026 (FFXnow, Oct 9, 2026), following a May 2026 attorney's letter outlining the concept. It would be Fairfax County's first fuel-cell-powered data center: on-site natural-gas fuel cells supplied by Washington Gas would generate ~48–60 MW (reports differ), with Dominion Energy supplying up to ~27 MW more during higher-load periods and diesel generators for emergency backup. Property records list Delaware-registered TAG Land Westfield LLC as owner. The county's record was listed as 'Waiting for Information' with no public-hearing date posted as of mid-October 2026. Distinct from the county's separate 41.7-acre sale of police-training land at 3721 Stonecroft Blvd to Starwood for a data center. capacity_mw is the reported on-site fuel-cell generation (~60 MW), not IT load. Coordinates are the Stonecroft Boulevard road geocode (the intersection itself did not geocode), so the pin is approximate.",
+      "website": null,
+      "sources": [
+        "https://www.ffxnow.com/2026/10/09/developer-submits-plans-to-build-fuel-cell-powered-data-center-in-chantilly/",
+        "https://virginiabusiness.com/t5-chantilly-data-center-fuel-cells/",
+        "https://www.insidenova.com/news/fairfax/fairfax-county-s-first-fuel-cell-data-center-proposed-in-chantilly/article_ed67b249-846d-4460-a4ed-512833c6af1c.html",
+        "https://northernvirginiamag.com/news/2026/05/12/a-fuel-cell-powered-data-center-is-proposed-for-chantilly/"
+      ]
+    },
+    {
+      "id": "curated/news/chantilly-va-starwood-stonecroft-3721-423",
+      "name": "Starwood data center site — 3721 Stonecroft Blvd (former county police training land), Chantilly",
+      "operator": "Starwood Capital",
+      "lat": 38.91361,
+      "lng": -77.4571,
+      "city": "Chantilly",
+      "state": "VA",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "colocation",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "On March 19, 2026 the Fairfax County Board of Supervisors approved the sale of a ~41.7-acre portion of county-owned police training grounds at 3721 Stonecroft Boulevard, Chantilly, to Starwood for data center development (FFXnow; Northern Virginia Magazine), over objections from environmental groups that had sought more detail about the deal. The county stressed that approving the purchase-and-sale agreement does not itself approve data center use — any data center still needs its own zoning entitlement. The Starwood affiliate, planned size, power and tenant have not been reported; operator shown as the parent, Starwood Capital. Distinct from T5 Data Centers' 'Project Charlie' special-exception application at Stonecroft Blvd & Lee Rd ~3.5 km south, and from Starwood's Plaza 500 project near Alexandria. Coordinates are the geocoded parcel address.",
+      "website": null,
+      "sources": [
+        "https://www.ffxnow.com/2026/03/19/fairfax-county-oks-chantilly-land-sale-to-data-center-builder-as-some-cry-foul/",
+        "https://www.fairfaxcounty.gov/topics/proposed-sale-county-owned-land-3721-stonecroft-boulevard",
+        "https://northernvirginiamag.com/news/2026/03/20/fairfax-county-approves-chantilly-land-sale-to-data-center-developer/",
+        "https://www.ffxnow.com/2026/03/09/environmental-groups-raise-questions-about-planned-chantilly-land-sale-for-data-center/"
       ]
     }
   ]

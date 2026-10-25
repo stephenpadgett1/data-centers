@@ -67,6 +67,10 @@
     "lat": 35.01881,
     "lng": -81.88604
   },
+  "3000 prairie avenue, south bend, st. joseph county, in": {
+    "lat": 41.64472,
+    "lng": -86.2911
+  },
   "301 virginia street, seattle, wa": {
     "lat": 47.61235,
     "lng": -122.34043
@@ -81,6 +85,10 @@
     "lng": -94.95364
   },
   "3500 west county road 0 north, frankfort, in": null,
+  "3721 stonecroft boulevard, chantilly, va": {
+    "lat": 38.91361,
+    "lng": -77.4571
+  },
   "382 earl callahan road, cedar creek, tx": null,
   "4300 new getwell road, memphis, tn": {
     "lat": 35.05115,
@@ -1090,6 +1098,11 @@
     "lat": 40.37571,
     "lng": -76.46261
   },
+  "lee road & stonecroft boulevard, chantilly, va": null,
+  "lee road, chantilly, fairfax county, va": {
+    "lat": 38.8845,
+    "lng": -77.45324
+  },
   "letcher county, ky": {
     "lat": 37.12088,
     "lng": -82.84517
@@ -1501,6 +1514,10 @@
     "lat": 38.35384,
     "lng": -77.38278
   },
+  "prairie avenue, south bend, st. joseph county, in": {
+    "lat": 41.65233,
+    "lng": -86.27589
+  },
   "prentiss, jefferson davis county, ms": {
     "lat": 31.5985,
     "lng": -89.86702
@@ -1758,6 +1775,11 @@
   "statesboro, ga": {
     "lat": 32.44901,
     "lng": -81.78329
+  },
+  "stonecroft boulevard and lee road, chantilly, va": null,
+  "stonecroft boulevard, chantilly, fairfax county, va": {
+    "lat": 38.88,
+    "lng": -77.46029
   },
   "strasburg, shenandoah county, va": {
     "lat": 38.98873,
