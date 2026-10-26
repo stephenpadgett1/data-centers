@@ -38,6 +38,10 @@
     "lat": 32.99717,
     "lng": -97.29995
   },
+  "1911 logan ave, youngstown, oh": {
+    "lat": 41.12679,
+    "lng": -80.63865
+  },
   "20101 academic way, ashburn, va": null,
   "2222 n stemmons freeway, dallas, tx": {
     "lat": 32.80397,
@@ -90,6 +94,10 @@
     "lng": -77.4571
   },
   "382 earl callahan road, cedar creek, tx": null,
+  "400 n wolf rd, northlake, il": {
+    "lat": 41.9145,
+    "lng": -87.90361
+  },
   "4300 new getwell road, memphis, tn": {
     "lat": 35.05115,
     "lng": -89.93338
@@ -107,6 +115,10 @@
   "501 west belt line road, wilmer, tx": {
     "lat": 32.58723,
     "lng": -96.70546
+  },
+  "505 n railroad ave, northlake, il": {
+    "lat": 41.91899,
+    "lng": -87.9129
   },
   "52 locke road, concord, nh": {
     "lat": 43.23988,
@@ -567,6 +579,10 @@
     "lat": 27.76353,
     "lng": -97.40332
   },
+  "country club road, middlesex township, cumberland county, pa": {
+    "lat": 40.24723,
+    "lng": -77.11974
+  },
   "county road 400 north, kokomo, in": {
     "lat": 40.41932,
     "lng": -86.09228
@@ -829,6 +845,7 @@
     "lat": 42.96324,
     "lng": -85.66786
   },
+  "grandview drive, south hanover township, dauphin county, pa": null,
   "grant county, nm": {
     "lat": 32.75488,
     "lng": -108.36341
@@ -1740,6 +1757,10 @@
     "lat": 41.99419,
     "lng": -88.2923
   },
+  "south hanover township, dauphin county, pa": {
+    "lat": 40.29429,
+    "lng": -76.70859
+  },
   "south huntingdon township, westmoreland county, pa": {
     "lat": 40.17256,
     "lng": -79.69861
@@ -1917,6 +1938,7 @@
     "lat": 31.54919,
     "lng": -97.14746
   },
+  "wagner street, south hanover township, dauphin county, pa": null,
   "wakarusa, shawnee county, ks": {
     "lat": 38.88584,
     "lng": -95.69582

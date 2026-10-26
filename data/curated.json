@@ -916,11 +916,13 @@
       "purpose": "multi_tenant",
       "workload": "general",
       "confidence": "high",
-      "summary": "'Project Marvel' — a ~$14.5B, 18-building QTS campus on roughly 700 acres of former timberland near Bessemer (Jefferson County), AL, approved 5-2 by the Bessemer City Council amid fierce opposition after the developer's identity had been withheld since the project first surfaced in March 2025. QTS publicly identified itself as the company behind it on July 2, 2026. A later rezoning request for about 900 more acres would take the site to ~1,600 acres and up to ~1.2 GW across 18 buildings, on a roughly seven-year build. Alabama Power's filed service contract for the campus redacts nearly every major business term — project size, pricing, contract length, financial guarantees — which has driven a statewide push (July 2026) for more oversight of large data center power deals. A resident lawsuit over the zoning decision was dismissed by agreement in June 2026, and site clearing was under way by October 2026 under permits issued by the city. Newly elected Mayor Louise Alexander (who won the 2026 runoff pledging to review the project's contracts) said the city sent QTS a cease letter on Oct 19, 2026 asking it to pause work while her administration reviews the notice, procedures and documentation behind the approvals; clearing continued, residents of the Rock Mountain Lake community (outside city limits) packed the Oct 20 council meeting urging leaders to weigh impacts beyond the city, and on Oct 21 QTS pushed back, saying construction is proceeding under valid city permits, and postponed a meeting with the mayor. Status set to under_construction on the basis of permitted site work (Oct 22, 2026).",
+      "summary": "'Project Marvel' — a ~$14.5B, 18-building QTS campus on roughly 700 acres of former timberland near Bessemer (Jefferson County), AL, approved 5-2 by the Bessemer City Council amid fierce opposition after the developer's identity had been withheld since the project first surfaced in March 2025. QTS publicly identified itself as the company behind it on July 2, 2026. A later rezoning request for about 900 more acres would take the site to ~1,600 acres and up to ~1.2 GW across 18 buildings, on a roughly seven-year build. Alabama Power's filed service contract for the campus redacts nearly every major business term — project size, pricing, contract length, financial guarantees — which has driven a statewide push (July 2026) for more oversight of large data center power deals. A resident lawsuit over the zoning decision was dismissed by agreement in June 2026, and site clearing was under way by October 2026 under permits issued by the city. Newly elected Mayor Louise Alexander (who won the 2026 runoff pledging to review the project's contracts) said the city sent QTS a cease letter on Oct 19, 2026 asking it to pause work while her administration reviews the notice, procedures and documentation behind the approvals; clearing continued, residents of the Rock Mountain Lake community (outside city limits) packed the Oct 20 council meeting urging leaders to weigh impacts beyond the city, and on Oct 21 QTS pushed back, saying construction is proceeding under valid city permits, and postponed a meeting with the mayor. In its Oct 20 letter QTS's chief external affairs officer asked the mayor to push back the Oct 23 meeting until the company understood her agenda, and said QTS has not sought tax incentives from the City of Bessemer; ABC 33/40 also reported that homeowners along Rock Mountain Lake Road were being approached about selling, with construction still active. No formal stop-work order, city legal action or outcome of the mayor–QTS meeting had been reported as of Oct 26, 2026. Status set to under_construction on the basis of permitted site work (Oct 22, 2026).",
       "website": null,
       "sources": [
         "https://www.datacenterdynamics.com/en/news/14bn-project-marvel-data-center-approved-by-bessemer-city-council-amidst-fierce-opposition/",
         "https://abc3340.com/news/local/qts-data-centers-behind-bessemer-project-marvel-plans",
+        "https://abc3340.com/news/local/qts-data-center-bessemer-mayor-letter-sent-response-follow-up",
+        "https://abc3340.com/news/local/homeowners-near-bessemer-data-center-approached-about-selling-property-jefferson-county-development-questions-property-sales-rock-mountain-lake-road-construction-underway",
         "https://www.wvtm13.com/article/bessemer-data-center-dispute-qts-mayor-meeting/74208281",
         "https://www.wvtm13.com/article/bessemer-cease-letter-qts-data-center-mayor/74197104",
         "https://www.wvtm13.com/article/bessemer-lawsuit-over-zoning-decision-for-data-center-dismissed/71740823",
@@ -1752,12 +1754,16 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "low",
-      "summary": "A proposed 15-building AI computing campus on ~257 acres at the Turnpike Commerce Center in Shalersville Township (Portage County), Ohio, developed by Singapore-based Bitdeer in partnership with local developer Geis Cos. It would start at ~150 MW with potential to scale to ~750 MW if fully built out; construction cost is reported at over $300M excluding equipment. A local moratorium running through early November 2026 must expire or be lifted before it can proceed. Coordinates approximate.",
+      "summary": "A proposed 15-building AI computing campus on ~257 acres at the Turnpike Commerce Center in Shalersville Township (Portage County), Ohio, developed by Singapore-based Bitdeer in partnership with local developer Geis Cos. It would start at ~150 MW with potential to scale to ~750 MW if fully built out (a site plan shows 12 additional data halls in a second phase); construction cost is reported at over $300M excluding equipment. The township has had a data center moratorium in place since October 2024 (extended again in April 2026); data centers are a conditionally permitted use, and the fight has turned on what 'light industrial' — the zoning the Turnpike Commerce Center land received in the 1990s — actually allows. On Oct 6, 2026 trustees amended the light-industrial definition to cap such uses at under 25 MW, which Geis's attorney (Elizabeth Alexander of Vorys) called unlawful and said would be challenged in court; the county Regional Planning Commission director has argued that under Ohio law a 50 MW+ facility is a 'major utility facility' that cannot sit on light-industrial land (News 5 Cleveland; The Portager). Trustees dropped an earlier outright-ban idea after the county prosecutor warned it would likely fail in court, and commissioned a $9,000 ambient-noise study (Bitdeer says property-line noise would stay under 50 dB; Geis proposed a 10 dB-over-ambient allowance). On Oct 14, 2026 the county RPC tabled the proposed data center conditions, leaving the zoning commission and trustees nothing to adopt, and on Oct 20, 2026 the trustees unanimously extended the moratorium — which had been due to expire Nov 3 — by another six months. No lawsuit filing had been reported as of Oct 26, 2026. Coordinates approximate.",
       "website": null,
       "sources": [
         "https://www.news5cleveland.com/news/local-news/local-developer-global-tech-firm-plan-major-data-center-project-in-portage-county",
         "https://www.news5cleveland.com/news/local-news/oh-portage/data-center-project-team-hosts-portage-co-neighbors-to-discuss-257-acre-development",
-        "https://www.datacenterdynamics.com/en/news/bitdeer-looks-to-develop-750mw-data-center-campus-in-ohio/"
+        "https://www.datacenterdynamics.com/en/news/bitdeer-looks-to-develop-750mw-data-center-campus-in-ohio/",
+        "https://www.news5cleveland.com/news/local-news/oh-portage/debate-continues-over-proposed-portage-county-data-center-what-does-light-industrial-zoning-truly-mean",
+        "https://www.news5cleveland.com/news/local-news/shalersville-twp-sets-new-zoning-limits-for-data-center-development-amid-legal-threats",
+        "https://theportager.com/shalersville-redefines-industrial-zoning-adding-obstacles-to-data-center-proposal",
+        "https://theportager.com/with-zoning-up-in-the-air-shalersville-extends-moratorium-on-data-centers"
       ]
     },
     {
@@ -3873,10 +3879,12 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "OpenAI's privately funded $20B 'Project Camellia' — a four-building, ~1,400-acre AI data center campus at the Savannah Gateway Industrial Hub just outside Rincon in Effingham County, near Savannah. Announced July 22, 2026 as the first data center OpenAI will design and build itself (outside the Stargate partnerships); Georgia Power will deliver ~3.2 GW in phases from 2028 to 2032. Permanent employment is expected to start around 400 and grow toward 1,000. Potentially Georgia's largest data center. The Effingham County IDA finalized a 50%, 15-year property-tax abatement on July 21, 2026 (reported publicly in late July); the project next enters the state evaluation process. On Aug 27, 2026 the Georgia PSC let Georgia Power's contract with OpenAI take effect without a public vote after commission staff declined to object: up to 3,200 MW delivered in phases 2028–2032, OpenAI paying the full cost of the new infrastructure, up to 1,000 MW of curtailable demand response, and safeguards Georgia Power calls the 'strictest contract in data center history' (critics note the contract itself remains confidential). County public meetings on Aug 26 and 29 drew packed crowds, and on Aug 28 Sen. Raphael Warnock called for a statewide data center moratorium in response to the approval. In early September 2026 Effingham County residents sued over the zoning change tied to the project; the litigation was pending as of mid-September and has not halted the project.",
+      "summary": "OpenAI's privately funded $20B 'Project Camellia' — a four-building, ~1,400-acre AI data center campus at the Savannah Gateway Industrial Hub just outside Rincon in Effingham County, near Savannah. Announced July 22, 2026 as the first data center OpenAI will design and build itself (outside the Stargate partnerships); Georgia Power will deliver ~3.2 GW in phases from 2028 to 2032. Permanent employment is expected to start around 400 and grow toward 1,000. Potentially Georgia's largest data center. The Effingham County IDA finalized a 50%, 15-year property-tax abatement on July 21, 2026 (reported publicly in late July); the project next enters the state evaluation process. On Aug 27, 2026 the Georgia PSC let Georgia Power's contract with OpenAI take effect without a public vote after commission staff declined to object: up to 3,200 MW delivered in phases 2028–2032, OpenAI paying the full cost of the new infrastructure, up to 1,000 MW of curtailable demand response, and safeguards Georgia Power calls the 'strictest contract in data center history' (critics note the contract itself remains confidential). County public meetings on Aug 26 and 29 drew packed crowds, and on Aug 28 Sen. Raphael Warnock called for a statewide data center moratorium in response to the approval. In early September 2026 Effingham County residents sued over the zoning change tied to the project; the litigation was pending as of mid-September and has not halted the project. The state's Development of Regional Impact review (released Sept 2026) noted freshwater forested and shrub wetlands on the ~1,400-acre site and Flood Zone AE areas at its northern and southern ends, with roughly 65% of the site to be impervious at build-out. On Oct 26, 2026 the Savannah Morning News reported (exclusive) that OpenAI had applied for a permit to fill wetlands on the site; the application's scope and the permitting agency had not been confirmed by other outlets as of Oct 26.",
       "website": null,
       "sources": [
         "https://www.gpb.org/news/2026/07/22/openai-plans-build-20b-data-center-campus-in-effingham-county-it-could-be-georgias",
+        "https://www.wtoc.com/2026/09/16/state-reveals-full-dri-report-openais-data-center-project/",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaTZtUjU4SzAxR0MwR0hnSVBFVVBTdEh6dllKdU5BNDc1S3U2S3FFd3Q4dU1sNUw1VVJ0ZmFiWUUzeWxpMHNLbVl2LWk3YVFhN1l0SUJEbHdpUEY3SDNYSWFfZEVVWjFUOE84cWo5Y3NEMGV3UTZ5dFZPVTlfcU9FMVJ3SGZqRmk3SFp6akhZSlZ3bVpQazd4ZXcxMnl3YVBXUUludDUxbEZnaFlNWVk1TERlcTFhRDh3c1ozdnhB?oc=5",
         "https://thecurrentga.org/2026/07/22/20-billion-openai-data-center-to-open-in-effingham-county/",
         "https://www.effinghamherald.net/local/openai-plans-20b-data-center-in-effingham-county-rincon-georgia/",
         "https://www.wtoc.com/2026/07/30/records-show-effingham-county-leaders-finalized-massive-tax-break-20b-openai-data-center-day-before-public-announcement/",
@@ -8838,10 +8846,11 @@
       "purpose": "multi_tenant",
       "workload": "mixed",
       "confidence": "medium",
-      "summary": "Dallas-based colocation/edge operator DartPoints bought the former Lexmark campus at 745 W. New Circle Road in north Lexington, Kentucky in a ~$29M private sale that closed in May 2026 (reported at ~29.5 acres with 300,000–343,000 sq ft of buildings, ~81,000 sq ft of existing raised-floor data center space and an on-site Kentucky Utilities substation), planning to repurpose it for cloud and AI computing. Reported capacity is 20–30 MW with potential expansion to ~70 MW, and the site is already zoned for data center use. Mayor Linda Gorton said in June 2026 the city would not offer incentives. The proposal triggered a packed June 16 town hall, a city moratorium on data centers passed in early July 2026 (expiring Oct 31, 2026), Planning Commission recommendations capping new data centers at 40,000 sq ft, ~25 MW and 30 dB with larger residential setbacks (DartPoints had asked for 50 MW), a resident rally near Green Acres Park on Sept 27, 2026 (WKYT) and continued debate in October 2026 as council weighs the ordinance. DartPoints said in July it is repurposing the existing facility rather than building a hyperscale center, though that statement was later reported removed from its website. capacity_mw is the reported 20–30 MW initial capacity. Coordinates geocoded from the street address.",
+      "summary": "Dallas-based colocation/edge operator DartPoints bought the former Lexmark campus at 745 W. New Circle Road in north Lexington, Kentucky in a ~$29M private sale that closed in May 2026 (reported at ~29.5 acres with 300,000–343,000 sq ft of buildings, ~81,000 sq ft of existing raised-floor data center space and an on-site Kentucky Utilities substation), planning to repurpose it for cloud and AI computing. Reported capacity is 20–30 MW with potential expansion to ~70 MW, and the site is already zoned for data center use. Mayor Linda Gorton said in June 2026 the city would not offer incentives. The proposal triggered a packed June 16 town hall, a city moratorium on data centers passed in early July 2026 (expiring Oct 31, 2026), Planning Commission recommendations capping new data centers at 40,000 sq ft, ~25 MW and 30 dB with larger residential setbacks (DartPoints had asked for 50 MW), a resident rally near Green Acres Park on Sept 27, 2026 (WKYT), and then, per Spectrum News (Oct 13, 2026), an Urban County Council vote extending the moratorium to October 2027 and unanimously adopting a zoning ordinance text amendment that bars data centers larger than 50,000 sq ft, caps power use at 25 MW and adds noise and zoning-plan requirements — rules under which the project as originally described would not be permitted (single source; the exact vote date, ordinance text and whether DartPoints' existing raised-floor facility is grandfathered had not been confirmed as of Oct 26, 2026). Status kept as planned pending DartPoints' response. DartPoints said in July it is repurposing the existing facility rather than building a hyperscale center, though that statement was later reported removed from its website. capacity_mw is the reported 20–30 MW initial capacity. Coordinates geocoded from the street address.",
       "website": null,
       "sources": [
         "https://www.wkyt.com/2026/06/03/former-lexmark-property-sold-texas-data-center-developer/",
+        "https://spectrumnews1.com/ky/louisville/news/2026/10/13/lexington-data-center-debate",
         "https://www.wkyt.com/2026/06/08/dartpoints-data-center-coming-lexington-wont-get-city-incentives/",
         "https://www.weku.org/lexington-richmond/2026-06-04/data-center-company-plans-to-expand-former-lexmark-property-for-cloud-ai-computing",
         "https://www.wkyt.com/2026/09/08/lexingtons-data-center-debate-continues-planning-commission-reviews-revised-proposal/",
@@ -9019,6 +9028,82 @@
         "https://www.fairfaxcounty.gov/topics/proposed-sale-county-owned-land-3721-stonecroft-boulevard",
         "https://northernvirginiamag.com/news/2026/03/20/fairfax-county-approves-chantilly-land-sale-to-data-center-developer/",
         "https://www.ffxnow.com/2026/03/09/environmental-groups-raise-questions-about-planned-chantilly-land-sale-for-data-center/"
+      ]
+    },
+    {
+      "id": "curated/news/youngstown-oh-valor-logan-ave-424",
+      "name": "Valor Energy AI data center conversion — 1911 Logan Avenue computing center, Youngstown",
+      "operator": "Valor Energy Inc. (acquiring from Glorious Star)",
+      "lat": 41.12679,
+      "lng": -80.63865,
+      "city": "Youngstown",
+      "state": "OH",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "Nasdaq-listed Valor Energy Inc. (VAI) announced on Oct 19, 2026 an agreement to buy all the equity of Glorious Star, the entity holding a fully built 'computing center' at 1911 Logan Avenue in Youngstown (Mahoning County), Ohio, for ~$3.6M — a refundable $360,000 escrow deposit with ~$3.24M due at closing, which is due within 30 business days of the effective date unless extended — and plans to convert it into an AI data center. The site has 18 MVA of power capacity under an existing 23 kV interconnection with Ohio Edison; the company cautions that this is site-level apparent power, not usable IT load, and that the conversion still needs design, construction, equipment and permitting work. On Oct 26, 2026 Valor announced a US$5.0M private placement (2,145,923 common shares at US$2.33) whose proceeds mainly fund the purchase price and the conversion. The acquisition remains subject to due diligence and closing conditions, and the company says it may not close as described or at all. capacity_mw is left null because the 18 MVA figure is service capacity, not IT load. Distinct from the Oppidan Connect proposal in nearby McDonald (Trumbull County). Coordinates geocoded from the street address.",
+      "website": null,
+      "sources": [
+        "https://www.globenewswire.com/news-release/2026/10/19/3383247/0/en/valor-energy-inc-enters-into-agreement-to-acquire-18mw-computing-center-in-youngstown-ohio.html",
+        "https://www.globenewswire.com/news-release/2026/10/26/3387934/0/en/valor-energy-inc-announces-us-5-0-million-private-placement-to-support-planned-ai-data-center-development.html",
+        "https://datacenterdynamics.com/en/news/valor-energy-acquires-computing-site-in-youngstown-ohio",
+        "https://www.tradingview.com/news/tradingview:8e711e1288aa5:0-valor-energy-to-acquire-youngstown-computing-center-project-for-3-6-million/"
+      ]
+    },
+    {
+      "id": "curated/news/middlesex-township-pa-pax-1-425",
+      "name": "'Pennsylvania Digital 1' (PAX-1) data center campus — Country Club Road, Middlesex Township (Carlisle Development Partners)",
+      "operator": "Carlisle Development Partners LLC (AREP / PowerHouse Data Centers reported as backers)",
+      "lat": 40.24723,
+      "lng": -77.11974,
+      "city": "Middlesex Township",
+      "state": "PA",
+      "status": "under_construction",
+      "capacity_mw": null,
+      "area_sqft": 5000000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "medium",
+      "summary": "A ~$15B, ~700-acre hyperscale data center campus off Country Club Road in Middlesex Township, Cumberland County, PA, about five miles northeast of Carlisle, developed by Carlisle Development Partners LLC. DCD earlier reported that American Real Estate Partners' PowerHouse Data Centers was studying the site for up to 18 buildings and ~5 million sq ft; later local coverage describes 16 buildings, up to 75 ft tall, on land previously approved for nearly 1,000 homes that were never built. Middlesex Township supervisors approved subdivision plans (reported Jan 9, 2026; ~450 jobs and ~$65M/yr in tax revenue projected; the water authority has reserved up to 400,000 gal/day), and in mid-2026 approved the final land development plan for Phase 1-B — the first six data centers — together with a community-benefits agreement of ~$14M paid in $2.3M increments at development milestones (2–0 votes after a supervisor's resignation). Opponents organized as Stop PAX-1 appealed to the Cumberland County Court of Common Pleas; the judge allowed construction to continue, writing that the appellants did not appear likely to prevail on the merits, while letting part of the appeal proceed and reviewing a ~21,000-page record with no decision timeline, and an alleged conflict of interest involving a consultant who worked on the environmental review while also working for the developer is also contested. State officials said PAX-1 is not among the five projects already fully permitted under Gov. Shapiro's August 2026 data center executive order; the developer says the project meets or exceeds most of the order's requirements. Power source, tenant and capacity have not been disclosed. Status set to under_construction on the basis of the court ruling allowing construction to continue (mid/late 2026). Surfaced by PennLive's Oct 25, 2026 'data centers, warehouses and hundreds of homes planned in central Pa.' roundup, which itself could not be read. Coordinates are the Country Club Road geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://datacenterdynamics.com/en/news/powerhouse-eyes-700-acre-data-center-campus-in-south-central-pennsylvania-report",
+        "https://bob949.iheart.com/featured/whp580-newsroom/content/2026-01-09-plans-approved-for-18-building-data-center-in-pennsylvania/",
+        "https://cumberlink.com/news/local/government-politics/article_878f1e92-cca8-48ea-8955-45e07ebb9006.html",
+        "https://www.abc27.com/local-news/middlesex-township-supervisors-approve-pax-1-data-center-development-matters/",
+        "https://www.fox43.com/article/news/local/cumberland-county/middlesex-township-outlines-proposed-community-benefit-agreement-with-pax-1-data-center-developers/521-f4880e77-fc1a-4784-a398-21b579f1ec72",
+        "https://www.abc27.com/local-news/carlisle-west-shore/cumberland-county-judge-allows-middlesex-township-data-center-construction-to-continue/",
+        "https://www.abc27.com/local-news/cumberland-county-judge-reviewing-arguments-over-pax-1-data-center-project/",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdnFZQzUwNnI4dFFJZGNoaXBCMkpfQmR6bTd4UzgzaldFOHI4YW9mUjFESXFXRGVTM2ppWXhybGdEanFnWnM0MmNlSnMtTklUMlVMM05uMnk3S3RwVGVjcU1ER0JxeE5tdFZ2SzF5bHRTN1pwWEhMMDMyY0R4NXUzSW1zLUx0M0FwMVFIS0FMZHEzcW8tRDVqZnMtZFItTU5vME5LcVlSa1pId0RpWEZKeHZkVzI?oc=5"
+      ]
+    },
+    {
+      "id": "curated/news/south-hanover-township-pa-hci-quarry-426",
+      "name": "HCI DP Land Acquisition data center — former Pennsy Supply quarry, South Hanover Township",
+      "operator": "HCI DP Land Acquisition LLC",
+      "lat": 40.29429,
+      "lng": -76.70859,
+      "city": "South Hanover Township",
+      "state": "PA",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Texas-based HCI DP Land Acquisition LLC filed two applications in South Hanover Township, Dauphin County, PA (reported June 2026): a special exception for two data center buildings on a ~249.5-acre former Pennsy Supply quarry in the township's industrial-park district off Wagner Street — replacing a withdrawn distribution-center plan that residents had already fought — and a validity challenge arguing the township's zoning is unlawfully exclusionary under Pennsylvania law because it permits data centers nowhere, a filing that could open land directly behind homes on Grandview Drive. Supervisors said they would oppose the applications and hired outside land-use counsel; residents organized and began fundraising for an attorney; a draft data center ordinance was tabled on June 9, 2026 for more public input. No hearing date, ruling or application status had been reported as of Oct 26, 2026. Capacity and end user not disclosed. Coordinates are the township centroid (Wagner Street and Grandview Drive did not geocode), so the pin is approximate.",
+      "website": null,
+      "sources": [
+        "https://www.datacenterdynamics.com/en/news/data-centers-planned-at-former-quarry-in-dauphin-county-pennsylvania/",
+        "https://www.fox43.com/article/news/local/dauphin-county/south-hanover-data-center-heads-to-court-residents-mobilize-against-developer/521-43ee6a8a-4926-4e5c-86e8-371d1dd9ff6a",
+        "https://local21news.com/news/local/developer-submits-applications-for-multiple-data-centers-in-dauphin-county",
+        "https://www.fox43.com/article/news/local/south-hanover-neighbors-meet-to-discuss-proposed-data-center-projects/521-685226e9-ffe9-49fa-aa8f-fe199a64e50a"
       ]
     }
   ]
