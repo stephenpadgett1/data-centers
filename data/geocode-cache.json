@@ -26,6 +26,10 @@
     "lat": 33.56578,
     "lng": -112.35254
   },
+  "13921 nw 23rd st, oklahoma city, ok": {
+    "lat": 35.4934,
+    "lng": -97.79533
+  },
   "14000 w olive ave, glendale, az": {
     "lat": 33.56757,
     "lng": -112.18462
@@ -78,6 +82,10 @@
   "301 virginia street, seattle, wa": {
     "lat": 47.61235,
     "lng": -122.34043
+  },
+  "3025 n frisco rd, oklahoma city, ok": {
+    "lat": 35.50116,
+    "lng": -97.7775
   },
   "303 mason road, lancaster, tx": null,
   "303 mason road, wilmer, tx": {
@@ -829,6 +837,10 @@
     "lat": 41.18353,
     "lng": -76.07161
   },
+  "glenwood springs road, eatonton, putnam county, ga": {
+    "lat": 33.30177,
+    "lng": -83.40396
+  },
   "goochland, va": {
     "lat": 37.72043,
     "lng": -77.8838
@@ -1341,6 +1353,10 @@
     "lat": 41.4092,
     "lng": -122.19486
   },
+  "mountain home, elmore county, id": {
+    "lat": 43.13189,
+    "lng": -115.69398
+  },
   "muncy township, lycoming county, pa": {
     "lat": 41.25403,
     "lng": -76.79914
@@ -1384,6 +1400,10 @@
   "nikiski, ak": {
     "lat": 60.72106,
     "lng": -151.24621
+  },
+  "noble street, selma, johnston county, nc": {
+    "lat": 35.53658,
+    "lng": -78.2901
   },
   "nodaway county, mo": {
     "lat": 40.34834,
@@ -1892,6 +1912,10 @@
   "umatilla, or": {
     "lat": 45.6417,
     "lng": -118.76711
+  },
+  "union township, huntingdon county, pa": {
+    "lat": 40.38356,
+    "lng": -77.97363
   },
   "upper burrell township, westmoreland county, pa": {
     "lat": 40.54704,
