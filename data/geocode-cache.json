@@ -715,6 +715,10 @@
     "lat": 45.30385,
     "lng": -93.56718
   },
+  "elk run, pine island, mn": {
+    "lat": 44.18579,
+    "lng": -92.61297
+  },
   "elyria, oh": {
     "lat": 41.36732,
     "lng": -82.10736
@@ -1523,6 +1527,10 @@
   "piketon, oh": {
     "lat": 39.06813,
     "lng": -83.01434
+  },
+  "pine island, goodhue county, mn": {
+    "lat": 44.2034,
+    "lng": -92.64612
   },
   "pinellas park, fl": {
     "lat": 27.8428,
