@@ -91,6 +91,7 @@
     { "name": "Yahoo", "aliases": ["yahoo"], "operator_type": "enterprise", "workload": "general", "purpose": "purpose_built" },
     { "name": "Walmart", "aliases": ["walmart"], "operator_type": "enterprise", "workload": "general", "purpose": "purpose_built" },
     { "name": "Intuit", "aliases": ["intuit"], "operator_type": "enterprise", "workload": "general", "purpose": "purpose_built" },
+    { "name": "Mastercard", "aliases": ["mastercard", "master card"], "operator_type": "enterprise", "workload": "general", "purpose": "purpose_built" },
     { "name": "NSA", "aliases": ["national security agency"], "operator_type": "government", "workload": "general", "purpose": "purpose_built" },
 
     { "name": "IONIC Digital", "aliases": ["ionic digital"], "operator_type": "crypto", "workload": "general", "purpose": "purpose_built" },

@@ -1,4 +1,13 @@
 {
+  "osm/way/1573443428": {
+    "operator_type": "enterprise",
+    "purpose": "purpose_built",
+    "workload": "general",
+    "confidence": "high",
+    "summary": "A ~56,500 sq ft building on Mastercard's Operations Center / technology campus at 2200 Mastercard Blvd in the WingHaven development, O'Fallon (St. Charles County), MO — the company's primary global operations and transaction-processing hub. The OSM way carries operator=MasterCard and no address, but the campus street address geocodes within ~70 m of the footprint centroid (38.7463,-90.7452), so the attribution needed no search. Corporate own-use enterprise data center.",
+    "source": "claude",
+    "classified_on": "2026-10-30"
+  },
   "osm/way/1570250230": {
     "operator_type": "colocation",
     "purpose": "multi_tenant",
