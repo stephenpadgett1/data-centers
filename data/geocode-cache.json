@@ -46,6 +46,10 @@
     "lat": 41.12679,
     "lng": -80.63865
   },
+  "201 penndale road, wampum, pa": {
+    "lat": 40.84797,
+    "lng": -80.34724
+  },
   "20101 academic way, ashburn, va": null,
   "2200 mastercard blvd, o'fallon, mo": {
     "lat": 38.74681,
@@ -96,6 +100,7 @@
     "lat": 32.58023,
     "lng": -96.68844
   },
+  "305 fintail drive, indianapolis, in": null,
   "31800 w 196th st, edgerton, ks": {
     "lat": 38.77374,
     "lng": -94.95364
@@ -567,6 +572,11 @@
     "lng": -90.3216
   },
   "colchester, new london county, ct": null,
+  "college road, delhi township, ingham county, mi": {
+    "lat": 42.68036,
+    "lng": -84.48408
+  },
+  "college road, holt, mi": null,
   "colorado springs, colorado": {
     "lat": 38.83396,
     "lng": -104.82535
@@ -784,6 +794,7 @@
     "lat": 38.29356,
     "lng": -77.44896
   },
+  "fintail drive, indianapolis, in": null,
   "floydada, tx": {
     "lat": 33.98397,
     "lng": -101.33446
@@ -1749,6 +1760,10 @@
   "shackelford county, tx": {
     "lat": 32.70888,
     "lng": -99.33076
+  },
+  "shadeland avenue, indianapolis, in": {
+    "lat": 39.76335,
+    "lng": -86.04365
   },
   "shalersville, oh": {
     "lat": 41.23894,
