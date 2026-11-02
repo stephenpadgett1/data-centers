@@ -42,6 +42,10 @@
     "lat": 32.99717,
     "lng": -97.29995
   },
+  "15000 capital one drive, goochland county, va": {
+    "lat": 37.63472,
+    "lng": -77.67396
+  },
   "1911 logan ave, youngstown, oh": {
     "lat": 41.12679,
     "lng": -80.63865
@@ -989,6 +993,10 @@
   "hobbs, lea county, nm": {
     "lat": 32.7027,
     "lng": -103.13553
+  },
+  "hockett road, goochland county, va": {
+    "lat": 37.63235,
+    "lng": -77.68114
   },
   "holmdel, nj": {
     "lat": 40.34511,
@@ -1942,6 +1950,10 @@
     "lat": 40.31265,
     "lng": -78.03526
   },
+  "tuckahoe creek parkway, goochland county, va": {
+    "lat": 37.62519,
+    "lng": -77.65602
+  },
   "tupman, ca": {
     "lat": 35.29919,
     "lng": -119.3584
@@ -2041,6 +2053,11 @@
   "west columbia, mason county, wv": {
     "lat": 38.98313,
     "lng": -82.06348
+  },
+  "west creek business park, goochland county, va": null,
+  "west creek parkway, goochland county, va": {
+    "lat": 37.6003,
+    "lng": -77.64222
   },
   "west feliciana parish, la": {
     "lat": 30.88427,
