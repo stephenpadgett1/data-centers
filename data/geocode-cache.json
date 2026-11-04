@@ -290,6 +290,10 @@
     "lat": 42.02676,
     "lng": -93.61704
   },
+  "apache generating station, cochise county, az": {
+    "lat": 32.06027,
+    "lng": -109.89656
+  },
   "apex industrial park, north las vegas, nv": null,
   "apex power parkway, north las vegas, nv": {
     "lat": 36.42265,
@@ -322,6 +326,10 @@
   "ashland, ky": {
     "lat": 38.47841,
     "lng": -82.63794
+  },
+  "ashville, pickaway county, oh": {
+    "lat": 39.71562,
+    "lng": -82.95296
   },
   "astra enterprise park, de soto, ks": {
     "lat": 38.91549,
@@ -579,6 +587,10 @@
     "lat": 32.34106,
     "lng": -90.3216
   },
+  "cochise, cochise county, az": {
+    "lat": 32.11396,
+    "lng": -109.92113
+  },
   "colchester, new london county, ct": null,
   "college road, delhi township, ingham county, mi": {
     "lat": 42.68036,
@@ -667,6 +679,10 @@
   "de soto, ks": {
     "lat": 38.97917,
     "lng": -94.96858
+  },
+  "declo, cassia county, id": {
+    "lat": 42.51824,
+    "lng": -113.62806
   },
   "desert haven, hudspeth county, tx": {
     "lat": 31.82625,
@@ -898,6 +914,10 @@
     "lng": -85.66786
   },
   "grandview drive, south hanover township, dauphin county, pa": null,
+  "granger, st. joseph county, in": {
+    "lat": 41.73525,
+    "lng": -86.10628
+  },
   "grant county, nm": {
     "lat": 32.75488,
     "lng": -108.36341
@@ -1878,6 +1898,10 @@
     "lat": 32.44901,
     "lng": -81.78329
   },
+  "stilesboro, bartow county, ga": {
+    "lat": 34.10482,
+    "lng": -84.91578
+  },
   "stonecroft boulevard and lee road, chantilly, va": null,
   "stonecroft boulevard, chantilly, fairfax county, va": {
     "lat": 38.88,
@@ -1898,6 +1922,10 @@
     "lng": -76.81275
   },
   "switchgrass industrial park, laramie county, wy": null,
+  "taff road, bartow county, ga": {
+    "lat": 34.09373,
+    "lng": -84.90713
+  },
   "tahoe reno industrial center, nv": {
     "lat": 39.55602,
     "lng": -119.49028
@@ -2041,6 +2069,10 @@
     "lat": 34.95787,
     "lng": -90.15176
   },
+  "wallula, walla walla county, wa": {
+    "lat": 46.0847,
+    "lng": -118.90561
+  },
   "walnut cove, stokes county, nc": {
     "lat": 36.29541,
     "lng": -80.14171
@@ -2078,6 +2110,10 @@
   "west paducah, ky": {
     "lat": 37.08311,
     "lng": -88.74422
+  },
+  "west richland, benton county, wa": {
+    "lat": 46.30039,
+    "lng": -119.34731
   },
   "westfield, ma": {
     "lat": 42.12054,
