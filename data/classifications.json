@@ -29,11 +29,11 @@
   "osm/way/1450422488": {
     "operator_type": "crypto",
     "purpose": "purpose_built",
-    "workload": "mixed",
+    "workload": "ai",
     "confidence": "high",
-    "summary": "Riot Platforms' Corsicana facility in Navarro County, TX — a ~1 GW-capable site on ~265 acres that is the largest bitcoin-mining campus in the world, with Riot developing several hundred MW of the site for AI/HPC colocation. The OSM landuse polygon is named 'Riot Corsicana' and tagged data_center=crypto; Riot Platforms is already a row in pipeline/operators.json but the footprint carries no operator tag, hence this per-facility entry.",
+    "summary": "Riot Platforms' Corsicana facility in Navarro County, TX — a ~1 GW-capable site on ~265 acres that began as the largest bitcoin-mining campus in the world and is now being converted to AI/HPC. Riot's Q3 2026 results (Nov 2026) report a 15-year, 910 MW triple-net powered land lease covering the entire Corsicana campus with a 'frontier AI lab', ~$28B total contract value and ~$1.8B average annual rent (two five-year extensions would take it to ~$54B); Riot's Q3 10-Q names the Corsicana lessee as Anthropic PBC, with the lease effective Nov 4, 2026 — the same lab that took the 191 MW, $9.1B Rockdale lease in Aug 2026. The OSM landuse polygon is named 'Riot Corsicana' and tagged data_center=crypto; Riot Platforms is already a row in pipeline/operators.json but the footprint carries no operator tag, hence this per-facility entry.",
     "source": "claude",
-    "classified_on": "2026-10-10"
+    "classified_on": "2026-11-05"
   },
   "osm/way/1450418654": {
     "operator_type": "crypto",
@@ -5632,6 +5632,15 @@
     "summary": "ValorC3 Data Centers' St. George, Utah colocation facility (formerly Tonaquint Data Center, rebranded Jan 2025 after CVC DIF acquired the company) at 1108 West 1600 South — a ~28,000–30,000 sq ft, ~4 MW concurrently-maintainable (Tier III-design) site operating since Oct 2008 with N+1 generators and UPS, serving enterprise and regional colocation, cloud and disaster-recovery customers. ValorC3 also runs sites in Oklahoma City and Boise. The OSM node carries the name and operator tags; the street address geocodes ~1.8 km east of the node, so the pin is approximate.",
     "source": "claude",
     "classified_on": "2026-10-15"
+  },
+  "osm/way/1575873853": {
+    "operator_type": "hyperscaler",
+    "purpose": "purpose_built",
+    "workload": "mixed",
+    "confidence": "medium",
+    "summary": "Unnamed ~151,000 sq ft data center under construction on Redskin Drive, Herndon VA 20171 (38.9354,-77.4267), ~100 m south-west of the OSM ways 'Amazon IAD-500' and 'Amazon IAD-501' (AWS) and inside the same parcel cluster east of Route 28 near Frying Pan Road; no other operator within the neighbour grep. Identified by address and proximity as an AWS IAD-500 campus expansion building; no name or operator tag.",
+    "source": "claude",
+    "classified_on": "2026-11-05"
   },
   "osm/way/1568581817": {
     "operator_type": "hyperscaler",

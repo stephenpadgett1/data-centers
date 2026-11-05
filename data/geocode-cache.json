@@ -790,6 +790,10 @@
     "lat": 38.80341,
     "lng": -77.51057
   },
+  "estherville, emmet county, ia": {
+    "lat": 43.40266,
+    "lng": -94.83636
+  },
   "evanston, wy": {
     "lat": 41.26825,
     "lng": -110.96376
@@ -1001,6 +1005,10 @@
   "hermantown, st. louis county, mn": {
     "lat": 46.80689,
     "lng": -92.23825
+  },
+  "hermiston, umatilla county, or": {
+    "lat": 45.84041,
+    "lng": -119.28946
   },
   "highland street, swatara township, dauphin county, pa": {
     "lat": 40.23195,
@@ -2082,10 +2090,15 @@
     "lat": 32.90214,
     "lng": -80.66726
   },
+  "wapakoneta, auglaize county, oh": {
+    "lat": 40.56783,
+    "lng": -84.19356
+  },
   "watts township, perry county, pa": {
     "lat": 40.4579,
     "lng": -76.99147
   },
+  "west central ohio industrial center, wapakoneta, oh": null,
   "west columbia, mason county, wv": {
     "lat": 38.98313,
     "lng": -82.06348

@@ -6851,9 +6851,11 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Thor Equities filed a Development of Regional Impact application with the Georgia Department of Community Affairs on Sept 4, 2026 for the 'Kingston Technology Hub': a ~350,000 sq ft data center on roughly 560 acres near Kingston in Bartow County, ~60 miles north of Atlanta. Estimated at $1B with 150 MW served by the Municipal Electric Authority of Georgia, ~50,000 gallons/day of water and 50 full-time jobs, targeting completion in 2030. Still requires a Bartow County rezoning of 559 acres; no tenant announced. A separate Bartow County project from DataBank's Cartersville 'Project Indo' and from Taurus DC's 'Project Bunkhouse' near Stilesboro. On Nov 3, 2026 WSB-TV reported the 560-acre site off State Route 293 near Kingston 'received approval this week' (which body approved it was not specified in syndicated coverage) and is expected to be cleared for a ~350,000 sq ft computing facility; residents oppose it while the city of Kingston (pop. ~700) backs it for the tax revenue — the developer's site promises at least $2M a year in taxes and fees — and no construction timeline has been given.",
+      "summary": "Thor Equities filed a Development of Regional Impact application with the Georgia Department of Community Affairs on Sept 4, 2026 for the 'Kingston Technology Hub': a ~350,000 sq ft data center on roughly 560 acres near Kingston in Bartow County, ~60 miles north of Atlanta. Estimated at $1B with 150 MW served by the Municipal Electric Authority of Georgia, ~50,000 gallons/day of water and 50 full-time jobs, targeting completion in 2030. Still requires a Bartow County rezoning of 559 acres; no tenant announced. A separate Bartow County project from DataBank's Cartersville 'Project Indo' and from Taurus DC's 'Project Bunkhouse' near Stilesboro. On Monday Nov 2, 2026 the Kingston City Council voted 2–1 (Northgraves and Posey yes, Payton Silvers no) to approve the special use permit and the annexation of the ~560-acre site off State Route 293 into the city — overriding the Kingston Zoning Board's earlier recommendation to deny the annexation — with numerous conditions, including no ethylene glycol as a heat-transfer fluid, no groundwater wells, and limits on construction hours and generator testing (Daily Tribune, FOX 5 Atlanta, WSB-TV, Nov 2–3). Thor expects at least $2M a year for the city (pop. ~700) and 50+ jobs; residents are preparing a legal challenge; Thor confirmed no client has signed to occupy the facility and gave no construction timeline.",
       "website": null,
       "sources": [
+        "https://www.daily-tribune.com/news/kingston-council-green-lights-data-center/article_1a574590-64dc-57f1-9603-3c4976006737.html",
+        "https://www.fox5atlanta.com/news/kingston-data-center-city-leaders-approve-special-use-permit",
         "https://www.wsbtv.com/news/local/billion-dollar-bartow-county-data-center-plan-sparks-pushback-residents/DGRXNLARCVGZFNLYQN3HGZYPBM/",
         "https://www.datacenterdynamics.com/en/news/thor-equities-submits-plans-for-150mw-data-center-in-georgia-us/",
         "https://www.bisnow.com/news/atlanta/deal-sheet/thor-equities-targeting-north-georgia-for-1b-data-center-the-atlanta-deal-sheet",
@@ -9485,21 +9487,23 @@
     },
     {
       "id": "curated/news/cochise-county-az-tombstone-resources-apache-437",
-      "name": "Tombstone Resources data center campus — near Apache Generating Station (Cochise County)",
-      "operator": "Tombstone Resources LLC",
+      "name": "SpaceX data center campus (filed as Tombstone Resources) — near Apache Generating Station (Cochise County)",
+      "operator": "SpaceX (application filed as Tombstone Resources LLC)",
       "lat": 32.06027,
       "lng": -109.89656,
       "city": "Cochise County",
       "state": "AZ",
       "status": "planned",
       "capacity_mw": null,
-      "operator_type": "unknown",
-      "purpose": "speculative",
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
       "workload": "ai",
-      "confidence": "low",
-      "summary": "Tombstone Resources LLC has applied to Cochise County, Arizona for a special use authorization for a data center campus of 700+ acres (the Herald/Review says 747 acres) near the Apache Generating Station, about 13 miles from Willcox, with a battery energy storage system and — per the Herald/Review — nine 'supercomputing' buildings, ~1,000 permanent jobs and ~$3.6B of electrical upgrades (KVOA, Nov 3, 2026). The application says the project would use no industrial groundwater, no cooling towers (stormwater basins draining within a day) and would lower bills for Sulphur Springs Valley Electric Cooperative members; an online petition against it had 1,100+ signatures, citing sandhill cranes and other birds. It is the first campus to come under the county's April 2026 data center rules (special use authorization, noise analysis, water plan, no potable water for server cooling); a developer community meeting was set for Wednesday Nov 4 at Cochise Elementary and the Planning and Zoning Commission hearing for Dec 9, 2026 at 4 p.m. No tenant or capacity disclosed. Coordinates are the Apache Generating Station geocode (approximate).",
+      "confidence": "medium",
+      "summary": "At a privately organized community meeting at Cochise Elementary on Wednesday Nov 4, 2026 (~275 attendees, many opposed), SpaceX announced it is the company behind the application; a SpaceX representative said filing under the Tombstone Resources name was to avoid drawing outside attention (KVOA, KOLD/AZFamily, Nov 5). SpaceX said the campus — 700+ acres with up to nine computing buildings and a battery energy storage system — would draw roughly 6 GW at full build-out (grid demand, not confirmed IT load, so capacity_mw is left null), use dry (air) cooling, pump no Willcox-basin groundwater for industrial needs and create ~1,000 permanent jobs; the county stressed it was not hosting the meeting, Supervisor Frank Antenori has been supportive, and petition organizer Patsy Nyberg wants more studies (sandhill cranes). Next step is the Planning and Zoning Commission public hearing on Dec 9, 2026 at 4 p.m., which has final say unless appealed to the Board of Supervisors. Earlier: Tombstone Resources LLC has applied to Cochise County, Arizona for a special use authorization for a data center campus of 700+ acres (the Herald/Review says 747 acres) near the Apache Generating Station, about 13 miles from Willcox, with a battery energy storage system and — per the Herald/Review — nine 'supercomputing' buildings, ~1,000 permanent jobs and ~$3.6B of electrical upgrades (KVOA, Nov 3, 2026). The application says the project would use no industrial groundwater, no cooling towers (stormwater basins draining within a day) and would lower bills for Sulphur Springs Valley Electric Cooperative members; an online petition against it had 1,100+ signatures, citing sandhill cranes and other birds. It is the first campus to come under the county's April 2026 data center rules (special use authorization, noise analysis, water plan, no potable water for server cooling); the Planning and Zoning Commission hearing was set for Dec 9, 2026 at 4 p.m. Coordinates are the Apache Generating Station geocode (approximate).",
       "website": null,
       "sources": [
+        "https://www.kvoa.com/news/cochisecounty/spacex-hosts-rowdy-meeting-on-proposed-cochise-co-data-center-campus/article_3a9de0c9-74e8-4f46-a00e-083a8cfda0d3.html",
+        "https://www.kold.com/2026/11/05/spacex-may-be-behind-proposed-data-center-cochise-county/",
         "https://www.kvoa.com/news/cochisecounty/data-center-campus-proposed-in-cochise-co/article_bee08299-d2a2-4675-aab2-85b95cca7bec.html",
         "https://www.kvoa.com/news/cochisecounty/cochise-county-sets-new-rules-for-future-data-centers/article_a4d49c64-22ef-4ef6-b5c4-58ad85fc292f.html",
         "https://news.azpm.org/p/newsheadlines/2026/4/10/229272-cochise-county-will-regulate-data-centers-but-some-residents-want-more/"
@@ -9573,6 +9577,73 @@
         "https://ohiocapitaljournal.com/2026/08/14/ohio-supreme-court-allows-ashville-referendum-against-data-center-project-to-move-forward/",
         "https://www.10tv.com/article/news/politics/elections/ohio-election-results-voters-turn-down-data-centers/530-65672138-7004-4f40-a469-2b84b44719dc",
         "https://www.wosu.org/politics-government/2026-08-07/ohio-supreme-court-sides-with-ashville-residents-trying-to-overturn-data-center-agreement"
+      ]
+    },
+    {
+      "id": "curated/news/wapakoneta-oh-colocation-technology-services-443",
+      "name": "Colocation Technology Services data center — West Central Ohio Industrial Center, Wapakoneta (Auglaize County)",
+      "operator": "Colocation Technology Services LLC",
+      "lat": 40.56783,
+      "lng": -84.19356,
+      "city": "Wapakoneta",
+      "state": "OH",
+      "status": "planned",
+      "capacity_mw": 50,
+      "operator_type": "colocation",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "Colocation Technology Services LLC is exploring a ~30-acre, 50 MW data center at the West Central Ohio Industrial Center in Wapakoneta, Ohio, with potential expansion to ~70 acres and 200 MW; one outlet puts the cost at ~$600M. The developer has not asked for tax abatements or infrastructure help, plans closed-loop cooling, and AEP's feasibility study found the site could be served without grid upgrades; ~25 permanent jobs and ~200 construction workers are projected, with groundbreaking possible as early as spring 2027 (Lima News, Hometown Stations, Wapakoneta Daily News, Oct 13–14, 2026). The city said it had not negotiated with, approved, or received a conditional-use request from the developer; a change.org petition opposes the project. On Nov 4, 2026 the developers outlined the plans at the Wapakoneta Area Economic Development Council annual meeting (Hometown Stations). capacity_mw is the initial 50 MW phase. The industrial center did not geocode, so coordinates are the Wapakoneta centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVllRWc1eVpTa2NXRUpMeVFreFAxVy16NHN1MHJxRzMzdm4xTVZjTXhSWklPR3FYMW5wdjhlU3IwQWF4RkM5bFJTekRwdWlVUFBhZElzeV9jNWNHQmZodTVLS3IyOTZJcnI4dzVvUklKalhWQjllOW1KcFFHTkU5LVl4bWZYZzEtSlV0eTNZaFF2NlBaTHgyTndxbk5JdFpEMFYyZlFkNUFJWVE?oc=5",
+        "https://www.hometownstations.com/2026/10/14/wapakoneta-shares-information-about-potential-data-center-development/",
+        "https://www.limaohio.com/top-stories/2026/10/13/company-explores-data-center-possibilities-in-wapak/",
+        "https://www.wapakdailynews.com/news/a-data-center-in-wapakoneta/article_30fa606e-99e6-4ea4-83e1-f45c0beaf5d8.html"
+      ]
+    },
+    {
+      "id": "curated/news/hermiston-or-copia-charlestown-blm-444",
+      "name": "Copia Power 'Charlestown' data center + BESS — BLM land near Hermiston (Umatilla County)",
+      "operator": "Copia Power",
+      "lat": 45.84041,
+      "lng": -119.28946,
+      "city": "Hermiston",
+      "state": "OR",
+      "status": "planned",
+      "capacity_mw": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "Copia Power has applied to the Bureau of Land Management to site the 'Charlestown Data Center and Battery Energy Storage System' on ~100–106 acres of federal BLM land near Hermiston, Umatilla County, Oregon — which would be the first data center on federal public land in Oregon and one of at least a dozen proposed on 17,500+ BLM acres across Arizona, Idaho, Nevada, Oregon, Utah and Wyoming under the July 2025 federal executive order (Oregon Capital Chronicle via OPB, Sept 29, 2026, citing The Washington Sun's review of BLM right-of-way requests); the most recent draft plan was submitted in May 2026, and exact locations and scope are expected to become public during federal environmental review. A separate Copia filing for a ~237 MW battery facility near Irrigon (Morrow County) was reported Oct 29, 2026, with no stated link to the data center. No capacity, tenant or timeline disclosed. Coordinates are the Hermiston geocode (approximate; the BLM parcel location is not public).",
+      "website": null,
+      "sources": [
+        "https://www.opb.org/article/2026/09/29/data-centers-proposed-federal-land-eastern-oregon/",
+        "https://www.opb.org/article/2026/10/29/data-center-company-battery-farm-site-eastern-oregon/"
+      ]
+    },
+    {
+      "id": "curated/news/estherville-ia-pathone-445",
+      "name": "PathOne Data Centers small-scale data center — south-side industrial park, Estherville (Emmet County)",
+      "operator": "PathOne Data Centers",
+      "lat": 43.40266,
+      "lng": -94.83636,
+      "city": "Estherville",
+      "state": "IA",
+      "status": "planned",
+      "capacity_mw": 25,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "PathOne Data Centers — the company also exploring sites in Sioux County (Hull) and Ida County, both now under moratoriums — has discussed a 'small-scale' data center of up to 25 MW on 8–12 acres in an industrial park on the south side of Estherville, Iowa, with no tenant lined up (KTIV, Oct 23, 2026; KIWA). Emmet County has passed a one-year county moratorium (KIWA), while the city is writing its own rules: on Nov 2, 2026 the Estherville City Council voted (Hovinga the lone no, citing low-frequency noise near an elementary school) to send the Planning and Zoning Commission's draft ordinance — which would cap facilities at 25 MW — to a first public hearing on Monday Nov 16, 2026 at 5 p.m. (KTIV, Northwest Iowa Now, Nov 3); PathOne hosts an informational meeting Thursday Nov 12 at the Estherville American Legion. Early-stage and tenant-less; capacity_mw is the discussed maximum. Coordinates are the Estherville centroid (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.ktiv.com/2026/11/03/estherville-city-council-advances-data-center-rules-public-hearing/",
+        "https://www.ktiv.com/2026/10/23/discussion-surrounding-small-scale-data-center-continues-estherville-iowa/",
+        "https://kiwaradio.com/news/company-exploring-sioux-county-data-center-also-eyes-estherville/",
+        "https://kiwaradio.com/news/emmet-county-passes-one-year-moratorium-on-data-centers/"
       ]
     }
   ]
