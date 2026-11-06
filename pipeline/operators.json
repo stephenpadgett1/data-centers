@@ -112,7 +112,7 @@
     { "name": "Marathon Digital", "aliases": ["marathon digital", "marathon patent"], "operator_type": "crypto", "workload": "general", "purpose": "purpose_built" },
     { "name": "TeraWulf", "aliases": ["terawulf"], "operator_type": "crypto", "workload": "general", "purpose": "purpose_built" },
     { "name": "Bitdeer", "aliases": ["bitdeer"], "operator_type": "crypto", "workload": "general", "purpose": "purpose_built" },
-    { "name": "Cipher Mining", "aliases": ["cipher mining"], "operator_type": "crypto", "workload": "general", "purpose": "purpose_built" },
+    { "name": "Cipher Mining", "aliases": ["cipher mining", "cipher digital"], "operator_type": "crypto", "workload": "general", "purpose": "purpose_built" },
     { "name": "Blockfusion", "aliases": ["blockfusion"], "operator_type": "crypto", "workload": "general", "purpose": "purpose_built" }
   ]
 }

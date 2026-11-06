@@ -187,6 +187,10 @@
     "lat": 38.75353,
     "lng": -77.19659
   },
+  "76 geer street, cromwell, ct": {
+    "lat": 41.62527,
+    "lng": -72.66557
+  },
   "782 west belt line road, wilmer, tx": {
     "lat": 32.58723,
     "lng": -96.70546
@@ -335,6 +339,10 @@
     "lat": 38.91549,
     "lng": -95.01024
   },
+  "asylum township, bradford county, pa": {
+    "lat": 41.71192,
+    "lng": -76.36941
+  },
   "atascosa county, tx": {
     "lat": 28.85544,
     "lng": -98.53163
@@ -374,6 +382,10 @@
   "bethlehem, pa": {
     "lat": 40.61789,
     "lng": -75.37865
+  },
+  "beverly, washington county, oh": {
+    "lat": 39.54802,
+    "lng": -81.63938
   },
   "big beaver, pa": {
     "lat": 40.82451,
@@ -559,6 +571,8 @@
     "lat": 45.9163,
     "lng": -119.34824
   },
+  "clark hill road, washington county, oh": null,
+  "clark hill road, waterford, oh": null,
   "clarksville, johnson county, ar": {
     "lat": 35.47131,
     "lng": -93.46648
@@ -647,6 +661,11 @@
     "lat": 33.5966,
     "lng": -83.85987
   },
+  "cromwell, ct": {
+    "lat": 41.59499,
+    "lng": -72.64557
+  },
+  "cromwell, middlesex county, ct": null,
   "custer avenue, fayetteville, cumberland county, nc": {
     "lat": 35.10069,
     "lng": -78.83068
@@ -1978,6 +1997,10 @@
     "lat": 32.27203,
     "lng": -96.17327
   },
+  "towanda, bradford county, pa": {
+    "lat": 41.76736,
+    "lng": -76.44291
+  },
   "town of tonawanda, new york": {
     "lat": 42.98085,
     "lng": -78.86522
@@ -2093,6 +2116,10 @@
   "wapakoneta, auglaize county, oh": {
     "lat": 40.56783,
     "lng": -84.19356
+  },
+  "waterford, washington county, oh": {
+    "lat": 39.5423,
+    "lng": -81.63985
   },
   "watts township, perry county, pa": {
     "lat": 40.4579,

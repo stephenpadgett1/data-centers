@@ -1,4 +1,31 @@
 {
+  "osm/way/1575979078": {
+    "operator_type": "colocation",
+    "purpose": "purpose_built",
+    "workload": "ai",
+    "confidence": "high",
+    "summary": "Cipher Digital's (formerly Cipher Mining; rebranded May 2026) 'Black Pearl' campus at 11786 County Road 209, Wink (Winkler County), West Texas — a ~192k sq ft building on a 300 MW site. Phase 1 (150 MW) was energized in mid-2025 as a bitcoin mine, but in Nov 2025 Cipher signed a 15-year lease of the full 300 MW gross / 216 MW critical IT load to Amazon Data Services (AWS), funded by $2B of senior secured notes issued by Black Pearl Compute LLC in Feb 2026; the 8-K schedule targets initial rent commencement in Oct 2026 with rack-ready milestones from 35 IT MW (Sept 30, 2026) to 81 IT MW (Feb 28, 2027) and the final phase in March 2027, and bitcoin mining on the site is being wound down. The OSM way carries name, operator and website tags, so the identification needed one confirming search. Treated as a wholesale/powered-shell lease to a hyperscaler (colocation, AI workload).",
+    "source": "claude",
+    "classified_on": "2026-11-06"
+  },
+  "osm/way/1227492278": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "general",
+    "confidence": "high",
+    "summary": "Cogent Communications' Elkridge data center at 6050 Race Road, Elkridge (Howard County), MD 21075 — a ~61,700 sq ft facility (36k sq ft footprint in OSM) with 6.8–7.5 MW of power on 5.1 acres zoned M-2, three 3,000 A 480 V utility feeds and chilled-water N+1 cooling, listed by Data Center Map, PeeringDB and Inflect as 'Cogent Data Center – Elkridge'. One of the former Sprint wireline sites Cogent is marketing for wholesale colocation (a Feb 2025 LoopNet listing also offered the building for sale). The OSM way carries only the street address (no operator tag), so it was resolved by one address search.",
+    "source": "claude",
+    "classified_on": "2026-11-06"
+  },
+  "osm/relation/20381848": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "general",
+    "confidence": "high",
+    "summary": "AiNET's colocation data center at 11700 Montgomery Road, Beltsville (Prince George's County), MD 20705 — the company's long-standing Maryland colo/cloud campus. The OSM multipolygon relation carries only the street address and a telecom=data_center tag, but the built store already holds an OSM node named 'AiNET' at the identical coordinates (39.0528,-76.9259), so the attribution needed no search.",
+    "source": "claude",
+    "classified_on": "2026-11-06"
+  },
   "osm/way/1573443428": {
     "operator_type": "enterprise",
     "purpose": "purpose_built",
