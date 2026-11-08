@@ -2,6 +2,103 @@
   "_comment": "Curated layer of headline announced / under-construction AI megacampuses that OSM doesn't yet capture well. Coordinates are approximate campus locations drawn from the cited public sources. Maintained by the daily editorial pass: re-check status and capacity, add newly-announced campuses. capacity_mw uses the headline planned full-buildout figure where stated.",
   "facilities": [
     {
+      "id": "curated/news/south-bend-in-nextnrg-lone-wolf-446",
+      "name": "NextNRG 'Lone Wolf Energy Center' data center site — Lonewolf Drive, near the Toll Road / US 31 interchange, South Bend (St. Joseph County)",
+      "operator": "NextNRG (power/BESS developer; compute partner undisclosed)",
+      "lat": 41.72865,
+      "lng": -86.34304,
+      "city": "South Bend",
+      "state": "IN",
+      "status": "planned",
+      "capacity_mw": 70,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Florida-based energy company NextNRG announced on Nov 6–7, 2026 that it has signed a nonbinding term sheet to buy a 33-acre South Bend site from Envision South Bend LLC for ~$22M, subject to definitive agreements and approvals, for a proposed data center development it calls the 'Lone Wolf Energy Center'. About 27 acres would host the data center and NextNRG's on-site power generation and battery storage, with an initial capacity of roughly 70 MW and the potential to reach ~100 MW; NextNRG says it would supply the power and storage while a separate, unnamed partner would run the computing operations. A 50,000 sq ft building already on the site is leased to an unnamed pharmaceutical company for 10 years, a lease that takes effect only if the acquisition closes. No closing timeline, job estimates or exact address were given; WVPE reports that property records place the land around Lonewolf Drive near the Indiana Toll Road / US 31 interchange on the city's northwest side, and that Black Lives Matter South Bend has asked for a public meeting on the project's impacts (WNDU, WSBT, ABC57, Inside Indiana Business, WVPE, Nov 7–8, 2026). Distinct from Western Hospitality Partners' proposed 'WHP South Bend' campus on the southwest side. capacity_mw is the ~70 MW initial figure. Coordinates are the 'Lone Wolf Drive, South Bend' geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.wndu.com/2026/11/07/florida-company-seeks-property-south-bend-proposed-data-center-development/",
+        "https://wsbt.com/news/local/data-center-development-proposed-proposal-property-acquire-lone-wolf-energy-power-generation-battery-storage-nextnrg-megawatts-capacity-pharmaceutical-company-lease-building-negotiation-south-bend-indiana",
+        "https://www.wvpe.org/wvpe-news/2026-11-08/energy-company-announces-plans-for-south-bend-data-center-infrastructure-project",
+        "https://www.insideindianabusiness.com/articles/nextnrg-to-acquire-south-bend-property-for-energy-data-center-development",
+        "https://www.abc57.com/news/ai-energy-company-set-to-acquire-33-acres-in-south-bend-for-project"
+      ]
+    },
+    {
+      "id": "curated/news/loudoun-va-amazon-wade-drive-447",
+      "name": "Amazon data center — 44146 Wade Drive, near Dulles Airport (Loudoun County)",
+      "operator": "Amazon Web Services",
+      "lat": 38.91815,
+      "lng": -77.47338,
+      "city": "Loudoun County",
+      "state": "VA",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "general",
+      "confidence": "medium",
+      "summary": "Amazon paid ~$99.79M for a ~23-acre property at 44146 Wade Drive near Dulles Airport in Loudoun County, with the purchase recorded in October 2026, and plans a data center building roughly 100 ft tall on the site (Virginia Business, Nov 6, 2026). Amazon is seeking two special exceptions from the county — one to permit the data center use and one to raise the zoning district's 45-ft height limit to about 100 ft. The filing lands as the Loudoun Board of Supervisors weighs a 12-month pause on certain data center applications (the board deferred discussion of the proposed pause in late October 2026); it is unrelated to Amazon's withdrawn GWU Ashburn campus proposal (see the Bridgefield row). Capacity and timeline undisclosed. Coordinates are the 'Wade Drive, Loudoun County' geocode (approximate; the house-number forms did not geocode).",
+      "website": null,
+      "sources": [
+        "https://virginiabusiness.com/amazon-buys-loudoun-property-for-100m-plans-data-center/",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcmNKeTlYdjhrODVVVHNJLU1vb1BtQjM5U2tNOVNOcDBzUnByVTFVOXRDT2dSaFgzdi1GV3FuN2xsOTdZUHQ4TENrTER3TVN2WVRmWUhmWXhLRUlXUGtKMFlnNTltME1JZVd2cjhwejVRUDR6enl0Xzd2SGNES2JmQk9TeEZiX1Y0bTFGTmdn?oc=5"
+      ]
+    },
+    {
+      "id": "curated/news/landover-md-lerner-brightseat-park-448",
+      "name": "Lerner 'Brightseat Park' data center campus (blocked by county legislation) — former Landover Mall site, Landover (Prince George's County)",
+      "operator": "Brightseat Associates LLC (Lerner Enterprises affiliate)",
+      "lat": 38.9201,
+      "lng": -76.8564,
+      "city": "Landover",
+      "state": "MD",
+      "status": "unknown",
+      "capacity_mw": null,
+      "area_sqft": 4100000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Lerner Enterprises affiliate Brightseat Associates LLC filed to develop a ~$5B, ~4.1M sq ft data center campus ('Brightseat Park') on the ~80–87-acre site of the former Landover Mall (opened 1972, closed 2002, demolished 2006; once earmarked for the FBI headquarters) along Brightseat Road at the Capital Beltway in Landover, Prince George's County. The Prince George's County Planning Board unanimously approved Lerner's application in late August 2026 (DCD), a path made possible because the County Council had removed itself from data center approvals in 2021. The project drew heavy opposition — a petition started by Landover renter Taylor Frazier McCollum gathered 25,000+ signatures and fed rallies at the mall site in Sept 2025 (WTOP) — and in July 2026 the council passed a two-year moratorium on hyperscale data center development. In late October 2026 the council passed a bill that requires detailed site plans and sends the Brightseat Park application back before the council; sponsor Shayla Adams Stafford said that 'essentially kills' it given the opposition, and WYPR (Nov 7, 2026) describes the project as blocked, while noting that the county's fiscal crisis has some officials reconsidering data centers and that McCollum now wants a full ban. Status set to unknown: no formal withdrawal or denial by Lerner/the council has been reported. Tenant and capacity undisclosed; area_sqft is the reported ~4.1M sq ft. Coordinates are the Landover Mall geocode.",
+      "website": null,
+      "sources": [
+        "https://www.wypr.org/2026-11-07/an-unexpected-activist-emerged-to-help-block-a-5-billion-data-center-in-maryland",
+        "https://wtop.com/maryland/2026/10/prince-georges-co-bill-may-pull-the-plug-on-data-center-at-former-landover-mall-site/",
+        "https://www.datacenterdynamics.com/en/news/maryland-planning-board-approves-lerners-application-for-data-centers-on-former-mall-site/",
+        "https://www.datacenterdynamics.com/en/news/lerner-files-to-develop-4-million-sq-ft-data-center-campus-on-maryland/",
+        "https://wtop.com/maryland/2025/09/dozens-rally-against-data-center-project-at-abandoned-mall-site/",
+        "https://wtop.com/prince-georges-county/2026/07/prince-georges-co-extends-pause-on-hyperscale-data-center-development/"
+      ]
+    },
+    {
+      "id": "curated/news/severn-md-sandy-farms-gi-partners-449",
+      "name": "Sandy Farms Data Center (GI Partners, ex-Harrison Street) with proposed expansion shell — 7665 Sandy Farm Road, Severn (Anne Arundel County)",
+      "operator": "GI Partners (owner; tenant undisclosed)",
+      "lat": 39.14859,
+      "lng": -76.68461,
+      "city": "Severn",
+      "state": "MD",
+      "status": "operational",
+      "capacity_mw": null,
+      "area_sqft": 109450,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Harrison Street Asset Management began building the Sandy Farms Data Center on a ~50-acre site at 7665 Sandy Farm Road in Severn, Anne Arundel County, in 2020; listings give the 2023 building as ~109,450 sq ft, and consultants Kimley-Horn told the county zoning office in a 2025 letter that the center had been operating for more than a year. In 2026 GI Partners bought the Severn campus together with a data center shell in Laurel for about $221M. An added shell 'as an extension to the existing building' is proposed and in county review; the Capital Gazette reported on Nov 6, 2026 that the expansion could nearly double the facility's square footage (the article could not be read; one listing gives ~218,000 sq ft on ~95 acres, consistent with a doubling), while a county council member's proposal to strike data centers from the county zoning code would likely not stop an expansion of an existing facility (Baltimore Banner). Tenant, capacity and the expansion's timetable are undisclosed; area_sqft is the existing building. Coordinates geocoded from the street address.",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmFfS1B3bnVfSmlKYzlxQlM4elBRVTBmTlRQSUVjRUhyRUJtaG9rTjlBcjhXSWxqc0QwYnhBVlY3U0ZGNl9lSzJpTVhJNHh4R0FpaEFFNFhxbDVMUGFUOGdvZ3pKU2VBbElJRVYtZDBqaG1vdDloNTJzZnRNWnJvNG1aZjVKb0U?oc=5",
+        "https://www.thebanner.com/community/local-news/anne-arundel-data-centers-3F4JMMANX5HALLO7NTY3VK5T5I/",
+        "https://www.datacentermap.com/usa/maryland/baltimore/7665-sandy-farm-road/",
+        "https://www.law360.co.uk/amp/articles/2448745"
+      ]
+    },
+    {
       "id": "curated/news/cromwell-ct-geer-street-global-common-351",
       "name": "Global Common data center — 76 Geer Street, Cromwell (Middlesex County)",
       "operator": "Global Common",
@@ -70,7 +167,8 @@
       "website": null,
       "sources": [
         "https://www.mariettatimes.com/news/2026/11/second-waterford-data-center-proposal-announced-at-washington-county-commissioner-meeting/",
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcjJzLTFuRUlzc1BLeWxFZ2haR0NIem12MGIycEwtU1JFbkYyVlF4SFFoRFNnYXpZa1pWMkpzTkdkZVZtU1o5VnQ3cDhKWGl2NlhueEZLMjJ5WnA5dExCTWVVOFFTOVJ6eFI0RkgtNjNJVFh0WUs4aXRBLTBEV0JfSDE3cEZfNHo2Yng5NVpFWkY4X1g0c3YyQUczVFNPazNzOEJxM0QxTXRSbnQzRm1Tb05yNXJNbDFacUNsaWJXS1lSQlNkRmpsMkxfNjdzLVQ2cW5nMUo2ZnhMSmZi?oc=5"
+        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcjJzLTFuRUlzc1BLeWxFZ2haR0NIem12MGIycEwtU1JFbkYyVlF4SFFoRFNnYXpZa1pWMkpzTkdkZVZtU1o5VnQ3cDhKWGl2NlhueEZLMjJ5WnA5dExCTWVVOFFTOVJ6eFI0RkgtNjNJVFh0WUs4aXRBLTBEV0JfSDE3cEZfNHo2Yng5NVpFWkY4X1g0c3YyQUczVFNPazNzOEJxM0QxTXRSbnQzRm1Tb05yNXJNbDFacUNsaWJXS1lSQlNkRmpsMkxfNjdzLVQ2cW5nMUo2ZnhMSmZi?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1g0bGp6Zk53ZFdSb1lKRUlFNTREY09CQ1lIYXpPMFpxWC13R1ZwVElzcjRfRXpfdmd6Uk1vMTlsRlNGMUJ2M3FydUlzQnc0VFBqUkZtZEw0WDdELW1zM2VXbUJDTGUzaUpkenAwQ2VDZ09KSS11dTh5WFRVVS11UFFUbG1RZ9IBmgFBVV95cUxPX2pkYXU1a01nbDA1RGt6VVVvX1pRd1M2ZzdIOGVOQkc5eUpNbDhsVENxMzJ6emhyYlhVa2JRQ2ZNZkhtd19DeTRyTTFld1ZBZWJWbldwY0hmTGI1VTNxa19SRVplUVBpR2kwNnNRNWZMelR3OHQ4dktpREFINDQxYkRHdGZ2ak9WbHVjdEhmUmpKOFRnY2QxMFh3?oc=5"
       ]
     },
     {
@@ -425,8 +523,8 @@
       "id": "curated/news/colorado-springs-co-29",
       "name": "Project Taurus (Raeden) — Colorado Springs",
       "operator": "Raeden",
-      "lat": 38.83396,
-      "lng": -104.82535,
+      "lat": 38.87652,
+      "lng": -104.88335,
       "city": "Colorado Springs",
       "state": "CO",
       "status": "planned",
@@ -435,14 +533,15 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "Tech and real-estate company Raeden's proposed AI data center — dubbed 'Project Taurus' — would repurpose the former Intel chip plant near Garden of the Gods Road and Centennial Boulevard, the city's first AI data center. City staff administratively approved it in June 2026; after a ~14-hour hearing on July 23–24 the Planning Commission voted 6–2 to deny neighborhood appeals while capping power draw at 50 MW, requiring Raeden to publicly report utility usage for its first 10 years, and broadening noise monitoring. In early August 2026 two new appeals sent the decision to City Council, the final local authority. Opponents staged a ~90 dB 'noise demonstration' in mid-September 2026 to dramatize feared sound levels, and on September 17, 2026, after a raucous day-long hearing, City Council voted 7–2 to postpone a final decision until April 13, 2027 — so the project is delayed rather than denied. Coordinates approximate (city centroid).",
+      "summary": "Tech and real-estate company Raeden's proposed AI data center — dubbed 'Project Taurus' — would repurpose the former Intel chip plant near Garden of the Gods Road and Centennial Boulevard, the city's first AI data center. City staff administratively approved it in June 2026; after a ~14-hour hearing on July 23–24 the Planning Commission voted 6–2 to deny neighborhood appeals while capping power draw at 50 MW, requiring Raeden to publicly report utility usage for its first 10 years, and broadening noise monitoring. In early August 2026 two new appeals sent the decision to City Council, the final local authority. Opponents staged a ~90 dB 'noise demonstration' in mid-September 2026 to dramatize feared sound levels, and on September 17, 2026, after a raucous day-long hearing, City Council voted 7–2 to postpone a final decision until April 13, 2027 — so the project is delayed rather than denied. On Nov 6, 2026 Raeden announced it is funding a $300,000, 10,350 sq ft playground at Jackson Elementary (south of Garden of the Gods Road; installation starting in November, ribbon-cutting in December), alongside an earlier $50,000 computer-lab commitment to the Colorado Springs School of Technology, both of which it said in September it would honour regardless of the vote (KKTV, KOAA, FOX21). Coordinates geocoded from the former Intel plant address, 1615 Garden of the Gods Road.",
       "website": null,
       "sources": [
         "https://www.kktv.com/2026/07/24/colorado-springs-planning-commission-denies-appeal-proposed-data-center-project-taurus/",
         "https://gazette.com/2026/08/03/appeals-filed-to-send-project-taurus-decision-to-the-colorado-springs-city-council/",
         "https://www.koaa.com/news/local-news/project-taurus-data-center/city-of-colorado-springs-receives-two-appeals-regarding-project-taurus-decision",
         "https://gazette.com/2026/09/17/colorado-springs-city-council-punts-decision-on-project-taurus-data-center-to-april-2027-after-raucous-meeting-2/",
-        "https://www.fox21news.com/news/data-center-noise-protest-ahead-of-hearing/"
+        "https://www.fox21news.com/news/data-center-noise-protest-ahead-of-hearing/",
+        "https://www.kktv.com/2026/11/06/company-behind-garden-gods-road-proposed-data-center-donates-playground-local-school/"
       ]
     },
     {
@@ -4484,7 +4583,7 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A hyperscale data center proposed in Westfield (Hampden County), MA by developer Servistar — reported at ~$2.7B when the Planning Board granted the phase-1 special permit and site plan on Oct 19, 2021, and at ~$4B in 2026 coverage. With the state's two-year extension the permit's lapse date for pulling a building permit was Oct 19, 2026; as of mid-2026 the city planner described the project as not shovel-ready (no wetlands permits sought), and a Dec 2025 public-records investigation found it apparently abandoned, with a mailed copy of the permit returned as 'refused' and no contact between the developers and the city. The project drew strong resident opposition in 2026, and on July 7, 2026 the City Council unanimously passed a one-year moratorium on new data center applications (which did not reach the already-permitted project). On Oct 13, 2026 the Planning Board unanimously denied the developer's request to extend the special permit (reported Oct 14 by NEPM/WBUR and Oct 16 by Boston.com), citing slow progress since 2021 — Servistar never bought any of the land, let its LLC status lapse in late 2024 and never recorded the permit with the Hampden County Registry of Deeds — so the 2021 approval expires in late October 2026 (the city planner had earlier given Oct 19 as the lapse date). Servistar has 20 days to appeal (into early November 2026); no appeal had been reported as of Oct 30, 2026. Otherwise it could reapply only after the city's moratorium expires in July 2027. Status set to unknown. Coordinates are the city center (approximate).",
+      "summary": "A hyperscale data center proposed in Westfield (Hampden County), MA by developer Servistar — reported at ~$2.7B when the Planning Board granted the phase-1 special permit and site plan on Oct 19, 2021, and at ~$4B in 2026 coverage. With the state's two-year extension the permit's lapse date for pulling a building permit was Oct 19, 2026; as of mid-2026 the city planner described the project as not shovel-ready (no wetlands permits sought), and a Dec 2025 public-records investigation found it apparently abandoned, with a mailed copy of the permit returned as 'refused' and no contact between the developers and the city. The project drew strong resident opposition in 2026, and on July 7, 2026 the City Council unanimously passed a one-year moratorium on new data center applications (which did not reach the already-permitted project). On Oct 13, 2026 the Planning Board unanimously denied the developer's request to extend the special permit (reported Oct 14 by NEPM/WBUR and Oct 16 by Boston.com), citing slow progress since 2021 — Servistar never bought any of the land, let its LLC status lapse in late 2024 and never recorded the permit with the Hampden County Registry of Deeds — so the 2021 approval expires in late October 2026 (the city planner had earlier given Oct 19 as the lapse date). Servistar had 20 days to appeal (into early November 2026), and MassLive reported on Nov 7, 2026 that Servistar has filed a Land Court appeal of the extension denial (the article could not be read, and no other outlet had confirmed the filing as of Nov 8, so treat it as reported). Otherwise it could reapply only after the city's moratorium expires in July 2027. Status set to unknown pending the appeal. Coordinates are the city center (approximate).",
       "website": null,
       "sources": [
         "https://www.boston.com/news/local-news/2026/10/16/westfield-planning-board-kills-3-billion-data-center-project/",
@@ -4493,7 +4592,8 @@
         "https://theshoestring.org/2025/12/30/ai-hallucination-proposed-westfield-data-center-appears-abandoned-by-developers/",
         "https://www.westernmassnews.com/2026/07/07/westfield-votes-moratorium-data-centers/",
         "https://thewestfieldnews.com/tag/westfield-data-center/",
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVDJiQ09nSUpkM09DUFIwd1BqVG94MTNkMk1tVVRqdDJPZ3Y5b1I1M3ItaGQtZjdnMHIwRS0zeWljNVByR2pPazNWV0xqWDBnRWZsZEpwR1AyU1pGdDZxUUJsdXpiaThEc05FOUxHR1k3SEFEeFVxLVhzdF8ybkJTUmRrNFBfVHNManI5a082dw?oc=5"
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVDJiQ09nSUpkM09DUFIwd1BqVG94MTNkMk1tVVRqdDJPZ3Y5b1I1M3ItaGQtZjdnMHIwRS0zeWljNVByR2pPazNWV0xqWDBnRWZsZEpwR1AyU1pGdDZxUUJsdXpiaThEc05FOUxHR1k3SEFEeFVxLVhzdF8ybkJTUmRrNFBfVHNManI5a082dw?oc=5",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGpHNVpLUVp3aFVaOTFYOS14RXV4cFdqWkZWaVVuNGVlYVZLVzlidTdiTWlsMVlfZ0F2aDREYW11WnpsYndHbnEtUTVVRVlybm5XTG1ZVTNIRzJPNUxDT1BjUWJBSjRlVzgxWVNVWG1zV1RNY1dMVjJMUnNQYWZGYW5mQ2x1b2gxa0QyNUw4T1JDeEUtTzFQX3NTZWsydFJiTHh6aHZ6TGdMTlBVVnowbmJtVFZIeXFCWlhIYUV4eF9NLVdwVF8tckYxOA?oc=5"
       ]
     },
     {
@@ -4794,7 +4894,7 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A data center campus proposed by PowerHouse Data Centers on about 88 acres in the Circle T development along US 377 just south of Alliance Gateway Freeway in Westlake, TX, bordering Keller — announced by town officials in July 2026 as ~3.83 million sq ft; later reporting describes a four-building, ~1.1 million sq ft campus. The nearest Keller backyards are ~506 ft away, and Keller's mayor and council say they learned of the project only after it was made public; neighbors cite noise, health and property-value concerns, and the campus is projected to use roughly 54 million gallons of water a year. On Aug 19, 2026 the Keller City Council unanimously authorized legal action against Westlake, and in late Aug 2026 a judge granted a temporary restraining order (in a suit by the Lakes at Marshall Ridge HOA and several Westlake residents) requiring Westlake to pause its vote on the development agreement. On Nov 4–5, 2026 the Keller City Council unanimously approved settlement terms with Circle T Owner LP and the Town of Westlake (CBS Texas, FOX 4, WFAA, Dallas Express, Nov 5–6): the developer would pay ~$1.5M into a noise-mitigation fund, $300,000 into a fire-protection fund and ~$76,000 toward Keller's legal and consultant costs; Keller gains enforceable noise limits with quarterly noise monitoring for the first three years of operation plus landscaping and emission-control requirements, and in return agrees not to obstruct the project if it complies with the agreement and applicable law. The payments are contingent on a separate Keller–Westlake settlement and dismissal of Keller's claims with prejudice, and the Westlake Town Council must still approve the deal at an upcoming meeting; the settlement coverage does not say whether Westlake has yet voted on the development agreement itself. End user undisclosed; coordinates approximate (Westlake).",
+      "summary": "A data center campus proposed by PowerHouse Data Centers on about 88 acres in the Circle T development along US 377 just south of Alliance Gateway Freeway in Westlake, TX, bordering Keller — announced by town officials in July 2026 as ~3.83 million sq ft; later reporting describes a four-building, ~1.1 million sq ft campus. The nearest Keller backyards are ~506 ft away, and Keller's mayor and council say they learned of the project only after it was made public; neighbors cite noise, health and property-value concerns, and the campus is projected to use roughly 54 million gallons of water a year. On Aug 19, 2026 the Keller City Council unanimously authorized legal action against Westlake, and in late Aug 2026 a judge granted a temporary restraining order (in a suit by the Lakes at Marshall Ridge HOA and several Westlake residents) requiring Westlake to pause its vote on the development agreement. On Nov 4–5, 2026 the Keller City Council unanimously approved settlement terms with Circle T Owner LP and the Town of Westlake (CBS Texas, FOX 4, WFAA, Dallas Express, Nov 5–6): the developer would pay ~$1.5M into a noise-mitigation fund, $300,000 into a fire-protection fund and ~$76,000 toward Keller's legal and consultant costs; Keller gains enforceable noise limits with quarterly noise monitoring for the first three years of operation plus landscaping and emission-control requirements, and in return agrees not to obstruct the project if it complies with the agreement and applicable law. The payments are contingent on a separate Keller–Westlake settlement and dismissal of Keller's claims with prejudice, and the Westlake Town Council must still approve the deal at an upcoming meeting; the settlement coverage does not say whether Westlake has yet voted on the development agreement itself, and the Lakes at Marshall Ridge HOA said it has agreed to end its own lawsuit. No report of a Westlake vote on the settlement or the development agreement had surfaced as of Nov 8, 2026. End user undisclosed; coordinates approximate (Westlake).",
       "website": null,
       "sources": [
         "https://www.cbsnews.com/texas/news/keller-westlake-data-center-settlement-neighborhood-protections-november-2026/",
@@ -6841,7 +6941,7 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "Google's $17B+ 'Project Tembo' — a 716-acre data center campus in the Switchgrass Industrial Park along U.S. Highway 85 about 8 miles south of Cheyenne in unincorporated Laramie County, on former seasonal cattle-grazing land. Originally 'Project Jade' led by Crusoe; Google was revealed as the owner/operator in July 2026 and has since taken the lead, renaming the project. Plans outlined to the county on Sept 9-10, 2026 call for four data center buildings, two core network buildings, a logistics center, evaporative wastewater lagoons and a two-story Google office building (approved by the county in Sept 2026), with 2.7 GW of compute capacity powered by an on-site natural-gas generation hub; full operation is targeted by the end of 2031. Some reports cite a $50B total investment. On Oct 6, 2026 utility Black Hills Corp. signed definitive agreements running through 2048 to serve the campus: it will invest ~$1.8B in 2027–2029 in new generation at its Cheyenne Prairie Generating Station, provide up to 590 MW of grid-connected service and manage ~2.1 GW of third-party contracted resources through a private microgrid (a ~2.7 GW resource mix including reserves), with energy delivery starting in late 2027 and peak capacity by 2030; Google bears all costs of serving the data center. On Nov 5, 2026 Google formally announced the campus as a $17B investment and its first Wyoming data center (WyoFile, DCD, Reuters, Bloomberg, Nov 5–6): Google did not disclose capacity or a buildout timeline, said the facility will be air-cooled to minimise water use, and committed to cover all electricity costs of serving the site; coverage also describes a 702 MW natural-gas generation project with carbon capture as part of the power plan (Interesting Engineering, Nov 6), alongside the earlier Tallgrass-led dedicated power hub and the Black Hills agreements. capacity_mw remains the 2.7 GW figure from the county filings, not a Google-confirmed number. Coordinates are the Cheyenne centroid (approximate; the site is ~8 miles south).",
+      "summary": "Google's $17B+ 'Project Tembo' — a 716-acre data center campus in the Switchgrass Industrial Park along U.S. Highway 85 about 8 miles south of Cheyenne in unincorporated Laramie County, on former seasonal cattle-grazing land. Originally 'Project Jade' led by Crusoe; Google was revealed as the owner/operator in July 2026 and has since taken the lead, renaming the project. Plans outlined to the county on Sept 9-10, 2026 call for four data center buildings, two core network buildings, a logistics center, evaporative wastewater lagoons and a two-story Google office building (approved by the county in Sept 2026), with 2.7 GW of compute capacity powered by an on-site natural-gas generation hub; full operation is targeted by the end of 2031. Some reports cite a $50B total investment. On Oct 6, 2026 utility Black Hills Corp. signed definitive agreements running through 2048 to serve the campus: it will invest ~$1.8B in 2027–2029 in new generation at its Cheyenne Prairie Generating Station, provide up to 590 MW of grid-connected service and manage ~2.1 GW of third-party contracted resources through a private microgrid (a ~2.7 GW resource mix including reserves), with energy delivery starting in late 2027 and peak capacity by 2030; Google bears all costs of serving the data center. On Nov 5, 2026 Google formally announced the campus as a $17B investment and its first Wyoming data center (WyoFile, DCD, Reuters, Bloomberg, Nov 5–6): Google did not disclose capacity or a buildout timeline, said the facility will be air-cooled to minimise water use, and committed to cover all electricity costs of serving the site; coverage also describes a 702 MW natural-gas generation project with carbon capture as part of the power plan (Interesting Engineering, Nov 6), alongside the earlier Tallgrass-led dedicated power hub and the Black Hills agreements. capacity_mw remains the 2.7 GW figure from the county filings, not a Google-confirmed number. Follow-up coverage of the Nov 5 announcement (DCD, Oil City News, Nov 6–8) frames it as Google taking over the site Crusoe had pre-developed: Google's wholly owned subsidiary Jupiter Star Holdings LLC now owns the site and is building the halls with Related Digital as lead developer, the resubmitted site plan has four data center buildings instead of five, and a first portion of the halls is expected to enter service in the second half of 2028 ahead of full build-out near the end of 2031. Coordinates are the Cheyenne centroid (approximate; the site is ~8 miles south).",
       "website": null,
       "sources": [
         "https://www.datacenterdynamics.com/en/news/google-announces-17bn-data-center-campus-in-cheyenne-wyoming/",
@@ -6852,7 +6952,8 @@
         "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
         "https://capcity.news/community/county-community/2026/09/10/google-stepping-in-for-crusoe-pitches-700-acre-data-center-campus-to-laramie-county-on-wednesday/",
         "https://capcity.news/community/business/2026/09/10/google-office-building-gets-laramie-county-ok-will-support-project-tembo-data-center/",
-        "https://www.laramiecountywy.gov/Public-Notices/Project-Tembo-Data-Center"
+        "https://www.laramiecountywy.gov/Public-Notices/Project-Tembo-Data-Center",
+        "https://oilcity.news/business-feature-2/2026/09/11/google-stepping-in-for-crusoe-pitches-700-acre-data-center-campus-to-laramie-county-on-wednesday/"
       ]
     },
     {
@@ -8153,7 +8254,7 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "Takanock LLC (a Michigan-based data center developer) proposes a 160-acre data center campus with on-site natural-gas generation on land north of Olive Avenue about half a mile west of Litchfield Road, roughly a mile north of Luke Air Force Base in the West Valley — currently unincorporated Maricopa County, to be annexed into Glendale. Early-2026 filings under the name 'Project Baccara' described a ~$36B development with two 1-million-sq-ft data center buildings and a 700 MW generating station; the Maricopa County Board of Supervisors voted 4-1 on May 6, 2026 to issue the military-compatibility permit despite opposition over groundwater, air quality (Maricopa County ranks among the most ozone-polluted areas in the US) and noise. The current plan, renamed 'Project Eagle', calls for three ~330,000 sq ft data center buildings and 18 natural-gas turbines on a 23.7-acre power-plant parcel; the Glendale Planning Commission voted 4-2 on Sept 24, 2026 (with 11 stipulations) to recommend rezoning the site from heavy industrial to planned area development; the city council unanimously approved a pre-annexation development agreement, and on Oct 27, 2026 the council approved the annexation and rezoning (ABC15; vote tally not reported): the ~160-acre plan comprises three data center buildings on ~108 acres, the 18-turbine gas generation facility on ~33 acres and a future APS substation on ~12 acres, with EPCOR (not Glendale) to provide water and wastewater service; the city projects ~200 permanent jobs and more than $150M in direct city revenue over 10 years, says annexation gives it oversight of landscaping and fencing, and expects construction to begin in November 2026, while opponents said they had gathered ~11,000 signatures against the project. In a March 2026 letter Luke AFB said the project is not compatible with the base's high-noise and accident-potential zones unless specified conditions are met. Arizona's attorney general has called for a statewide pause on new data centers, with this project cited as a likely target. capacity_mw is left blank: the 700 MW figure is on-site generation, not a disclosed IT load. Coordinates from the Olive Avenue / Litchfield Road intersection (approximate).",
+      "summary": "Takanock LLC (a Michigan-based data center developer) proposes a 160-acre data center campus with on-site natural-gas generation on land north of Olive Avenue about half a mile west of Litchfield Road, roughly a mile north of Luke Air Force Base in the West Valley — currently unincorporated Maricopa County, to be annexed into Glendale. Early-2026 filings under the name 'Project Baccara' described a ~$36B development with two 1-million-sq-ft data center buildings and a 700 MW generating station; the Maricopa County Board of Supervisors voted 4-1 on May 6, 2026 to issue the military-compatibility permit despite opposition over groundwater, air quality (Maricopa County ranks among the most ozone-polluted areas in the US) and noise. The current plan, renamed 'Project Eagle', calls for three ~330,000 sq ft data center buildings and 18 natural-gas turbines on a 23.7-acre power-plant parcel; the Glendale Planning Commission voted 4-2 on Sept 24, 2026 (with 11 stipulations) to recommend rezoning the site from heavy industrial to planned area development; the city council unanimously approved a pre-annexation development agreement, and on Oct 27, 2026 the council approved the annexation and rezoning (ABC15; vote tally not reported): the ~160-acre plan comprises three data center buildings on ~108 acres, the 18-turbine gas generation facility on ~33 acres and a future APS substation on ~12 acres, with EPCOR (not Glendale) to provide water and wastewater service; the city projects ~200 permanent jobs and more than $150M in direct city revenue over 10 years, says annexation gives it oversight of landscaping and fencing, and expects construction to begin in November 2026 (the developers said they were still finalising the timeline and expected to start preparing the land 'in the coming months', with the first building online in 2028 and the second in 2030 — AZFamily, 12News, Oct 29), while opponents said they had gathered ~11,000 signatures against the project; no report of construction starting had surfaced as of Nov 8, 2026. In a March 2026 letter Luke AFB said the project is not compatible with the base's high-noise and accident-potential zones unless specified conditions are met. Arizona's attorney general has called for a statewide pause on new data centers, with this project cited as a likely target. capacity_mw is left blank: the 700 MW figure is on-site generation, not a disclosed IT load. Coordinates from the Olive Avenue / Litchfield Road intersection (approximate).",
       "website": null,
       "sources": [
         "https://www.abc15.com/news/region-west-valley/glendale/glendale-city-council-approves-project-eagle-data-center-natural-gas-power-facility",
@@ -9607,14 +9708,16 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "At a privately organized community meeting at Cochise Elementary on Wednesday Nov 4, 2026 (~275 attendees, many opposed), SpaceX announced it is the company behind the application; a SpaceX representative said filing under the Tombstone Resources name was to avoid drawing outside attention (KVOA, KOLD/AZFamily, Nov 5). SpaceX said the campus — 700+ acres with up to nine computing buildings and a battery energy storage system — would draw roughly 6 GW at full build-out (grid demand, not confirmed IT load, so capacity_mw is left null), use dry (air) cooling, pump no Willcox-basin groundwater for industrial needs and create ~1,000 permanent jobs; the county stressed it was not hosting the meeting, Supervisor Frank Antenori has been supportive, and petition organizer Patsy Nyberg wants more studies (sandhill cranes). Next step is the Planning and Zoning Commission public hearing on Dec 9, 2026 at 4 p.m., which has final say unless appealed to the Board of Supervisors. Earlier: Tombstone Resources LLC has applied to Cochise County, Arizona for a special use authorization for a data center campus of 700+ acres (the Herald/Review says 747 acres) near the Apache Generating Station, about 13 miles from Willcox, with a battery energy storage system and — per the Herald/Review — nine 'supercomputing' buildings, ~1,000 permanent jobs and ~$3.6B of electrical upgrades (KVOA, Nov 3, 2026). The application says the project would use no industrial groundwater, no cooling towers (stormwater basins draining within a day) and would lower bills for Sulphur Springs Valley Electric Cooperative members; an online petition against it had 1,100+ signatures, citing sandhill cranes and other birds. It is the first campus to come under the county's April 2026 data center rules (special use authorization, noise analysis, water plan, no potable water for server cooling); the Planning and Zoning Commission hearing was set for Dec 9, 2026 at 4 p.m. Coordinates are the Apache Generating Station geocode (approximate).",
+      "summary": "At a privately organized community meeting at Cochise Elementary on Wednesday Nov 4, 2026 (~275 attendees, many opposed), SpaceX announced it is the company behind the application; a SpaceX representative said filing under the Tombstone Resources name was to avoid drawing outside attention (KVOA, KOLD/AZFamily, Nov 5). SpaceX said the campus — 700+ acres with up to nine computing buildings and a battery energy storage system — would draw roughly 6 GW at full build-out (grid demand, not confirmed IT load, so capacity_mw is left null), use dry (air) cooling, pump no Willcox-basin groundwater for industrial needs and create ~1,000 permanent jobs; the county stressed it was not hosting the meeting, Supervisor Frank Antenori has been supportive, and petition organizer Patsy Nyberg wants more studies (sandhill cranes). Next step is the Planning and Zoning Commission public hearing on Dec 9, 2026 at 4 p.m., which has final say unless appealed to the Board of Supervisors. Earlier: Tombstone Resources LLC has applied to Cochise County, Arizona for a special use authorization for a data center campus of 700+ acres (the Herald/Review says 747 acres) near the Apache Generating Station, about 13 miles from Willcox, with a battery energy storage system and — per the Herald/Review — nine 'supercomputing' buildings, ~1,000 permanent jobs and ~$3.6B of electrical upgrades (KVOA, Nov 3, 2026). The application says the project would use no industrial groundwater, no cooling towers (stormwater basins draining within a day) and would lower bills for Sulphur Springs Valley Electric Cooperative members; an online petition against it had 1,100+ signatures, citing sandhill cranes and other birds. It is the first campus to come under the county's April 2026 data center rules (special use authorization, noise analysis, water plan, no potable water for server cooling); the Planning and Zoning Commission hearing was set for Dec 9, 2026 at 4 p.m. DCD (Nov 6) and the Arizona Daily Star (Nov 7) add that the 747-acre site is near the Willcox Playa about 80 miles east of Tucson, that construction could begin in March 2027 if the zoning is approved, that the company hopes to bring the campus online in four ~1.5 GW stages as grid upgrades (which it says it will fund, ~$3.6B) are completed, and that a petition against the permit had reached ~2,400 signatures; DCD also reports Musk saying SpaceXAI will be renamed SpaceXSI. Coordinates are the Apache Generating Station geocode (approximate).",
       "website": null,
       "sources": [
         "https://www.kvoa.com/news/cochisecounty/spacex-hosts-rowdy-meeting-on-proposed-cochise-co-data-center-campus/article_3a9de0c9-74e8-4f46-a00e-083a8cfda0d3.html",
         "https://www.kold.com/2026/11/05/spacex-may-be-behind-proposed-data-center-cochise-county/",
         "https://www.kvoa.com/news/cochisecounty/data-center-campus-proposed-in-cochise-co/article_bee08299-d2a2-4675-aab2-85b95cca7bec.html",
         "https://www.kvoa.com/news/cochisecounty/cochise-county-sets-new-rules-for-future-data-centers/article_a4d49c64-22ef-4ef6-b5c4-58ad85fc292f.html",
-        "https://news.azpm.org/p/newsheadlines/2026/4/10/229272-cochise-county-will-regulate-data-centers-but-some-residents-want-more/"
+        "https://news.azpm.org/p/newsheadlines/2026/4/10/229272-cochise-county-will-regulate-data-centers-but-some-residents-want-more/",
+        "https://www.datacenterdynamics.com/en/news/spacexai-data-center-arizona-cochise-county-elon-musk/",
+        "https://tucson.com/news/local/environment/article_aea3ca7b-bd15-4daa-92a8-2ee75346a1ae.html"
       ]
     },
     {

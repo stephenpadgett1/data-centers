@@ -46,6 +46,10 @@
     "lat": 37.63472,
     "lng": -77.67396
   },
+  "1615 garden of the gods road, colorado springs, co": {
+    "lat": 38.87652,
+    "lng": -104.88335
+  },
   "1911 logan ave, youngstown, oh": {
     "lat": 41.12679,
     "lng": -80.63865
@@ -132,6 +136,8 @@
     "lng": -117.19825
   },
   "440 w kennedy blvd, orlando, fl": null,
+  "44146 wade dr, chantilly, va 20152": null,
+  "44146 wade drive, sterling, va": null,
   "5 cut street, alton, il": {
     "lat": 38.88355,
     "lng": -90.14224
@@ -190,6 +196,10 @@
   "76 geer street, cromwell, ct": {
     "lat": 41.62527,
     "lng": -72.66557
+  },
+  "7665 sandy farm road, severn, md": {
+    "lat": 39.14859,
+    "lng": -76.68461
   },
   "782 west belt line road, wilmer, tx": {
     "lat": 32.58723,
@@ -439,6 +449,10 @@
   "bridgeport, al": {
     "lat": 34.94752,
     "lng": -85.71719
+  },
+  "brightseat road, landover, md": {
+    "lat": 38.92002,
+    "lng": -76.86026
   },
   "broadview, montana": {
     "lat": 46.09773,
@@ -1202,6 +1216,10 @@
     "lat": 28.03947,
     "lng": -81.9498
   },
+  "landover mall, landover, md": {
+    "lat": 38.9201,
+    "lng": -76.8564
+  },
   "lansing, ny": {
     "lat": 42.48514,
     "lng": -76.48562
@@ -1257,6 +1275,11 @@
     "lat": 34.74651,
     "lng": -92.28963
   },
+  "lone wolf drive, south bend, in": {
+    "lat": 41.72865,
+    "lng": -86.34304
+  },
+  "lonewolf drive, south bend, in": null,
   "lordstown, trumbull county, oh": {
     "lat": 41.16598,
     "lng": -80.85743
@@ -2086,6 +2109,13 @@
     "lat": 31.54919,
     "lng": -97.14746
   },
+  "wade drive, chantilly, va": null,
+  "wade drive, dulles, va": null,
+  "wade drive, loudoun county, va": {
+    "lat": 38.91815,
+    "lng": -77.47338
+  },
+  "wade drive, sterling, va": null,
   "wagner street, south hanover township, dauphin county, pa": null,
   "wakarusa, shawnee county, ks": {
     "lat": 38.88584,
