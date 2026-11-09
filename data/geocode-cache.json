@@ -136,8 +136,10 @@
     "lng": -117.19825
   },
   "440 w kennedy blvd, orlando, fl": null,
+  "4405 us route 1, south brunswick township, nj": null,
   "44146 wade dr, chantilly, va 20152": null,
   "44146 wade drive, sterling, va": null,
+  "4628 four corners road, quanah, tx": null,
   "5 cut street, alton, il": {
     "lat": 38.88355,
     "lng": -90.14224
@@ -215,6 +217,10 @@
     "lat": 44.99066,
     "lng": -93.27664
   },
+  "810 pace road, auburndale, fl": {
+    "lat": 28.13585,
+    "lng": -81.82855
+  },
   "853 kenwood avenue, slingerlands, ny": {
     "lat": 42.62911,
     "lng": -73.8652
@@ -231,6 +237,10 @@
   "900 salem street, smithfield, ri": {
     "lat": 41.93445,
     "lng": -71.53071
+  },
+  "923 wilkinson road, lakeland, fl": {
+    "lat": 28.03186,
+    "lng": -82.00441
   },
   "934 central street, kansas city, mo": {
     "lat": 39.1032,
@@ -897,6 +907,10 @@
     "lat": 40.79132,
     "lng": -80.01587
   },
+  "four corners road, hardeman county, tx": {
+    "lat": 34.22487,
+    "lng": -99.67608
+  },
   "frackville, pa": {
     "lat": 40.78382,
     "lng": -76.23039
@@ -1356,6 +1370,10 @@
     "lat": 33.69523,
     "lng": -80.21078
   },
+  "mapleton road, south brunswick, middlesex county, nj": {
+    "lat": 40.36478,
+    "lng": -74.61799
+  },
   "mapleton, cass county, nd": {
     "lat": 46.88914,
     "lng": -97.05259
@@ -1697,6 +1715,10 @@
   "prosper, tx": {
     "lat": 33.23716,
     "lng": -96.7977
+  },
+  "quanah, hardeman county, tx": {
+    "lat": 34.29372,
+    "lng": -99.74237
   },
   "quantum drive, vienna, va": null,
   "raleigh, nc": {

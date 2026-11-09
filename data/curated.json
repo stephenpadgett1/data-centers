@@ -2,6 +2,80 @@
   "_comment": "Curated layer of headline announced / under-construction AI megacampuses that OSM doesn't yet capture well. Coordinates are approximate campus locations drawn from the cited public sources. Maintained by the daily editorial pass: re-check status and capacity, add newly-announced campuses. capacity_mw uses the headline planned full-buildout figure where stated.",
   "facilities": [
     {
+      "id": "curated/news/auburndale-fl-hillwood-technology-center-447",
+      "name": "Hillwood 'Auburndale Technology Center' — 810–820 Pace Road, east of Florida Polytechnic, Auburndale (Polk County)",
+      "operator": "Hillwood Development Company",
+      "lat": 28.13585,
+      "lng": -81.82855,
+      "city": "Auburndale",
+      "state": "FL",
+      "status": "planned",
+      "capacity_mw": 700,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Texas-based Hillwood Development Company's phased data center campus on a ~75-acre site at 810 and 820 Pace Road in the Central Florida Innovation District east of Florida Polytechnic University, Auburndale (Polk County). The land was bought in December 2025 by Pace Road DC Development LLC, and a commercial building permit application for the first phase was filed with the city on Aug 14, 2026. Two existing warehouse buildings originally planned as a distribution center would be converted to house servers, with the first two buildings operating by 2029; the developer puts phase one at ~350 MW and the full build at up to 700 MW, supplied by TECO, with the project covering its own power costs under Florida's 2026 large-load law, and estimates water use at ~4,665 gallons/day — less than the warehouse plan it replaces. Hillwood projects $461M of regional economic impact and more than $1.4B in city tax revenue over 15 years; the mayor says the project is in its very early stages (WFLA, Tampa Bay 28, Nov 6–9, 2026). This is probably the project behind the Lakeland Ledger's early-Nov 2026 'data center planned for existing warehouse in Auburndale' exclusive, which could not be read. Distinct from 'Project Swan' in west Lakeland and the Stonebridge campus in Fort Meade. Tenant undisclosed; capacity_mw is the developer's stated full-build power need, not contracted IT load. Coordinates geocoded from 810 Pace Road.",
+      "website": null,
+      "sources": [
+        "https://www.wfla.com/news/polk-county/major-data-center-planned-for-polk-county-what-to-know/",
+        "https://www.tampabay28.com/news/local-news/lakeland-polk-county/auburndale-could-be-getting-a-major-data-center-heres-what-we-know",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmZudEpYejBpMWVFWS1YTl9SMHNIa1BZMmR1cklCSEJ0MFQ3V1RRYUJ2UEVFcXFwSWdub3cyV0VyVU9vZFlvX0Y3bUc3VS1tbUNPV0xxMlZabGpDM3dDSU9CRk1GaW5yNHJaNTVzckI0b3JiVS1xX1RnaU9ZbzNDWV9Uc3V3Z0ZfWVJEeE16dUdEaFBKRmFyU9IBngFBVV95cUxPZ3ZMRnNaTXMzNklEMUZJQXo1d0F6OXJVRFhjcGhiX2pWQmZiQk81Y1VlWGRMRWFweWJyeTNLQ21PYWQ2MXktTDI0VU05YXFYbFR2VUJmQWR2RnZuZnFVamR5VGJvLTl3dTBjYnNoblJhQ2xacjJ4dTdheHo1RzByZTlmMWtOMmR2bUllYUpLbUE5WE5QdVhyM0xhYVpxQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYi0xcHo1OGRlbVp1TjZaZnhMcENOTnZFLVhZM0xna1lpYWpUdS0yR0F5RXNBNDdqYVZnUkpJTXYzMGNackRiNlAtTmZFcjNrSEEtaHNpVWFiOWt6NlZuYXJUcm9hWEtYSUVZbGlaVTRnc19IeEVoMU41aWplTVZGZnQzRnZjdlRhbENTSTVkdlR4dlp6U0xWSm9HV0ZlQkdFT192WVFqajl4Y1E?oc=5"
+      ]
+    },
+    {
+      "id": "curated/news/quanah-tx-integra-clocktower-448",
+      "name": "Integra Mission Critical 'Clocktower' data center campus (756 MW) — Four Corners Road, Quanah (Hardeman County)",
+      "operator": "Integra Mission Critical",
+      "lat": 34.22487,
+      "lng": -99.67608,
+      "city": "Quanah",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": 756,
+      "area_sqft": 288355,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "Integra Mission Critical's self-developed ~918-acre data center campus near Quanah in Hardeman County, north Texas (near the Oklahoma line), described by the company as a 756 MW campus with closed-loop recirculating cooling and a dedicated on-site high-voltage substation. A Texas TDLR registration filed in early Nov 2026 covers the 'Clocktower' building — a single-story, 288,355 sq ft data center with office space at 4628 Four Corners Road, listed at ~$8B, designed by Dallas-based JHET Architects for owner entity 19000-200 Holdings LLC — with construction scheduled Nov 1, 2026 to Dec 31, 2028 (Construction Review, KFDX/Texoma's Homepage, Nov 2026); a tracker lists five 'Clocktower' buildings (NWB 01–05) and reports site mobilization from October 2026. The $8B filing figure conflicts with the $6.7B investment Integra's own materials cite, and no anchor tenant, utility partner or phase-one power target has been disclosed. Local residents in Quanah and Crowell have raised water and transparency concerns, including over a proposed Greenbelt Water Authority water sale tied to the project. Status kept planned pending confirmation of construction beyond the filing. capacity_mw is the stated full-campus figure, not contracted IT load; area_sqft is the Clocktower building only. The house-number address did not geocode; coordinates are the Four Corners Road geocode southeast of Quanah (approximate).",
+      "website": null,
+      "sources": [
+        "https://constructionreviewonline.com/8bn-clocktower-data-center-advances-at-756-mw-integra-mission-critical-campus-in-texas/",
+        "https://www.texomashomepage.com/news/local-news/a-8-billion-dollar-data-center-to-be-built-in-quanah/",
+        "https://www.texomashomepage.com/news/local-news/hardeman-county-residents-worry-over-ai-centers-water-use/",
+        "https://baxtel.com/data-centers/integra",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc0RjZGdzQTZWQ2xQWmVuUXRaU1owdG9iYzRWSnBZM1RFOHZsOXM4QzRyb2o4eS10d0NjakhFd2hUcnNnTktRMjhmZ0RZdmJUWVhvMmk1UG9XT2V4N1loOUF6R2R5cUx4VWJzSWZNNEJKd3lJWm84UUxvc3BsMWdwRHg1U3dfbWtyNExzVG01SmxqZ3hWRVFBc2VGUlIwQlczLS1icEJ5aDdoajFiR0JzMXNBbktCc3B2M2dKQmo2UkFGUQ?oc=5"
+      ]
+    },
+    {
+      "id": "curated/news/south-brunswick-nj-sentinel-bloomberg-449",
+      "name": "Sentinel Data Centers / Bloomberg LP data center — 4405 Route 1, former Princeton Nurseries site, South Brunswick (Middlesex County)",
+      "operator": "Sentinel Data Centers (developer); Bloomberg LP (tenant)",
+      "lat": 40.36478,
+      "lng": -74.61799,
+      "city": "South Brunswick",
+      "state": "NJ",
+      "status": "under_construction",
+      "capacity_mw": 30,
+      "area_sqft": 341000,
+      "operator_type": "enterprise",
+      "purpose": "purpose_built",
+      "workload": "general",
+      "confidence": "medium",
+      "summary": "A ~341,000 sq ft data center under construction on 143 acres of the former Princeton Nurseries site at 4405 Route 1 in South Brunswick Township, across the municipal line from Princeton. Princeton University sold the land in 2024 to WRV Nurseries South Brunswick Owner LLC, the applicant on the township approvals; Sentinel Data Centers is the developer and the township approved the plans in May 2025. In the week of Nov 3–6, 2026 Bloomberg LP confirmed it is the tenant, saying the facility is not an AI or hyperscale data center, will peak at ~30 MW and will use its on-site diesel generators only for emergency backup (News 12 New Jersey, Patch, TAPinto, Nov 6, 2026); the Sierra Club has put the project at ~70 MW, and reports differ on whether the draft NJDEP air permit — issued in Sentinel's name — covers 12 or 20 diesel generators. Princeton's mayor and council and state legislators have asked DEP to deny or pause the permit, a resident petition opposes the project, and neighbors Mark and Katherine Smith, who sued the township and WRV in May 2024 over the redevelopment designation, lost a round in court and have appealed; a Princeton town hall was held Nov 6, 2026 ahead of the DEP comment deadline. capacity_mw is Bloomberg's stated peak. The street address did not geocode, so coordinates are the Mapleton Road geocode on the nursery site (approximate).",
+      "website": null,
+      "sources": [
+        "https://newjersey.news12.com/2026/11/06/bloomberg-to-be-tenant-at-proposed-south-brunswick-data-center-opposed-by-neighbors/6gZqffPeneRCWgYROMSXld",
+        "https://patch.com/new-jersey/southbrunswick/global-media-giant-confirms-it-s-behind-south-brunswick-data-center",
+        "https://www.tapinto.net/towns/princeton/sections/around-new-jersey/articles/who-is-the-operator-of-the-controversial-data-center-next-to-princeton-bloomberg-it-appears",
+        "https://www.tapinto.net/towns/princeton/sections/around-new-jersey/articles/princeton-s-south-brunswick-neighbors-lose-a-round-in-court-against-data-center-but-launch-an-appeal",
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaVE4SFMxalpSZllOZXZyMUxIRF9obW82aUpkcVBka0tRcmJDZmNXek1GYUNyOTN0TlpiTjNaR2NXQWVvZFNuS0ZpcXQ0VHBjV2pyRkQwNTd2dnhaVHpjVHdtZmFnNDlrWEFuZlhnU0dpcFF4Y0tkZmM0OUd5MEZiN3lfUGZ3SW1YaFFtWHJHVGlVVTFxRkVzRXUzSzg4cVFpVFNIVmZsc2toOVlUMG8zVG5IRzUtZkFMaXhPQ2F2VVF2SHRRTUJiNHhDWDlHNUFkU19GdGRBVVY2d2FQN05r?oc=5"
+      ]
+    },
+    {
       "id": "curated/news/south-bend-in-nextnrg-lone-wolf-446",
       "name": "NextNRG 'Lone Wolf Energy Center' data center site — Lonewolf Drive, near the Toll Road / US 31 interchange, South Bend (St. Joseph County)",
       "operator": "NextNRG (power/BESS developer; compute partner undisclosed)",
@@ -769,22 +843,27 @@
     },
     {
       "id": "curated/news/lakeland-fl-41",
-      "name": "Proposed hyperscale data center — Lakeland",
+      "name": "'Project Swan' hyperscale data center — 923 Wilkinson Road / Old Tampa Highway, west Lakeland (Polk County)",
       "operator": null,
-      "lat": 28.03947,
-      "lng": -81.9498,
+      "lat": 28.03186,
+      "lng": -82.00441,
       "city": "Lakeland",
       "state": "FL",
       "status": "planned",
       "capacity_mw": null,
+      "area_sqft": 600000,
       "operator_type": "unknown",
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A hyperscale data center proposed in Lakeland, Florida. Early-stage; surfaced via local reporting.",
+      "summary": "'Project Swan' — a conceptual proposal by an unnamed Tampa-area developer for up to ~600,000 sq ft of hyperscale data center space (three buildings, large mechanical yards, stormwater ponds and an electrical substation) on ~60.5 acres of undeveloped land at 923 Wilkinson Road near Old Tampa Highway in west Lakeland, first reported in late May 2026 (LkldNow, WUSF). The site spans four parcels, part of them in unincorporated Polk County, which would need annexation before the full project could proceed; Lakeland's land-development code does not list data centers as a use, and the application names no tenant or operator and gives no water, traffic or power figures (one outlet reported a much larger 600+-acre site). Public pushback over the summer led city commissioners to vote 4–3 on Aug 3, 2026 for a one-year moratorium on new data centers and other uses expected to draw 50 MW or more, which took effect immediately and stops the city accepting or reviewing applications while permanent rules are drafted (LkldNow, Bay News 9, WFLA, June–Aug 2026). No newer development had been reported as of Nov 9, 2026; status kept planned as a temporary halt. Distinct from Hillwood's Auburndale Technology Center and the Stonebridge campus in Fort Meade. Coordinates geocoded from the Wilkinson Road address (re-pinned Nov 9, 2026 from the city centroid).",
       "website": null,
       "sources": [
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTE56YzR3SXp0bHpZYlRUV0pvWERiMFdnbFA4cG0xSVIzaFk3dXhTeWlMb2txcVZrak9DM0N1ZVJEZ2tRMHZxZDVPcGtDanFBb1czdXhxSU1qdlFjT1pGcGFwNm1wWGp3cHUwT2tScW5Camk0eHFtT21lbg?oc=5"
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE56YzR3SXp0bHpZYlRUV0pvWERiMFdnbFA4cG0xSVIzaFk3dXhTeWlMb2txcVZrak9DM0N1ZVJEZ2tRMHZxZDVPcGtDanFBb1czdXhxSU1qdlFjT1pGcGFwNm1wWGp3cHUwT2tScW5Camk0eHFtT21lbg?oc=5",
+        "https://www.lkldnow.com/hyperscale-data-center-proposed-for-lakeland/",
+        "https://wusf.org/text/politics-issues/2026-05-31/hyperscale-data-center-proposed-for-lakeland",
+        "https://www.lkldnow.com/lakeland-approves-one-year-moratorium-on-data-centers/",
+        "https://www.wfla.com/news/polk-county/project-swan-debate-over-ai-data-center-moratorium-continues/amp/"
       ]
     },
     {
@@ -1976,9 +2055,11 @@
       "purpose": "purpose_built",
       "workload": "mixed",
       "confidence": "high",
-      "summary": "Google's proposed ~$1B data center on 380 acres at the Port of Little Rock (Sweet Home area), Arkansas — five industrial buildings totaling ~1.43M sq ft plus two office buildings and an electrical substation, drawing more than 100 MW. Google confirmed the land purchase in April 2026; as of mid-2026 the project remains in permitting, and the city was drafting data-center zoning rules that would govern it. Coordinates approximate.",
+      "summary": "Google's proposed ~$1B data center on 380 acres at the Port of Little Rock (Sweet Home area), Arkansas — five industrial buildings totaling ~1.43M sq ft plus two office buildings and an electrical substation, drawing more than 100 MW. Google confirmed the land purchase in April 2026; as of mid-2026 the project remains in permitting, and the city was drafting data-center zoning rules that would govern it. Two attempts by Director Kathy Webb to pause hyperscale permitting both failed 4–4 (six votes needed): an 18-month moratorium on Aug 4, 2026 and a six-month version on Oct 20, 2026 (at-large director Antwan Phillips recused because his law firm, Wright Lindsey Jennings, works on the project); the pause would have covered facilities over 250,000 sq ft, over 75 MW or spread across several buildings, and opponents cited state/federal pre-emption, Port recruitment and lawsuit risk, while Webb said 'we will be back' (KATV, Arkansas Democrat-Gazette, THV11, KARK, Aug–Oct 2026). The existing city data-center ordinance stands and Google still needs permits before building; no construction start had been reported as of Nov 9, 2026. Coordinates approximate.",
       "website": "https://blog.google/",
       "sources": [
+        "https://katv.com/news/local/googles-1b-data-center-looms-as-little-rock-rejects-six-month-moratorium-in-4-4-tie",
+        "https://www.nwaonline.com/news/2026/oct/20/little-rock-board-rejects-6-month-data-center/",
         "https://www.datacenterdynamics.com/en/news/google-behind-1bn-data-center-in-little-rock-arkansas-report/",
         "https://www.arkansasonline.com/news/2026/mar/31/googles-1b-port-of-little-rock-data-center/"
       ]
@@ -6535,9 +6616,11 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "'Project Helium' — a ~1.7M sq ft Google data center planned north of Sharon in rural Barber County, south-central Kansas. The Barber County Commission approved the development agreement 2-0 (one abstention) at a special meeting on Aug 31, 2026 after months of divided public comment. Under the agreement the facility would not use water cooling and must meet strict noise limits; Google says it will create up to 500 mostly on-site, full-time jobs, and the county projects nearly $10M/yr in property taxes despite Kansas's up-to-20-year exemption for large data centers. Power capacity and timeline not yet disclosed. Coordinates are the Sharon centroid (approximate — the site is north of town).",
+      "summary": "'Project Helium' — a ~1.7M sq ft Google data center planned north of Sharon in rural Barber County, south-central Kansas. The Barber County Commission approved the development agreement 2-0 (one abstention) at a special meeting on Aug 31, 2026 after months of divided public comment. Under the agreement the facility would not use water cooling and must meet strict noise limits; Google says it will create up to 500 mostly on-site, full-time jobs, and the county projects nearly $10M/yr in property taxes despite Kansas's up-to-20-year exemption for large data centers. Power capacity not yet disclosed. The agreement lets Google acquire ~2,026 acres, commits Google to paying 100% of applicable ad valorem property taxes plus $5.5M in community-benefit payments, and construction of the air-cooled facility is slated to begin in early 2027. On Sept 28, 2026 Sharon-area resident Vonda Landwehr sued the county commissioners and Google in district court seeking to invalidate the Aug 31 agreement, arguing the commission unlawfully contracted away its future regulatory authority (including a promise that later regulations would not limit the project) and skipped zoning procedures that would have given neighbours notice and protest rights; the county and Google have filed motions to dismiss, contending only the attorney general or district attorney can bring such a claim, and a hearing is set for Jan 13, 2027 (KAKE, KWCH, Nov 5–7, 2026). Coordinates are the Sharon centroid (approximate — the site is north of town).",
       "website": "https://www.barbercountydatacenter.com/",
       "sources": [
+        "https://www.kake.com/news/barber-county-resident-sues-county-google-over-proposed-project-helium-data-center/article_326e819f-d401-42f9-ae2b-7f30b942de20.html",
+        "https://www.kwch.com/2026/11/07/barber-county-resident-sues-google-county-officials-after-data-center-project-moves-forward/",
         "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbW9ha29rbDJyTVE3Rkx6OXJ4dnc2SnBpcjQxcFQtaDdaSm9YWWdkekQwYlc2OE01WnU1ci1vTWR1Ulk2UFk0MlJteURYM01SaUExalVOS3BPRFFWZDVhdkoybDhicE1WR3hrb3hXWnVnT3ZmVjljbkhRRlVNRFRwb1N0U0FDaVJnamZkTHFR0gGTAUFVX3lxTE1pSDBhcDA4dlphQjR5SEpvWTdpRzE3UmRGZTdwR3AtTXlPbFZZbWFTM1FVVGx1Vlg3UVFoandzdHFwdE1SUkZXcFk0eDl2TnpLN0VnMGNNSC02bmZodzRzY2hza05hWlNnSUdzUlB5Mkl3SEZNRWdaZnhuWERSX2t2M0g0Q3ZMaXNfa3VIdHhNa2Nlcw?oc=5",
         "https://www.ksn.com/news/state-regional/google-data-center-approved-in-barber-county/",
         "https://www.kwch.com/2026/08/31/barber-county-commission-approves-agreement-google-data-center/"
@@ -8720,7 +8803,7 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "Kaufman & Company and ServerDomes Global held a groundbreaking on Oct 7, 2026 for 'Hueco Ranch', a geodesic-dome data center campus they value at ~$15B on roughly 24,000 acres near Desert Haven in Hudspeth County, Texas, east of El Paso; KTSM reported the campus is planned to generate 350 MW (an on-site generation figure, used here as capacity_mw). Hudspeth County officials said no one told them before work began: County Judge Joanna MacKenzie confirmed the project after an Oct 9 site visit (KVIA, Oct 9, 2026), said construction could start as early as 2027, and asked that local government be included in power and water discussions — Texas counties have no zoning authority over private land, so the county's leverage is disclosure. Project representatives apologized, began grading private roads in Desert Haven, are not seeking county tax abatements, are still negotiating road-use agreements, and are due to present to the Commissioners Court on Oct 27, 2026. Water would be a one-time well draw during setup, then closed-loop cooling fed by roof catchment; the developers project ~800 construction and 200–300 permanent jobs. The company held a community meeting on Oct 26, 2026, and the Commissioners Court met on Oct 27 with a ServerDome presentation on modular data infrastructure, the naming of a special advisor for good-neighbour agreements and a possible vote on the road-use agreement contingent on a bond filing (KTSM); no vote outcome had been reported as of Nov 3, 2026 (KTSM/KVIA/KFOX coverage still ends with the Oct 26–27 meetings). Reports now conflict on scale: the county judge described ~24,000 acres while CEO David Keegan's letter put the site at ~2,000 privately owned acres with a 700-acre, $15B first phase. Managing director Ryan Wallace said the campus will generate its own power from natural gas and will not connect to the grid, and Keegan said a permit allowing mass earth-moving was expected within 30–45 days (KTSM; KFOX14, late Oct 2026). Kaufman's July 2026 release said construction had already begun, while the county judge put it at 2027, so the row is carried as planned. Coordinates are the Desert Haven geocode (approximate).",
+      "summary": "Kaufman & Company and ServerDomes Global held a groundbreaking on Oct 7, 2026 for 'Hueco Ranch', a geodesic-dome data center campus they value at ~$15B on roughly 24,000 acres near Desert Haven in Hudspeth County, Texas, east of El Paso; KTSM reported the campus is planned to generate 350 MW (an on-site generation figure, used here as capacity_mw). Hudspeth County officials said no one told them before work began: County Judge Joanna MacKenzie confirmed the project after an Oct 9 site visit (KVIA, Oct 9, 2026), said construction could start as early as 2027, and asked that local government be included in power and water discussions — Texas counties have no zoning authority over private land, so the county's leverage is disclosure. Project representatives apologized, began grading private roads in Desert Haven, are not seeking county tax abatements, are still negotiating road-use agreements, and are due to present to the Commissioners Court on Oct 27, 2026. Water would be a one-time well draw during setup, then closed-loop cooling fed by roof catchment; the developers project ~800 construction and 200–300 permanent jobs. The company held a community meeting on Oct 26, 2026, and the Commissioners Court met on Oct 27 with a ServerDome presentation on modular data infrastructure, the naming of a special advisor for good-neighbour agreements and a possible vote on the road-use agreement contingent on a bond filing (KTSM); no vote outcome had been reported as of Nov 9, 2026 (checked Nov 1, 3 and 9; KTSM's Oct 27 report quotes developer David Keegan saying the company cannot move forward until it has its permit, and says project managers have begun grading private roads in Desert Haven as 'good faith' work with the landowner donating caliche). Reports now conflict on scale: the county judge described ~24,000 acres while CEO David Keegan's letter put the site at ~2,000 privately owned acres with a 700-acre, $15B first phase. Managing director Ryan Wallace said the campus will generate its own power from natural gas and will not connect to the grid, and Keegan said a permit allowing mass earth-moving was expected within 30–45 days (KTSM; KFOX14, late Oct 2026). Kaufman's July 2026 release said construction had already begun, while the county judge put it at 2027, so the row is carried as planned. Coordinates are the Desert Haven geocode (approximate).",
       "website": null,
       "sources": [
         "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOS1wVzZRWXZqX013LUkwVDlBb2Fsd3NyTVVkenZ5T1BFT1RZWGRPYnA1bG9ud1RJYjg4NUVvNEVDQk1GUjRYcm9vRmJtMlVRaGRtZW5kTjRYTjFiZE1idWF4SkRvUEFzN2Z2RUZ6YS1xNDA0eWNmbFRmbUxrVFFCdEZxS3RJVWdyQjVJb0xIeThBYmhuM0gzSlpwY0lYUmFUanJv?oc=5",
