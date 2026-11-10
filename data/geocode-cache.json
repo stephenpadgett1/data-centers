@@ -123,6 +123,10 @@
     "lng": -77.4571
   },
   "382 earl callahan road, cedar creek, tx": null,
+  "4-h club road, augusta, ga": {
+    "lat": 33.36269,
+    "lng": -81.98451
+  },
   "400 n wolf rd, northlake, il": {
     "lat": 41.9145,
     "lng": -87.90361
@@ -710,6 +714,10 @@
     "lat": 34.76919,
     "lng": -84.97025
   },
+  "danville, boone county, wv": {
+    "lat": 38.08093,
+    "lng": -81.83401
+  },
   "danville, va": {
     "lat": 36.58799,
     "lng": -79.39167
@@ -911,6 +919,7 @@
     "lat": 34.22487,
     "lng": -99.67608
   },
+  "four h club road, augusta, ga": null,
   "frackville, pa": {
     "lat": 40.78382,
     "lng": -76.23039
@@ -1162,6 +1171,10 @@
     "lat": 38.88379,
     "lng": -94.83891
   },
+  "joppa, dallas, tx": {
+    "lat": 32.71268,
+    "lng": -96.74469
+  },
   "jourdanton, tx": {
     "lat": 28.91803,
     "lng": -98.54641
@@ -1342,6 +1355,10 @@
     "lat": 32.36653,
     "lng": -96.10081
   },
+  "madison avenue, okmulgee, ok": {
+    "lat": 35.63743,
+    "lng": -95.98644
+  },
   "madison heights, va": {
     "lat": 37.44631,
     "lng": -79.09356
@@ -1478,6 +1495,10 @@
     "lat": 43.49086,
     "lng": -85.44393
   },
+  "morrison, noble county, ok": {
+    "lat": 36.29727,
+    "lng": -97.00809
+  },
   "moss bluff, calcasieu parish, la": {
     "lat": 30.30379,
     "lng": -93.2075
@@ -1534,6 +1555,10 @@
     "lat": 39.04088,
     "lng": -87.47113
   },
+  "newburgh, warrick county, in": {
+    "lat": 37.94568,
+    "lng": -87.40466
+  },
   "newport news, va": {
     "lat": 36.9775,
     "lng": -76.42977
@@ -1567,6 +1592,10 @@
   "oakland, ca": {
     "lat": 37.80446,
     "lng": -122.27136
+  },
+  "okmulgee, okmulgee county, ok": {
+    "lat": 35.62309,
+    "lng": -95.97197
   },
   "old amston rd, colchester, ct": {
     "lat": 41.59519,
@@ -1966,6 +1995,10 @@
     "lat": 38.41673,
     "lng": -77.45798
   },
+  "starbase, cameron county, tx": {
+    "lat": 25.99146,
+    "lng": -97.18298
+  },
   "statesboro, ga": {
     "lat": 32.44901,
     "lng": -81.78329
@@ -1988,7 +2021,15 @@
     "lng": -78.36228
   },
   "sunflower army ammunition plant, de soto, ks": null,
+  "sutton, worcester county, ma": {
+    "lat": 42.14993,
+    "lng": -71.76297
+  },
   "sw 85th st, topeka, shawnee county, ks": null,
+  "swansea, bristol county, ma": {
+    "lat": 41.74816,
+    "lng": -71.18977
+  },
   "swatara township, dauphin county, pa": {
     "lat": 40.23858,
     "lng": -76.81275
@@ -2029,6 +2070,10 @@
   "texarkana, tx": {
     "lat": 33.44667,
     "lng": -94.07715
+  },
+  "textile road, ypsilanti township, mi": {
+    "lat": 42.20174,
+    "lng": -83.61518
   },
   "tioga county, pa": {
     "lat": 41.77417,
