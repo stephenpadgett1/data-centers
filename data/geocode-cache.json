@@ -246,6 +246,10 @@
     "lat": 28.03186,
     "lng": -82.00441
   },
+  "925 euclid avenue, cleveland, oh": {
+    "lat": 41.50015,
+    "lng": -81.68636
+  },
   "934 central street, kansas city, mo": {
     "lat": 39.1032,
     "lng": -94.58699
@@ -305,6 +309,10 @@
   "allenwood, pa": {
     "lat": 41.1086,
     "lng": -76.89727
+  },
+  "alliance, stark county, oh": {
+    "lat": 40.91534,
+    "lng": -81.10593
   },
   "alviso, san jose, ca": {
     "lat": 37.42605,
@@ -1162,6 +1170,10 @@
   "jacinto city, harris county, tx": {
     "lat": 29.76734,
     "lng": -95.23367
+  },
+  "jay, franklin county, me": {
+    "lat": 44.48097,
+    "lng": -70.19848
   },
   "jenkins, ky": {
     "lat": 37.17344,

@@ -5704,5 +5704,14 @@
     "summary": "Atlantic.Net's Orlando headquarters facility at 440 West Kennedy Blvd, Suite 3 (the Signal Hill Telecom Center, Orlando FL 32810), ~100 m from HostDime's Eatonville campus. Atlantic.Net (founded 1994 in Gainesville as ICC Computers, HQ since moved to Orlando) is a hosting, cloud and HIPAA-compliant colocation provider; directories list a ~25,000 sq ft facility at this address, while the company's current marketing describes its Orlando colocation as space in a 129,000+ sq ft carrier-neutral building operated by CoreSite, so this node most likely marks the headquarters / legacy facility rather than a large data hall. The OSM node carries brand, name and operator tags; West Kennedy Boulevard geocodes within ~200 m. Identity is firm; the scale is the uncertain part.",
     "source": "claude",
     "classified_on": "2026-10-23"
+  },
+  "osm/node/14365294356": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "mixed",
+    "confidence": "medium",
+    "summary": "Menlo Digital's planned MD-VA2 campus in Sterling, Loudoun County (also listed by directories as MD-DC2): a wholesale / hyperscale-lease development on ~32 acres, with a four-story ~600,000 sq ft first building reported for delivery around Q2 2028 and marketed for high-density AI workloads. Identified from the OSM name and website tags; power capacity is not public.",
+    "source": "claude",
+    "classified_on": "2026-11-11"
   }
 }
