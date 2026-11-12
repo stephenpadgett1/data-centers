@@ -2,6 +2,94 @@
   "_comment": "Curated layer of headline announced / under-construction AI megacampuses that OSM doesn't yet capture well. Coordinates are approximate campus locations drawn from the cited public sources. Maintained by the daily editorial pass: re-check status and capacity, add newly-announced campuses. capacity_mw uses the headline planned full-buildout figure where stated.",
   "facilities": [
     {
+      "id": "curated/news/georgetown-tx-inner-loop-exchange-461",
+      "name": "'Inner Loop Exchange' data center — Northeast Inner Loop at East University Avenue, Georgetown (Williamson County)",
+      "operator": null,
+      "lat": 30.66448,
+      "lng": -97.65217,
+      "city": "Georgetown",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": 68,
+      "area_sqft": 290000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "'Inner Loop Exchange' is a proposed 68 MW data center for cloud services on about 28 acres near the intersection of Northeast Inner Loop and East University Avenue in Georgetown, Texas (KVUE, Nov 11–12, 2026). The developer — not named in the coverage found — is seeking a rezoning and Planned Unit Development that would allow a data center of up to 290,000 sq ft, against a 5,000 sq ft limit under the property's current commercial zoning. City staff found the request meets three of the five criteria for both the zoning amendment and the PUD and raised concerns about its size and fit with the surrounding neighbourhood; the presidents of the Churchill Farms and Riverhill HOAs oppose it, citing noise, power and water and its position across from homes, public schools and businesses. The developer's materials say cooling would be closed-loop and that electricity would come from Oncor rather than Georgetown's municipal utility. The Planning and Zoning Commission public hearing is set for Nov 17, 2026 at 6 p.m. capacity_mw and area_sqft are the applicant's stated maximums. Coordinates are the Northeast Inner Loop road geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.kvue.com/article/news/community/data-centers/georgetown-texas-residents-opposing-proposed-data-center-zoning-hearing/269-15331ddc-8cda-4e1f-9b66-9a4b4ae76f09"
+      ]
+    },
+    {
+      "id": "curated/news/sacramento-ca-link-logistics-depot-park-462",
+      "name": "Link Logistics (Blackstone) possible 300 MW data center — Depot Park, southeast Sacramento",
+      "operator": "Link Logistics (Blackstone)",
+      "lat": 38.51931,
+      "lng": -121.39832,
+      "city": "Sacramento",
+      "state": "CA",
+      "status": "planned",
+      "capacity_mw": 300,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Public records obtained by Abridged (PBS KVIE) show Link Logistics, Blackstone's industrial real-estate arm, is considering a data center with a power need of about 300 MW at Depot Park, the former Army depot business park in southeast Sacramento — six times the size SMUD initially described for a 'large load' site and far above the region's largest existing facility (NTT's 52.7 MW campus near Natomas). No formal application has been filed. In March 2026 SMUD applied for up to $122.7M of US Department of Energy funding to support the site; the application was not selected. SMUD's board declined on Nov 12, 2026 to adopt a set of data center 'principles', saying they did not go far enough, amid protests over air quality, water and rates; land-use approval would rest with the city, Mayor Kevin McCarty has said the city has no such facilities, and a council workshop on data centers is expected in February 2027 (Abridged, Nov 11–12; KCRA). Very early stage: capacity_mw is the reported power request, not IT load, and no tenant or design is public. Coordinates are the Depot Park geocode.",
+      "website": null,
+      "sources": [
+        "https://www.abridged.org/news/southeast-sacramento-data-center/",
+        "https://www.abridged.org/news/smud-board-data-center-projects/",
+        "https://www.abridged.org/news/large-load-data-center-sacramento/"
+      ]
+    },
+    {
+      "id": "curated/news/cherokee-county-nc-grape-creek-463",
+      "name": "Possible 5 MW data center — Grape Creek Road, Cherokee County (near Murphy)",
+      "operator": "Carolina Endeavors, LLC (landowner)",
+      "lat": 35.125,
+      "lng": -84.08248,
+      "city": "Murphy",
+      "state": "NC",
+      "status": "planned",
+      "capacity_mw": 5,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Cherokee County, North Carolina officials say a roughly 5 MW data center could soon occupy about a quarter-acre outside the rural community of Grape Creek, on land Florida-based Carolina Endeavors, LLC has owned since 2019; the company is reported to be examining the idea, and no permits have been pulled or construction begun (Blue Ridge Public Radio / WUNC, Nov 6 and 12, 2026). Neighbours learned of it from utility workers placing survey flags near Grape Creek Road. About 200 people attended a county meeting in early November, and residents, organized with MountainTrue, picketed the Blue Ridge Mountain EMC office in the week of Nov 9 — the co-op's CEO said it cannot choose which customers it serves and that the decision rests with its board, whose meeting was rescheduled; protesters plan to return on Nov 17. The county has no zoning outside its towns, already hosts one data center (the former Core Scientific crypto site at Marble) and two crypto mines, and commissioners are looking for ways to limit new ones. Whether this is an AI, cloud or crypto facility is not stated. Coordinates are the Grape Creek Road geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.bpr.org/climate-environment/2026-11-12/cherokee-county-residents-found-out-a-new-data-center-could-be-in-the-works-they-arent-happy-about-it",
+        "https://www.bpr.org/climate-environment/2026-11-06/in-cherokee-county-officials-are-racing-to-limit-data-centers-even-as-a-new-one-could-be-on-the-horizon"
+      ]
+    },
+    {
+      "id": "curated/news/greenville-county-sc-edge-inference-point-464",
+      "name": "Edge Inference 'Inference Point' — Prime Storage property, Wade Hampton Boulevard (Greenville County)",
+      "operator": "Edge Inference, LLC / Prime Group Holdings",
+      "lat": 34.87738,
+      "lng": -82.36301,
+      "city": "Greenville",
+      "state": "SC",
+      "status": "planned",
+      "capacity_mw": 5,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "A proposed 'Inference Point' — a small AI-inference computing installation inside an existing building at a Prime Storage self-storage property on Wade Hampton Boulevard in Greenville County, South Carolina. The filing describes a ~$100M development drawing about 5 MW; 'Inference Point' is a trademark of Edge Inference, LLC of Saratoga Springs, New York, where storage owner Prime Group Holdings is based (Prime Group announced a nationwide edge data center and battery storage programme at its existing sites in April 2026). The county Planning Commission approved it in October 2026 and County Council second reading is expected on Nov 17, 2026 (WYFF, Nov 12). The developers describe it as an inference facility rather than a data center. The same concept has been pitched in Swansea, Massachusetts (separate entry) and reportedly in James City County, Virginia. Which Prime Storage location on Wade Hampton Boulevard is involved was not confirmed, so coordinates are the road geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.wyff4.com/article/data-center-greenville-county/74406339",
+        "https://www.businesswire.com/news/home/20260421149875/en/"
+      ]
+    },
+    {
       "id": "curated/news/cleveland-oh-union-trust-millennia-hyperscape-458",
       "name": "Millennia / Hyperscape Digital data center space — Union Trust Building ('The Centennial'), 925 Euclid Avenue, downtown Cleveland",
       "operator": "Millennia Companies / Hyperscape Digital",
@@ -39,9 +127,10 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "JGT2 Redevelopment, which bought the former Androscoggin paper mill in Jay, Maine in 2023 after Pixelle Specialty Solutions closed it following a digester explosion, has revived its plan to reuse the mill buildings as an AI data center: a public notice dated Nov 8, 2026 says it will seek a Maine DEP site location of development permit to house computing equipment in existing buildings, redevelop the parking lot and rail yard for HVAC equipment, and obtain an air licence for two 3.25 MW diesel standby generators (Maine Public, Nov 9; Data Center Dynamics, Nov 11, 2026). The earlier ~$550M version, with Sentinel Data Centers as the intended tenant, was at the centre of Maine's 2026 statewide moratorium fight (Gov. Mills vetoed the bill and the Legislature sustained the veto in April), but Sentinel backed off and JGT2 halted the plan in June 2026; whether Sentinel is again the counterparty is unclear from the reporting. Earlier coverage cited ~300,000 gallons/day of water (versus 35–45M for the mill) and an existing 82 MW CMP supply at the site — a grid-supply figure, not a disclosed IT load, so capacity_mw is null. Headwinds: Governor-elect Hannah Pingree, who takes office in January 2027, has said Jay should not be a 'testing ground' before the state has regulations, and neighbouring Androscoggin County has a moratorium on large data centers until May 2027 (Jay itself is in Franklin County). Coordinates are the Jay town geocode (approximate).",
+      "summary": "JGT2 Redevelopment, which bought the former Androscoggin paper mill in Jay, Maine in 2023 after Pixelle Specialty Solutions closed it following a digester explosion, has revived its plan to reuse the mill buildings as an AI data center: a public notice dated Nov 8, 2026 says it will seek a Maine DEP site location of development permit to house computing equipment in existing buildings, redevelop the parking lot and rail yard for HVAC equipment, and obtain an air licence for two 3.25 MW diesel standby generators (Maine Public, Nov 9; Data Center Dynamics, Nov 11, 2026). The earlier ~$550M version, with Sentinel Data Centers as the intended tenant, was at the centre of Maine's 2026 statewide moratorium fight (Gov. Mills vetoed the bill and the Legislature sustained the veto in April), but Sentinel backed off and JGT2 halted the plan in June 2026; whether Sentinel is again the counterparty is unclear from the reporting. Earlier coverage cited ~300,000 gallons/day of water (versus 35–45M for the mill) and an existing 82 MW CMP supply at the site — a grid-supply figure, not a disclosed IT load, so capacity_mw is null. Headwinds: Governor-elect Hannah Pingree, who takes office in January 2027, has said Jay should not be a 'testing ground' before the state has regulations, and neighbouring Androscoggin County has a moratorium on large data centers until May 2027 (Jay itself is in Franklin County). On Nov 11–12, 2026 local TV reported that the developers have amended their permit application and expect the facility to be operating by early 2029; owner Tony McDonald says the ~$550M project would bring 100+ permanent jobs and tax revenue, would reuse the mill's existing power contract and equipment ('no new power') and would use no more electricity or water than the mill did, and a spokesperson claimed it would cut residential CMP bills by about $7 — developer claims, not independently verified (WMTW, WABI, News Center Maine). Coordinates are the Jay town geocode (approximate).",
       "website": null,
       "sources": [
+        "https://www.wmtw.com/article/jay-maine-data-center-developers-amend-permit-application/74404120",
         "https://www.datacenterdynamics.com/en/news/proposal-for-ai-data-center-at-former-paper-mill-in-maine-resurfaces/",
         "https://www.mainepublic.org/climate/2026-11-09/former-jay-paper-mill-again-eyed-for-data-center",
         "https://www.mainepublic.org/climate/2026-06-12/developer-halts-plans-for-data-center-at-former-jay-paper-mill"
@@ -208,8 +297,8 @@
     },
     {
       "id": "curated/news/swansea-ma-456",
-      "name": "Proposed AI data center — Swansea (Bristol County)",
-      "operator": null,
+      "name": "Proposed AI 'inference point' facility (Edge / Prime Group Holdings) — Swansea (Bristol County)",
+      "operator": "Edge Inference / Prime Group Holdings",
       "lat": 41.74816,
       "lng": -71.18977,
       "city": "Swansea",
@@ -221,9 +310,10 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "Town officials in Swansea, Massachusetts were to be presented with a plan for an AI data center at a meeting on Tuesday Nov 10, 2026 (WPRI, WJAR). No vote was expected, and as of the reports neither the location within town, the size nor the developer had been made public. Headline-level entry to be sharpened once the presentation is reported. Coordinates are the Swansea town geocode (approximate).",
+      "summary": "Town officials in Swansea, Massachusetts were to be presented with a plan for an AI data center at a meeting on Tuesday Nov 10, 2026 (WPRI, WJAR). No vote was expected, and as of the reports neither the location within town, the size nor the developer had been made public. The Nov 10 meeting was postponed after the turnout exceeded the venue's capacity; as of the evening of Nov 11 no new date or location had been published (WJAR, WPRI). Per the posted town agenda the developers would be 'Edge' and Prime Group Holdings, LLC, which reportedly operates the self-storage facility at the former Swansea Mall, and they describe the proposal as an 'inference point facility' rather than a data center — the same Edge Inference / Prime Storage concept filed in Greenville County, South Carolina (~5 MW inside an existing storage building; separate entry). Residents at the aborted meeting noted that neighbouring towns have refused or paused such proposals. The site has not been confirmed by the town, so the pin stays on the Swansea town geocode (approximate; the former mall is ~2 km west).",
       "website": null,
       "sources": [
+        "https://turnto10.com/news/local/public-meeting-on-proposed-ai-facility-in-swansea-postponed-due-to-capacity-concerns",
         "https://turnto10.com/news/local/swansea-town-officials-to-discuss-building-an-ai-data-center-nov-10-2026",
         "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRV8xeFAyQl9McXQzaVdUdUdKaER5YUdNdklDZ08wUFpvSEdCNC1zSkZLZUk3bkNRUi1OLTdJbTdzc2NxNE1pOGlrbElfd25xWFM3STF1STVrbllWSktBMVhJRy1FU2ZsTUgtclpJVzhzcHEyQXBkeE9xZV9kSTRQQkhHcEw3MTdLaFpha04yTjVTZlljSE1pa1h6aVllOVVFLWpMWNIBqgFBVV95cUxNQ2dUbnRfaFlYRE9RalZrZ3hHM3BMZ0tzT1d5Z2pocmxBWnJuSlVYSV9memhxYmN2RDVLVHZUY2NyeWtjTlZBZGxlZEhtNDNSaVVmQ2p5QVBwOWJXSW1ZYjZLZHpSNWtkRjhBN2FxX2J0Mkd3NlpwMW9jZnpGZnhWYmVnRkRJR2lJWmRoQXlFWDFSVlMwb3prRVJvVEg5aFBrdGR1X3JtNkRSQQ?oc=5"
       ]
@@ -4477,9 +4567,11 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "OpenAI's privately funded $20B 'Project Camellia' — a four-building, ~1,400-acre AI data center campus at the Savannah Gateway Industrial Hub just outside Rincon in Effingham County, near Savannah. Announced July 22, 2026 as the first data center OpenAI will design and build itself (outside the Stargate partnerships); Georgia Power will deliver ~3.2 GW in phases from 2028 to 2032. Permanent employment is expected to start around 400 and grow toward 1,000. Potentially Georgia's largest data center. The Effingham County IDA finalized a 50%, 15-year property-tax abatement on July 21, 2026 (reported publicly in late July); the project next enters the state evaluation process. On Aug 27, 2026 the Georgia PSC let Georgia Power's contract with OpenAI take effect without a public vote after commission staff declined to object: up to 3,200 MW delivered in phases 2028–2032, OpenAI paying the full cost of the new infrastructure, up to 1,000 MW of curtailable demand response, and safeguards Georgia Power calls the 'strictest contract in data center history' (critics note the contract itself remains confidential). County public meetings on Aug 26 and 29 drew packed crowds, and on Aug 28 Sen. Raphael Warnock called for a statewide data center moratorium in response to the approval. In early September 2026 Effingham County residents sued over the zoning change tied to the project; the litigation was pending as of mid-September and has not halted the project. The state's Development of Regional Impact review (released Sept 2026) noted freshwater forested and shrub wetlands on the ~1,400-acre site and Flood Zone AE areas at its northern and southern ends, with roughly 65% of the site to be impervious at build-out. On Oct 26, 2026 the Savannah Morning News reported (exclusive) that OpenAI had applied to the US Army Corps of Engineers for a permit to fill ~72 acres of wetlands on the site: the application became publicly available on Oct 5 and was still pending as of Oct 26, and OpenAI said the plan would preserve ~70% of the wetlands within the site (including a larger connected block) and that it had commissioned stormwater engineering studies and planned drainage infrastructure to match the capacity of the existing wetlands and soils (per a syndicated summary at Neoteo; the Savannah Morning News article itself is not accessible). No Corps decision had been reported as of Nov 2, 2026. On Nov 3, 2026 the Effingham County Commission voted unanimously to postpone its decision on the project's site plan to its Nov 17, 2026 meeting — the second postponement, after a September review was pulled at the developer's request — even though county staff recommended approval: Commissioner Roger Burdette wants a written commitment to a 20-ft earthen berm along Hodgeville Road, and Commissioner Beth Helmly raised electrical-demand, cooling-water and wetland-mitigation questions. The developer's representative said the campus has been cut from an original ~30M sq ft proposal to ~3–4M sq ft with lower projected water use but taller buildings (42 ft vs 35 ft). A possible county data center moratorium is also expected to be discussed on Nov 17, and plaintiffs in the pending suits have asked a judge to void the development authority's agreements with OpenAI affiliate Octans Georgia (WTOC, Nov 3 and 5; WSAV; WJCL).",
+      "summary": "OpenAI's privately funded $20B 'Project Camellia' — a four-building, ~1,400-acre AI data center campus at the Savannah Gateway Industrial Hub just outside Rincon in Effingham County, near Savannah. Announced July 22, 2026 as the first data center OpenAI will design and build itself (outside the Stargate partnerships); Georgia Power will deliver ~3.2 GW in phases from 2028 to 2032. Permanent employment is expected to start around 400 and grow toward 1,000. Potentially Georgia's largest data center. The Effingham County IDA finalized a 50%, 15-year property-tax abatement on July 21, 2026 (reported publicly in late July); the project next enters the state evaluation process. On Aug 27, 2026 the Georgia PSC let Georgia Power's contract with OpenAI take effect without a public vote after commission staff declined to object: up to 3,200 MW delivered in phases 2028–2032, OpenAI paying the full cost of the new infrastructure, up to 1,000 MW of curtailable demand response, and safeguards Georgia Power calls the 'strictest contract in data center history' (critics note the contract itself remains confidential). County public meetings on Aug 26 and 29 drew packed crowds, and on Aug 28 Sen. Raphael Warnock called for a statewide data center moratorium in response to the approval. In early September 2026 Effingham County residents sued over the zoning change tied to the project; the litigation was pending as of mid-September and has not halted the project. The state's Development of Regional Impact review (released Sept 2026) noted freshwater forested and shrub wetlands on the ~1,400-acre site and Flood Zone AE areas at its northern and southern ends, with roughly 65% of the site to be impervious at build-out. On Oct 26, 2026 the Savannah Morning News reported (exclusive) that OpenAI had applied to the US Army Corps of Engineers for a permit to fill ~72 acres of wetlands on the site: the application became publicly available on Oct 5 and was still pending as of Oct 26, and OpenAI said the plan would preserve ~70% of the wetlands within the site (including a larger connected block) and that it had commissioned stormwater engineering studies and planned drainage infrastructure to match the capacity of the existing wetlands and soils (per a syndicated summary at Neoteo; the Savannah Morning News article itself is not accessible). No Corps decision had been reported as of Nov 2, 2026. On Nov 3, 2026 the Effingham County Commission voted unanimously to postpone its decision on the project's site plan to its Nov 17, 2026 meeting — the second postponement, after a September review was pulled at the developer's request — even though county staff recommended approval: Commissioner Roger Burdette wants a written commitment to a 20-ft earthen berm along Hodgeville Road, and Commissioner Beth Helmly raised electrical-demand, cooling-water and wetland-mitigation questions. The developer's representative said the campus has been cut from an original ~30M sq ft proposal to ~3–4M sq ft with lower projected water use but taller buildings (42 ft vs 35 ft). A possible county data center moratorium is also expected to be discussed on Nov 17, and plaintiffs in the pending suits have asked a judge to void the development authority's agreements with OpenAI affiliate Octans Georgia (WTOC, Nov 3 and 5; WSAV; WJCL). On Nov 6, 2026 three Effingham County residents — the plaintiffs in the September zoning suit — filed a separate damages lawsuit (Finch-Mincey et al. v. OpenAI OpCo LLC et al.) that includes a civil racketeering count under Georgia's RICO statute against OpenAI entities, the development authority, county commissioners and other officials, alleging the project, the land deal and its terms (including nearly $900M of tax abatements) were kept from the public until the land was committed; the allegations are unproven, no ruling or defense response had been reported as of Nov 12, and outlets differ on whether it was filed in State or Superior Court (WTOC, Nov 9; WSB-TV; DCD, Nov 12). Headlines variously value the project at $20B or $30B.",
       "website": null,
       "sources": [
+        "https://www.wtoc.com/2026/11/09/effingham-county-residents-sue-openai-county-officials-over-project-camellia-data-center/",
+        "https://www.datacenterdynamics.com/en/news/openai-faces-civil-racketeering-charges-over-30bn-data-center-planned-in-effingham-county-georgia/",
         "https://www.wtoc.com/2026/11/05/effingham-county-delays-vote-openai-data-center-site-plan/",
         "https://www.wsav.com/news/datacenters/effingham-county-commissioners-delay-approval-of-data-center-site-plan/",
         "https://www.gpb.org/news/2026/07/22/openai-plans-build-20b-data-center-campus-in-effingham-county-it-could-be-georgias",
@@ -8273,9 +8365,10 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "Nuclear startup Valar Atomics' 'Project Beehive' — a proposed data center campus on more than 9,000 acres of Bureau of Land Management land (plus ~650 acres of state land) near Price in Carbon County, to be powered by some 456 small modular reactors totalling ~9.4–9.6 GW of electrical output, with an on-site nuclear fuel production facility and waste storage (reported Sept 30 – Oct 1, 2026). BLM's Utah office confirmed it had received the application and was reviewing it for completeness; Valar says construction could start as soon as the end of 2026, with the first reactor live in 2028 and full build-out by 2032. The capacity figure is headline reactor output, not disclosed IT load; no data center tenant has been named and the reactor design is not yet licensed. Distinct from Wonder Valley (Box Elder County) and the Tooele Valley hub. Coordinates are the Price centroid (approximate).",
+      "summary": "Nuclear startup Valar Atomics' 'Project Beehive' — a proposed data center campus on more than 9,000 acres of Bureau of Land Management land (plus ~650 acres of state land) near Price in Carbon County, to be powered by some 456 small modular reactors totalling ~9.4–9.6 GW of electrical output, with an on-site nuclear fuel production facility and waste storage (reported Sept 30 – Oct 1, 2026). BLM's Utah office confirmed it had received the application and was reviewing it for completeness; Valar says construction could start as soon as the end of 2026, with the first reactor live in 2028 and full build-out by 2032. The capacity figure is headline reactor output, not disclosed IT load; no data center tenant has been named and the reactor design is not yet licensed. Distinct from Wonder Valley (Box Elder County) and the Tooele Valley hub. Valar has now filed its first local permit: a conditional use permit application to Carbon County for the state trust lands portion of the campus, covering a natural gas plant, 40 to 120 small reactors, data centers and radioactive waste storage, with building heights and proposed conditions (water-demand limits, road improvements, restricted pile-driving and blasting hours, noise, dust and light controls); it asks the county to confirm that all the planned activities are allowed as a conditional use and that later changes within that outline stay covered. The planning commission was to take it up at a special meeting on Thursday Nov 12, 2026 at 6:30 p.m.; the outcome had not been reported when this was written. The application does not cover the ~9,000-acre BLM proposal, which is still in completeness review ahead of NEPA; State Sen. Nate Blouin called the gas plant a 'bait-and-switch' (Salt Lake Tribune, Nov 12 and Oct 29, 2026). Coordinates are the Price centroid (approximate).",
       "website": null,
       "sources": [
+        "https://www.sltrib.com/news/environment/2026/11/12/valar-atomics-seeks-1st-permit/",
         "https://www.npr.org/2026/09/30/nx-s1-5983482/valar-atomic-nuclear-data-center-project-beehive-utah",
         "https://www.datacenterdynamics.com/en/news/94gw-smr-powered-data-center-campus-proposed-in-utah/"
       ]
@@ -10050,9 +10143,11 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "At a privately organized community meeting at Cochise Elementary on Wednesday Nov 4, 2026 (~275 attendees, many opposed), SpaceX announced it is the company behind the application; a SpaceX representative said filing under the Tombstone Resources name was to avoid drawing outside attention (KVOA, KOLD/AZFamily, Nov 5). SpaceX said the campus — 700+ acres with up to nine computing buildings and a battery energy storage system — would draw roughly 6 GW at full build-out (grid demand, not confirmed IT load, so capacity_mw is left null), use dry (air) cooling, pump no Willcox-basin groundwater for industrial needs and create ~1,000 permanent jobs; the county stressed it was not hosting the meeting, Supervisor Frank Antenori has been supportive, and petition organizer Patsy Nyberg wants more studies (sandhill cranes). Next step is the Planning and Zoning Commission public hearing on Dec 9, 2026 at 4 p.m., which has final say unless appealed to the Board of Supervisors. Earlier: Tombstone Resources LLC has applied to Cochise County, Arizona for a special use authorization for a data center campus of 700+ acres (the Herald/Review says 747 acres) near the Apache Generating Station, about 13 miles from Willcox, with a battery energy storage system and — per the Herald/Review — nine 'supercomputing' buildings, ~1,000 permanent jobs and ~$3.6B of electrical upgrades (KVOA, Nov 3, 2026). The application says the project would use no industrial groundwater, no cooling towers (stormwater basins draining within a day) and would lower bills for Sulphur Springs Valley Electric Cooperative members; an online petition against it had 1,100+ signatures, citing sandhill cranes and other birds. It is the first campus to come under the county's April 2026 data center rules (special use authorization, noise analysis, water plan, no potable water for server cooling); the Planning and Zoning Commission hearing was set for Dec 9, 2026 at 4 p.m. DCD (Nov 6) and the Arizona Daily Star (Nov 7) add that the 747-acre site is near the Willcox Playa about 80 miles east of Tucson, that construction could begin in March 2027 if the zoning is approved, that the company hopes to bring the campus online in four ~1.5 GW stages as grid upgrades (which it says it will fund, ~$3.6B) are completed, and that a petition against the permit had reached ~2,400 signatures; DCD also reports Musk saying SpaceXAI will be renamed SpaceXSI. Coordinates are the Apache Generating Station geocode (approximate).",
+      "summary": "At a privately organized community meeting at Cochise Elementary on Wednesday Nov 4, 2026 (~275 attendees, many opposed), SpaceX announced it is the company behind the application; a SpaceX representative said filing under the Tombstone Resources name was to avoid drawing outside attention (KVOA, KOLD/AZFamily, Nov 5). SpaceX said the campus — 700+ acres with up to nine computing buildings and a battery energy storage system — would draw roughly 6 GW at full build-out (grid demand, not confirmed IT load, so capacity_mw is left null), use dry (air) cooling, pump no Willcox-basin groundwater for industrial needs and create ~1,000 permanent jobs; the county stressed it was not hosting the meeting, Supervisor Frank Antenori has been supportive, and petition organizer Patsy Nyberg wants more studies (sandhill cranes). Next step is the Planning and Zoning Commission public hearing on Dec 9, 2026 at 4 p.m., which has final say unless appealed to the Board of Supervisors. Earlier: Tombstone Resources LLC has applied to Cochise County, Arizona for a special use authorization for a data center campus of 700+ acres (the Herald/Review says 747 acres) near the Apache Generating Station, about 13 miles from Willcox, with a battery energy storage system and — per the Herald/Review — nine 'supercomputing' buildings, ~1,000 permanent jobs and ~$3.6B of electrical upgrades (KVOA, Nov 3, 2026). The application says the project would use no industrial groundwater, no cooling towers (stormwater basins draining within a day) and would lower bills for Sulphur Springs Valley Electric Cooperative members; an online petition against it had 1,100+ signatures, citing sandhill cranes and other birds. It is the first campus to come under the county's April 2026 data center rules (special use authorization, noise analysis, water plan, no potable water for server cooling); the Planning and Zoning Commission hearing was set for Dec 9, 2026 at 4 p.m. DCD (Nov 6) and the Arizona Daily Star (Nov 7) add that the 747-acre site is near the Willcox Playa about 80 miles east of Tucson, that construction could begin in March 2027 if the zoning is approved, that the company hopes to bring the campus online in four ~1.5 GW stages as grid upgrades (which it says it will fund, ~$3.6B) are completed, and that a petition against the permit had reached ~2,400 signatures; DCD also reports Musk saying SpaceXAI will be renamed SpaceXSI. A tracker report quotes a SpaceX representative putting total investment at up to $50B, and Bloomberg's Nov 12, 2026 headline counts $74B across SpaceX's Arizona and Texas data center projects — consistent with ~$50B here plus the ~$24B Starbase first phase (separate entry), though that split is an inference from the headline; KJZZ (Nov 10) says the Arizona cost is not clear. Coordinates are the Apache Generating Station geocode (approximate).",
       "website": null,
       "sources": [
+        "https://www.kjzz.org/fronteras-desk/2026-11-10/spacex-is-behind-proposed-data-center-in-cochise-county",
+        "https://baxtel.com/news/spacex-confirms-6gw-ai-data-center-campus-plan-for-cochise-county",
         "https://www.kvoa.com/news/cochisecounty/spacex-hosts-rowdy-meeting-on-proposed-cochise-co-data-center-campus/article_3a9de0c9-74e8-4f46-a00e-083a8cfda0d3.html",
         "https://www.kold.com/2026/11/05/spacex-may-be-behind-proposed-data-center-cochise-county/",
         "https://www.kvoa.com/news/cochisecounty/data-center-campus-proposed-in-cochise-co/article_bee08299-d2a2-4675-aab2-85b95cca7bec.html",

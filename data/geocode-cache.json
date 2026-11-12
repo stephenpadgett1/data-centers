@@ -743,6 +743,10 @@
     "lat": 42.51824,
     "lng": -113.62806
   },
+  "depot park, sacramento, ca": {
+    "lat": 38.51931,
+    "lng": -121.39832
+  },
   "desert haven, hudspeth county, tx": {
     "lat": 31.82625,
     "lng": -105.91805
@@ -989,6 +993,10 @@
   "grant county, nm": {
     "lat": 32.75488,
     "lng": -108.36341
+  },
+  "grape creek road, cherokee county, nc": {
+    "lat": 35.125,
+    "lng": -84.08248
   },
   "grayslake, il": {
     "lat": 42.34335,
@@ -1600,6 +1608,10 @@
     "lat": 69.53351,
     "lng": -153.82207
   },
+  "northeast inner loop, georgetown, williamson county, tx": {
+    "lat": 30.66448,
+    "lng": -97.65217
+  },
   "nw 248th street & frisco road, piedmont, canadian county, ok": null,
   "oakland, ca": {
     "lat": 37.80446,
@@ -2038,6 +2050,10 @@
     "lng": -71.76297
   },
   "sw 85th st, topeka, shawnee county, ks": null,
+  "swansea mall drive, swansea, ma": {
+    "lat": 41.75363,
+    "lng": -71.21444
+  },
   "swansea, bristol county, ma": {
     "lat": 41.74816,
     "lng": -71.18977
@@ -2195,6 +2211,10 @@
     "lng": -77.47338
   },
   "wade drive, sterling, va": null,
+  "wade hampton boulevard, greenville county, sc": {
+    "lat": 34.87738,
+    "lng": -82.36301
+  },
   "wagner street, south hanover township, dauphin county, pa": null,
   "wakarusa, shawnee county, ks": {
     "lat": 38.88584,
