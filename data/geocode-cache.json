@@ -117,6 +117,10 @@
     "lat": 38.77374,
     "lng": -94.95364
   },
+  "3200 west, salt lake city, salt lake county, ut": {
+    "lat": 40.74326,
+    "lng": -111.96773
+  },
   "3500 west county road 0 north, frankfort, in": null,
   "3721 stonecroft boulevard, chantilly, va": {
     "lat": 38.91361,
@@ -1139,6 +1143,10 @@
     "lat": 30.54276,
     "lng": -97.54689
   },
+  "hyundai boulevard, montgomery, al": {
+    "lat": 32.27793,
+    "lng": -86.30693
+  },
   "ilion, new york": {
     "lat": 43.01507,
     "lng": -75.03543
@@ -1599,6 +1607,10 @@
     "lat": 41.39212,
     "lng": -82.21238
   },
+  "north 2200 west, salt lake city, salt lake county, ut": {
+    "lat": 40.84033,
+    "lng": -111.95511
+  },
   "north port, fl": {
     "lat": 27.04422,
     "lng": -82.23593
@@ -1611,6 +1623,10 @@
   "northeast inner loop, georgetown, williamson county, tx": {
     "lat": 30.66448,
     "lng": -97.65217
+  },
+  "northpoint, salt lake city, ut": {
+    "lat": 40.78578,
+    "lng": -111.87929
   },
   "nw 248th street & frisco road, piedmont, canadian county, ok": null,
   "oakland, ca": {
