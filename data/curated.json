@@ -2,6 +2,28 @@
   "_comment": "Curated layer of headline announced / under-construction AI megacampuses that OSM doesn't yet capture well. Coordinates are approximate campus locations drawn from the cited public sources. Maintained by the daily editorial pass: re-check status and capacity, add newly-announced campuses. capacity_mw uses the headline planned full-buildout figure where stated.",
   "facilities": [
     {
+      "id": "curated/news/cottle-county-tx-aetheris-project-matter-467",
+      "name": "Aetheris 'Project Matter' — Triangle Ranch, east of Paducah (Cottle County)",
+      "operator": "Aetheris",
+      "lat": 34.01336,
+      "lng": -100.30329,
+      "city": "Paducah",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": 96,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "'Project Matter' is a data center proposed by Aetheris, a private company, on Triangle Ranch land in Cottle County in the Texas Panhandle, about 15 miles east of Paducah (Salt Lake Tribune, Nov 6, 2026). The land belongs to Farmland Reserve, a farming nonprofit of The Church of Jesus Christ of Latter-day Saints, which would lease up to 3,710 acres of its roughly 100,000-acre holding; with 542 acres from another county landowner, future phases could bring the footprint to 4,252 acres, and the unleased ranch would continue as a working cattle operation. Public documents describe a 96 MW data center powered by a 180 MW natural gas plant built on the leased land; in October 2026 open letters Aetheris said the project would create 'no demand on local water or electricity' and that it is independent of Farmland Reserve and the church. A Salt Lake Tribune headline of Nov 13, 2026 says the proposal 'moves forward'; that article could not be read, so which approval or step it refers to is unconfirmed. No tenant is named. capacity_mw is the data center figure from public documents, not contracted IT load. Coordinates are the Paducah town geocode — the site itself lies roughly 15 miles to the east (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.sltrib.com/religion/2026/11/06/data-center-proposed-texas-land/",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTC1jcl91Umc1c0lrcHExQjBWb2hhcTFwQlhNcmtYN0V3WHhWazhmTnh3djdiblZEUzBKSk5BUmNQbHJaelJraWNQRmNCVkVaSUJmZGdmUlJRYndFUkhzUGdPOUh2eVY5VERqVThha25TZ3lPcHg3NWhCNjI5aG92M04wZw?oc=5"
+      ]
+    },
+    {
       "id": "curated/news/reeves-county-tx-powerbridge-alpha-digital-465",
       "name": "PowerBridge 'Alpha Digital' powered-land campus — Reeves County (near Pecos)",
       "operator": "PowerBridge (Five Point Infrastructure)",
@@ -218,11 +240,13 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "The Kraft Group (owner of the New England Patriots) and its affiliate Unified Global Packaging Group are pursuing a ten-building data center campus in Sutton, Massachusetts, a town of ~9,700 about 10 miles south of Worcester, according to a letter Town Manager Austin Cyganiewicz sent to the Select Board on Nov 9, 2026 (Boston Globe, Nov 10). Per the developer's estimates the first two buildings would open in 2029 with two more each year through 2033; at full build-out the campus would draw roughly 900 MW and represent more than $16B of private investment — several times the ~$2.8B assessed value of all property in Sutton. The town manager called the proposal tentative: no application has been filed and details on power, water, equipment and site impacts are still to come. At the Select Board's Nov 10, 2026 meeting — a packed room spilling into the hallways, with all six public speakers opposed and one heckler removed by police — chair Jonathan Anderson said no vote is imminent and 'this is not a project that's a done deal'; the town plans an FAQ website and public forums, any zoning bylaw change would need a two-thirds Town Meeting vote (one report puts that in May 2027), and Gov. Healey's executive order requires local approval before state permits issue. The town manager estimated ~$10.4M a year in property tax from the first two buildings from fiscal 2031, rising to ~$27.8M with all ten (Boston Globe, Nov 11; CBS Boston; DCD). The site is described as off Boston and Providence roads; the Worcester Business Journal has separately reported a 448-acre Kraft-affiliated (UN1F1ED2) site off those roads, but that it is the same land is unconfirmed. capacity_mw is the developer's ~900 MW power-draw estimate, not confirmed IT load. Coordinates are the Sutton town geocode (approximate).",
+      "summary": "The Kraft Group (owner of the New England Patriots) and its affiliate Unified Global Packaging Group are pursuing a ten-building data center campus in Sutton, Massachusetts, a town of ~9,700 about 10 miles south of Worcester, according to a letter Town Manager Austin Cyganiewicz sent to the Select Board on Nov 9, 2026 (Boston Globe, Nov 10). Per the developer's estimates the first two buildings would open in 2029 with two more each year through 2033; at full build-out the campus would draw roughly 900 MW and represent more than $16B of private investment — several times the ~$2.8B assessed value of all property in Sutton. The town manager called the proposal tentative: no application has been filed and details on power, water, equipment and site impacts are still to come. At the Select Board's Nov 10, 2026 meeting — a packed room spilling into the hallways, with all six public speakers opposed and one heckler removed by police — chair Jonathan Anderson said no vote is imminent and 'this is not a project that's a done deal'; the town plans an FAQ website and public forums, any zoning bylaw change would need a two-thirds Town Meeting vote (one report puts that in May 2027), and Gov. Healey's executive order requires local approval before state permits issue. The town manager estimated ~$10.4M a year in property tax from the first two buildings from fiscal 2031, rising to ~$27.8M with all ten (Boston Globe, Nov 11; CBS Boston; DCD). A potential Town Meeting vote could come in spring 2027; state Rep. McKenna urged constituents not to reject the project out of fear of the unknown, and a CBS Boston headline of Nov 13 quotes the town as giving the proposal 'good-faith consideration' (article text not read). Separately, the Committee to Restrict Data Centers announced a campaign for a 2028 statewide ballot question that would require a two-thirds vote of host-community residents for new data centers and expansions, with rules on electricity supply, costs and water use; it needs about 80,000 signatures and is not yet on any ballot (WBUR, Nov 13; WGBH, Nov 12). The site is described as off Boston and Providence roads; the Worcester Business Journal has separately reported a 448-acre Kraft-affiliated (UN1F1ED2) site off those roads, but that it is the same land is unconfirmed. capacity_mw is the developer's ~900 MW power-draw estimate, not confirmed IT load. Coordinates are the Sutton town geocode (approximate).",
       "website": null,
       "sources": [
         "https://www.bostonglobe.com/2026/11/10/business/kraft-group-data-centers-sutton-mass/",
         "https://www.bostonglobe.com/2026/11/11/business/data-center-kraft-sutton-public-meeting/",
+        "https://www.wbur.org/news/2026/11/13/data-center-restriction-ballot-question-sutton-kraft-ai",
+        "https://www.wgbh.org/news/local/2026-11-12/i-will-leave-sutton-residents-resist-plans-for-massive-data-center",
         "https://www.datacenterdynamics.com/en/news/kraft-group-could-build-900mw-data-center-campus-in-sutton-massachusetts-investing-16-billion/",
         "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnSGZfTWhSZnV2bWhycGU3aVVyd2NVMkJ3bnVMMDVnaG04OXE0VGFJVUV2eml2MkUtUkpaTUlQTVE0amNwN3pNbVpFaDJIQkZXUjhydHNneWRmR240bkk1dDVXbFFhSjcxODlLWGkwbDBXNWVDV0Fn?oc=5"
       ]
@@ -1923,15 +1947,17 @@
       "lng": -87.05482,
       "city": "Wheatfield",
       "state": "IN",
-      "status": "planned",
+      "status": "under_construction",
       "capacity_mw": null,
       "operator_type": "hyperscaler",
       "purpose": "purpose_built",
       "workload": "mixed",
       "confidence": "high",
-      "summary": "AWS plans a campus of up to nine buildings on a 304-acre site in Wheatfield (Jasper County), Indiana, adjacent to NIPSCO's Schahfer Generating Station to minimize transmission costs. The ~$7B project would be the largest in Jasper County history and AWS's third in Northwest Indiana (after New Carlisle and Hobart); it still requires county commissioner and council approval.",
+      "summary": "AWS campus of up to nine buildings on a 304-acre site in Wheatfield (Jasper County), Indiana, on NIPSCO-owned land adjacent to its R.M. Schahfer Generating Station to minimize transmission costs. The ~$7B project is the largest in Jasper County history and AWS's third in Northwest Indiana (after New Carlisle and Hobart). County commissioners unanimously approved the development agreements in June 2026, and Amazon held a ceremonial groundbreaking on Nov 12, 2026, saying more than 350 workers were already on site (NWI Times; Inside Indiana Business). Amazon has committed $98M in upfront funding and $23M a year for the next decade, plus $25M to expand water service in Wheatfield Township and build the campus's own water and wastewater infrastructure; it expects about 250 jobs and says the buildings will be primarily air-cooled, using water for cooling about 2% of the year. Residents have voiced concerns. Capacity has not been disclosed.",
       "website": null,
       "sources": [
+        "https://www.insideindianabusiness.com/articles/amazon-breaks-ground-on-7b-wheatfield-data-center-campus",
+        "https://nwitimes.com/news/local/article_1be3262b-0381-4cea-bef4-a8bef7bb4c3a.html",
         "https://www.datacenterdynamics.com/en/news/amazon-plans-nine-building-data-center-campus-in-wheatfield-indiana/",
         "https://www.insideindianabusiness.com/articles/amazon-planning-7-billion-data-center-near-nipsco-plant"
       ]
@@ -6359,9 +6385,10 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A two-story, ~120 MW data center with a ~65,000 sq ft footprint proposed at 2184 Industrial Drive, a six-acre former Crowder Service Center site in the LVIP I industrial park adjacent to Route 22 in Bethlehem, using closed-loop cooling. The development group pairs Lehigh Valley firms Boyle Construction and Paxos with Newark, DE data-center developer Tensor IQ, which touts the 'double-decker' design. Advanced by the city planning commission in late Aug 2026. Correction (Oct 25, 2026): the Oct 6, 2026 City Council public hearing and first reading, and the Oct 20 second reading, concerned the city's data center zoning ordinance — not this project, which faces no council vote; an earlier report that the hearing would consider the project was corrected by the outlet. Council adopted the ordinance on second reading (reported as unanimous; WFMZ): it defines 'data center', allows the use as a special exception in the Industrial district, and sets minimum setbacks of 200 ft from any right-of-way or lot outside the IN district and 1,000 ft from any residential-zoned lot; Planning and Zoning Director Cathy Fletcher said state law does not permit banning data centers. Because this plan was filed Aug 13, 2026, before the ordinance was introduced, it is reviewed under the previous rules and proceeds through planning/zoning, engineering, water/sewer and Lehigh Valley Planning Commission reviews rather than a council approval. A new electrical substation would supply ~80% of the ~120 MW load. In Sept 2026 West Bethlehem residents raised concerns about power and water demand, utility costs, waterways and air quality. No report of a land-development decision had surfaced as of Oct 25, 2026. Coordinates approximate (Bethlehem centroid).",
+      "summary": "A two-story, ~120 MW data center with a ~65,000 sq ft footprint proposed at 2184 Industrial Drive, a six-acre former Crowder Service Center site in the LVIP I industrial park adjacent to Route 22 in Bethlehem, using closed-loop cooling. The development group pairs Lehigh Valley firms Boyle Construction and Paxos with Newark, DE data-center developer Tensor IQ, which touts the 'double-decker' design. Advanced by the city planning commission in late Aug 2026. Correction (Oct 25, 2026): the Oct 6, 2026 City Council public hearing and first reading, and the Oct 20 second reading, concerned the city's data center zoning ordinance — not this project, which faces no council vote; an earlier report that the hearing would consider the project was corrected by the outlet. Council adopted the ordinance on second reading (reported as unanimous; WFMZ): it defines 'data center', allows the use as a special exception in the Industrial district, and sets minimum setbacks of 200 ft from any right-of-way or lot outside the IN district and 1,000 ft from any residential-zoned lot; Planning and Zoning Director Cathy Fletcher said state law does not permit banning data centers. Because this plan was filed Aug 13, 2026, before the ordinance was introduced, it is reviewed under the previous rules and proceeds through planning/zoning, engineering, water/sewer and Lehigh Valley Planning Commission reviews rather than a council approval. A new electrical substation would supply ~80% of the ~120 MW load. In Sept 2026 West Bethlehem residents raised concerns about power and water demand, utility costs, waterways and air quality. On Nov 12, 2026 the Bethlehem Planning Commission granted land development plan approval and three waivers (including driveway entrances of 100 ft and 120 ft on Avenue B and Industrial Drive against a 35 ft maximum) for the 65,590 sq ft building on the 6.75-acre site; the Lehigh Valley Planning Commission's review notes the ~20% of load not served by the new substation would come from natural gas generation (WFMZ). Remaining permits and a construction date had not been reported as of Nov 15, 2026. Coordinates approximate (Bethlehem centroid).",
       "website": null,
       "sources": [
+        "https://www.wfmz.com/news/area/lehighvalley/lehigh-county/bethlehem-area/bethlehem-planners-ok-data-center-proposal/article_92be9f34-cee2-46de-823a-9b60a227a0e1.html",
         "https://www.wfmz.com/business/developers-tout-industry-changing-double-decker-data-center-proposed-for-bethlehem/article_a646309b-3fc4-46e0-b374-fd4149a305c1.html",
         "https://thebrownandwhite.com/2026/09/10/bethlehem-residents-voice-concerns-over-proposed-route-22-data-center/",
         "https://www.yahoo.com/news/articles/bethlehem-sets-public-hearing-date-100206923.html",

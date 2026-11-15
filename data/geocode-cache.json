@@ -1305,6 +1305,10 @@
     "lat": 38.8845,
     "lng": -77.45324
   },
+  "lenox township, macomb county, mi": {
+    "lat": 42.76436,
+    "lng": -82.79667
+  },
   "letcher county, ky": {
     "lat": 37.12088,
     "lng": -82.84517
@@ -1663,6 +1667,10 @@
   "pacific, franklin county, mo": {
     "lat": 38.48181,
     "lng": -90.74159
+  },
+  "paducah, cottle county, tx": {
+    "lat": 34.01336,
+    "lng": -100.30329
   },
   "page, coconino county, az": {
     "lat": 36.91483,
