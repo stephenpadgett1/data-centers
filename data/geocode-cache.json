@@ -46,6 +46,10 @@
     "lat": 37.63472,
     "lng": -77.67396
   },
+  "1520 west mockingbird lane, dallas, tx": {
+    "lat": 32.82218,
+    "lng": -96.86097
+  },
   "1615 garden of the gods road, colorado springs, co": {
     "lat": 38.87652,
     "lng": -104.88335
@@ -232,6 +236,10 @@
   "853 kenwood avenue, slingerlands, ny": {
     "lat": 42.62911,
     "lng": -73.8652
+  },
+  "8685 friday road, rockford, il": {
+    "lat": 42.15144,
+    "lng": -89.10108
   },
   "900 conshohocken road, conshohocken, pa": {
     "lat": 40.06538,
@@ -767,6 +775,10 @@
     "lat": 39.2201,
     "lng": -77.42415
   },
+  "dimondale, eaton county, mi": {
+    "lat": 42.64559,
+    "lng": -84.64895
+  },
   "donaldsonville, ascension parish, la": {
     "lat": 30.10519,
     "lng": -90.98759
@@ -948,6 +960,10 @@
   "frazer, pa": {
     "lat": 40.03233,
     "lng": -75.55604
+  },
+  "friday road, winnebago county, il": {
+    "lat": 42.15734,
+    "lng": -89.10098
   },
   "fulton, mo": {
     "lat": 38.84671,
@@ -2338,6 +2354,10 @@
   "wilmington, clinton county, oh": {
     "lat": 39.44534,
     "lng": -83.82854
+  },
+  "windsor township, eaton county, mi": {
+    "lat": 42.64016,
+    "lng": -84.66168
   },
   "wisconsin rapids, wood county, wi": {
     "lat": 44.39176,

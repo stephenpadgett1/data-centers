@@ -2,6 +2,74 @@
   "_comment": "Curated layer of headline announced / under-construction AI megacampuses that OSM doesn't yet capture well. Coordinates are approximate campus locations drawn from the cited public sources. Maintained by the daily editorial pass: re-check status and capacity, add newly-announced campuses. capacity_mw uses the headline planned full-buildout figure where stated.",
   "facilities": [
     {
+      "id": "curated/news/rockford-il-monarch-energy-friday-road-468",
+      "name": "Monarch Energy data center site (Microsoft in due diligence) — 8685 Friday Road, southwest Rockford (Winnebago County)",
+      "operator": "Monarch Energy (landowner/developer; Microsoft reported in due diligence)",
+      "lat": 42.15144,
+      "lng": -89.10108,
+      "city": "Rockford",
+      "state": "IL",
+      "status": "planned",
+      "capacity_mw": 1400,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "A roughly 1,300-acre site at 8685 Friday Road in Rockford, Illinois, owned by Monarch Energy, which could support up to about 1.4 GW of data center capacity over several phases. The site received a tax incentive agreement under Illinois' Data Center Investment Program in July 2026 with no end user disclosed. Data Center Dynamics reported on Nov 16, 2026 that Microsoft is conducting due diligence on the site; Microsoft has not submitted a proposal of its own and has not decided whether to proceed (it already has a campus under development in nearby Cherry Valley). Locally the idea has been contested since spring 2026: neighbours demanded transparency about Monarch's plans in April, the city said in May that there was no formal proposal and in June that a data center would get no city financial incentives, and a council push for a temporary moratorium stalled in committee in July (WIFR). capacity_mw is the reported maximum site potential, not contracted IT load. Coordinates are the geocode of the street address (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.datacenterdynamics.com/en/news/microsoft-looks-to-develop-data-center-in-rockford-illinois/",
+        "https://www.wifr.com/2026/04/25/neighbors-demand-transparency-monarch-energys-possible-rockford-data-center/",
+        "https://www.wifr.com/2026/06/09/potential-rockford-data-center-would-not-get-tax-incentives-city-says/",
+        "https://www.wifr.com/2026/07/28/data-center-moratorium-request-stalls-rockford-committee-meeting/"
+      ]
+    },
+    {
+      "id": "curated/news/dallas-tx-equinix-da12-da13-mockingbird-469",
+      "name": "Equinix DA12 / DA13 data center campus — 1520–1550 West Mockingbird Lane, west Dallas",
+      "operator": "Equinix",
+      "lat": 32.82218,
+      "lng": -96.86097,
+      "city": "Dallas",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 745000,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "general",
+      "confidence": "medium",
+      "summary": "Equinix's new multi-building campus on West Mockingbird Lane in west Dallas, on the cleared former Taylor Publishing / Balfour Publishing site. Texas Department of Licensing and Regulation filings from November 2025 cover two four-story buildings at 1550 W. Mockingbird Lane: DA12-1 (~372,515 sq ft, about $542.8M, construction scheduled February 2026 to October 2027) and DA12-2 (about $293.7M, September 2027 to March 2028). On Nov 16, 2026 Data Center Dynamics reported a further filing by an Equinix affiliate for DA13-1 at 1520 W. Mockingbird Lane: a four-story, 372,445 sq ft building listed at $500M with construction from February 2027 to December 2029. The dates are the scheduled ones in the state filings; actual construction progress on DA12-1 has not been confirmed here, so the status is left at planned. No power capacity has been published. area_sqft is the sum of DA12-1 and DA13-1 only (DA12-2's size was not found). Coordinates are the geocode of 1520 West Mockingbird Lane (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.datacenterdynamics.com/en/news/equinix-files-to-develop-new-data-center-in-dallas-texas/",
+        "https://www.datacenterdynamics.com/en/news/equinix-files-to-develop-another-data-center-campus-in-dallas-texas/",
+        "https://www.costar.com/article/932950618/equinix-gets-ready-to-develop-massive-dallas-data-center"
+      ]
+    },
+    {
+      "id": "curated/news/windsor-township-mi-i69-470",
+      "name": "Proposed data center — nearly 200 acres near I-69, Windsor Township (Eaton County)",
+      "operator": null,
+      "lat": 42.64016,
+      "lng": -84.66168,
+      "city": "Windsor Township",
+      "state": "MI",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "A data center proposed on nearly 200 acres near I-69 in Windsor Township, Eaton County, Michigan, southwest of Lansing (Lansing State Journal, Nov 16, 2026). Headline-level only: the article could not be read and two searches found no other coverage, so the developer, parcel, capacity and approval path are all unknown. Distinct from the LEAP / Lighthouse Sustainability pitch in Delhi Township (Ingham County) and the Vevay Township / Mason annexation proposal, both separate entries or stories south-east of Lansing. Coordinates are the Windsor Township geocode, not the site (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcjFTT1JCM0xGamRyc2dBX2NnbFlDaFhPZGotZ0VnNVpHTEh0ZUdHODRUdnFEM2NpZkl5Z241bWVwN0FVaHQwUVAtOV8tQzEyb0o5UnpyRF9iUVlsMGRGdC0tMjVDY3Mxajl5YXg0cFJSZWFlazVQOW96SVRIZ3JocXZobzZkQ3dSS3VrNWtqVEU4SU14OUtsaWdLak1hcWtrZllDeEprTGlZTFI2bEw1WEJOek1lc2ZQMHhoSWpUZEwtZVNLR2s4QkpoWUFUN2tBcTctNndhTkdhbFk?oc=5"
+      ]
+    },
+    {
       "id": "curated/news/cottle-county-tx-aetheris-project-matter-467",
       "name": "Aetheris 'Project Matter' — Triangle Ranch, east of Paducah (Cottle County)",
       "operator": "Aetheris",
@@ -5012,9 +5080,10 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Developer Brian O'Neill's MLP Ventures — the same developer behind the five rejected King of Prussia sites in neighbouring Upper Merion Township — proposes a ~2 million sq ft data center on the former steel mill site at 900 Conshohocken Road in Plymouth Township, Montgomery County, PA (the county owns the former quarry directly across the road and has been granted party status in the proceedings). The proposal drew organized opposition from township council and residents from July 2026: council members accused O'Neill of intimidation and bullying, which he called a 'bold-faced lie' (Inquirer, July 28, 2026); the township issued a 43-point list of conditions (Northeast Times, July 29); Gov. Josh Shapiro publicly rebuked the project; and a contentious zoning hearing followed in which O'Neill's lawyers challenged the township's zoning ordinance as too burdensome (6abc; hearing date not confirmed). No approval has been reported, and no capacity figure has been published. Sharpened on Oct 30, 2026 from a vague July headline-only row; the Inquirer reported on Oct 23, 2026 that O'Neill is also eyeing another, unidentified Montgomery County town. Coordinates geocoded from '900 Conshohocken Road, Plymouth Township, PA' (the borough-form geocode landed south of the Schuylkill and was discarded); approximate.",
+      "summary": "Developer Brian O'Neill's MLP Ventures — the same developer behind the five rejected King of Prussia sites in neighbouring Upper Merion Township — proposes a ~2 million sq ft data center on the former steel mill site at 900 Conshohocken Road in Plymouth Township, Montgomery County, PA (the county owns the former quarry directly across the road and has been granted party status in the proceedings). The proposal drew organized opposition from township council and residents from July 2026: council members accused O'Neill of intimidation and bullying, which he called a 'bold-faced lie' (Inquirer, July 28, 2026); the township issued a 43-point list of conditions (Northeast Times, July 29); Gov. Josh Shapiro publicly rebuked the project; and a contentious zoning hearing followed in which O'Neill's lawyers challenged the township's zoning ordinance as too burdensome (6abc; hearing date not confirmed). The township Planning Agency voted 4–0 on Oct 1, 2026 not to recommend the special exception. On Nov 9, 2026 the township council voted 5–0 to authorize advertising a zoning ordinance update that — though neither the agenda nor the council said so — would permit data centers by conditional use in the heavy industrial district, with the adoption process reported to start Dec 14 (MoreThanTheCurve, Nov 16; a single local outlet critical of the council's process). A validity challenge to the zoning code brought by an O'Neill-linked entity was on the Zoning Hearing Board agenda for Nov 16, 2026, and the continued special exception hearing is set for Nov 19, 2026; outcomes not yet reported. No approval has been reported, and no capacity figure has been published. Sharpened on Oct 30, 2026 from a vague July headline-only row; the Inquirer reported on Oct 23, 2026 that O'Neill is also eyeing another, unidentified Montgomery County town. Coordinates geocoded from '900 Conshohocken Road, Plymouth Township, PA' (the borough-form geocode landed south of the Schuylkill and was discarded); approximate.",
       "website": null,
       "sources": [
+        "https://morethanthecurve.com/pymouth-township-took-vote-to-advertise-proposed-data-center-ordinance-agenda-didnt-mention-it-involved-a-data-center-nor-did-the-council-members-offer-that-info-during-meeting/",
         "https://www.inquirer.com/news/pennsylvania/conshohocken-ai-data-center-brian-oneill-king-of-prussia-20260728.html",
         "https://northeasttimes.com/2026/07/29/philly-suburb-hits-data-center-developer-with-43-demands/",
         "https://6abc.com/post/plymouth-township-data-center-proposal-sparks-contentious-zoning-hearing/19942540/",
@@ -7948,9 +8017,10 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A data center campus (code-named 'Project MidSpan') that London-based investor SDCL, through a Tennessee property entity, intends to build on ~306 acres it bought in 2024 behind Walker Valley High School near Charleston, in unincorporated Bradley County north of Cleveland, TN. Rumors of the project drew resident opposition in April 2026, and that month the county commission unanimously adopted zoning rules — including a 3,000-ft setback from homes, schools and churches — that make data centers nearly impossible to build in unincorporated areas. On Sept 17, 2026 SDCL Tennessee Propco LLC sued Bradley County in Chancery Court (reported Sept 21), alleging the April vote did not follow the process required under Tennessee law and that the restrictions are arbitrary and discriminatory; the company says it took an option on the ~306 acres in the Hiwassee River Industrial Park (near I-75 Exit 33) in July 2024 and paid nearly $20M for the land before the rules changed, and asks the court to block enforcement. Mayor Gary Davis says the proposed building would sit ~1,700 ft from the school, short of the 3,000-ft rule; he separately said the county had received a new, 'concerning' data center application for the site, and told commissioners the county's insurer will not cover the legal fees, so the county is self-funding its defense — he directed the county attorney to fight the suit. No ruling had been reported as of Oct 23, 2026. Capacity not disclosed; contested and early-stage. Coordinates are Charleston, TN (approximate).",
+      "summary": "A data center campus (code-named 'Project MidSpan') that London-based investor SDCL, through a Tennessee property entity, intends to build on ~306 acres it bought in 2024 behind Walker Valley High School near Charleston, in unincorporated Bradley County north of Cleveland, TN. Rumors of the project drew resident opposition in April 2026, and that month the county commission unanimously adopted zoning rules — including a 3,000-ft setback from homes, schools and churches — that make data centers nearly impossible to build in unincorporated areas. On Sept 17, 2026 SDCL Tennessee Propco LLC sued Bradley County in Chancery Court (reported Sept 21), alleging the April vote did not follow the process required under Tennessee law and that the restrictions are arbitrary and discriminatory; the company says it took an option on the ~306 acres in the Hiwassee River Industrial Park (near I-75 Exit 33) in July 2024 and paid nearly $20M for the land before the rules changed, and asks the court to block enforcement. Mayor Gary Davis says the proposed building would sit ~1,700 ft from the school, short of the 3,000-ft rule; he separately said the county had received a new, 'concerning' data center application for the site, and told commissioners the county's insurer will not cover the legal fees, so the county is self-funding its defense — he directed the county attorney to fight the suit. A county finance committee has since moved $100,000 from the Sheriff's Department budget to the legal defense. Around Nov 13, 2026 the Bradley County School Board took a position against the location — citing its closeness to the Walker Valley High School campus and the planned Walker Valley Middle School — and affirmed support for the county's legal fight; chairwoman Vicki Beaty said the objection is to the site, not to economic development generally (WDEF). The developer says the nearest building would be ~1,700 ft from the school's baseball and softball fields and has pledged a 20-foot evergreen buffer. The Chancery Court case was still pending and no ruling had been reported as of Nov 16, 2026. Capacity not disclosed; contested and early-stage. Coordinates are Charleston, TN (approximate).",
       "website": null,
       "sources": [
+        "https://www.wdef.com/bradley-county-school-board-takes-action-on-proposed-data-center/",
         "https://www.timesfreepress.com/news/2026/sep/21/global-firm-sues-bradley-county-to-build-300-acre/",
         "https://newschannel9.com/news/local/lawsuit-company-behind-project-midspan-sues-bradley-county-over-data-center-rules-sdcl-tennessee-propco-project-midspan-walker-valley-high-school-data-center-bradley-county-lawsuit-zoning",
         "https://www.chattanoogan.com/2026/9/21/523662/Bradley-Mayor-Says-County-Gets.aspx",
@@ -8440,9 +8510,10 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "Nuclear startup Valar Atomics' 'Project Beehive' — a proposed data center campus on more than 9,000 acres of Bureau of Land Management land (plus ~650 acres of state land) near Price in Carbon County, to be powered by some 456 small modular reactors totalling ~9.4–9.6 GW of electrical output, with an on-site nuclear fuel production facility and waste storage (reported Sept 30 – Oct 1, 2026). BLM's Utah office confirmed it had received the application and was reviewing it for completeness; Valar says construction could start as soon as the end of 2026, with the first reactor live in 2028 and full build-out by 2032. The capacity figure is headline reactor output, not disclosed IT load; no data center tenant has been named and the reactor design is not yet licensed. Distinct from Wonder Valley (Box Elder County) and the Tooele Valley hub. Valar has now filed its first local permit: a conditional use permit application to Carbon County for the state trust lands portion of the campus, covering a natural gas plant, 40 to 120 small reactors, data centers and radioactive waste storage, with building heights and proposed conditions (water-demand limits, road improvements, restricted pile-driving and blasting hours, noise, dust and light controls); it asks the county to confirm that all the planned activities are allowed as a conditional use and that later changes within that outline stay covered. The planning commission was to take it up at a special meeting on Thursday Nov 12, 2026 at 6:30 p.m.; the outcome had not been reported when this was written. The application does not cover the ~9,000-acre BLM proposal, which is still in completeness review ahead of NEPA; State Sen. Nate Blouin called the gas plant a 'bait-and-switch' (Salt Lake Tribune, Nov 12 and Oct 29, 2026). Coordinates are the Price centroid (approximate).",
+      "summary": "Nuclear startup Valar Atomics' 'Project Beehive' — a proposed data center campus on more than 9,000 acres of Bureau of Land Management land (plus ~650 acres of state land) near Price in Carbon County, to be powered by some 456 small modular reactors totalling ~9.4–9.6 GW of electrical output, with an on-site nuclear fuel production facility and waste storage (reported Sept 30 – Oct 1, 2026). BLM's Utah office confirmed it had received the application and was reviewing it for completeness; Valar says construction could start as soon as the end of 2026, with the first reactor live in 2028 and full build-out by 2032. The capacity figure is headline reactor output, not disclosed IT load; no data center tenant has been named and the reactor design is not yet licensed. Distinct from Wonder Valley (Box Elder County) and the Tooele Valley hub. Valar has now filed its first local permit: a conditional use permit application to Carbon County for the state trust lands portion of the campus, covering a natural gas plant, 40 to 120 small reactors, data centers and radioactive waste storage, with building heights and proposed conditions (water-demand limits, road improvements, restricted pile-driving and blasting hours, noise, dust and light controls); it asks the county to confirm that all the planned activities are allowed as a conditional use and that later changes within that outline stay covered. The Carbon County Planning Commission approved the conditional use permit with conditions at its special meeting on Thursday Nov 12, 2026, with one dissenting vote (Commissioner Lisa Simmons) and no public hearing, which the county attorney said was not required; the permit covers the ~640-acre state trust lands parcel the Salt Lake Tribune calls the 'Raceway Energy Campus' (lease approved by the Trust Lands Administration board on Sept 17). Conditions include an emergency response plan coordinated with the sheriff and fire marshal, workforce housing, community engagement and noise, water and waste management plans. It is not a construction green light: Valar still needs a county building permit and approved plans (e.g. traffic), a state air quality permit and a U.S. Nuclear Regulatory Commission construction permit (Salt Lake Tribune, Nov 13). The application does not cover the ~9,000-acre BLM proposal, which is still in completeness review ahead of NEPA; State Sen. Nate Blouin called the gas plant a 'bait-and-switch' (Salt Lake Tribune, Nov 12 and Oct 29, 2026). Coordinates are the Price centroid (approximate).",
       "website": null,
       "sources": [
+        "https://www.sltrib.com/news/environment/2026/11/13/carbon-county-approves-permit/",
         "https://www.sltrib.com/news/environment/2026/11/12/valar-atomics-seeks-1st-permit/",
         "https://www.npr.org/2026/09/30/nx-s1-5983482/valar-atomic-nuclear-data-center-project-beehive-utah",
         "https://www.datacenterdynamics.com/en/news/94gw-smr-powered-data-center-campus-proposed-in-utah/"
@@ -9359,9 +9430,10 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "The 'Nixon Technology Campus': developer 3G Investments applied on Sept 28, 2026 to rezone about 383 acres near Four H Club Road and Mike Padgett Highway (GA-56) in south Augusta, Richmond County, Georgia, with a special exception, for a seven-building data center campus (WRDW, Oct 14; WJBF, Nov 10). The developer's filing projects ~$3B of value at build-out, ~$38.8M a year in local tax revenue and about 40 full-time jobs (developer figures, not verified). Augusta Planning has accepted both applications — acceptance is not approval — and the Planning Commission hearing is set for Nov 23, 2026 at 3 p.m. at the Augusta Municipal Building. Neighbour reaction is mixed: concerns about noise, notification and power/water bills, while the manager of the nearby Castle Pines Mobile Home Park, where the developers held a meeting, hopes for tax benefits. Capacity and tenant are undisclosed. It is distinct from the QTS campus under construction at 2883 Gordon Highway in west Augusta (separate entry) and from the existing ~106,000 sq ft data center building marketed for lease at 3464 Mike Padgett Highway (~82 acres plus ~156 acres of expansion land). Augusta paused new data center applications while drafting a data center ordinance (final draft released Sept 9, 2026, adoption expected Nov–Dec 2026), so this proposal would be reviewed under the new rules. Coordinates are the '4-H Club Road, Augusta' geocode (approximate).",
+      "summary": "The 'Nixon Technology Campus': developer 3G Investments applied on Sept 28, 2026 to rezone about 383 acres near Four H Club Road and Mike Padgett Highway (GA-56) in south Augusta, Richmond County, Georgia, with a special exception, for a seven-building data center campus (WRDW, Oct 14; WJBF, Nov 10). The developer's filing projects ~$3B of value at build-out, ~$38.8M a year in local tax revenue and about 40 full-time jobs (developer figures, not verified). Augusta Planning has accepted both applications — acceptance is not approval. The Augusta Press reported on Nov 16, 2026 that the Planning Commission will take up the rezoning and the special exception at a special called meeting on Monday Nov 23, 2026 at 2 p.m. in the Municipal Building's Commission Chambers (WJBF had given 3 p.m.): 3G Investments LLC, for the landowner Nixon Trusts, is asking to rezone roughly 388 acres from Agricultural, General Business (B-2) and Heavy Industrial to the city's new Data Center (D-C) district, on land across Doug Barnard Parkway from Augusta Regional Airport. The case was first set for October and postponed at the applicants' request, then postponed again to December, and the special meeting brings it forward. Neighbour reaction is mixed: concerns about noise, notification and power/water bills, while the manager of the nearby Castle Pines Mobile Home Park, where the developers held a meeting, hopes for tax benefits. Capacity and tenant are undisclosed. It is distinct from the QTS campus under construction at 2883 Gordon Highway in west Augusta (separate entry) and from the existing ~106,000 sq ft data center building marketed for lease at 3464 Mike Padgett Highway (~82 acres plus ~156 acres of expansion land). Augusta paused new data center applications while drafting a data center ordinance (final draft released Sept 9, 2026, adoption expected Nov–Dec 2026), so this proposal would be reviewed under the new rules. Coordinates are the '4-H Club Road, Augusta' geocode (approximate).",
       "website": null,
       "sources": [
+        "https://theaugustapress.com/augusta-planning-commission-to-review-rezoning-requests-for-data-center-project-near-airport-in-special-called-meeting/",
         "https://www.wjbf.com/news/proposed-data-center-off-mike-padgett-highway-draws-mixed-reactions-from-community/",
         "https://www.wrdw.com/2026/10/14/383-acre-data-center-campus-proposed-off-mike-padgett-highway/",
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbC0yMTBwalVXdXhGT2x5eU04VlN3X1RTRmxMelZ0aXBtT1pVMnZfcm8wbU9jTlZpRkVSdGx1Q1VFT294UUdleXNMSHgwYnhKUEcxSGhNaGktVkVPaXU5MjNLYTA1WTZJNy1nVjRiaUNWVGxvVzRzam9LcHZTOWJscVg3d2tkMHJCYTZhUUxHa2NCcklZTUdaN1lB?oc=5",
