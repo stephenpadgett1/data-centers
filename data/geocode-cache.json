@@ -241,6 +241,10 @@
     "lat": 42.15144,
     "lng": -89.10108
   },
+  "8841 highway 11 south, monticello, ga": {
+    "lat": 33.29362,
+    "lng": -83.67964
+  },
   "900 conshohocken road, conshohocken, pa": {
     "lat": 40.06538,
     "lng": -75.30675
@@ -1539,6 +1543,10 @@
     "lat": 32.37771,
     "lng": -86.30908
   },
+  "monticello, jasper county, ga": {
+    "lat": 33.30447,
+    "lng": -83.6841
+  },
   "morley, mi": {
     "lat": 43.49086,
     "lng": -85.44393
@@ -1615,6 +1623,10 @@
     "lat": 60.72106,
     "lng": -151.24621
   },
+  "nixon road, windsor township, eaton county, mi": {
+    "lat": 42.62859,
+    "lng": -84.70307
+  },
   "noble street, selma, johnston county, nc": {
     "lat": 35.53658,
     "lng": -78.2901
@@ -1647,6 +1659,10 @@
   "northpoint, salt lake city, ut": {
     "lat": 40.78578,
     "lng": -111.87929
+  },
+  "notch butte, lincoln county, id": {
+    "lat": 42.88491,
+    "lng": -114.4181
   },
   "nw 248th street & frisco road, piedmont, canadian county, ok": null,
   "oakland, ca": {
@@ -1748,6 +1764,10 @@
   "piketon, oh": {
     "lat": 39.06813,
     "lng": -83.01434
+  },
+  "pinch highway, eaton county, mi": {
+    "lat": 42.65493,
+    "lng": -84.78238
   },
   "pine island, goodhue county, mn": {
     "lat": 44.2034,
@@ -1902,6 +1922,10 @@
     "lng": -104.88001
   },
   "roundtop road, cheyenne, laramie county, wy": null,
+  "royse city, hunt county, tx": {
+    "lat": 33.00707,
+    "lng": -96.29415
+  },
   "rural hall, nc": {
     "lat": 36.24042,
     "lng": -80.29338
@@ -1981,6 +2005,10 @@
   "shively, ky": {
     "lat": 38.20007,
     "lng": -85.82274
+  },
+  "shoshone, lincoln county, id": {
+    "lat": 42.93613,
+    "lng": -114.40602
   },
   "shreveport, la": {
     "lat": 32.51354,

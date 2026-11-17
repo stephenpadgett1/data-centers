@@ -50,22 +50,24 @@
     },
     {
       "id": "curated/news/windsor-township-mi-i69-470",
-      "name": "Proposed data center — nearly 200 acres near I-69, Windsor Township (Eaton County)",
-      "operator": null,
-      "lat": 42.64016,
-      "lng": -84.66168,
+      "name": "Related Digital proposed data center — Nixon Road & Pinch Highway, nearly 200 acres near I-69, Windsor Township (Eaton County)",
+      "operator": "Related Digital",
+      "lat": 42.62859,
+      "lng": -84.70307,
       "city": "Windsor Township",
       "state": "MI",
       "status": "planned",
       "capacity_mw": null,
-      "area_sqft": null,
+      "area_sqft": 1000000,
       "operator_type": "unknown",
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A data center proposed on nearly 200 acres near I-69 in Windsor Township, Eaton County, Michigan, southwest of Lansing (Lansing State Journal, Nov 16, 2026). Headline-level only: the article could not be read and two searches found no other coverage, so the developer, parcel, capacity and approval path are all unknown. Distinct from the LEAP / Lighthouse Sustainability pitch in Delhi Township (Ingham County) and the Vevay Township / Mason annexation proposal, both separate entries or stories south-east of Lansing. Coordinates are the Windsor Township geocode, not the site (approximate).",
+      "summary": "A data center proposed on nearly 200 acres near I-69 in Windsor Township, Eaton County, Michigan, southwest of Lansing (Lansing State Journal, Nov 16, 2026). WILX (Nov 16) names the developers as including Related Digital — the developer of the Oracle / OpenAI campus in Saline Township, which Crain's Detroit describes as pitching 'a second site near Lansing' (Nov 17; article text not read). Documents posted on the township website describe two buildings totalling nearly 1 million sq ft and 40 ft tall beside Nixon Road and Pinch Highway, closed-loop cooling, a 55-decibel limit at the property line, and an offer of $13M to the township for operations and government infrastructure plus $2M for fire equipment and training. Neighbours, who say the land borders a state wildlife area, are asking for an emergency moratorium; Supervisor Beth Shaw said the township is still researching the proposal and has made no decision. A town hall is planned, the Planning Commission next meets Nov 18, 2026, and the developer plans an open house in December. No capacity, tenant or formal approval reported. Distinct from the LEAP / Lighthouse Sustainability pitch in Delhi Township (Ingham County) and the Vevay Township / Mason annexation proposal south-east of Lansing. Coordinates are the Nixon Road geocode within the township, not a surveyed parcel (approximate).",
       "website": null,
       "sources": [
+        "https://www.wilx.com/2026/11/16/data-center-proposed-eaton-countys-windsor-township/",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUFNdk4zMnI2bHg3anNoeWQwbXhHWGtadEFYY1pEMmh2NXBMcXhhMWlKQ0psd005cTU1dXZmT2lhWG44RmVLZERDaklfV3M0ZDBoZnhTbjltZ2hsdFY5TDFUcVFsbjNiRElmWnAyUU5qellLV1kxaVNPZ2tVRkFfUEh2dFZWelVsZTh3VzBvanNyRWhId2VseTlR?oc=5",
         "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcjFTT1JCM0xGamRyc2dBX2NnbFlDaFhPZGotZ0VnNVpHTEh0ZUdHODRUdnFEM2NpZkl5Z241bWVwN0FVaHQwUVAtOV8tQzEyb0o5UnpyRF9iUVlsMGRGdC0tMjVDY3Mxajl5YXg0cFJSZWFlazVQOW96SVRIZ3JocXZobzZkQ3dSS3VrNWtqVEU4SU14OUtsaWdLak1hcWtrZllDeEprTGlZTFI2bEw1WEJOek1lc2ZQMHhoSWpUZEwtZVNLR2s4QkpoWUFUN2tBcTctNndhTkdhbFk?oc=5"
       ]
     },
@@ -664,10 +666,11 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Energy developer Global Common (contact Bob Foxen) has publicised plans for a ~300 MW, ~550,000 sq ft data center at 76 Geer Street in Cromwell, Connecticut — on Business Park-zoned land next to the town's middle school — to run on its own microgrid fed by the Algonquin Gas Transmission pipeline that crosses the property, with an offered ~$8M annual host fee to the town. 'Data Storage Facilities' are a by-right use in the zone, so a compliant application would need no public hearing; as of Nov 5, 2026 no formal application had been filed (WFSB). FOIA records show the developer in discussion with town staff for over a year; in an Aug 24, 2026 email Foxen warned a moratorium 'could chill, if not kill' investor interest and that the company would otherwise look at another site along the pipeline. The Planning & Zoning Commission rejected a one-year moratorium 5–2 on Sept 24, 2026, but is now weighing a six-month pause on new data center applications, with a public hearing set for Dec 3, 2026 alongside a resident-backed zoning amendment (500-ft residential setback, one-mile school buffer, 100% off-grid renewable power); the Town Council is also considering a ban on tax abatements and host-community agreements for data centers and asking the state for a statewide moratorium. The developer took residents' questions at a Nov 5–6 session (WFSB, NBC Connecticut, WTNH, CT Mirror, Oct 24–Nov 6). The site is farmland west of Cromwell Middle School: the developer first drew seven buildings 500 ft from the school, then revised to six buildings 1,000 ft away, with the nearest equipment ~1,500 ft off. The Cromwell Board of Education took up the proposal and parents' noise and health concerns at its Nov 10, 2026 meeting (WFSB, NBC Connecticut); the position it took was not available in the coverage found. Tenant undisclosed; capacity_mw is the developer's headline figure. Coordinates geocoded from the street address.",
+      "summary": "Energy developer Global Common (contact Bob Foxen) has publicised plans for a ~300 MW, ~550,000 sq ft data center at 76 Geer Street in Cromwell, Connecticut — on Business Park-zoned land next to the town's middle school — to run on its own microgrid fed by the Algonquin Gas Transmission pipeline that crosses the property, with an offered ~$8M annual host fee to the town. 'Data Storage Facilities' are a by-right use in the zone, so a compliant application would need no public hearing; as of Nov 5, 2026 no formal application had been filed (WFSB). FOIA records show the developer in discussion with town staff for over a year; in an Aug 24, 2026 email Foxen warned a moratorium 'could chill, if not kill' investor interest and that the company would otherwise look at another site along the pipeline. The Planning & Zoning Commission rejected a one-year moratorium 5–2 on Sept 24, 2026, but is now weighing a six-month pause on new data center applications, with a public hearing set for Dec 3, 2026 alongside a resident-backed zoning amendment (500-ft residential setback, one-mile school buffer, 100% off-grid renewable power); the Town Council is also considering a ban on tax abatements and host-community agreements for data centers and asking the state for a statewide moratorium. The developer took residents' questions at a Nov 5–6 session (WFSB, NBC Connecticut, WTNH, CT Mirror, Oct 24–Nov 6). The site is farmland west of Cromwell Middle School: the developer first drew seven buildings 500 ft from the school, then revised to six buildings 1,000 ft away, with the nearest equipment ~1,500 ft off. The Cromwell Board of Education took up the proposal and parents' noise and health concerns at its Nov 10, 2026 meeting (WFSB, NBC Connecticut); the position it took was not available in the coverage found. Global Common opened the Geer Street property to the public for a walk-around and questions at 3 p.m. on Tuesday Nov 17, 2026 (WTNH); CEO Bob Foxen says the building would cover about 12 acres toward the back of the property, leaving the land nearer homes and the school undeveloped. Tenant undisclosed; capacity_mw is the developer's headline figure. Coordinates geocoded from the street address.",
       "website": null,
       "sources": [
         "https://www.wfsb.com/2026/11/05/cromwell-considers-moratorium-pause-new-data-center-developments/",
+        "https://www.wtnh.com/news/connecticut/middlesex/public-invited-to-tour-site-of-proposed-data-center-in-cromwell/",
         "https://www.wfsb.com/2026/11/10/cromwell-board-education-expected-weigh-planned-data-center-meeting/",
         "https://www.wfsb.com/2026/10/24/documents-show-cromwell-data-center-discussion-dates-back-over-year/",
         "https://www.wtnh.com/news/connecticut/middlesex/cromwell-planning-zoning-commission-to-consider-moratorium-on-new-data-center-applications/",
@@ -3256,11 +3259,14 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "An early-stage ~400-acre data center proposal near Luther, Oklahoma (east of Oklahoma City, between N Triple X Rd and N Luther Rd) by renewable-energy developer Beltline Energy, near an OG&E power plant and tied to a proposed ~40-mile transmission line running toward Piedmont. The project has drawn heavy resident opposition over water use and utility costs; a town special-use-permit meeting was repeatedly postponed and rescheduled to June 17, 2026. Speculative / pre-filing; coordinates approximate (Luther).",
+      "summary": "An early-stage ~400-acre data center proposal near Luther, Oklahoma (east of Oklahoma City, between N Triple X Rd and N Luther Rd) by renewable-energy developer Beltline Energy, near an OG&E power plant and tied to a proposed ~40-mile transmission line running toward Piedmont. The project has drawn heavy resident opposition over water use and utility costs; a town special-use-permit meeting was repeatedly postponed and rescheduled to June 17, 2026. The town board has since adopted a data center moratorium that runs to Dec 31, 2026 and set up a Data Center Advisory Committee; at a special Board of Trustees meeting on Monday Nov 16, 2026 the committee gave an 'informal checkpoint', said it had reached no final conclusions and was not ready to recommend moving forward, and listed water, air quality, noise, incentives, pollution, construction impacts and protections as issues still to examine. The moratorium had not been extended as of that meeting (KOKH). The board also unanimously voted down a ~$1,200 out-of-state data center tour, saying it would revisit the idea only after Beltline files concrete plans (KFOR), and the town says an NDA the mayor signed with Beltline a year before the application never took effect because the board did not approve it (News 9). Speculative / pre-filing; coordinates approximate (Luther).",
       "website": null,
       "sources": [
         "https://www.datacenterdynamics.com/en/news/data-center-proposal-in-luther-oklahoma-faces-opposition-prior-to-official-filing/",
-        "https://www.news9.com/data-centers-in-oklahoma/its-got-to-stop-luther-residents-voice-concerns-ahead-of-meeting-on-proposed-data-center"
+        "https://www.news9.com/data-centers-in-oklahoma/its-got-to-stop-luther-residents-voice-concerns-ahead-of-meeting-on-proposed-data-center",
+        "https://okcfox.com/news/local/advisory-committee-says-it-has-reached-no-final-conclusions-on-proposed-luther-data-center",
+        "https://kfor.com/news/local/luther-board-votes-down-data-center-trip-after-tense-meeting-public-backlash/",
+        "https://www.news9.com/data-centers-in-oklahoma/luther-oklahoma-board-approves-data-center-moratorium"
       ]
     },
     {
@@ -4837,14 +4843,15 @@
       "city": "Fairfield",
       "state": "AL",
       "status": "planned",
-      "capacity_mw": 20,
+      "capacity_mw": 50,
       "operator_type": "colocation",
       "purpose": "multi_tenant",
       "workload": "mixed",
       "confidence": "low",
-      "summary": "A colocation data center / 'tech campus' proposed in Fairfield, Alabama (Birmingham metro) by Missouri-based AI infrastructure company Patmos. At a packed Aug 12, 2026 town hall Patmos revealed the site — the former Walmart Supercenter, vacant for about a decade — described a ~20 MW AI-oriented colocation facility, and said it hopes to break ground as soon as September 2026 (~50 permanent jobs, ~120 construction workers). Residents raised concerns about health risks, utility bills and community benefit. Patmos later described an initial ~20 MW load rising to ~45 MW by 2028, with the company paying the upfront cost of the Alabama Power upgrades (which Alabama Power says it can serve without affecting residents); Mayor Herman Carnes Jr. toured Patmos's Kansas City campus in Sept 2026. The council passed a temporary moratorium on new data center proposals that does not apply to Patmos, and on Oct 20, 2026 (WBRC) leaders discussed adopting a C-PACE private-financing program under a new state law — the mayor and Patmos both stressed the city would not borrow, lend or guarantee anything for the data center — while the Fairfield Environmental Justice Alliance protested outside city hall demanding more transparency. No council vote approving the project had been reported as of Oct 22, 2026. Distinct from the Nebius Oxmoor Valley and QTS Bessemer projects nearby.",
+      "summary": "A colocation data center / 'tech campus' proposed in Fairfield, Alabama (Birmingham metro) by Missouri-based AI infrastructure company Patmos. Data Center Dynamics reported on Nov 17, 2026 that Patmos plans a 50 MW data center in the converted former Walmart building; capacity_mw is that headline figure (earlier local coverage described a ~20 MW, ~$150M first phase rising to ~45 MW by 2028). At a packed Aug 12, 2026 town hall Patmos revealed the site — the former Walmart Supercenter, vacant for about a decade — described a ~20 MW AI-oriented colocation facility, and said it hopes to break ground as soon as September 2026 (~50 permanent jobs, ~120 construction workers). Residents raised concerns about health risks, utility bills and community benefit. Patmos later described an initial ~20 MW load rising to ~45 MW by 2028, with the company paying the upfront cost of the Alabama Power upgrades (which Alabama Power says it can serve without affecting residents); Mayor Herman Carnes Jr. toured Patmos's Kansas City campus in Sept 2026. The council passed a temporary moratorium on new data center proposals that does not apply to Patmos, and on Oct 20, 2026 (WBRC) leaders discussed adopting a C-PACE private-financing program under a new state law — the mayor and Patmos both stressed the city would not borrow, lend or guarantee anything for the data center — while the Fairfield Environmental Justice Alliance protested outside city hall demanding more transparency. No council vote approving the project had been reported as of Oct 22, 2026. Distinct from the Nebius Oxmoor Valley and QTS Bessemer projects nearby.",
       "website": null,
       "sources": [
+        "https://www.datacenterdynamics.com/en/news/patmos-plans-50mw-data-center-outside-birmingham-alabama/",
         "https://www.wbrc.com/2026/10/20/fairfield-leaders-discuss-c-pace-financing-tool-that-could-help-businesses-proposed-data-center/",
         "https://www.wbrc.com/2026/09/11/fairfield-mayor-visits-patmos-campus-kansas-city-company-eyes-city-possible-data-center-development/",
         "https://abc3340.com/news/local/jobs-power-and-water-fairfield-presses-data-center-developers",
@@ -5099,15 +5106,19 @@
       "lng": -83.47425,
       "city": "Oregon",
       "state": "OH",
-      "status": "planned",
+      "status": "unknown",
       "capacity_mw": null,
       "operator_type": "colocation",
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A proposed three-building data center campus near Wynn and Corduroy roads in Oregon, OH (Toledo suburb). City officials named Vantage Data Centers as the prospective developer on July 28–29, 2026, after the project's end user had been withheld for months; the site plan allows for multiple end users per building. The developer had earlier won a six-month extension (February 2026) to finalize the project. Residents are pursuing a city-charter amendment and petition drive to force a public vote. Contested; coordinates approximate (Wynn/Corduroy area).",
+      "summary": "A proposed three-building data center campus near Wynn and Corduroy roads in Oregon, OH (Toledo suburb). City officials named Vantage Data Centers as the prospective developer on July 28–29, 2026, after the project's end user had been withheld for months; the site plan allows for multiple end users per building. The developer had earlier won a six-month extension (February 2026) to finalize the project. Residents gathered enough signatures to put a city-charter amendment — Issue 25, limiting data centers to 25 MW — on the Nov 3, 2026 ballot; Vantage presented a draft economic development agreement to council on Sept 28 and asked for approval by Oct 26, but the mayor declined to bring permitting votes before the referendum (13abc, WTOL). The project now appears to be dead: WTOL headlines of Nov 16–17, 2026 report the city 'weighs next steps after losing proposed data center' and 'decides future of land for previously proposed data center', and a third-party tracker (Baxtel) says voters approved Issue 25 and Vantage announced in November 2026 that it would not proceed as proposed. The article texts and the vote margin were not read, so status is set to unknown (the schema has no 'cancelled') rather than removed. Coordinates approximate (Wynn/Corduroy area).",
       "website": null,
       "sources": [
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbTFKUTRTSmRNRUZPbGNKblh1T0V2OHFBYldDMXZFYV9OVUsxVTlmYUFncE1CTkdXRXE1aW5sMkptZUlaUnJzb3B1Tkd5MmM5WmhFZF9TME9vYUpFZUhLbHlINFBxb3JuV0N5dG9RaFd3cDhSWnVuYUxpOWxQdzVMMWhOdEl6TFVYaU5XcGlVWm5tQXNGekRuVnRzTTF2eHZOZV8tUnpFQXJ3R0VXMGdiYzREaWhRck1YbTNLeGlERkdZNGVVR3haMnN3OUZwZ3IwT1kxSQ?oc=5",
+        "https://www.13abc.com/2026/08/19/oregon-voters-decide-fate-large-scale-data-centers-november/",
+        "https://www.wtol.com/article/news/local/oregon-mayor-pushes-back-vantage-data-center-timeline-referendum-nears/512-d1679e96-7d3a-4a6e-a263-f43407742da6",
+        "https://baxtel.com/data-center/vantage-oregon-ohio",
         "https://www.wtol.com/article/news/local/oregon-identifies-vantage-data-centers-as-developer-vying-for-wynn-road-location/512-e33a297c-6481-476f-b388-aadac211612f",
         "https://www.13abc.com/2026/07/29/oregon-officials-eye-vantage-data-centers-proposed-development-near-wynn-corduroy-roads/",
         "https://www.toledoblade.com/local/suburbs/2026/07/28/mayor-names-end-user-proposed-oregon-data-center/stories/20260728110"
@@ -6454,7 +6465,7 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A two-story, ~120 MW data center with a ~65,000 sq ft footprint proposed at 2184 Industrial Drive, a six-acre former Crowder Service Center site in the LVIP I industrial park adjacent to Route 22 in Bethlehem, using closed-loop cooling. The development group pairs Lehigh Valley firms Boyle Construction and Paxos with Newark, DE data-center developer Tensor IQ, which touts the 'double-decker' design. Advanced by the city planning commission in late Aug 2026. Correction (Oct 25, 2026): the Oct 6, 2026 City Council public hearing and first reading, and the Oct 20 second reading, concerned the city's data center zoning ordinance — not this project, which faces no council vote; an earlier report that the hearing would consider the project was corrected by the outlet. Council adopted the ordinance on second reading (reported as unanimous; WFMZ): it defines 'data center', allows the use as a special exception in the Industrial district, and sets minimum setbacks of 200 ft from any right-of-way or lot outside the IN district and 1,000 ft from any residential-zoned lot; Planning and Zoning Director Cathy Fletcher said state law does not permit banning data centers. Because this plan was filed Aug 13, 2026, before the ordinance was introduced, it is reviewed under the previous rules and proceeds through planning/zoning, engineering, water/sewer and Lehigh Valley Planning Commission reviews rather than a council approval. A new electrical substation would supply ~80% of the ~120 MW load. In Sept 2026 West Bethlehem residents raised concerns about power and water demand, utility costs, waterways and air quality. On Nov 12, 2026 the Bethlehem Planning Commission granted land development plan approval and three waivers (including driveway entrances of 100 ft and 120 ft on Avenue B and Industrial Drive against a 35 ft maximum) for the 65,590 sq ft building on the 6.75-acre site; the Lehigh Valley Planning Commission's review notes the ~20% of load not served by the new substation would come from natural gas generation (WFMZ). Remaining permits and a construction date had not been reported as of Nov 15, 2026. Coordinates approximate (Bethlehem centroid).",
+      "summary": "A two-story, ~120 MW data center with a ~65,000 sq ft footprint proposed at 2184 Industrial Drive, a six-acre former Crowder Service Center site in the LVIP I industrial park adjacent to Route 22 in Bethlehem, using closed-loop cooling. The development group pairs Lehigh Valley firms Boyle Construction and Paxos with Newark, DE data-center developer Tensor IQ, which touts the 'double-decker' design. Advanced by the city planning commission in late Aug 2026. Correction (Oct 25, 2026): the Oct 6, 2026 City Council public hearing and first reading, and the Oct 20 second reading, concerned the city's data center zoning ordinance — not this project, which faces no council vote; an earlier report that the hearing would consider the project was corrected by the outlet. Council adopted the ordinance on second reading (reported as unanimous; WFMZ): it defines 'data center', allows the use as a special exception in the Industrial district, and sets minimum setbacks of 200 ft from any right-of-way or lot outside the IN district and 1,000 ft from any residential-zoned lot; Planning and Zoning Director Cathy Fletcher said state law does not permit banning data centers. Because this plan was filed Aug 13, 2026, before the ordinance was introduced, it is reviewed under the previous rules and proceeds through planning/zoning, engineering, water/sewer and Lehigh Valley Planning Commission reviews rather than a council approval. A new electrical substation would supply ~80% of the ~120 MW load. In Sept 2026 West Bethlehem residents raised concerns about power and water demand, utility costs, waterways and air quality. On Nov 12, 2026 the Bethlehem Planning Commission granted land development plan approval and three waivers (including driveway entrances of 100 ft and 120 ft on Avenue B and Industrial Drive against a 35 ft maximum) for the 65,590 sq ft building on the 6.75-acre site; the Lehigh Valley Planning Commission's review notes the ~20% of load not served by the new substation would come from natural gas generation (WFMZ). Remaining permits and a construction date had not been reported as of Nov 15, 2026. A second, separate data center proposal has also been submitted to the city — in the Industrial zone and, like this one, filed before the ordinance passed, so it too is reviewed under the old rules (WFMZ); the Morning Call ran 'A second data center is proposed in Bethlehem. What we know about the plans' on Nov 17, 2026, but the article could not be read and two searches found no developer, address or size, so no separate entry has been created yet. Coordinates approximate (Bethlehem centroid).",
       "website": null,
       "sources": [
         "https://www.wfmz.com/news/area/lehighvalley/lehigh-county/bethlehem-area/bethlehem-planners-ok-data-center-proposal/article_92be9f34-cee2-46de-823a-9b60a227a0e1.html",
@@ -6855,9 +6866,11 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Records obtained by the Modesto Bee (Aug 2026) show renewable-fuels company Aemetis exploring a ~60 MW data center at its ~125-acre Riverbank Industrial Complex — the former Riverbank Army Ammunition Plant on Claribel Road in Riverbank, Stanislaus County, CA, where it already plans a 'Carbon Zero' fuel plant — and inquiring about power from the nearby Hetch Hetchy transmission lines. A separate, unnamed data center builder has also approached the city about land north of the old munitions plant. Part of a wave of data center inquiries to Modesto, Riverbank and the Modesto Irrigation District; no application has been filed. Very early-stage; coordinates are the Riverbank centroid (approximate).",
+      "summary": "Records obtained by the Modesto Bee (Aug 2026) show renewable-fuels company Aemetis exploring a ~60 MW data center at its ~125-acre Riverbank Industrial Complex — the former Riverbank Army Ammunition Plant on Claribel Road in Riverbank, Stanislaus County, CA, where it already plans a 'Carbon Zero' fuel plant — and inquiring about power from the nearby Hetch Hetchy transmission lines. A separate, unnamed data center builder has also approached the city about land north of the old munitions plant. Part of a wave of data center inquiries to Modesto, Riverbank and the Modesto Irrigation District; no application has been filed. The Riverbank City Council unanimously approved a 45-day data center moratorium (running to Oct 13, 2026, extendable for up to two years) after being approached by five potential developers; Aemetis executive Andy Foster argued against it, saying the company's project would generate about $10M a year in property tax (KCRA). Whether the moratorium was extended was not found. On Nov 17, 2026 ABC10 reported that 'a $1.35 billion data center is proposed in Riverbank' and that residents have questions; the article text was not read, so whether that figure is the Aemetis project or one of the other approaches is unconfirmed. Very early-stage; coordinates are the Riverbank centroid (approximate).",
       "website": null,
       "sources": [
+        "https://www.kcra.com/article/riverbank-approves-45-day-moratorium-data-centers/73659564",
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeHJ5Wk9ya3BvdUM0d0ZtbmpQRmxPYWQ3WFFwTGJ3ZzhqYjAzVFoycHV6bmxXR1Y4WlU0OVRyUmJsMlN1NEpvMUNpUVNRc0JFLUhNMkNkOFRWekdxanBKNzdqM0JBQnNCdDB2NlVDUU1iRkVSbFQ2SDhZd2I4ZnRpZW83UGdzNkNSQko1ZC12aXBVWGpudktYZjg4aV9mU0U2M3EtMzFieVNsdF9tU0tBSnJIVlBjVGFVSUhXcm1EaVVyc0swcVBjZWU5VXJEMHZVOHRCVl9SMDB5Z2gyMlZkY1B3dlhfemY4UGtJ?oc=5",
         "https://www.aol.com/articles/modesto-contacted-data-center-developer-000000000.html",
         "https://themodestofocus.org/national-firestorm-over-data-center-construction-hitting-modesto-with-full-force-as-possible-site-revealed/"
       ]
@@ -10434,13 +10447,83 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "PathOne Data Centers — the company also exploring sites in Sioux County (Hull) and Ida County, both now under moratoriums — has discussed a 'small-scale' data center of up to 25 MW on 8–12 acres in an industrial park on the south side of Estherville, Iowa, with no tenant lined up (KTIV, Oct 23, 2026; KIWA). Emmet County has passed a one-year county moratorium (KIWA), while the city is writing its own rules: on Nov 2, 2026 the Estherville City Council voted (Hovinga the lone no, citing low-frequency noise near an elementary school) to send the Planning and Zoning Commission's draft ordinance — which would cap facilities at 25 MW — to a first public hearing on Monday Nov 16, 2026 at 5 p.m. (KTIV, Northwest Iowa Now, Nov 3); PathOne hosts an informational meeting Thursday Nov 12 at the Estherville American Legion. Early-stage and tenant-less; capacity_mw is the discussed maximum. Coordinates are the Estherville centroid (approximate).",
+      "summary": "PathOne Data Centers — the company also exploring sites in Sioux County (Hull) and Ida County, both now under moratoriums — has discussed a 'small-scale' data center of up to 25 MW on 8–12 acres in an industrial park on the south side of Estherville, Iowa, with no tenant lined up (KTIV, Oct 23, 2026; KIWA). Emmet County has passed a one-year county moratorium (KIWA), while the city is writing its own rules: on Nov 2, 2026 the Estherville City Council voted (Hovinga the lone no, citing low-frequency noise near an elementary school) to send the Planning and Zoning Commission's draft ordinance — which would cap facilities at 25 MW — to a first public hearing on Monday Nov 16, 2026 at 5 p.m. (KTIV, Northwest Iowa Now, Nov 3); PathOne hosts an informational meeting Thursday Nov 12 at the Estherville American Legion. KIWA confirmed the hearing for 5 p.m. on Nov 16 in the City Council Chambers; KTIV describes the PathOne proposal as a ~100,000 sq ft building, and after the hearing the ordinance can still be sent back to Planning and Zoning for revisions. No report of the hearing's outcome had surfaced as of Nov 17, 2026. Early-stage and tenant-less; capacity_mw is the discussed maximum. Coordinates are the Estherville centroid (approximate).",
       "website": null,
       "sources": [
         "https://www.ktiv.com/2026/11/03/estherville-city-council-advances-data-center-rules-public-hearing/",
+        "https://kiwaradio.com/news/public-hearing-tonight-on-proposed-data-center-in-estherville/",
         "https://www.ktiv.com/2026/10/23/discussion-surrounding-small-scale-data-center-continues-estherville-iowa/",
         "https://kiwaradio.com/news/company-exploring-sioux-county-data-center-also-eyes-estherville/",
         "https://kiwaradio.com/news/emmet-county-passes-one-year-moratorium-on-data-centers/"
+      ]
+    },
+    {
+      "id": "curated/news/shoshone-id-copia-falcon-471",
+      "name": "Copia Digital 'Falcon Data Center' — BLM land at Notch Butte, south of Shoshone (Lincoln / Jerome county line)",
+      "operator": "Copia Digital",
+      "lat": 42.88491,
+      "lng": -114.4181,
+      "city": "Shoshone",
+      "state": "ID",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Copia Digital's proposed 'Falcon Data Center' on federal Bureau of Land Management land south of Shoshone, Idaho, east of US 93 — a site that takes in Notch Butte and straddles the Lincoln / Jerome county line near the Midpoint Substation. Application records describe about 3,013 acres, while the BLM says it is evaluating a preliminary pitch of roughly 3,700 acres. The project is at the pre-application stage with the BLM's Shoshone Field Office and details are scarce; asked whether the land had been deemed suitable under the federal directive to identify public land for data centers, the agency said no (Idaho Statesman / East Idaho News; Idaho Mountain Express, Oct 30, 2026; Center for Western Priorities tally of at least 17 campuses proposed on western public land). Copia is also behind the separate 'Snake River Energy Data Center' pitch on BLM land in Jerome, Lincoln and Gooding counties and the 'Charlestown' proposal near Hermiston, Oregon (separate entry); distinct from Rhea Data's proposal south of Boise. No capacity, tenant, application or timeline. Coordinates are the Notch Butte geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZGc2RUJiWm0yZlR1akM3dzloTnJTMUFWU1dWWVFNd05vaFloMlQ0ZUVxWkppME9qd2d6Zl9SRkJuOXNaUDN1NHNjRFZ2bC1Lc0tjRmc2NlUwUFdod1hIQ3pHdVBnckJ1aDNlSlB5YUpucnlGUGFaUWtIOEp1NHJ1dnN5ZGxKMjJRTk1oeVE3VVBmaWZKZ2JxQ3Z2THltY2hlWnFsRFJ3YmZjYkdtUXFRQnFHa0xRRWpyZUZfYW0wTF85bDhkekN2b3lhZVg1S25kZTlfQS1WanNsdkd6NHpFcnJDZFk?oc=5",
+        "https://www.eastidahonews.com/?p=879290",
+        "https://political.org/2026/10/27/17-data-center-projects-proposed-on-western-public-land-with-new-idaho-pitch/",
+        "https://idahocapitalsun.com/2026/09/28/repub/data-centers-proposed-on-federal-land-in-eastern-oregon-idaho-and-other-western-states"
+      ]
+    },
+    {
+      "id": "curated/news/hunt-county-tx-giga-energy-project-clay-472",
+      "name": "Giga Energy 'Project Clay' (BT Gateway) 60 MW AI data center — near Royse City (Hunt County)",
+      "operator": "Giga Energy",
+      "lat": 33.00707,
+      "lng": -96.29415,
+      "city": "Royse City",
+      "state": "TX",
+      "status": "under_construction",
+      "capacity_mw": 60,
+      "area_sqft": null,
+      "operator_type": "colocation",
+      "purpose": "purpose_built",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "Houston-based Giga Energy announced on Nov 17, 2026 a 10-year lease worth about $1B with an unnamed US-based AI cloud provider for a 60 MW AI data center on a roughly 30-acre campus in Hunt County, Texas, east of Dallas (company release; Reuters via Yahoo Finance). Giga, which builds its own 'GigaBase' modular power and data hall systems, broke ground in July 2026 and will develop, own and operate the campus for the customer, with service expected in spring 2027; it cites a fully closed-loop cooling system independent of local water supplies, about 300 construction jobs and 24 permanent positions. The company issued two near-identical releases calling the site 'Project Clay' (datelined Royse City) and 'Project Marl' (datelined Houston); Reuters uses Project Clay, and Giga's website lists a 30-acre 'BT Gateway' campus in Hunt County, taken here to be the same site. The tenant is undisclosed and there is no independent confirmation of the lease. Coordinates are the Royse City (Hunt County) geocode, not the parcel (approximate).",
+      "website": "https://www.gigaenergy.com/community/hunt-county",
+      "sources": [
+        "https://www.globenewswire.com/news-release/2026/11/17/3405044/0/en/giga-energy-inks-10-year-1b-lease-on-project-clay-a-60mw-ai-data-center-in-hunt-county-tx.html",
+        "https://finance.yahoo.com/technology/ai/articles/giga-energy-signs-1-billion-140705036.html",
+        "https://www.gigaenergy.com/community/hunt-county"
+      ]
+    },
+    {
+      "id": "curated/news/monticello-ga-mine-lake-473",
+      "name": "Proposed data center — Mine Lake property, 8841 Hwy 11 S, Monticello (Jasper County)",
+      "operator": null,
+      "lat": 33.29362,
+      "lng": -83.67964,
+      "city": "Monticello",
+      "state": "GA",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "A data center appears to have been the planned use for the 'Mine Lake' property at 8841 Highway 11 South near Monticello, Jasper County, Georgia, according to records reported by The Monticello News on Nov 17, 2026 (article text not read). A 'Preserve Monticello' petition asks Mayor DeAshley Thurman and the city council to permanently reject annexation and rezoning requests for the property and to drop efforts to write ordinances allowing data centers inside city limits, citing water, grid strain, noise and fire risk; a third-party tracker lists the site as proposed with no operator or size. No developer, application, capacity or vote has been reported, and the headline's past tense suggests the plan may no longer be active — headline-level and unverified. Coordinates are the geocode of the street address (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLWxNd2trQnNVRk4ySTNDZTRkMDBHNWVzdmZqOUJCdS1QYXlGVTlKTEFNMmVaZTR6OHVYT2dacHZQUTRiSmUyTjNiMTRTbVltcWpqQ084U1d4Q0VqcFpOSV9NYjZ3ZzRZUHdTODJhaUZSV2F1NUY5cjU3VzNyX0VHNGNNV0tzUWw4cXhtcS05LVJ1eTFQdGFrd2U5bERRMmZrUUZmeU9Va0p1dFpkUUd5Ug?oc=5",
+        "https://www.change.org/p/preserve-monticello-say-no-to-data-centers"
       ]
     }
   ]
