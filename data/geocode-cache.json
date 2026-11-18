@@ -1219,6 +1219,10 @@
     "lat": 38.88379,
     "lng": -94.83891
   },
+  "johnson creek, jefferson county, wi": {
+    "lat": 43.07592,
+    "lng": -88.77484
+  },
   "joppa, dallas, tx": {
     "lat": 32.71268,
     "lng": -96.74469
@@ -1781,6 +1785,10 @@
     "lat": 36.76203,
     "lng": -83.69492
   },
+  "piperton, fayette county, tn": {
+    "lat": 35.04509,
+    "lng": -89.62175
+  },
   "pittsburg, ca": {
     "lat": 38.02677,
     "lng": -121.88539
@@ -1834,6 +1842,10 @@
     "lng": -99.74237
   },
   "quantum drive, vienna, va": null,
+  "quinlan, hunt county, tx": {
+    "lat": 32.91045,
+    "lng": -96.13349
+  },
   "raleigh, nc": {
     "lat": 35.7804,
     "lng": -78.6391
@@ -2210,6 +2222,10 @@
   "turkey, tx": {
     "lat": 34.39392,
     "lng": -100.89408
+  },
+  "tyger river industrial drive, spartanburg county, sc": {
+    "lat": 34.85487,
+    "lng": -82.01268
   },
   "tyler, tx": {
     "lat": 32.35126,
