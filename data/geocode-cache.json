@@ -641,6 +641,10 @@
     "lat": 41.49966,
     "lng": -81.69368
   },
+  "cleveland, russell county, va": {
+    "lat": 36.944,
+    "lng": -82.15189
+  },
   "clifton township, lackawanna county, pa": {
     "lat": 41.22286,
     "lng": -75.54769
@@ -674,6 +678,10 @@
   "columbus, ga": {
     "lat": 32.46107,
     "lng": -84.98804
+  },
+  "columbus, lowndes county, ms": {
+    "lat": 33.49567,
+    "lng": -88.42726
   },
   "columbus, muscogee county, ga": {
     "lat": 32.46107,
@@ -1021,6 +1029,10 @@
   "grape creek road, cherokee county, nc": {
     "lat": 35.125,
     "lng": -84.08248
+  },
+  "gravel lick road, russell county, va": {
+    "lat": 36.94759,
+    "lng": -82.23749
   },
   "grayslake, il": {
     "lat": 42.34335,
@@ -1789,6 +1801,10 @@
     "lat": 35.04509,
     "lng": -89.62175
   },
+  "pittsboro, hendricks county, in": {
+    "lat": 39.86393,
+    "lng": -86.46694
+  },
   "pittsburg, ca": {
     "lat": 38.02677,
     "lng": -121.88539
@@ -2202,6 +2218,10 @@
   "town of tonawanda, new york": {
     "lat": 42.98085,
     "lng": -78.86522
+  },
+  "trenton, butler county, oh": {
+    "lat": 39.48089,
+    "lng": -84.45772
   },
   "trenton, oh": {
     "lat": 39.48089,
