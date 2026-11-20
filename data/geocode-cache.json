@@ -290,6 +290,10 @@
     "lat": 39.7705,
     "lng": -104.67827
   },
+  "agate, elbert county, co": {
+    "lat": 39.46197,
+    "lng": -103.94298
+  },
   "agua nueva, jim hogg county, tx": {
     "lat": 26.90172,
     "lng": -98.6003
@@ -479,6 +483,10 @@
   "boyce, la": {
     "lat": 31.39046,
     "lng": -92.66931
+  },
+  "boydton, mecklenburg county, va": {
+    "lat": 36.66731,
+    "lng": -78.3882
   },
   "brandon, rankin county, ms": {
     "lat": 32.27315,
@@ -1050,6 +1058,10 @@
     "lat": 31.91686,
     "lng": -108.32296
   },
+  "hallam, lancaster county, ne": {
+    "lat": 40.53778,
+    "lng": -96.78725
+  },
   "hallam, ne": {
     "lat": 40.53778,
     "lng": -96.78725
@@ -1471,6 +1483,10 @@
     "lat": 33.95285,
     "lng": -84.54961
   },
+  "marion heights, northumberland county, pa": {
+    "lat": 40.80425,
+    "lng": -76.46495
+  },
   "marshfield, mo": {
     "lat": 37.33712,
     "lng": -92.90659
@@ -1659,6 +1675,10 @@
     "lat": 40.84033,
     "lng": -111.95511
   },
+  "north bly road, independence, mo": {
+    "lat": 39.11314,
+    "lng": -94.30934
+  },
   "north port, fl": {
     "lat": 27.04422,
     "lng": -82.23593
@@ -1769,6 +1789,10 @@
     "lng": -90.75018
   },
   "pheland road, pacific, mo": null,
+  "phillis road, mecklenburg county, va": {
+    "lat": 36.64536,
+    "lng": -78.37146
+  },
   "piedmont, ok": {
     "lat": 35.642,
     "lng": -97.74643

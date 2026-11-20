@@ -244,10 +244,12 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A data center proposed on nearly 200 acres near I-69 in Windsor Township, Eaton County, Michigan, southwest of Lansing (Lansing State Journal, Nov 16, 2026). WILX (Nov 16) names the developers as including Related Digital — the developer of the Oracle / OpenAI campus in Saline Township, which Crain's Detroit describes as pitching 'a second site near Lansing' (Nov 17; article text not read). Documents posted on the township website describe two buildings totalling nearly 1 million sq ft and 40 ft tall beside Nixon Road and Pinch Highway, closed-loop cooling, a 55-decibel limit at the property line, and an offer of $13M to the township for operations and government infrastructure plus $2M for fire equipment and training. Neighbours, who say the land borders a state wildlife area, are asking for an emergency moratorium; Supervisor Beth Shaw said the township is still researching the proposal and has made no decision. A town hall is planned, the Planning Commission next meets Nov 18, 2026, and the developer plans an open house in December. No capacity, tenant or formal approval reported. Distinct from the LEAP / Lighthouse Sustainability pitch in Delhi Township (Ingham County) and the Vevay Township / Mason annexation proposal south-east of Lansing. Coordinates are the Nixon Road geocode within the township, not a surveyed parcel (approximate).",
+      "summary": "A data center proposed on nearly 200 acres near I-69 in Windsor Township, Eaton County, Michigan, southwest of Lansing (Lansing State Journal, Nov 16, 2026). WILX (Nov 16) names the developers as including Related Digital — the developer of the Oracle / OpenAI campus in Saline Township, which Crain's Detroit describes as pitching 'a second site near Lansing' (Nov 17; article text not read). Documents posted on the township website describe two buildings totalling nearly 1 million sq ft and 40 ft tall beside Nixon Road and Pinch Highway, closed-loop cooling, a 55-decibel limit at the property line, and an offer of $13M to the township for operations and government infrastructure plus $2M for fire equipment and training. Neighbours, who say the land borders a state wildlife area, are asking for an emergency moratorium; Supervisor Beth Shaw said the township is still researching the proposal and has made no decision. A town hall is planned, the Planning Commission next meets Nov 18, 2026, and the developer plans an open house in December. The filing, dated Nov 13, 2026, was made by WT Project Owner LLC for vacant land off Nixon Road at Lansing Road and Pinch Highway, and must first go to the township Planning Commission; the township also plans a special Township Board meeting on it (WLNS, WKAR). On Nov 19, 2026 residents held a protest against the proposal in nearby Dimondale (Lansing State Journal headlines, Nov 19; article text not read). No capacity, tenant or formal approval reported. Distinct from the LEAP / Lighthouse Sustainability pitch in Delhi Township (Ingham County) and the Vevay Township / Mason annexation proposal south-east of Lansing. Coordinates are the Nixon Road geocode within the township, not a surveyed parcel (approximate).",
       "website": null,
       "sources": [
         "https://www.wilx.com/2026/11/16/data-center-proposed-eaton-countys-windsor-township/",
+        "https://www.wlns.com/news/local-news/proposed-windsor-township-data-center-raises-concerns-from-residents/",
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVzR6cURyOGd0aHdmZU1VRHhBaVJEV2s4ZlpJdkdJOFNoVU5SS2JuNktEb2tJWWZkOFZsZXNRa0lUTGE0WTd2UXFsMElvOGJtQlJ3ZTVFd3hXQjJ3WHNkZUl6d0FyOHo0dW82REpRWnBvNUlCbk5fODdtUUZYTVFQOWxKZ29rV2Iwam1WcWs5aWR2QmFER3RtY2ZpV3UxN0N4eVA4UEVpT1Y5R3E4SjBWeEFxQVVOa1BsX2ZPZnVHRVhKQ0gyMktINEdIOWdFS0tZSlQ0N1hhZWxzVTYtMGtDQmFYLWVxT2s?oc=5",
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUFNdk4zMnI2bHg3anNoeWQwbXhHWGtadEFYY1pEMmh2NXBMcXhhMWlKQ0psd005cTU1dXZmT2lhWG44RmVLZERDaklfV3M0ZDBoZnhTbjltZ2hsdFY5TDFUcVFsbjNiRElmWnAyUU5qellLV1kxaVNPZ2tVRkFfUEh2dFZWelVsZTh3VzBvanNyRWhId2VseTlR?oc=5",
         "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcjFTT1JCM0xGamRyc2dBX2NnbFlDaFhPZGotZ0VnNVpHTEh0ZUdHODRUdnFEM2NpZkl5Z241bWVwN0FVaHQwUVAtOV8tQzEyb0o5UnpyRF9iUVlsMGRGdC0tMjVDY3Mxajl5YXg0cFJSZWFlazVQOW96SVRIZ3JocXZobzZkQ3dSS3VrNWtqVEU4SU14OUtsaWdLak1hcWtrZllDeEprTGlZTFI2bEw1WEJOek1lc2ZQMHhoSWpUZEwtZVNLR2s4QkpoWUFUN2tBcTctNndhTkdhbFk?oc=5"
       ]
@@ -1757,8 +1759,8 @@
       "id": "curated/news/independence-mo-nebius-57",
       "name": "Nebius AI data center campus — Independence",
       "operator": "Nebius",
-      "lat": 39.09248,
-      "lng": -94.41379,
+      "lat": 39.11314,
+      "lng": -94.30934,
       "city": "Independence",
       "state": "MO",
       "status": "under_construction",
@@ -1767,7 +1769,7 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "AI-cloud provider Nebius broke ground in May 2026 on a ~400-acre AI data center campus in Independence, Missouri, amid local community opposition; NBC News describes the planned build-out as a ~$150B campus. The March 2026 council vote granting more than $6B in tax breaks has become a political flashpoint: two supporting council members were voted out in April 2026 and a third, John Perkins, was recalled on Sept 1, 2026 with roughly 70% of his district voting to remove him. Early construction stage.",
+      "summary": "AI-cloud provider Nebius broke ground in May 2026 on a ~400-acre AI data center campus in Independence, Missouri, amid local community opposition; NBC News describes the planned build-out as a ~$150B campus. The March 2026 council vote granting more than $6B in tax breaks has become a political flashpoint: two supporting council members were voted out in April 2026 and a third, John Perkins, was recalled on Sept 1, 2026 with roughly 70% of his district voting to remove him. Early construction stage. The site is the former Eastgate Commerce Center land along Bly Road in eastern Independence, which Nebius bought from NorthPoint in late 2025; the city describes a ~2.25M sq ft campus, and the defunct Blue Valley Power Plant is to be reopened and expanded to serve it. Coordinates are the North Bly Road geocode (re-pinned Nov 20, 2026 from the city centroid, ~9 km west; approximate).",
       "website": null,
       "sources": [
         "https://www.nbcnews.com/politics/elections/recall-vote-missouri-ai-data-center-rcna595690",
@@ -9460,7 +9462,7 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "A ~2,080-acre hyperscale data center campus north of Germantown Road in Maysville, Mason County, Kentucky (on the Ohio River, northeast of Lexington). The Mason County Fiscal Court voted on May 22, 2026 to rezone 28 properties totaling 2,080 acres from agricultural to rural industrial for the project, led by the Maysville-Mason County Industrial Authority; listings describe six ~718,740 sq ft data center buildings and three substations, earlier reports cited a potential of ~2.2 GW, the City of Maysville and Fleming-Mason Energy say they can supply water and power, and the end user has committed to cover electrical and water infrastructure costs. Through summer 2026 the county would describe the end user only as a Fortune 100 technology company; in mid-October 2026 Meta was revealed as the company behind the project (WCPO, Oct 13; Kentucky Lantern, Oct 16), with later coverage describing the assembled site as nearly 3,000 acres. On Oct 13, 2026 the Mason County Fiscal Court voted unanimously to approve a resolution authorizing a development and community revenue agreement with Meta (WKYT, Oct 13; LEX 18, Kentucky Lantern, Oct 14): an initial investment reported at $10–15 billion under a multi-phase, 40-year plan that officials said could reach as much as $800 billion, ~2,000 construction and trades jobs and a guaranteed minimum of 400 permanent positions, at least $130 million of infrastructure including water and sewer work and a water treatment plant for Maysville, annual payments of $5 million to the county and $2 million to the school district, and county-issued industrial revenue bonds of up to 40 years that exempt the campus from local property taxes. The Kentucky Center for Economic Policy estimated (Kentucky Lantern, Oct 16, 2026) that the tax break would let the project avoid roughly $50 million a year in local property taxes while the county and schools would still receive about $59 million a year, and warned against it becoming a template for other Kentucky data centers. Residents (We Are Mason County) have objected over displacement and transparency and asked for a moratorium — reported buyout offers to residents being displaced rose from $20,000 to $50,000, and the group said it was still trying to obtain the final revenue agreement — and some have called for repeal of the state's 50-year sales-tax exemption on data center equipment; the next fiscal court meeting is Nov 12, 2026. capacity_mw is the reported ~2.2 GW potential, not contracted IT load. Coordinates are the Maysville centroid (approximate).",
+      "summary": "A ~2,080-acre hyperscale data center campus north of Germantown Road in Maysville, Mason County, Kentucky (on the Ohio River, northeast of Lexington). The Mason County Fiscal Court voted on May 22, 2026 to rezone 28 properties totaling 2,080 acres from agricultural to rural industrial for the project, led by the Maysville-Mason County Industrial Authority; listings describe six ~718,740 sq ft data center buildings and three substations, earlier reports cited a potential of ~2.2 GW, the City of Maysville and Fleming-Mason Energy say they can supply water and power, and the end user has committed to cover electrical and water infrastructure costs. Through summer 2026 the county would describe the end user only as a Fortune 100 technology company; in mid-October 2026 Meta was revealed as the company behind the project (WCPO, Oct 13; Kentucky Lantern, Oct 16), with later coverage describing the assembled site as nearly 3,000 acres. On Oct 13, 2026 the Mason County Fiscal Court voted unanimously to approve a resolution authorizing a development and community revenue agreement with Meta (WKYT, Oct 13; LEX 18, Kentucky Lantern, Oct 14): an initial investment reported at $10–15 billion under a multi-phase, 40-year plan that officials said could reach as much as $800 billion, ~2,000 construction and trades jobs and a guaranteed minimum of 400 permanent positions, at least $130 million of infrastructure including water and sewer work and a water treatment plant for Maysville, annual payments of $5 million to the county and $2 million to the school district, and county-issued industrial revenue bonds of up to 40 years that exempt the campus from local property taxes. The Kentucky Center for Economic Policy estimated (Kentucky Lantern, Oct 16, 2026) that the tax break would let the project avoid roughly $50 million a year in local property taxes while the county and schools would still receive about $59 million a year, and warned against it becoming a template for other Kentucky data centers. Residents (We Are Mason County) have objected over displacement and transparency and asked for a moratorium — reported buyout offers to residents being displaced rose from $20,000 to $50,000, and the group said it was still trying to obtain the final revenue agreement — and some have called for repeal of the state's 50-year sales-tax exemption on data center equipment; the next fiscal court meeting is Nov 12, 2026. In mid-November 2026 residents of Meadowland Village, a mobile home park near Maysville, were notified that the property is under contract for the project and that they must leave within about 90 days (WKRC Local 12; FOX19, Nov 19): reports put the number affected at 28 residents, with a local official saying at least ten risk homelessness, and the landlord's notice says $20,000 per lessee is being placed in escrow for relocation — an amount reported to have risen to $50,000 after protest, payable only once residents have moved or left their trailers. An anti-data center group has filed a lawsuit seeking to block the development, and the Mason County zoning commission was reported to be due to vote on a further zoning change at an upcoming meeting; no outcome of either was found as of Nov 20, 2026. capacity_mw is the reported ~2.2 GW potential, not contracted IT load. Coordinates are the Maysville centroid (approximate).",
       "website": null,
       "sources": [
         "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc3ZUSE85N1VDVUJNcHlOSlpteTRpekZFay00WWJQV05IbTQ2RjJ5aEswX0JfRnFtSUJYMXBBNUo1VVpyMGstMXRoakVSOF9UZnVrYTNJVkVPTEJLalNKbFBuczNMWERBVDZmOWo3Tkp1VWpGMzhMOWc3cFRZTWctVkZfQTI0QUNQMThJY3F0dmVHbEdwelY5UFFBRl9BSzlUUlJzSHh1RmlVVVVva3J3akctUVhqUHc0WFUyX0RiWGNIUWQwbjg3OWl6aEk?oc=5",
@@ -9468,6 +9470,7 @@
         "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNGdCOVQwSUNTYjFwYi1ZWE1XdS1XY2JaWC04czItQjBqZmNjSWRGV3pmX1l1bE9BbWtORVlNVHV5a3M2YjQtWlEzYjU0cWJQb2lWNGVuZU85TXhPODZKNTFTQlhWemU5VENoUm9MeVlqVEJRVmpWRy1MbUNENEpKUzRjMDJfQXgtWGpidzRRamF3TlhQZGI2QlNMMDZ2RURnaWpYMko2eTJrX2o4RWo0LVpScUZwOHBpUGV3?oc=5",
         "https://www.datacenterdynamics.com/en/news/2000-acre-land-parcel-rezoned-for-data-center-use-in-mason-county-kentucky/",
         "https://www.lex18.com/news/covering-kentucky/mason-county-approves-development-agreement-with-meta-for-hyperscale-data-center",
+        "https://local12.com/news/local/meta-land-purchase-forces-nky-trailer-park-residents-leave-90-days-tech-technology-maysville-mason-county-fiscal-court-complex-data-center-industrial-project-sellout-buying-price-homes-housing",
         "https://www.wkyt.com/2026/10/13/mason-county-fiscal-court-votes-move-forward-with-data-center-project/",
         "https://www.wkyt.com/2026/10/14/mason-county-approves-hyperscale-data-center-deal-with-meta/",
         "https://www.maysville-online.com/news/327710/mason-county-fiscal-court-reviews-community-benefits-agreement-for-data-center-project",
@@ -10315,10 +10318,12 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A proposal from Weitz & Co. outlines four three-storey data center buildings totalling ~3.4 million sq ft at the Bennett Ranch Industrial Campus in Mountain Home (Elmore County), Idaho, southeast of Boise (Idaho News 6 / KIVI, Oct 27, 2026). Mountain Home's code currently lists data centers as neither a permitted nor a conditional use in any zone, so the project is prohibited as things stand; Mayor Rich Sykes said the developer dropped documents at city hall but has filed no land-use application, conditional use permit or building permit, and the city has been working since July 2026 on defining data centers in its zoning code, after which the developer could pursue approval. Neighbours question water use from the declining Mountain Home Plateau aquifer (the developer cites closed-loop cooling and a 2005 agreement to connect to city water, whose terms are not spelled out) and whether a project of this size belongs in the middle of town surrounded by homes. Very early-stage; no formal application. Coordinates are the Mountain Home centroid (approximate).",
+      "summary": "A proposal from Weitz & Co. outlines four three-storey data center buildings totalling ~3.4 million sq ft at the Bennett Ranch Industrial Campus in Mountain Home (Elmore County), Idaho, southeast of Boise (Idaho News 6 / KIVI, Oct 27, 2026). Mountain Home's code currently lists data centers as neither a permitted nor a conditional use in any zone, so the project is prohibited as things stand; Mayor Rich Sykes said the developer dropped documents at city hall but has filed no land-use application, conditional use permit or building permit, and the city has been working since July 2026 on defining data centers in its zoning code, after which the developer could pursue approval. Neighbours question water use from the declining Mountain Home Plateau aquifer (the developer cites closed-loop cooling and a 2005 agreement to connect to city water, whose terms are not spelled out) and whether a project of this size belongs in the middle of town surrounded by homes. The developer calls it 'The HUB Project'. After a packed public meeting the City Council unanimously passed an emergency moratorium on data center applications and permits (KTVB, KIVI; under Idaho law an emergency moratorium can run no longer than 182 days and cannot be renewed back-to-back), and on Nov 19, 2026 KTVB reported that the developer is challenging the moratorium, saying it may not have been approved legally (headline only — the grounds and whether anything has been filed in court were not confirmed). Status stays planned: the moratorium is a temporary halt. Very early-stage; no formal application. Coordinates are the Mountain Home centroid (approximate).",
       "website": null,
       "sources": [
         "https://www.kivitv.com/news/local-news/in-your-neighborhood/mountain-home/mountain-home-neighbors-raise-concerns-over-proposed-data-center-as-zoning-rules-currently-prohibit-it",
+        "https://www.ktvb.com/article/news/local/idaho/mountain-home-unanimously-approves-emergency-moratorium-data-centers-applications-permits/277-73387866-760e-47bd-baf4-11bc9dbcd883",
+        "https://www.kivitv.com/news/local-news/in-your-neighborhood/mountain-home/mountain-home-city-council-passes-emergency-moratorium-on-data-center-projects-after-packed-public-meeting",
         "https://news.google.com/rss/articles/CBMihwJBVV95cUxNcGdmczF2MWtlV05LMWpxYUhUaUJXcHc1aFBoRVJoMUhnZjFFZ3ByNDhkbHRpSGtfSHV4U01kU1V4SEN4V3JFWUNqTldQeFowNHVaRURqR0UtYjlWWXh2THVWVXpaUV9LNEI2aWt2cTA2T0FGVWp0TDYyd0MtTFhrX3B1d3F4LUdYVzBIeWZjcXFuTWdzemNLalVwS2hzNlJ5RVRJRWNEVk9vTkQyMjhRUnJsR19JcHBjVVZsWVM4cjRfZ0RQZTJBSHFSUnRKb3k0ZW9OZ2tUSXB3dE5DNXVUZHRlNjk2NmNWRWw3S1cxUi1nZVFQdWh2M0k1eUxEYXdCRmJJX1JZVQ?oc=5"
       ]
     },
@@ -10736,6 +10741,93 @@
       "sources": [
         "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLWxNd2trQnNVRk4ySTNDZTRkMDBHNWVzdmZqOUJCdS1QYXlGVTlKTEFNMmVaZTR6OHVYT2dacHZQUTRiSmUyTjNiMTRTbVltcWpqQ084U1d4Q0VqcFpOSV9NYjZ3ZzRZUHdTODJhaUZSV2F1NUY5cjU3VzNyX0VHNGNNV0tzUWw4cXhtcS05LVJ1eTFQdGFrd2U5bERRMmZrUUZmeU9Va0p1dFpkUUd5Ug?oc=5",
         "https://www.change.org/p/preserve-monticello-say-no-to-data-centers"
+      ]
+    },
+    {
+      "id": "curated/news/hallam-ne-stark-power-482",
+      "name": "Stark Power gigawatt-scale data center campus (proposed) — near Hallam (Lancaster County)",
+      "operator": "Stark Power / Sagebrush Infrastructure Partners",
+      "lat": 40.53778,
+      "lng": -96.78725,
+      "city": "Hallam",
+      "state": "NE",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "Stark Power (listed by a third-party tracker with Sagebrush Infrastructure Partners as the 'Sagebrush Hallam Hyperscale Campus') is assembling land outside the village of Hallam in southern Lancaster County, Nebraska, for a hyperscale data center campus. First reported in late August 2026 (10/11 KOLN, Lincoln Journal Star — 'developer eyes 1,700 acres'), with optioned land put at more than 1,400 acres then and about 1,500 acres now; earlier documents described a 1.7 GW goal. On Nov 19, 2026 developer representatives told 10/11 KOLN the project is targeted to use 'over a gigawatt' of electricity with a closed-loop cooling system, that no tenants have been determined, and that they plan to submit a special permit application to the Lancaster County Board in 2027 and break ground in 2028. NPPD confirmed Stark Power has signed a memorandum of understanding to enter the utility's new-load process and paid the required non-refundable deposit. No application has been filed and no tenant is named, so capacity_mw is left null (the 1–1.7 GW figures are the developer's power target, not contracted IT load). Distinct from Monolith's ~35 MW Olive Creek data center with Crusoe inside Hallam (separate entry) and from Stark Power's Mandan, ND proposal. Coordinates are the Hallam geocode — the site is reported a few miles outside the village (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.1011now.com/2026/11/19/data-center-developers-reveal-more-about-proposed-center-near-hallam/",
+        "https://www.1011now.com/2026/08/27/data-center-developers-eyeing-land-near-hallam/",
+        "https://journalstar.com/news/local/business/article_91243f3a-bc9e-4ff8-ad43-ba3f3cc6e0f6.html"
+      ]
+    },
+    {
+      "id": "curated/news/mount-carmel-township-pa-fit-energy-phoenix-483",
+      "name": "Fit Energy / 5C 'Project Phoenix' (AMD named as end user) — Mount Carmel Township (Northumberland County)",
+      "operator": "Fit Energy USA (applicant) / 5C Data Centers (intended operator)",
+      "lat": 40.80425,
+      "lng": -76.46495,
+      "city": "Mount Carmel Township",
+      "state": "PA",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "colocation",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "'Project Phoenix' is a data center campus proposed on about 351 acres of former mining land near Kulpmont and Marion Heights in Mount Carmel Township, Northumberland County, in Pennsylvania's anthracite region. Fit Energy USA has filed a conditional use application with the township; per Data Center Dynamics (Nov 20, 2026), the application documents indicate that data center firm 5C is the intended operator and list AMD as the intended end user. 5C and AMD announced a 'strategic collaboration' on gigascale AI campuses in July 2026 without naming sites, and neither company has announced a lease here — the tenancy rests on the application filings. No capacity, building count, cost or hearing date was found, and the township has not acted on the application. Distinct from Fit Energy's separate proposal in Newport Township, Luzerne County, and from Aligned's unrelated 'Project Phoenix' in Shippingport (separate entries). Coordinates are the Marion Heights geocode, not the parcel (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.datacenterdynamics.com/en/news/amd-set-to-lease-planned-5c-data-center-in-pennsylvania/"
+      ]
+    },
+    {
+      "id": "curated/news/boydton-va-microsoft-phillis-road-484",
+      "name": "Microsoft five-building data center campus (proposed) — Phillis Road, Boydton (Mecklenburg County)",
+      "operator": "Microsoft",
+      "lat": 36.64536,
+      "lng": -78.37146,
+      "city": "Boydton",
+      "state": "VA",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "Microsoft has applied to the US Army Corps of Engineers' Norfolk District for a new five-building data center campus on three parcels totalling 316.7 acres north of Phillis Road, east of Rose Hill Road and south of the Tobacco Heritage Trail near Boydton in Mecklenburg County, Southside Virginia (Data Center Dynamics, Nov 20, 2026). It is the latest of several Microsoft filings around its long-established Boydton hub — DCD separately reported a ~490-acre, two-phase expansion next to the existing campus south of Highway 58 — and the county already hosts about a dozen Microsoft sites, existing or under construction, across Boydton, South Hill and Chase City. No capacity, cost, timeline or approval has been reported; the Corps filing is a permitting step, not a construction start. The existing Boydton campus is mapped from OpenStreetMap; this entry covers only the new 316.7-acre site. Coordinates are the Phillis Road geocode, not a surveyed parcel (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.datacenterdynamics.com/en/news/microsoft-files-for-3167-acre-data-center-campus-in-mecklenburg-county-virginia/"
+      ]
+    },
+    {
+      "id": "curated/news/elbert-county-co-colorado-plains-ranch-485",
+      "name": "Colorado Plains Ranch data center-anchored rezoning — I-70 / Highway 86, eastern Elbert County",
+      "operator": "Colorado Plains Ranch (applicant)",
+      "lat": 39.46197,
+      "lng": -103.94298,
+      "city": "Elbert County",
+      "state": "CO",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Colorado Plains Ranch is asking Elbert County, Colorado to rezone roughly 5,600 acres near Interstate 70 and State Highway 86 on the county's eastern plains for a development that would be anchored by five data center buildings (9News). The Elbert County commissioners took public comment on the request on Nov 19, 2026 (CBS Colorado, 'Elbert County considers rezoning request for large data center'), and a 9News headline says the commissioners delayed the vote; no new date was found. No operator, tenant, capacity or cost has been reported, and the details here come from headlines and search summaries rather than the articles themselves — headline-level and unverified. Coordinates are the geocode of Agate, the nearest named community on I-70 in Elbert County, not the site (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPejRJMmZ1QkJocm5EYjJyRjFValBLM1pmM3NNMGlRUVVfQThvc1VHYk5OLWJWXzVhVzBQeHhyTzhuVDd2VkV5aXo1Um5xNV9YOTJrNFJQZE5Pa2lrZU9kZzdFUm9VdU5tYkMtZjRwMFNhYV9zY1lDamlZeWNFVmxzRTh6RThsQ3pCRXJYektpNi11dw?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY0RqWlhZT2NyaWowTnkyVEI4eWpfT05HX2tVWUd1cGY5bGVzN1BRQWh3UVFIV2NxaUxUQlRRblFuT254bGdyMjZvLVhaMU40azZ3bUFnUmZfSWZJY1M2UzNScktXeFZiMHN4QWpfczRFMkVlZTBUS09xc2NYQkxqQ3AxbFMza0ZMSXdhY2p3VlpBX2lhNWlYa2p5cEh5Y0hpOVVtSE1iV196RXk3?oc=5"
       ]
     }
   ]

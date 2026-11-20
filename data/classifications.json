@@ -5731,5 +5731,23 @@
     "summary": "Corscale's Gainesville Crossing data center campus in Gainesville, Prince William County, VA — a multi-building wholesale / hyperscale-lease campus. This OSM polygon is the campus site outline (Buildings 1–3 are mapped separately, with Building 3 under construction), so the footprint is land area, not building area.",
     "source": "claude",
     "classified_on": "2026-11-15"
+  },
+  "osm/node/14399628760": {
+    "operator_type": "hyperscaler",
+    "purpose": "purpose_built",
+    "workload": "ai",
+    "confidence": "medium",
+    "summary": "Node tagged 201 North Bly Road, Independence, MO — inside the former Eastgate Commerce Center land that AI-cloud provider Nebius bought in late 2025 for its ~400-acre AI data center campus, which broke ground in May 2026. Attributed to the Nebius campus by address; the campus is still under construction, so the OSM 'operational' status is premature. Also tracked as curated/news/independence-mo-nebius-57.",
+    "source": "claude",
+    "classified_on": "2026-11-20"
+  },
+  "osm/node/14399656928": {
+    "operator_type": "hyperscaler",
+    "purpose": "purpose_built",
+    "workload": "ai",
+    "confidence": "medium",
+    "summary": "Node tagged 251 Bly Road, Independence, MO, about 280 m east of the 201 North Bly Road node — a second point on Nebius's AI data center campus at the former Eastgate Commerce Center, under construction since May 2026. Attributed by address; the OSM 'operational' status is premature. Also tracked as curated/news/independence-mo-nebius-57.",
+    "source": "claude",
+    "classified_on": "2026-11-20"
   }
 }
