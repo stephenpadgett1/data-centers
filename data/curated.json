@@ -2,6 +2,49 @@
   "_comment": "Curated layer of headline announced / under-construction AI megacampuses that OSM doesn't yet capture well. Coordinates are approximate campus locations drawn from the cited public sources. Maintained by the daily editorial pass: re-check status and capacity, add newly-announced campuses. capacity_mw uses the headline planned full-buildout figure where stated.",
   "facilities": [
     {
+      "id": "curated/news/martin-county-fl-kanner-highway-487",
+      "name": "Proposed ~1.6M sq ft data center — Kanner Highway west of I-95 (unincorporated Martin County)",
+      "operator": null,
+      "lat": 27.10354,
+      "lng": -80.26706,
+      "city": "Stuart",
+      "state": "FL",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 1600000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "An application for the first data center proposed in unincorporated Martin County, Florida: a facility off Kanner Highway (SR 76) west of I-95, about half a mile from Crystal Lake Elementary. The proposal initially called for just under 1 million sq ft; an updated application brings the total to roughly 1.6 million sq ft, including an existing warehouse (WPTV, Nov 19, 2026). The application was filed the day before the county's one-year moratorium on large data centers was proposed, and the county says the project is not covered by the pause; because the site sits under an existing planned unit development agreement it could potentially advance without a public hearing or a recorded commission vote. After the county cancelled an informal Growth Management meeting citing the level of public interest, residents turned up anyway, raising noise, water, power, wildlife and property-value concerns. The county stresses nothing has been approved: a staff report is expected in December 2026, with a public forum to follow at a date not yet set. The developer was not named in the coverage found, and no capacity has been reported. Distinct from 'Project Silver Fox' in Indiantown (separate entry). Coordinates are the 'Kanner Highway, Martin County' geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.wptv.com/news/treasure-coast/region-martin-county/we-need-answers-martin-county-officials-address-outrage-over-proposed-data-center",
+        "https://www.wptv.com/news/treasure-coast/region-martin-county/martin-county-approves-1-year-pause-on-new-data-center-development"
+      ]
+    },
+    {
+      "id": "curated/news/harrison-county-oh-savion-energy-pastures-488",
+      "name": "Savion 'Energy Pastures' energy and data center campus (8,400 acres) — Harrison County",
+      "operator": "Savion (Shell)",
+      "lat": 40.27285,
+      "lng": -80.99676,
+      "city": "Cadiz",
+      "state": "OH",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Savion, a Shell-owned energy developer, presented plans to the Harrison County, Ohio commissioners on Nov 18, 2026 for 'Energy Pastures', an ~8,400-acre campus spanning three townships that would combine solar, natural gas generation, energy storage and a data center (Your Ohio News / Harrison News-Herald, Nov 22, 2026). The first phase is described as a data center with a 640 MW behind-the-meter gas generation component; that is generating capacity, not a disclosed IT load, so capacity_mw is null. The proposal is pending state approval and no tenant, timeline or commissioners' decision has been reported. It is separate from the computing and energy campus floated for the former Consol Coal property off Ohio 9 in the same county. The townships were not named in the coverage found, so coordinates are the Cadiz (county seat) geocode — approximate.",
+      "website": null,
+      "sources": [
+        "https://www.yourohionews.com/harrison-county/energy-combined-data-company-sets-sites-on-harrison-county/1100022"
+      ]
+    },
+    {
       "id": "curated/news/russell-county-va-oasis-digital-moss-3-478",
       "name": "Oasis Digital Properties data center complex — former Moss No. 3 mine site, Gravel Lick Road near Cleveland (Russell County)",
       "operator": "Oasis Digital Properties",
@@ -4220,10 +4263,12 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "low",
-      "summary": "The University of Michigan's planned ~$1.25B AI research computing center in Ypsilanti Township, developed in partnership with Los Alamos National Laboratory to support U-M researchers and students. Facing sustained community opposition: in June 2026 Rep. Debbie Dingell pressed U-M and LANL leadership to respond directly to residents; township officials and residents objected at an August 2026 meeting and a Sept 2026 town hall; and at a second U-M-hosted town hall on Oct 1, 2026 (Ann Arbor Marriott Ypsilanti) residents again said the township does not want the project, citing lack of transparency from the Board of Regents, environmental-justice concerns about the site choice and fears that the LANL link could make the area a target. U-M selected a 144-acre undeveloped parcel on Textile Road as its preferred site in August 2026 and has since completed the purchase; the township has floated a water moratorium that could block it. In October 2026 the Ypsilanti Township Board and the United Tribes of Michigan passed resolutions urging U-M to hold off construction pending detailed archaeological assessments, after the State Historic Preservation Office warned that the Huron River area is 'highly archaeologically sensitive' and that burials are possible (an adjacent property has a recorded cemetery). U-M said on Oct 30 that it is engaging a federally registered archaeologist to consult with SHPO and is contacting Tribal Nations, that earlier non-archaeological surveys found no artifacts, and that construction has not started (Michigan Public, Nov 9, 2026). Capacity undisclosed. Coordinates are the 'Textile Road, Ypsilanti Township' geocode (approximate).",
+      "summary": "The University of Michigan's planned ~$1.25B AI research computing center in Ypsilanti Township, developed in partnership with Los Alamos National Laboratory to support U-M researchers and students. Facing sustained community opposition: in June 2026 Rep. Debbie Dingell pressed U-M and LANL leadership to respond directly to residents; township officials and residents objected at an August 2026 meeting and a Sept 2026 town hall; and at a second U-M-hosted town hall on Oct 1, 2026 (Ann Arbor Marriott Ypsilanti) residents again said the township does not want the project, citing lack of transparency from the Board of Regents, environmental-justice concerns about the site choice and fears that the LANL link could make the area a target. U-M selected a 144-acre undeveloped parcel on Textile Road as its preferred site in August 2026 and has since completed the purchase; the township has floated a water moratorium that could block it. In October 2026 the Ypsilanti Township Board and the United Tribes of Michigan passed resolutions urging U-M to hold off construction pending detailed archaeological assessments, after the State Historic Preservation Office warned that the Huron River area is 'highly archaeologically sensitive' and that burials are possible (an adjacent property has a recorded cemetery). U-M said on Oct 30 that it is engaging a federally registered archaeologist to consult with SHPO and is contacting Tribal Nations, that earlier non-archaeological surveys found no artifacts, and that construction has not started (Michigan Public, Nov 9, 2026). On Nov 19, 2026 the U-M Board of Regents approved the research computing center 7–1; township attorney Doug Winters said the township is authorized to pursue 'all legal means' to stop it and intends to sue, though no filing date is set and it plans to wait until construction begins. Hours after the vote about 350 residents, officials and outside experts gathered at Eastern Michigan University to oppose the project, criticising its intended use for Los Alamos nuclear-weapons research (opponents say LANL would use ~90% of the capacity and U-M ~10%) and its water and power demands. U-M has said it plans to break ground in late 2027 (Michigan Public, Nov 19; Michigan Daily, Nov 23). Capacity undisclosed. Coordinates are the 'Textile Road, Ypsilanti Township' geocode (approximate).",
       "website": null,
       "sources": [
         "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SYTZtMWMxYjUtZHk1Y1pwZGx5WW9zS25yTG9nU3VqeHlLNVNrQVJiNDZIRWlhLVBjbG14bXprSWFIU0NRQjRQREg5Q0p3RENFTDdmX0tmMS1hd3pBOVFUdjRLeU82cjVaaHRyajFFU29LQXpRYUJwTU1tcGw?oc=5",
+        "https://www.michiganpublic.org/education/2026-11-19/u-m-regents-approve-research-computation-center-in-ypsilanti-township-which-says-it-will-sue",
+        "https://www.michigandaily.com/news/administration/ypsilanti-township-residents-and-experts-criticize-planned-data-center-after-regents-vote/",
         "https://www.michigandaily.com/news/administration/for-you-this-is-just-a-game-ypsilanti-township-residents-push-back-against-planned-data-center-at-umich-town-hall/",
         "https://www.wxyz.com/news/data-centers/residents-and-officials-push-back-on-1-25b-university-of-michigan-data-center-plan",
         "https://www.clickondetroit.com/news/local/2026/10/02/ypsilanti-township-residents-push-back-on-university-of-michigan-data-center-project/"
@@ -4706,9 +4751,12 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "AVAIO Digital Partners' proposed ~$6B data center in Wrightsville, AR (Pulaski County, southeast of Little Rock). The developer's first public community meeting in July 2026 drew sustained anger from residents over water, power and siting.",
+      "summary": "AVAIO Digital Partners' proposed ~$6B data center in Wrightsville, AR (Pulaski County, southeast of Little Rock). The developer's first public community meeting in July 2026 drew sustained anger from residents over water, power and siting. The Pulaski County Quorum Court voted down a one-year moratorium (and an amendment exempting AVAIO's Phase I) in July 2026, then passed Ordinance 26-OR-19 setting requirements for 'high-intensity digital infrastructure' in unincorporated areas; County Judge Barry Hyde vetoed it in September citing legal risk and the Quorum Court overrode the veto 10–4 on Oct 27, 2026. Three days later AVAIO's project entity, ADP Little Rock Data Hub LLC, sued the county, Hyde and Justice of the Peace Julie Blackwood in federal court, arguing the ordinance is unconstitutional, imposes controls that did not exist when it began work and intrudes on the Public Service Commission's authority, and sought a preliminary injunction; the county argues the ordinance does not apply to ADP. On Nov 17 U.S. District Judge Lee Rudofsky denied incoming County Judge Wendell Griffen's motion to intervene but allowed an amicus brief. Nov 20–21 headlines (THV11, Arkansas Democrat-Gazette) report that a hearing focused on a proposed agreement between the county and AVAIO to end the suit and that the judge rejected the proposed deal — details not confirmed here, and the injunction request and the case remain unresolved as of Nov 23, 2026.",
       "website": null,
       "sources": [
+        "https://katv.com/news/judge-blocks-wendell-griffen-from-joining-avaio-data-center-ordinance-suit",
+        "https://www.kark.com/news/arkansas-courts/data-center-firm-sues-pulaski-county-3-days-after-new-regulations-passed-in-quorum-court/",
+        "https://arkansasadvocate.com/2026/10/28/map-data-center-rules-enacted-in-arkansas-most-populous-county-after-judges-veto-overridden/",
         "https://arktimes.com/arkansas-blog/2026/07/14/avaio-finally-faced-the-wrightsville-community-over-its-6-billion-data-center-pizza-couldnt-quell-the-anger"
       ]
     },
@@ -5004,8 +5052,8 @@
     },
     {
       "id": "curated/news/tucker-county-wv-201",
-      "name": "Proposed data center development — Tucker County",
-      "operator": null,
+      "name": "Fundamental Data 'Ridgeline' data center and gas-fired power plant — between Thomas and Davis (Tucker County)",
+      "operator": "Fundamental Data",
       "lat": 39.12873,
       "lng": -79.46476,
       "city": "Davis",
@@ -5016,9 +5064,10 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A data center development proposed on land in Tucker County, West Virginia (near Davis/Thomas), where advocates are pressing to learn who owns the land assembled for the project. Early-stage and locally contested. Coordinates approximate.",
+      "summary": "A data center development proposed on land in Tucker County, West Virginia (near Davis/Thomas), where advocates are pressing to learn who owns the land assembled for the project. The project is Fundamental Data's 'Ridgeline' facility, an off-grid data center with its own power plant on a reclaimed coal-mining site: plans are for an initial 291 acres that, according to local reports, could eventually expand to as much as 10,000 acres and reach into neighbouring Grant County; company representative Casey Chapman has declined to speculate on its ultimate size. The West Virginia DEP approved the project's air-quality permit — opponents including Tucker United say without a comprehensive public-health assessment, and the permit is in litigation — and a state law exempts certified microgrid districts and high-impact data centers from county and municipal zoning, leaving local governments no say. NPR reported on Oct 31, 2026 that the site threatens the dark skies and scenery around Blackwater Falls State Park (which is pursuing dark-sky certification), Spruce Knob and the Monongahela National Forest; a Northern Virginia Astronomy Club analysis cited in the piece estimated the initial footprint could raise sky glow near Blackwater by 528%, while the company promises 'well-designed' lighting. No capacity, tenant or construction start has been confirmed. Locally contested. Coordinates approximate.",
       "website": null,
       "sources": [
+        "https://www.wamc.org/2026-10-31/plans-for-a-data-center-threaten-scenic-wilderness-and-dark-skies-in-west-virginia",
         "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVEpzTVdYdEpqalhQX1V4YXA0bzVodnZKTk13dDRXbXNJWkYtVHZncUdwRmlCNHBVUTNwdXk4ZmcwbWRsZlk4VlpjWWU1SzNPM3I2VmtlNE5WaWZ5X0J1eXdVTmRHdzZDNXZFNmhUQkNPd201dTY3NmNsd3dyczEzWEFNZWRNWnhYSGVPNTB5YVdGUElMUDFCM213b0dza0h0N2N4OS01TkxaUzRKYW9jVENRd2VGZ3BrUlZOc3d1YTNqTlBJV0pWX21BVTl6N1VVSGJiVnZ3?oc=5"
       ]
     },
@@ -6534,14 +6583,15 @@
       "city": "Mandan",
       "state": "ND",
       "status": "planned",
-      "capacity_mw": null,
+      "capacity_mw": 300,
       "operator_type": "unknown",
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "Stark Power Ltd's proposed first data center, on land about five miles north of downtown Mandan, ND — north of I-94 between Highway 1806 and Old Red Trail. The developer signed land purchase deals in mid-2026 and held its first public open house on Aug 21, 2026; Morton County has said it has no jurisdiction over the site. Public comment has centered on noise, water use, setbacks and the site's proximity to Red Trail Elementary and Mandan Middle and High Schools, each under a mile away. Mandan's Planning and Zoning Commission recommended a data-center ordinance with amendments on Aug 25, 2026. The developer describes the project as early-stage; no capacity, operator or tenant has been disclosed. Coordinates approximate (Mandan city center).",
+      "summary": "Stark Power Ltd's proposed first data center, on land about five miles north of downtown Mandan, ND — north of I-94 between Highway 1806 and Old Red Trail. The developer signed land purchase deals in mid-2026 and held its first public open house on Aug 21, 2026; Morton County has said it has no jurisdiction over the site. Public comment has centered on noise, water use, setbacks and the site's proximity to Red Trail Elementary and Mandan Middle and High Schools, each under a mile away. Mandan's Planning and Zoning Commission recommended a data-center ordinance with amendments on Aug 25, 2026. The developer describes the project as early-stage and no tenant has been disclosed. Stark Power now describes it as a 300 MW, ~$3.4B data center on a 700-acre property (capacity_mw is that reported project size) and has not filed a zoning application. After a petition with 700+ signatures, Mandan will hold a special election on Dec 15, 2026 (7 a.m.–7 p.m.) on a measure to prohibit data centers of 25 MW or more within city limits and the city's extraterritorial zoning area; Stark Power's Michael Whalen said a ban would leave 'no path forward' for the project, while rejecting it would not guarantee the project advances. The company projects $526M in public revenue over 20 years and has offered a community benefit agreement with $10M for a community-controlled fund at full capacity; the Bismarck Mandan Chamber EDC board opposes the ban (North Dakota Monitor, Nov 20, 2026). Coordinates approximate (Mandan city center).",
       "website": null,
       "sources": [
+        "https://kfgo.com/2026/11/21/data-center-developer-responds-to-questions-as-mandan-voters-consider-ban/",
         "https://www.kfyrtv.com/2026/08/21/proposed-data-center-near-mandan-draws-concern-over-school-proximity/",
         "https://northdakotamonitor.com/2026/08/21/residents-voice-concerns-over-mandan-data-center-during-town-hall/",
         "https://www.inforum.com/news/north-dakota/data-center-developer-signs-mandan-land-purchase-deals-county-says-it-has-no-jurisdiction",
@@ -8067,7 +8117,7 @@
     },
     {
       "id": "curated/news/lea-county-nm-google-335",
-      "name": "Google data center (exploratory) — Lea County",
+      "name": "Google 'Project Rancho' data center — west of Hobbs (Lea County)",
       "operator": "Google",
       "lat": 32.7027,
       "lng": -103.13553,
@@ -8076,12 +8126,14 @@
       "status": "planned",
       "capacity_mw": null,
       "operator_type": "hyperscaler",
-      "purpose": "speculative",
+      "purpose": "purpose_built",
       "workload": "ai",
-      "confidence": "low",
-      "summary": "On Sept 14, 2026 Google announced it is 'exploring' a potential data center in Lea County, in the southeast corner of New Mexico on the Texas border, and launched a project website. It would be Google's first self-built facility in the state. Lea County officials say the land under consideration is county-owned and under an option-to-purchase agreement with Excelsior Hobbs Power LLC, which is partnering with Google. Exact site and facility specifications have not been disclosed, and Google describes many details as still outstanding — very early stage. Coordinates approximate (Hobbs, the county's largest city and the named power partner's locale).",
+      "confidence": "medium",
+      "summary": "On Sept 14, 2026 Google announced it is 'exploring' a potential data center in Lea County, in the southeast corner of New Mexico on the Texas border, and launched a project website. It would be Google's first self-built facility in the state. Lea County officials say the land under consideration is county-owned and under an option-to-purchase agreement with Excelsior Hobbs Power LLC, which is partnering with Google. Exact site and facility specifications have not been disclosed, and Google describes many details as still outstanding. On Nov 19, 2026 the Lea County Commission voted 4–1 (Commissioner Pat Sims opposed) to approve a $130 billion industrial revenue bond for the project, now called 'Project Rancho', west of Hobbs — a lease-and-payment-in-lieu-of-taxes structure rather than county borrowing — and rejected a proposed six-month moratorium on data center development. As presented, the development covers nearly 1,900 acres with two ~900,000 sq ft buildings, closed-loop cooling and an associated solar facility; construction is expected to begin in 2027 and operations in 2029, with 1,000+ construction jobs at peak and 100+ permanent jobs. Two commissioners conceded the process seemed rushed, and critics noted that the lease, community benefits agreement and other commitments were still being negotiated when the ordinance came up; some Lovington residents oppose it (Albuquerque Journal, KOB, KRQE, Searchlight New Mexico, Nov 19–20). No capacity has been disclosed, and the bond approval is not a final construction commitment. Coordinates approximate (Hobbs; the site is west of the city).",
       "website": null,
       "sources": [
+        "https://www.abqjournal.com/news/lea-county-approves-130-billion-google-data-center-deal/3166583",
+        "https://www.krqe.com/news/new-mexico/lea-county-commissioners-approve-130-billion-in-bonds-for-new-google-data-center/",
         "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/lea-county-new-mexico/",
         "https://sourcenm.com/2026/09/15/google-announces-it-is-exploring-a-potential-data-center-in-rural-new-mexico-county/",
         "https://www.datacenterdynamics.com/en/news/google-considers-data-center-development-in-new-mexico/"
@@ -9779,7 +9831,7 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "FOX 5 San Diego / KUSI reported on Oct 16–17, 2026 that plans for the Navy's ~70-acre NAVWAR Old Town Campus (4301 Pacific Highway at Naval Base Point Loma, beside I-5 and I-8 in Old Town San Diego) may shift from the long-planned mixed-use and housing redevelopment toward an AI data center. The Navy has been in exclusive negotiations with Manchester Financial Group and Edgemoor Infrastructure & Real Estate (selected as potential master developer in January 2026) to replace NAVWAR's World War II-era aircraft-factory headquarters and redevelop the rest of the site, with a draft EIS examining five alternatives. Voice of San Diego, KPBS (Oct 16, 2026) and DCD (Oct 19) subsequently reported that Manchester Financial Group is seeking investment for a potential 400 MW data center on the ~70-acre site under the Navy's 99-year-lease structure (Manchester/Edgemoor were selected in 2024 to replace the command's headquarters in exchange for development rights). Because the land is federal the project would need no city permits and no congressional appropriation, so opposition has come from elected officials rather than regulators: Rep. Scott Peters said he opposes the concept (the site suits housing and neighborhood amenities; a data center belongs somewhere remote and industrial), and CBS 8 reported on Oct 22, 2026 that San Diego city leaders also oppose the 400 MW proposal. capacity_mw is the reported 400 MW target, not a filed figure. Highly speculative — no filed plan or tenant; coordinates are the Old Town Campus address.",
+      "summary": "FOX 5 San Diego / KUSI reported on Oct 16–17, 2026 that plans for the Navy's ~70-acre NAVWAR Old Town Campus (4301 Pacific Highway at Naval Base Point Loma, beside I-5 and I-8 in Old Town San Diego) may shift from the long-planned mixed-use and housing redevelopment toward an AI data center. The Navy has been in exclusive negotiations with Manchester Financial Group and Edgemoor Infrastructure & Real Estate (selected as potential master developer in January 2026) to replace NAVWAR's World War II-era aircraft-factory headquarters and redevelop the rest of the site, with a draft EIS examining five alternatives. Voice of San Diego, KPBS (Oct 16, 2026) and DCD (Oct 19) subsequently reported that Manchester Financial Group is seeking investment for a potential 400 MW data center on the ~70-acre site under the Navy's 99-year-lease structure (Manchester/Edgemoor were selected in 2024 to replace the command's headquarters in exchange for development rights). Because the land is federal the project would need no city permits and no congressional appropriation, so opposition has come from elected officials rather than regulators: Rep. Scott Peters said he opposes the concept (the site suits housing and neighborhood amenities; a data center belongs somewhere remote and industrial), and CBS 8 reported on Oct 22, 2026 that San Diego city leaders also oppose the 400 MW proposal. On Oct 30, 2026 Reps. Sara Jacobs, Scott Peters, Mike Levin and Juan Vargas announced legislation to halt a commercial data center at the site unless local governments approve it; KPBS reported on Nov 20 that Congress could give San Diego more say over the proposal, though the bill's path is uncertain. The San Diego City Council has separately passed a unanimous data center moratorium (which does not bind the federal site), and the developer's CEO says a data center is one of several options still under consideration. capacity_mw is the reported 400 MW target, not a filed figure. Highly speculative — no filed plan or tenant; coordinates are the Old Town Campus address.",
       "website": null,
       "sources": [
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGF3UmdScE9IWG16aGppTTRkOFZBTlJXVlAyY3lPbWhjVnc4N0U2TENlclcydmVlRlJ0RHdiMWxfREx4aVd5ZFhDU1lCSHc4c3dPV2ZhMFJFZndBLXpicWhaSS1FTktmNjVib2FVNEZfaXNPYkF0UnpvNS05UGhzMGFOXzYyS1VSVDEzMDhGeVhhczhjRVRYbzBB0gGfAUFVX3lxTE8wdXNUTW9qRWVCZDdxemgzWk12UmFIMUJpWFhUMEhwbjMxZlQwOVgtVHNqQ0RCNV9fb09mTzVSNXRpZjJxZW1BNDBPN1Rsek9ydVltM1h0Nzdkd2JrV1FoVzgwbkVnc19SalVoNm9senVCVVJzLV96MDdmM2EyUGJtQlRRYzhiVkphOVNZOERKcVVZbndfcWVJMHVaTzlKQQ?oc=5",

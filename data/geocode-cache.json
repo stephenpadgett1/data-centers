@@ -529,6 +529,10 @@
     "lat": 37.75228,
     "lng": -84.7611
   },
+  "cadiz, harrison county, oh": {
+    "lat": 40.27285,
+    "lng": -80.99676
+  },
   "calvert, al": {
     "lat": 31.15654,
     "lng": -88.02031
@@ -738,6 +742,7 @@
     "lng": -72.64557
   },
   "cromwell, middlesex county, ct": null,
+  "crystal lake elementary school, stuart, fl": null,
   "custer avenue, fayetteville, cumberland county, nc": {
     "lat": 35.10069,
     "lng": -78.83068
@@ -1258,6 +1263,10 @@
   "jourdanton, tx": {
     "lat": 28.91803,
     "lng": -98.54641
+  },
+  "kanner highway, martin county, fl": {
+    "lat": 27.10354,
+    "lng": -80.26706
   },
   "kaufman county, tx": {
     "lat": 32.60164,
