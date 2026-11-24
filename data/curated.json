@@ -1758,13 +1758,14 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A cluster of data center campus proposals in Archbald, Pennsylvania (Lackawanna County) — reported as the most of any municipality in the state, with more than 10 million sq ft of proposed buildings in limbo. One project was removed from the state's fast-track permitting program in 2026. On March 27, 2026 the borough council voted 5–0 at a special meeting, before 200+ residents, to deny Archbald I LLC's conditional-use application for an 18-building campus next to a borough park; the developer then sued to overturn the denial, alleging due-process violations and predetermined opposition. A separate proposal, the Wildcat Ridge Data Center, had its final council hearing on Sept 10, 2026 (council declined to recuse members), with a written decision due within 45 days. WVIA reported on Oct 21, 2026 that the council voted unanimously to deny zoning for a hyperscale campus proposed by Cornell Realty Management after nine hearings between January and September — understood to be the Wildcat Ridge decision, though the snippet did not name the project; residents say six data center proposals remain in the borough. A Nov 9, 2026 Scranton Times-Tribune headline says public hearings are planned for two data center projects in Midvalley towns; the towns and dates could not be confirmed in this run. Organized opposition (Stop Archbald Data Centers). Early-stage; this row stands for the borough's proposals collectively, and the TriBoro/Olyphant project is a separate entry.",
+      "summary": "A cluster of data center campus proposals in Archbald, Pennsylvania (Lackawanna County) — reported as the most of any municipality in the state, with more than 10 million sq ft of proposed buildings in limbo. One project was removed from the state's fast-track permitting program in 2026. On March 27, 2026 the borough council voted 5–0 at a special meeting, before 200+ residents, to deny Archbald I LLC's conditional-use application for an 18-building campus next to a borough park; the developer then sued to overturn the denial, alleging due-process violations and predetermined opposition. A separate proposal, the Wildcat Ridge Data Center, had its final council hearing on Sept 10, 2026 (council declined to recuse members), with a written decision due within 45 days. WVIA reported on Oct 21, 2026 that the council voted unanimously to deny zoning for a hyperscale campus proposed by Cornell Realty Management after nine hearings between January and September — understood to be the Wildcat Ridge decision, though the snippet did not name the project; residents say six data center proposals remain in the borough. A Nov 9, 2026 Scranton Times-Tribune headline says public hearings are planned for two data center projects in Midvalley towns; the towns and dates could not be confirmed in this run. The Oct 21 denial is now confirmed as Wildcat Ridge: council voted 7–0 (written decision Oct 22) against Cornell Realty Management's conditional-use request for a 14-building, ~5.6–5.7M sq ft campus on ~574–578 acres, finding the applicant had not shown the use would not injure neighboring properties, handle traffic safely or safeguard public health. Cornell's law firm sent litigation-hold notices in late October, and on Nov 19, 2026 Cornell appealed in Lackawanna County Court, asking the court to reverse the denial and approve the application, alleging bias, conflicts of interest and council members' failure to recuse (WVIA, Nov 20; Scranton Times-Tribune, Nov 23); the borough had not yet responded in court. Organized opposition (Stop Archbald Data Centers). Early-stage; this row stands for the borough's proposals collectively, and the TriBoro/Olyphant project is a separate entry.",
       "website": null,
       "sources": [
         "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZmNxNEQ4VTRidDFFSEtaMHhNdUZwWkVBX2lGd0Q2ZUNhX0puREJCclphR0t2SVR0VkJVYjV0VDFoaHdLRHp3T1lHNHBOTXg1Y1ZJWUwwTTM4NDV4cjZBUjBNbWNfeTZPczdDaU9XS01uMTBXVk5lMHlxaktSWWRlUUNjREtmOU9SU1lESzV0RmprN0VoTmhraWFwNDlLWGx3NDlfYndqUWRNakpRQm9YTV9yNmlfaWR4?oc=5",
         "https://www.wvia.org/news/local/2026-03-27/archbald-denies-18-building-data-center-campus-during-special-friday-afternoon-meeting",
         "https://www.wvia.org/news/local/2026-09-10/archbald-borough-council-decides-against-recusal-listens-to-final-testimony-on-wildcat-ridge-data-center",
-        "https://www.desmog.com/2026/03/31/archbald-pennsylvania-residents-vote-no-data-center-provident-realty-advisors/"
+        "https://www.desmog.com/2026/03/31/archbald-pennsylvania-residents-vote-no-data-center-provident-realty-advisors/",
+        "https://www.wvia.org/news/local/2026-11-20/data-center-developer-appeals-archbald-borough-councils-decision-to-deny-zoning-for-the-wildcat-ridge-data-center"
       ]
     },
     {
@@ -10906,6 +10907,73 @@
       "sources": [
         "https://www.cfpublic.org/politics/2026-11-16/development-south-of-the-villages-includes-option-for-a-data-center",
         "https://www.villages-news.com/2026/09/04/byron-donalds-defends-data-centers-and-one-may-be-headed-to-sumter-county/"
+      ]
+    },
+    {
+      "id": "curated/news/jacumba-hot-springs-ca-project-eco-487",
+      "name": "'Project ECO' data center proposal — north of I-8, Jacumba Hot Springs (San Diego County)",
+      "operator": null,
+      "lat": 32.61756,
+      "lng": -116.18974,
+      "city": "Jacumba Hot Springs",
+      "state": "CA",
+      "status": "planned",
+      "capacity_mw": 500,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Preliminary plans for a data center north of Interstate 8 near Jacumba Hot Springs, in the backcountry of eastern San Diego County, surfaced through county records that the Jacumba Community Sponsor Group obtained under the California Public Records Act; the plan dominated the group's Nov 9, 2026 meeting (KPBS, Nov 10). ABC 10News reported on Nov 19, 2026 that the records describe 'Project ECO' as a load of up to 500 MW on 177 acres, less than a mile from the nearest homes; the sponsor group's vice president is leading opposition, in a community that recently fought two county-approved solar and battery-storage projects. No developer or end user has been named and no formal application, hearing date or developer response had been reported as of Nov 24, 2026. capacity_mw is the load figure in the county records, not confirmed IT load. Coordinates are the Jacumba Hot Springs geocode, not the parcel (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.10news.com/news/local-news/east-county-news/massive-data-center-proposed-near-jacumba-hot-springs-alarms-residents",
+        "https://www.kpbs.org/news/quality-of-life/2026/11/10/a-data-center-proposal-could-be-brewing-in-jacumba-hot-springs"
+      ]
+    },
+    {
+      "id": "curated/news/fridley-mn-bae-site-488",
+      "name": "Proposed $4.8B data center campus — former BAE Systems site, Fridley (Anoka County)",
+      "operator": null,
+      "lat": 45.04552,
+      "lng": -93.27485,
+      "city": "Fridley",
+      "state": "MN",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Headline-level entry: on Nov 23–24, 2026 the Minneapolis/St. Paul Business Journal and Bring Me The News reported that a Blackstone-backed developer / investment company wants to build a $4.8 billion data center campus at the former BAE Systems site in Fridley, a northern Minneapolis suburb. The site is understood to be the former naval ordnance / BAE plant off East River Road, part of which was redeveloped as the Northern Stacks industrial park. The developer's name, capacity, acreage and approval timeline could not be confirmed in this run — three searches found no readable copy of either article — so operator and capacity are left blank. Coordinates are the East River Road, Fridley geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0RiRDB1YUY3Y1gwUm1PSG0wNmlyMmtUbTZiWlF4SjlUMExmdUFzZnZGWWxrZ0FTbWJTakJoQk5kWXJHV252S1ZiZUZDdlp1XzlHcnZjOG8yeWgtUXI5OC1aU0FrdVF3TUUzV3lPeFJUdkZzdlZoVlV2UkZTVzNVcm01aVFVck9YM1RGaVJfQ2I5djZsLUFKdFBJN0x6UjVyVXo2YTVGeUxhMU4zQ2Q5S2xXVGQ?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSzFjY2VVRlh1cE5yZlR3OUQtMzVqb3dYN1FjbmdDVkpOVXVaSmZYazhFbXh5Um5kRExTU1Z0SC03MlpjRjRpYmhlSkZjT3J4LUt3VFFpVUkzMTFURzZ2Q3Y2UUJ2a0FNYXV5eWdOMUZRNTVLQ0x0ZThIVU8teVVjdU9QeTVYcDhhZlc2RVZFTHhqbURldlAxU29UdnloZGphbXFFMUpIWmVmY3ZmMVE?oc=5"
+      ]
+    },
+    {
+      "id": "curated/news/harwood-nd-applied-digital-polaris-forge-2-489",
+      "name": "Applied Digital 'Polaris Forge 2' AI campus — Harwood (Cass County)",
+      "operator": "Applied Digital",
+      "lat": 46.97941,
+      "lng": -96.88064,
+      "city": "Harwood",
+      "state": "ND",
+      "status": "operational",
+      "capacity_mw": 200,
+      "area_sqft": null,
+      "operator_type": "colocation",
+      "purpose": "purpose_built",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "Applied Digital's Polaris Forge 2 AI Factory campus near Harwood, north of Fargo in Cass County, North Dakota. In October 2025 the company signed a ~15-year, ~$5B lease with an unnamed U.S. investment-grade hyperscaler for 200 MW of critical IT load, phased across two buildings due to reach the full 200 MW in 2027; the tenant holds a right of first refusal on up to 800 MW of expansion, and the campus is reported at ~280 MW of grid power. On Nov 24, 2026 Applied Digital announced that the initial 25 MW is ready for service for the hyperscaler and that base-build commissioning of the first 75 MW is complete — so the campus is partly operational, with the rest under construction. capacity_mw is the leased critical IT load, not what is energized today. A separate 150 MW, 18-year, ~$5.4B lease the company announced on Nov 23, 2026 was not tied to a named campus in the coverage found and is not counted here. Coordinates are the Harwood geocode, not the parcel (approximate).",
+      "website": "https://ir.applieddigital.com/",
+      "sources": [
+        "https://www.globenewswire.com/news-release/2026/11/24/3409209/0/en/applied-digital-achieves-initial-25-mw-ready-for-service-in-harwood-north-dakota-for-hyperscaler-completes-base-build-commissioning-of-first-75-mw.html",
+        "https://www.sec.gov/Archives/edgar/data/1144879/000114487925000076/ad-harwood_prxfinal102225.htm",
+        "https://www.datacenterdynamics.com/en/news/applied-digital-signs-54bn-18-year-lease-with-unnamed-hyperscaler/"
       ]
     }
   ]

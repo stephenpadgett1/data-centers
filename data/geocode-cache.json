@@ -850,6 +850,10 @@
     "lat": 39.7838,
     "lng": -104.72599
   },
+  "east river road, fridley, mn": {
+    "lat": 45.04552,
+    "lng": -93.27485
+  },
   "eastern iowa airport, cedar rapids, ia": {
     "lat": 41.8853,
     "lng": -91.71472
@@ -994,6 +998,10 @@
     "lat": 42.15734,
     "lng": -89.10098
   },
+  "fridley, anoka county, mn": {
+    "lat": 45.08383,
+    "lng": -93.25904
+  },
   "fulton, mo": {
     "lat": 38.84671,
     "lng": -91.94796
@@ -1094,6 +1102,10 @@
   "harmony, fillmore county, mn": {
     "lat": 43.55519,
     "lng": -92.01018
+  },
+  "harwood, cass county, nd": {
+    "lat": 46.97941,
+    "lng": -96.88064
   },
   "haskell, tx": {
     "lat": 33.15422,
@@ -1239,6 +1251,10 @@
   "jacinto city, harris county, tx": {
     "lat": 29.76734,
     "lng": -95.23367
+  },
+  "jacumba hot springs, san diego county, ca": {
+    "lat": 32.61756,
+    "lng": -116.18974
   },
   "jay, franklin county, me": {
     "lat": 44.48097,
