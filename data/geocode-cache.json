@@ -443,6 +443,10 @@
     "lat": 40.82451,
     "lng": -80.36284
   },
+  "big spring, howard county, tx": {
+    "lat": 32.2504,
+    "lng": -101.47874
+  },
   "birmingham, al": {
     "lat": 33.52068,
     "lng": -86.80243
@@ -939,6 +943,10 @@
     "lat": 33.98397,
     "lng": -101.33446
   },
+  "fm 818, howard county, tx": {
+    "lat": 32.11546,
+    "lng": -101.57944
+  },
   "forbes field, topeka, ks": {
     "lat": 38.96169,
     "lng": -95.68116
@@ -1403,6 +1411,10 @@
     "lng": -94.41908
   },
   "lima road, claude, tx": null,
+  "lime city road, rossford, oh": {
+    "lat": 41.55685,
+    "lng": -83.56752
+  },
   "limerick, pa": {
     "lat": 40.23093,
     "lng": -75.52212
@@ -1993,6 +2005,10 @@
     "lat": 31.7185,
     "lng": -97.11917
   },
+  "rossford, wood county, oh": {
+    "lat": 41.60977,
+    "lng": -83.56438
+  },
   "round top road, cheyenne, wy": null,
   "roundtop rd, cheyenne, wy": {
     "lat": 41.16541,
@@ -2410,6 +2426,10 @@
   "watts township, perry county, pa": {
     "lat": 40.4579,
     "lng": -76.99147
+  },
+  "welcome sargent road, coweta county, ga": {
+    "lat": 33.4243,
+    "lng": -84.88146
   },
   "west central ohio industrial center, wapakoneta, oh": null,
   "west columbia, mason county, wv": {
