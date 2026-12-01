@@ -160,22 +160,23 @@
     },
     {
       "id": "curated/news/johnson-creek-wi-radiusdc-edge-475",
-      "name": "RadiusDC proposed edge data center — Johnson Creek (Jefferson County)",
+      "name": "RadiusDC proposed edge data center — River Drive & County Road Y, Johnson Creek (Jefferson County)",
       "operator": "RadiusDC",
-      "lat": 43.07592,
-      "lng": -88.77484,
+      "lat": 43.09423,
+      "lng": -88.75885,
       "city": "Johnson Creek",
       "state": "WI",
       "status": "planned",
       "capacity_mw": null,
-      "area_sqft": null,
+      "area_sqft": 100000,
       "operator_type": "colocation",
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "The Village of Johnson Creek, Wisconsin (Jefferson County, between Madison and Milwaukee) is considering an edge data center proposed by RadiusDC, with a public open house set for Nov 18, 2026, according to a Watertown Daily Times headline of Nov 16, 2026. The article text could not be read and two searches found no other coverage, so the site, size, capacity and approval path are all unconfirmed. RadiusDC is a metro-edge colocation operator launched in 2022 by IPI Partners (now part of Blue Owl), with sites in Denver, Phoenix, Plainfield (Indiana), Nashville and a proposed Raleigh facility (separate entry). Headline-level entry; coordinates are the Johnson Creek village geocode (approximate).",
+      "summary": "The Village of Johnson Creek, Wisconsin (Jefferson County, between Madison and Milwaukee) is considering an edge data center proposed by RadiusDC, with a public open house set for Nov 18, 2026, according to a Watertown Daily Times headline of Nov 16, 2026. The article text could not be read and two searches found no other coverage, so the details were unconfirmed at the time. Update (WISN, Nov 24, 2026): the proposal is a one-story, ~100,000 sq ft edge data center on an industrially zoned site near River Drive and County Road Y; RadiusDC says it would bring construction and full-time jobs and about $500,000 a year in property taxes. The Village Board postponed its vote — President John Swisher proposed tabling so staff could examine possible public-health impacts and look at similarly sized data centers elsewhere, after residents raised water, noise and environmental concerns; one trustee argued against the delay and said he now supports the project. The board is expected to take it up again on Jan 11, 2027. Capacity not reported. RadiusDC is a metro-edge colocation operator launched in 2022 by IPI Partners (now part of Blue Owl), with sites in Denver, Phoenix, Plainfield (Indiana), Nashville and a proposed Raleigh facility (separate entry). Coordinates are the 'River Drive, Johnson Creek' geocode (approximate).",
       "website": null,
       "sources": [
+        "https://www.wisn.com/article/johnson-creek-board-delays-vote-on-proposed-data-center/74514403",
         "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOUx4VG5KYndpMzJPS2F1TUpWeWY1MUZCNUhfeG1QNFVnVVFReWotamxjYzFuZjQxeGNDUGRVNFZOOWw5SnZXQ3dPTWNRdFdCVjE1X0l2QnNUY0oySjdhZjFZNEdqV2hsbFJHakxRYzE1NlBKZDR0QVpJc29JVVY1ZEdnajVUUUxYWDI2N1llWGxNemRtVWVUYTVHOHVqZ3QyRU5YMG9LQlZTX1FLZmVzcVJTV2N6Z29Lem94bEZrQ1NOb1dxZzc1OEFEdVd2RG0xbXV2TUY3VlFFTk1LblpUYmhFZkNINGEyQlg1SVZxZmNBcGl0T3JITlNKOFZQQmIwSmV1aQ?oc=5"
       ]
     },
@@ -447,7 +448,7 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "A proposed 'Inference Point' — a small AI-inference computing installation inside an existing building at a Prime Storage self-storage property on Wade Hampton Boulevard in Greenville County, South Carolina. The filing describes a ~$100M development drawing about 5 MW; 'Inference Point' is a trademark of Edge Inference, LLC of Saratoga Springs, New York, where storage owner Prime Group Holdings is based (Prime Group announced a nationwide edge data center and battery storage programme at its existing sites in April 2026). The county Planning Commission approved it in October 2026 and County Council second reading had been expected on Nov 17, 2026 (WYFF, Nov 12); instead all 12 council members voted that night to send the rezoning (C-2 Commercial to S-1 Services, applicant Edge Inference LLC) back to the Planning and Development Committee, with no timeline for its return, so the project is on hold (FOX Carolina, WSPA, Nov 18). The matter returned to the Planning and Development Committee's agenda on Monday Nov 30, 2026 (5:30 p.m., County Square), where residents planned to present their own proposed data center rules — limits on water and power use, noise and vibration standards and siting restrictions (FOX Carolina, Nov 30); the outcome was not yet reported in this run. The developers describe it as an inference facility rather than a data center. The same concept has been pitched in Swansea, Massachusetts (separate entry) and reportedly in James City County, Virginia. Which Prime Storage location on Wade Hampton Boulevard is involved was not confirmed, so coordinates are the road geocode (approximate).",
+      "summary": "A proposed 'Inference Point' — a small AI-inference computing installation inside an existing building at a Prime Storage self-storage property on Wade Hampton Boulevard in Greenville County, South Carolina. The filing describes a ~$100M development drawing about 5 MW; 'Inference Point' is a trademark of Edge Inference, LLC of Saratoga Springs, New York, where storage owner Prime Group Holdings is based (Prime Group announced a nationwide edge data center and battery storage programme at its existing sites in April 2026). The county Planning Commission approved it in October 2026 and County Council second reading had been expected on Nov 17, 2026 (WYFF, Nov 12); instead all 12 council members voted that night to send the rezoning (C-2 Commercial to S-1 Services, applicant Edge Inference LLC) back to the Planning and Development Committee, with no timeline for its return, so the project is on hold (FOX Carolina, WSPA, Nov 18). The matter returned to the Planning and Development Committee's agenda on Monday Nov 30, 2026 (5:30 p.m., County Square), where residents planned to present their own proposed data center rules — limits on water and power use, noise and vibration standards and siting restrictions (FOX Carolina, Nov 30); the outcome was not yet reported in this run. The developers describe it as an inference facility rather than a data center. The same concept has been pitched in Swansea, Massachusetts (separate entry), Surfside Beach, South Carolina (separate entry) and reportedly in James City County, Virginia. Which Prime Storage location on Wade Hampton Boulevard is involved was not confirmed, so coordinates are the road geocode (approximate).",
       "website": null,
       "sources": [
         "https://www.wyff4.com/article/data-center-greenville-county/74406339",
@@ -3735,11 +3736,11 @@
     },
     {
       "id": "curated/news/fulton-mo-crusoe-144",
-      "name": "Crusoe AI data center — Callaway County (Fulton)",
+      "name": "Crusoe AI data center campus — County Road 240 near Kingdom City (Callaway County)",
       "operator": "Crusoe",
-      "lat": 38.84671,
-      "lng": -91.94796,
-      "city": "Fulton",
+      "lat": 38.97115,
+      "lng": -92.01037,
+      "city": "Kingdom City",
       "state": "MO",
       "status": "planned",
       "capacity_mw": null,
@@ -3747,9 +3748,13 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "low",
-      "summary": "Denver-based AI infrastructure company Crusoe has proposed an ~800,000 sq ft data center in North Callaway County near Fulton, MO, drawing power from Callaway Electric Cooperative and using a closed-loop cooling system. Discussed at a June 2026 community meeting and a July 2026 county open house focused on water and power questions; the exact site has not been publicly disclosed. Early-stage; coordinates approximate (Fulton city center).",
+      "summary": "Denver-based AI infrastructure company Crusoe has proposed an ~800,000 sq ft data center in North Callaway County near Fulton, MO, drawing power from Callaway Electric Cooperative and using a closed-loop cooling system. Discussed at a June 2026 community meeting and a July 2026 county open house focused on water and power questions; the exact site had not then been publicly disclosed. Update (Dec 1, 2026): at a July 14, 2026 meeting Crusoe described a ~200-acre, ~$4.5B hyperscale campus on County Road 240 in northern Callaway County, near Kingdom City, acquired through a private land transaction, with construction starting anywhere from fall 2026 to summer 2028 (ABC 17, News Tribune); KOMU describes it as a two-building campus. The county has no planning and zoning outside incorporated areas. Commissioners are considering an order approving a Chapter 100 industrial development plan and cost-benefit analysis, while a separate development agreement with Crusoe is still being negotiated; the outcome of that vote was not confirmed in this run. Citizen group Preserve Callaway County, whose September survey found 85% of 405 respondents opposed to hyperscale data centers in the county, held a meeting at Callaway Electric Cooperative in Fulton on Nov 30, 2026 seeking safeguards and accountability measures (KOMU). Capacity not disclosed. Coordinates are the 'County Road 240, Callaway County' geocode (approximate — parcel not confirmed).",
       "website": null,
       "sources": [
+        "https://www.komu.com/news/callaway/this-is-a-quiet-county-callaway-county-group-advocates-against-proposed-data-center/article_f1bfa60d-b4e8-4fcd-9049-2db4faf19dd5.html",
+        "https://www.komu.com/news/callaway/callaway-county-commission-to-vote-on-tax-incentives-for-proposed-data-center/article_b8c5de53-1d00-4fef-bcc5-38062faec114.html",
+        "https://abc17news.com/news/top-stories/2026/07/14/ai-infrastructure-company-unveils-plans-for-callaway-county-data-center/",
+        "https://www.newstribune.com/news/2026/jul/15/data-center-developer-callaway-officials-address/",
         "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMldVSGxmd0F0aklvNm02WjJob2NvS0ZFUllNOWJSMGxidmJ2Ni16TTBBNmVSZWdidV9nSnZhVmV3RXhFVUI5dWJJTlBGMG1JZGREX3dySUo0eHZ5aGYyVnExeHI3SGFXYUZHNk5XQVFOWnh6Nlg5QktTTms0d2dKU0xBaVl4YkR3VElrNF9NWVJqa0Zkdi0xaE1IRQ?oc=5",
         "https://www.newstribune.com/news/2026/jun/16/fulton-residents-weigh-pros-cons-of-proposed-data/"
       ]
@@ -7637,7 +7642,7 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "low",
-      "summary": "Alpha Compute Corp., a small publicly listed AI-infrastructure company, announced on Aug 11, 2026 a binding term sheet to buy ~1,800 acres of Marcellus mineral, surface and pore-space rights in northern Pennsylvania for $55M and develop a greenfield, behind-the-meter data center campus fueled by on-site gas (twelve wells from two pads), with an initial 200 MW and potential expansion to 1 GW plus optional grid interconnection via nearby 115 kV lines. On Sept 10, 2026 it reported $47M of seller financing toward the purchase. The company has not named the county; Marcellus Drilling News' analysis points to Tioga County, so the pin is the Tioga County centroid (approximate). Conditional on diligence, permits, financing and definitive agreements.",
+      "summary": "Alpha Compute Corp., a small publicly listed AI-infrastructure company, announced on Aug 11, 2026 a binding term sheet to buy ~1,800 acres of Marcellus mineral, surface and pore-space rights in northern Pennsylvania for $55M and develop a greenfield, behind-the-meter data center campus fueled by on-site gas (twelve wells from two pads), with an initial 200 MW and potential expansion to 1 GW plus optional grid interconnection via nearby 115 kV lines. On Sept 10, 2026 it reported $47M of seller financing toward the purchase. The company has not named the county; Marcellus Drilling News' analysis points to Tioga County, so the pin is the Tioga County centroid (approximate). Conditional on diligence, permits, financing and definitive agreements. Alpha Compute's separate, smaller 'Alpha Energy 02 Campus' in Elk County (a $5.5M shallow-gas asset purchase closed Nov 19, 2026) and its Rasselas Road proposal in Jones Township are a different site with their own entry.",
       "website": null,
       "sources": [
         "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQR3NaX1JKLUFDMlQ2TmxKazd0UFhjb216czJuTWJIVGU1RVdxaVl6TUhkblk5c0p5X29XREtoUVB5TTRPLUdmcm1saUhOS3BZQlMwZXZBcUpoZG9pYlU3SlpCZDJQTl8xdlk5Z2N1VHdnVndleDE1YUpTZTBCV19GVUQyUnJhS3JPaER1eWRMc1hXMVRPT2pkSWpYWUd2aHZEMDNrWUZ5ZjEyWTF3ZmhOWE1VcmNTTjZIN1VLUm9OTjllaXo2VTdtbi1xWjJuUTNYa1pWeWQ1RG51SU5pdThTQjVfN25vVGdYRW9IZHFLakR0VVhRQi1EdTRsd3NjbVRoQ1ZhbGRBQXBDT03SAZACQVVfeXFMTzVranZxN1diNktRVVR5UjZReDNQWFJpaFBZNlRwQUpiWlc4ZXRYRjlZYnBOVFFiMzg2bjBrc2VVOFZGUzJMdDN",
@@ -9720,9 +9725,11 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "The 'Nixon Technology Campus': developer 3G Investments applied on Sept 28, 2026 to rezone about 383 acres near Four H Club Road and Mike Padgett Highway (GA-56) in south Augusta, Richmond County, Georgia, with a special exception, for a seven-building data center campus (WRDW, Oct 14; WJBF, Nov 10). The developer's filing projects ~$3B of value at build-out, ~$38.8M a year in local tax revenue and about 40 full-time jobs (developer figures, not verified). Augusta Planning has accepted both applications — acceptance is not approval. The Augusta Press reported on Nov 16, 2026 that the Planning Commission will take up the rezoning and the special exception at a special called meeting on Monday Nov 23, 2026 at 2 p.m. in the Municipal Building's Commission Chambers (WJBF had given 3 p.m.): 3G Investments LLC, for the landowner Nixon Trusts, is asking to rezone roughly 388 acres from Agricultural, General Business (B-2) and Heavy Industrial to the city's new Data Center (D-C) district, on land across Doug Barnard Parkway from Augusta Regional Airport. The case was first set for October and postponed at the applicants' request, then postponed again to December, and the special meeting brings it forward. Neighbour reaction is mixed: concerns about noise, notification and power/water bills, while the manager of the nearby Castle Pines Mobile Home Park, where the developers held a meeting, hopes for tax benefits. Capacity and tenant are undisclosed. It is distinct from the QTS campus under construction at 2883 Gordon Highway in west Augusta (separate entry) and from the existing ~106,000 sq ft data center building marketed for lease at 3464 Mike Padgett Highway (~82 acres plus ~156 acres of expansion land). Augusta paused new data center applications while drafting a data center ordinance (final draft released Sept 9, 2026, adoption expected Nov–Dec 2026), so this proposal would be reviewed under the new rules. On Nov 23, 2026 the Augusta-Richmond County Planning Commission voted 6–4 to recommend denying the rezoning (petition Z-26-18; the special exception is SE-26-22), against a staff recommendation of approval; a motion for a 60-day delay died for lack of a second. Discussion centred on electricity costs, economic benefit and long-term neighbourhood impact, and there is still no confirmed end user. The recommendation is advisory: the Augusta Commission is scheduled to make the final decision on Tuesday Dec 1, 2026 (WRDW, WJBF, Nov 23–24). The parcels are 1538 and 1550 Four H Club Road and 3806 Mike Padgett Highway; the city's legal team says the October ordinance (noise limits, recirculating cooling, 500-ft residential setback) applies. Status stays 'planned' until the commission votes. Coordinates are the '4-H Club Road, Augusta' geocode (approximate).",
+      "summary": "The 'Nixon Technology Campus': developer 3G Investments applied on Sept 28, 2026 to rezone about 383 acres near Four H Club Road and Mike Padgett Highway (GA-56) in south Augusta, Richmond County, Georgia, with a special exception, for a seven-building data center campus (WRDW, Oct 14; WJBF, Nov 10). The developer's filing projects ~$3B of value at build-out, ~$38.8M a year in local tax revenue and about 40 full-time jobs (developer figures, not verified). Augusta Planning has accepted both applications — acceptance is not approval. The Augusta Press reported on Nov 16, 2026 that the Planning Commission will take up the rezoning and the special exception at a special called meeting on Monday Nov 23, 2026 at 2 p.m. in the Municipal Building's Commission Chambers (WJBF had given 3 p.m.): 3G Investments LLC, for the landowner Nixon Trusts, is asking to rezone roughly 388 acres from Agricultural, General Business (B-2) and Heavy Industrial to the city's new Data Center (D-C) district, on land across Doug Barnard Parkway from Augusta Regional Airport. The case was first set for October and postponed at the applicants' request, then postponed again to December, and the special meeting brings it forward. Neighbour reaction is mixed: concerns about noise, notification and power/water bills, while the manager of the nearby Castle Pines Mobile Home Park, where the developers held a meeting, hopes for tax benefits. Capacity and tenant are undisclosed. It is distinct from the QTS campus under construction at 2883 Gordon Highway in west Augusta (separate entry) and from the existing ~106,000 sq ft data center building marketed for lease at 3464 Mike Padgett Highway (~82 acres plus ~156 acres of expansion land). Augusta paused new data center applications while drafting a data center ordinance (final draft released Sept 9, 2026, adoption expected Nov–Dec 2026), so this proposal would be reviewed under the new rules. On Nov 23, 2026 the Augusta-Richmond County Planning Commission voted 6–4 to recommend denying the rezoning (petition Z-26-18; the special exception is SE-26-22), against a staff recommendation of approval; a motion for a 60-day delay died for lack of a second. Discussion centred on electricity costs, economic benefit and long-term neighbourhood impact, and there is still no confirmed end user. The recommendation is advisory: the Augusta Commission is scheduled to make the final decision on Tuesday Dec 1, 2026 (WRDW, WJBF, Nov 23–24). The parcels are 1538 and 1550 Four H Club Road and 3806 Mike Padgett Highway; the city's legal team says the October ordinance (noise limits, recirculating cooling, 500-ft residential setback) applies. Ahead of the vote, mayor-elect Steven Kendrick sent commissioners a Nov 29 letter asking them to delay, saying a delay could offer a path to approval if the city secures protections on infrastructure costs, utility bills, site cleanup, environmental oversight and community benefits (WRDW, Augusta Press). The developer argues the special exception is unnecessary because it seeks direct rezoning to the Data Center district created by Ordinance 8016, which the League of Women Voters disputes; the hearing did not establish water use or whether the city system could serve the campus, and noise, water and power studies come only with a site development application (WRDW, Nov 30). The Augusta Press reported the Planning Commission count as 6–3 rather than 6–4. The commission meeting was set for 2 p.m. on Dec 1, 2026; its outcome had not been reported when this run checked on Dec 1. Status stays 'planned' until the commission's vote is confirmed. Coordinates are the '4-H Club Road, Augusta' geocode (approximate).",
       "website": null,
       "sources": [
+        "https://www.wrdw.com/2026/11/30/augusta-commissioners-face-data-center-zoning-vote-neighbors-raise-concerns-tuesday/",
+        "https://www.wrdw.com/2026/11/29/augusta-mayor-elect-asks-commission-delay-vote-proposed-technology-campus/",
         "https://www.wrdw.com/2026/11/23/planning-commission-hear-data-center-proposal-south-augusta-today/",
         "https://www.wjbf.com/news/augusta-planning-commission-recommends-denial-of-proposed-data-center-rezoning/",
         "https://theaugustapress.com/augusta-planning-commission-to-review-rezoning-requests-for-data-center-project-near-airport-in-special-called-meeting/",
@@ -11057,6 +11064,99 @@
         "https://www.wsbtv.com/news/local/residents-sue-county-government-developer-over-17b-data-center-construction/FJP7PCHLCNCYBGQ6HGGQJWABSE/",
         "https://www.fox5atlanta.com/news/coweta-county-approves-massive-project-sail-data-center",
         "https://thecitizen.com/?p=251488"
+      ]
+    },
+    {
+      "id": "curated/news/union-oh-panattoni-project-flyer-493",
+      "name": "Panattoni 'Project Flyer' data center campus — North Montgomery County Line Road, Union (Montgomery County)",
+      "operator": "Panattoni",
+      "lat": 39.92197,
+      "lng": -84.25944,
+      "city": "Union",
+      "state": "OH",
+      "status": "planned",
+      "capacity_mw": 300,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "'Project Flyer' is a data center campus proposed by developer Panattoni in the City of Union, north-west of Dayton, Ohio: about 201 acres, four buildings and roughly 300 MW of capacity if approved (WKEF/Dayton 24/7 Now, WDTN, Dayton Daily News, Nov 24–Dec 1, 2026). The developer says the land is already zoned for data centers, so no rezoning is needed. The city projects about $12M a year in revenue over 15 years, roughly $831 a year in utility credits per eligible residential account and about $16.5M for widening North Montgomery County Line Road. Residents object to the loss of farmland and rural character, the tax abatements and the way the plan surfaced — they say a Nov 9 council question about whether the city had been approached drew a 'no', with materials appearing about two weeks later. On Nov 23 a resident delivered 327 signatures for a charter amendment banning data center construction in Union (141 valid signatures needed for a special-election ballot); the city and developer held a drop-in open house on Nov 30 and residents planned to address council afterwards. No end user has been named and no approval vote had been reported as of Dec 1, 2026. capacity_mw is the reported campus figure, not confirmed IT load. Coordinates are the 'North Montgomery County Line Road, Union' geocode (approximate — parcel not confirmed).",
+      "website": null,
+      "sources": [
+        "https://dayton247now.com/news/local/residents-to-address-city-of-union-leadership-proposed-project-flyer-data-center",
+        "https://www.wdtn.com/news/miami-valley-data-centers/proposed-union-data-center-sparks-concern-among-neighbors/",
+        "https://www.daytondailynews.com/local/union-projects-12-million-a-year-from-planned-data-center/article_95d9be27-8ec7-572c-9c9f-ad96acc7c535.html"
+      ]
+    },
+    {
+      "id": "curated/news/jones-township-pa-alpha-compute-rasselas-road-494",
+      "name": "Alpha Compute proposed data center — Rasselas Road near Wilcox, Jones Township (Elk County)",
+      "operator": "Alpha Compute",
+      "lat": 41.60328,
+      "lng": -78.63094,
+      "city": "Wilcox",
+      "state": "PA",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 50000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "Alpha Compute Corporation is proposing two 25,000 sq ft data center buildings along Rasselas Road, north-east of Wilcox in Jones Township, Elk County, Pennsylvania (WJAC, Nov 23, 2026). Elk County commissioners said they take residents' concerns seriously but have no final say — land-use authority rests with the township supervisors, whose next meeting is Dec 8, 2026 at 6 p.m.; the county has offered to connect township officials with state and federal agencies. Separately, Alpha Compute reported closing on Nov 19, 2026 a $5.5M purchase (announced Sept 22) of its 'Alpha Energy 02 Campus' assets in Elk County — about 321 acres, 87 shallow gas wells and related infrastructure — saying the gas reserves correspond to an estimated 200 MW of generation dedicated to a data center planned for Q1 2028, with no customer commitments yet. That the Rasselas Road proposal is the Alpha Energy 02 Campus is likely but was not stated in the coverage found. This is a different site from the company's $55M Marcellus land-and-gas deal (separate entry, pinned in Tioga County). capacity_mw left null: the 200 MW is a generation estimate, not a filed IT load. area_sqft is the two proposed buildings. Coordinates are the 'Rasselas Road, Jones Township' geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://wjactv.com/news/local/elk-county-commissioners-address-residents-concerns-over-proposed-jones-twp-data-center",
+        "https://www.panabee.com/news/alpha-compute-completes-5-5-million-pennsylvania-campus-deal-with-200-mw-plan"
+      ]
+    },
+    {
+      "id": "curated/news/amherst-ny-empire-ai-gamma-ub-north-campus-495",
+      "name": "Empire AI 'Gamma' supercomputing center — University at Buffalo North Campus, Amherst (Erie County)",
+      "operator": "Empire AI consortium / University at Buffalo",
+      "lat": 43.00075,
+      "lng": -78.78871,
+      "city": "Amherst",
+      "state": "NY",
+      "status": "under_construction",
+      "capacity_mw": 5,
+      "area_sqft": 46000,
+      "operator_type": "education",
+      "purpose": "purpose_built",
+      "workload": "ai",
+      "confidence": "high",
+      "summary": "The permanent home of Empire AI, New York's ~$500M public-private academic AI computing consortium, on the University at Buffalo's North Campus in Amherst. Governor Hochul and university officials broke ground on Nov 19, 2026; the 46,000 sq ft facility will house the consortium's third phase, 'Empire AI Gamma', and is expected to be operational in late summer 2028. Gilbane is construction manager, with a $74.5M construction budget and an initial load of up to 5 MW (Construction Dive, Nov 24, 2026 — the only source for the MW figure); the project is exempt from New York's statewide data center moratorium. Waste heat will be captured to heat North Campus buildings and a dry-cooler system rejects heat to outside air. Small by megacampus standards but a firm, publicly funded build. Coordinates are the University at Buffalo geocode (approximate — building site not pinned).",
+      "website": "https://www.buffalo.edu/research/research-at-ub/empire-ai.html",
+      "sources": [
+        "https://www.constructiondive.com/news/gilbane-empire-ai-new-york-data-center/875651/",
+        "https://www.governor.ny.gov/news/governor-hochul-breaks-ground-permanent-empire-ai-supercomputing-center-marking-major",
+        "https://www.buffalo.edu/news/releases/2026/11/empire-ai-groundbreaking.html",
+        "https://www.wamc.org/2026-11-19/ground-broken-for-empire-ai-site-on-ubs-north-campus"
+      ]
+    },
+    {
+      "id": "curated/news/surfside-beach-sc-prime-storage-inference-point-496",
+      "name": "Proposed AI 'inference point' — Prime Storage property, Highway 17 Business, Surfside Beach (Horry County)",
+      "operator": "Prime Storage Surfside Beach, LLC (Prime Group Holdings)",
+      "lat": 33.606,
+      "lng": -78.97309,
+      "city": "Surfside Beach",
+      "state": "SC",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "A small AI 'inference point' that storage owner Prime Storage plans to add at its 2.3-acre self-storage property along Highway 17 Business in Surfside Beach, South Carolina; the storage business would keep operating. The site sits partly in the town and partly in unincorporated Horry County, and Town Council passed first reading of an annexation of the unincorporated portion in autumn 2026, then pulled the second reading after public outcry. Mayor Robert Krouse says the facility is not a data center — far smaller, far less power, no water for cooling — that it is separate from the annexation vote, and that he is seeking assurances on noise, water and the owner paying for any extra energy (WMBF, Nov 11, 2026). Two council members oppose it ('it's still a data center') and residents fear the zoning could later permit a full data center with diesel generators. The town published an FAQ on Nov 14 and set a special called meeting for Dec 1, 2026 (3–5 p.m.) with the owner and zoning director; its outcome was not yet reported in this run. No power figure has been published. The same Prime Storage 'Inference Point' concept is pending in Greenville County, SC (~5 MW, separate entry) and Swansea, MA (separate entry). Coordinates are the Surfside Beach town geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.wmbfnews.com/2026/11/11/surfside-beach-mayor-says-proposed-ai-inference-point-is-not-data-center/",
+        "https://wpde.com/news/local/annexation-plan-for-prime-storage-land-paused-surfside-beach-sets-dec-1-meeting",
+        "https://wpde.com/news/local/surfside-beach-residents-question-annexation-plan-tied-to-data-center-or-storage-site-prime-storage-edge-data-center-inference-point-krouse",
+        "https://www.wmbfnews.com/2026/11/14/faq-document-released-surfside-beach-after-annexation-community-concerns/"
       ]
     }
   ]

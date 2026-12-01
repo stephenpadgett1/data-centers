@@ -732,6 +732,10 @@
     "lat": 40.24723,
     "lng": -77.11974
   },
+  "county road 240, callaway county, mo": {
+    "lat": 38.97115,
+    "lng": -92.01037
+  },
   "county road 400 north, kokomo, in": {
     "lat": 40.41932,
     "lng": -86.09228
@@ -1163,6 +1167,7 @@
     "lat": 40.23195,
     "lng": -76.82768
   },
+  "highway 17 business, surfside beach, horry county, sc": null,
   "hillsboro, tx": {
     "lat": 32.01085,
     "lng": -97.13037
@@ -1311,6 +1316,10 @@
   "kewanee, henry county, il": {
     "lat": 41.24559,
     "lng": -89.92483
+  },
+  "kingdom city, callaway county, mo": {
+    "lat": 38.94272,
+    "lng": -91.94172
   },
   "kings highway, stafford county, va": {
     "lat": 38.30546,
@@ -1720,6 +1729,10 @@
     "lat": 39.11314,
     "lng": -94.30934
   },
+  "north montgomery county line road, union, montgomery county, oh": {
+    "lat": 39.92197,
+    "lng": -84.25944
+  },
   "north port, fl": {
     "lat": 27.04422,
     "lng": -82.23593
@@ -1943,6 +1956,10 @@
     "lat": 31.17199,
     "lng": -92.55264
   },
+  "rasselas road, jones township, elk county, pa": {
+    "lat": 41.60328,
+    "lng": -78.63094
+  },
   "raton, nm": {
     "lat": 36.89792,
     "lng": -104.43548
@@ -1970,6 +1987,10 @@
   "rio hondo, cameron county, tx": {
     "lat": 26.23535,
     "lng": -97.58193
+  },
+  "river drive, johnson creek, wi": {
+    "lat": 43.09423,
+    "lng": -88.75885
   },
   "riverbank, ca": {
     "lat": 37.73604,
@@ -2210,6 +2231,10 @@
     "lng": -78.36228
   },
   "sunflower army ammunition plant, de soto, ks": null,
+  "surfside beach, horry county, sc": {
+    "lat": 33.606,
+    "lng": -78.97309
+  },
   "sutton, worcester county, ma": {
     "lat": 42.14993,
     "lng": -71.76297
@@ -2331,6 +2356,15 @@
   "union township, huntingdon county, pa": {
     "lat": 40.38356,
     "lng": -77.97363
+  },
+  "union, montgomery county, oh": {
+    "lat": 39.89783,
+    "lng": -84.30633
+  },
+  "university at buffalo north campus, amherst, ny": null,
+  "university at buffalo, amherst, erie county, ny": {
+    "lat": 43.00075,
+    "lng": -78.78871
   },
   "upper burrell township, westmoreland county, pa": {
     "lat": 40.54704,
@@ -2480,6 +2514,10 @@
   "wheatland, wy": {
     "lat": 42.05442,
     "lng": -104.95273
+  },
+  "wilcox, elk county, pa": {
+    "lat": 41.57562,
+    "lng": -78.68836
   },
   "wildwood commerce park, carroll county, va": null,
   "wildwood commerce park, grayson county, va": null,
