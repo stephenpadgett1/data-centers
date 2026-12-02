@@ -126,6 +126,10 @@
     "lng": -111.96773
   },
   "3500 west county road 0 north, frankfort, in": null,
+  "3700 commerce center boulevard, bethlehem, pa": {
+    "lat": 40.60794,
+    "lng": -75.31815
+  },
   "3721 stonecroft boulevard, chantilly, va": {
     "lat": 38.91361,
     "lng": -77.4571
@@ -525,6 +529,7 @@
     "lat": 25.90243,
     "lng": -97.49817
   },
+  "bryant ranch, midland county, tx": null,
   "burgettstown, pa": {
     "lat": 40.38201,
     "lng": -80.39284
@@ -1593,6 +1598,10 @@
     "lat": 32.37357,
     "lng": -82.07952
   },
+  "midland, midland county, tx": {
+    "lat": 31.99737,
+    "lng": -102.07795
+  },
   "midland, pa": {
     "lat": 40.63257,
     "lng": -80.44645
@@ -1664,6 +1673,10 @@
   "munster, in": {
     "lat": 41.56448,
     "lng": -87.51254
+  },
+  "nampa, canyon county, id": {
+    "lat": 43.57804,
+    "lng": -116.56169
   },
   "nashville zoo, nashville, tn": {
     "lat": 36.08812,
