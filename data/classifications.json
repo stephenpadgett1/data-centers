@@ -5749,5 +5749,23 @@
     "summary": "Node tagged 251 Bly Road, Independence, MO, about 280 m east of the 201 North Bly Road node — a second point on Nebius's AI data center campus at the former Eastgate Commerce Center, under construction since May 2026. Attributed by address; the OSM 'operational' status is premature. Also tracked as curated/news/independence-mo-nebius-57.",
     "source": "claude",
     "classified_on": "2026-11-20"
+  },
+  "osm/way/564958172": {
+    "operator_type": "enterprise",
+    "purpose": "purpose_built",
+    "workload": "general",
+    "confidence": "high",
+    "summary": "Discover Financial Services' 'Buckeye' data center at 7205 East New Albany–Condit Road in the New Albany International Business Park, Ohio (~100,000 sq ft footprint) — a corporate own-use facility for the card network's payment-processing systems. The OSM way carries name, operator and full address tags, so no search was needed. Discover was acquired by Capital One in 2025, so the site is now part of Capital One's estate.",
+    "source": "claude",
+    "classified_on": "2026-12-03"
+  },
+  "osm/node/14448112782": {
+    "operator_type": "hyperscaler",
+    "purpose": "purpose_built",
+    "workload": "mixed",
+    "confidence": "medium",
+    "summary": "Unnamed data center under construction, tagged 25218 Woodnook Drive, Chantilly VA 20152 (38.9207,-77.4805, Loudoun County). It sits ~100 m from the OSM way 'Amazon IAD-327' (25145 Woodnook Drive, operator Amazon Web Services, under construction, 65 MW) and ~250 m east of the two buildings already attributed to AWS's Lone Cedar Lane campus, so it is taken to be another AWS building on the same street. Identified by address and proximity; no name or operator tag.",
+    "source": "claude",
+    "classified_on": "2026-12-03"
   }
 }

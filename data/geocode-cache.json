@@ -554,6 +554,10 @@
     "lat": 40.79855,
     "lng": -81.37495
   },
+  "carbon hill road, coal city, grundy county, il": {
+    "lat": 41.25823,
+    "lng": -88.30381
+  },
   "carrollton, ky": {
     "lat": 38.6809,
     "lng": -85.1794
@@ -959,6 +963,11 @@
   "forbes field, topeka, ks": {
     "lat": 38.96169,
     "lng": -95.68116
+  },
+  "forest avenue extension, jackson, hinds county, ms": null,
+  "forest avenue, jackson, hinds county, ms": {
+    "lat": 32.36753,
+    "lng": -90.17545
   },
   "forest hill, tx": {
     "lat": 32.67208,
@@ -1638,6 +1647,10 @@
     "lat": 33.30447,
     "lng": -83.6841
   },
+  "monticello, wright county, mn": {
+    "lat": 45.30539,
+    "lng": -93.794
+  },
   "morley, mi": {
     "lat": 43.49086,
     "lng": -85.44393
@@ -1984,6 +1997,10 @@
   "red oak, tx": {
     "lat": 32.51439,
     "lng": -96.80666
+  },
+  "reed road, coal city, grundy county, il": {
+    "lat": 41.25822,
+    "lng": -88.31636
   },
   "rellis campus, bryan, tx": {
     "lat": 30.63415,
