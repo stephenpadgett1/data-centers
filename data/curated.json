@@ -151,9 +151,10 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "The 'Fayette Technology Campus' is a data center campus — the developers call it a technology campus — planned by Big Watt Digital on a 1,085-acre site in unincorporated Fayette County, Tennessee, near I-269 and State Highway 193 close to Piperton, east of Memphis (WREG, Nov 18, 2026). According to the developer's website, as reported by WREG, the campus would employ 100 to 200 permanent skilled workers, support up to 20,000 jobs over a phased buildout, and avoid municipal water by relying on on-site wells and private storage tanks; those are the developer's claims. No capacity, tenant, filing or approval has been reported. Separately, residents turned out in October 2026 over a Piperton Planning Commission future-land-use-map vote covering roughly 1,000 acres near I-269 and Macon Road, where the city said no AI data center proposal had been confirmed and no rezoning was approved (ABC24); whether that is the same land is unconfirmed. Big Watt Digital is also the developer, with PowerHouse, of the Taylor, Texas 'Project Mustang' campus (separate entry). Coordinates are the Piperton geocode (approximate).",
+      "summary": "The 'Fayette Technology Campus' is a data center campus — the developers call it a technology campus — planned by Big Watt Digital on a 1,085-acre site in unincorporated Fayette County, Tennessee, near I-269 and State Highway 193 close to Piperton, east of Memphis (WREG, Nov 18, 2026). According to the developer's website, as reported by WREG, the campus would employ 100 to 200 permanent skilled workers, support up to 20,000 jobs over a phased buildout, and avoid municipal water by relying on on-site wells and private storage tanks; those are the developer's claims. No capacity, tenant, filing or approval has been reported. Separately, residents turned out in October 2026 over a Piperton Planning Commission future-land-use-map vote covering roughly 1,000 acres near I-269 and Macon Road, where the city said no AI data center proposal had been confirmed and no rezoning was approved (ABC24); whether that is the same land is unconfirmed. Big Watt Digital is also the developer, with PowerHouse, of the Taylor, Texas 'Project Mustang' campus (separate entry). In early December 2026 residents of Piperton and western Fayette County met at Piperton Baptist Church to organise against the campus, citing water, farmland, noise, traffic and health; the site lies outside Piperton's city limits but inside its urban growth area, the mayor declined to comment, and the city has said it will adopt regulations before considering any data center. The developer now also says the campus would run on dedicated on-site power (WREG, FOX13 Memphis, Dec 3–4). Coordinates are the Piperton geocode (approximate).",
       "website": null,
       "sources": [
+        "https://wreg.com/news/mid-south/fayette-county-residents-learn-more-about-proposed-data-center/",
         "https://wreg.com/news/local/data-center-campus-planned-at-1000-acre-site-in-fayette-county/",
         "https://www.localmemphis.com/article/news/local/piperton-land-use-vote-raises-concerns-about-possible-ai-data-center-in-fayette-county/522-9eeb13cd-e0d3-48e8-b6e6-c9a0899450dc"
       ]
@@ -639,9 +640,10 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "West Virginia has approved state certification for a data center proposed by Texas-based LM Core Energy Services on the former Hobet surface-mine property near Danville in Boone County (the Hobet tract also extends into Lincoln County). WV News (Nov 10, 2026) puts the project at $9.65B; WV MetroNews (Nov 9), citing the Charleston Gazette-Mail, reported that the certification was approved without a public comment period, and former state Sen. Ron Stollings has raised questions about the project and about how little data center tax revenue stays with host counties under the state's 2025 microgrid/data center law, which also pre-empts local regulation. No capacity, acreage, tenant or timeline was found in this run, and the $9.65B figure rests on the WV News headline alone. Coordinates are the Danville, Boone County geocode (approximate; the Hobet site lies to the west).",
+      "summary": "West Virginia has approved state certification for a data center proposed by Texas-based LM Core Energy Services on the former Hobet surface-mine property near Danville in Boone County (the Hobet tract also extends into Lincoln County). WV News (Nov 10, 2026) puts the project at $9.65B; WV MetroNews (Nov 9), citing the Charleston Gazette-Mail, reported that the certification was approved without a public comment period, and former state Sen. Ron Stollings has raised questions about the project and about how little data center tax revenue stays with host counties under the state's 2025 microgrid/data center law, which also pre-empts local regulation. No capacity, acreage, tenant or timeline was found in this run, and the $9.65B figure rests on the WV News headline alone. WCHS reported on Dec 4, 2026 that residents packed the Danville Community Center to question the project — referred to as 'Project Country Roads' — over property values, flooding, health and wildlife, accused officials of withholding information, and objected to House Bill 2014 for stripping local control over data centers; the Hobet land had earlier been floated by the state as a nuclear campus site before that plan was dropped. Coordinates are the Danville, Boone County geocode (approximate; the Hobet site lies to the west).",
       "website": null,
       "sources": [
+        "https://wchstv.com/news/local/boone-residents-question-property-flooding-and-health-impacts-of-proposed-data-center",
         "https://wvmetronews.com/2026/11/09/former-state-lawmaker-hoping-for-economic-development-beyond-data-centers-in-boone-county/",
         "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRFBQTGJzcl9hdDF2VVY2LUtMWlhRLTh5NlJQZk1pMFhpMHd3LVFvSXd1amtmM1hYc0h2RF9UeEszamdtMVV6bDZ3R2hWd0xQb3AxTG5RYlFHUUxBeXVGb2FJSkxDMC1EV2hwTmt4TkZ3Qk5pOE4wYWRSaTZvWXZJMnhqYXkzTVBpRUZMOG0yN2R6ZXhQYjhUTWRvNVZmSm9BcEhkWEpObWZ3cWNqbjFZcWFBVm9VYV9JMDZJYXVVSWdleHZhck9NSndjZTNyTkFnYm04RHpVNGk2X0pC?oc=5"
       ]
@@ -2306,15 +2308,16 @@
       "lng": -86.74138,
       "city": "Nashville",
       "state": "TN",
-      "status": "planned",
+      "status": "unknown",
       "capacity_mw": null,
       "operator_type": "colocation",
       "purpose": "purpose_built",
       "workload": "general",
       "confidence": "low",
-      "summary": "Southeast colocation operator DC Blox's proposed data center next to the Nashville Zoo in south Nashville, TN. Revised mid-2026 site plans show the ~24-acre first building could be joined by a larger second building and an on-site substation. Heavy community pushback continues (150,000+ petition signatures, zoo opposition); on Aug 5, 2026 Metro Council approved using eminent domain to buy the proposed site, moving to block the project outright. On Aug 12, 2026 DC Blox sued Metro in federal court, arguing the city unlawfully stopped processing its permits under the temporary data center moratorium (in effect through December 2026) after the zoning administrator had found the applications vested; it seeks an order letting the permits proceed plus damages and fees. Metro must still obtain an appraisal before any eminent-domain purchase. As of Oct 9, 2026 local coverage frames the next steps as Metro's court response, the appraisal, and the moratorium's December expiry. Early-stage and now in serious doubt; coordinates approximate.",
+      "summary": "Southeast colocation operator DC Blox's proposed data center next to the Nashville Zoo in south Nashville, TN. Revised mid-2026 site plans show the ~24-acre first building could be joined by a larger second building and an on-site substation. Heavy community pushback continues (150,000+ petition signatures, zoo opposition); on Aug 5, 2026 Metro Council approved using eminent domain to buy the proposed site, moving to block the project outright. On Aug 12, 2026 DC Blox sued Metro in federal court, arguing the city unlawfully stopped processing its permits under the temporary data center moratorium (in effect through December 2026) after the zoning administrator had found the applications vested; it seeks an order letting the permits proceed plus damages and fees. Metro must still obtain an appraisal before any eminent-domain purchase. As of Oct 9, 2026 local coverage frames the next steps as Metro's court response, the appraisal, and the moratorium's December expiry. On Dec 3, 2026 the Metro Board of Zoning Appeals ruled unanimously against DC Blox, holding that the project cannot be reviewed under the rules in place before Metro's July 2026 data center regulations; under current zoning a data center is not allowed on the site (WSMV, Dec 3). DC Blox, which paid about $23M for the property, has said it remains committed to the site; the ruling can be challenged in court, no appeal had been reported as of Dec 4, and the federal lawsuit and the eminent-domain process (reported cost to Metro of at least $37M) are still open. Status is set to 'unknown' because the project is blocked under current zoning pending any court challenge; coordinates approximate.",
       "website": null,
       "sources": [
+        "https://www.wsmv.com/2026/12/03/nashville-zoo-sees-historic-win-zoning-board-blocks-planned-data-center-nearby-unanimous-vote/",
         "https://www.datacenterdynamics.com/en/news/dc-bloxs-proposed-24-acre-data-center-near-nashville-zoo-could-be-blocked-by-moratorium/",
         "https://www.wsmv.com/2026/08/12/dc-blox-sues-metro-over-nashville-zoo-area-data-center-moratorium-heres-what-we-know/",
         "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTE5EYUpmUFdTMjlZWEYyX2RkUEFncnRmOHlUV2VlQ29TTEVJTEFWeFNuSmc1VnRaMzFqQV9xNU5nNUx6YTIyRjBaTWhuLThqdm1lV3VMVF85bVAyM3ZOUE9ZWXhSaEZUVzEyN19kYWp1RUZuU1ByYVBGSmI4NkVjSld3Q2xrdm5WVUZJb0V6OEplUm8x?oc=5",
@@ -3596,9 +3599,11 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "A proposed ~$10B, nearly-1 GW AI data center campus on a ~520-acre plot of unincorporated farmland next to Ross, in McLennan County north of Waco, Texas. Developed by Infrakey, a newly established AI data center developer that bought the land in 2025; backers say it would be the largest industrial development in McLennan County history (~$50M/year in tax revenue) but it has split nearby Ross and Lacy Lakeview. Distinct from Cipher Mining's separate McLennan County campus near Riesel. Early-stage; coordinates approximate (Ross town center).",
+      "summary": "A proposed ~$10B, nearly-1 GW AI data center campus on a ~520-acre plot of unincorporated farmland next to Ross, in McLennan County north of Waco, Texas. Developed by Infrakey, a newly established AI data center developer that bought the land in 2025; backers say it would be the largest industrial development in McLennan County history (~$50M/year in tax revenue) but it has split nearby Ross and Lacy Lakeview. Distinct from Cipher Mining's separate McLennan County campus near Riesel. Infrakey and the City of Lacy Lakeview market the site as a 520-acre, 925 MW 'data center district' (Phase I 300 MW), which depends on the city annexing the land. KCEN reported on Dec 3, 2026 that CoreWeave is the data center operator behind the proposed Lacy Lakeview facility: the company says it is in early planning, would use closed-loop cooling, would pay for its own power delivery and grid upgrades, will commission acoustic and traffic studies, wants a community benefits agreement covering Lacy Lakeview, Elm Mott and Ross, and plans a town hall in January 2027. CoreWeave's role rests on that single report and its relationship to Infrakey was not confirmed in this run, so the operator field is unchanged. Early-stage; coordinates approximate (Ross town center).",
       "website": null,
       "sources": [
+        "https://www.kcentv.com/article/news/local/data-center-coreweave-address-resident-concerns-proposed-data-center/500-1d1e5a11-7b86-448e-b8d9-20f363fb4140",
+        "https://datacenterdynamics.com/en/news/infrakey-city-of-lacy-lakeview-unveil-925mw-data-center-district-in-mclennan-county-texas/",
         "https://fortune.com/2026/06/16/ai-data-center-texas-lacy-lakeview-ross/"
       ]
     },
@@ -3801,9 +3806,10 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "A proposed ~330 MW AI data center campus — which would be California's largest by power and footprint — advanced by developer Sebastian Rucci in Imperial County, CA: a ~950,000 sq ft building with a 330 MW substation, an 862 MWh battery system, water treatment and four 500,000-gallon tanks, and a 330 MW emergency generation plant of 132 natural-gas generators. County supervisors initially cleared the project, but amid intense opposition over water and energy use imposed a moratorium pausing all pending and future data center projects in June 2026; an Imperial Valley city sued in Dec 2025 to force review, and the Imperial Irrigation District rejected the developer's plan to buy a farm and divert its irrigation water. On Sept 1, 2026 Imperial County Superior Court Judge L. Brooks Anderholt tentatively ordered the county to set aside its approvals — which had been treated as ministerial under a 2017 review — and prepare a full CEQA environmental impact report before any permits proceed. Highly contested and early-stage; coordinates approximate (Imperial County).",
+      "summary": "A proposed ~330 MW AI data center campus — which would be California's largest by power and footprint — advanced by developer Sebastian Rucci in Imperial County, CA: a ~950,000 sq ft building with a 330 MW substation, an 862 MWh battery system, water treatment and four 500,000-gallon tanks, and a 330 MW emergency generation plant of 132 natural-gas generators. County supervisors initially cleared the project, but amid intense opposition over water and energy use imposed a moratorium pausing all pending and future data center projects in June 2026; an Imperial Valley city sued in Dec 2025 to force review, and the Imperial Irrigation District rejected the developer's plan to buy a farm and divert its irrigation water. On Sept 1, 2026 Imperial County Superior Court Judge L. Brooks Anderholt tentatively ordered the county to set aside its approvals — which had been treated as ministerial under a 2017 review — and prepare a full CEQA environmental impact report before any permits proceed. In early December 2026 Rucci asked the judge to vacate parts of that ruling and order a new trial, arguing the grading approval was ministerial and should not trigger CEQA; the judge questioned whether a new trial would end the dispute and said he may rule before year's end. Rucci, who has said he will appeal if the motion fails, says the company is still pursuing the roughly $10B project and is also looking at other sites in the county; its separate suit against the county moratorium is pending, and a federal judge dismissed its claims against the city of Imperial with leave to amend (Courthouse News, Dec 3, 2026). Highly contested and early-stage; coordinates approximate (Imperial County).",
       "website": null,
       "sources": [
+        "https://www.courthousenews.com/developer-of-californias-largest-proposed-data-center-seeks-do-over/",
         "https://www.datacenterknowledge.com/data-center-construction/california-judge-orders-full-environmental-review-of-330-mw-data-center",
         "https://www.kpbs.org/news/environment/2026/09/01/judge-preparing-to-halt-massive-imperial-county-data-center-order-environmental-review",
         "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd3cxdTZ1N1dka0h1SzJVdUFaTkpVbnNtR1VCQjhzbEJ6Y0oycTFwV09wNF95M09vbjdVN0V0cXYyN20xWThmLUZuNVNqQ3d6ZVlwQnQxMGFBTFhYY3dEcl9CT3pwbUVsemlVQlNGbWFFVEZlN2t0X3E5X1JGdmIwZXh5VjRWYXRLSzJ3RUlVbDBEOTdiU0NZVjZWVXI1UmVkSkx2WVNpcEhBbUFmc2c?oc=5",
@@ -5520,9 +5526,10 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "medium",
-      "summary": "Starwood Capital plans two data centers at the 34-acre Plaza 500 site off Edsall Road in Fairfax County, just outside Alexandria city limits (site bought for $165M in 2022; first-building permit plans filed July 16, 2026). Facing opposition from adjacent Bren Mar residents over a planned substation; Fairfax County planning commission review expected September 2026. Update (Dec 3, 2026): the data centers themselves are by-right at 6295 Edsall Road, so opposition has focused on Dominion Energy's substation, which needs a '2232' public-facilities review; that Planning Commission hearing was postponed from Sept 24 at Dominion's request and held at 7:30 p.m. on Dec 2, 2026. County staff found the substation consistent with the comprehensive plan, while the Mason District Land Use Committee voted 5–2 to recommend rejecting it; Rep. Don Beyer, Mason District Supervisor Andres Jimenez, Alexandria's mayor and council and the Fairfax County Federation of Citizens Associations all oppose it, and the nearest homes are roughly 110–125 ft away. The substation is reported as sized to deliver about 176 MW to the campus — a power-delivery figure, not confirmed IT load, so capacity_mw stays null. The outcome of the Dec 2 hearing had not been reported as of Dec 3 (FOX 5 DC, FFXnow); a denial could be appealed to the Board of Supervisors.",
+      "summary": "Starwood Capital plans two data centers at the 34-acre Plaza 500 site off Edsall Road in Fairfax County, just outside Alexandria city limits (site bought for $165M in 2022; first-building permit plans filed July 16, 2026). Facing opposition from adjacent Bren Mar residents over a planned substation; Fairfax County planning commission review expected September 2026. Update (Dec 3, 2026): the data centers themselves are by-right at 6295 Edsall Road, so opposition has focused on Dominion Energy's substation, which needs a '2232' public-facilities review; that Planning Commission hearing was postponed from Sept 24 at Dominion's request and held at 7:30 p.m. on Dec 2, 2026. County staff found the substation consistent with the comprehensive plan, while the Mason District Land Use Committee voted 5–2 to recommend rejecting it; Rep. Don Beyer, Mason District Supervisor Andres Jimenez, Alexandria's mayor and council and the Fairfax County Federation of Citizens Associations all oppose it, and the nearest homes are roughly 110–125 ft away. The substation is reported as sized to deliver about 176 MW to the campus — a power-delivery figure, not confirmed IT load, so capacity_mw stays null. Outcome (WJLA, Dec 4, 2026): after a hearing that ran across two days with more than 100 speakers, most of them opposed, the Planning Commission voted unanimously to deny the substation, on a motion by Commissioner Alis Wang that it fails the county's location, character and extent standards — against the staff recommendation and Dominion's argument that state regulators had already approved the need. The applicant has 10 days to appeal to the Board of Supervisors; no appeal had been reported as of Dec 4. Status stays 'planned' because the data centers themselves remain by-right, but without the substation their power supply is unresolved.",
       "website": null,
       "sources": [
+        "https://wjla.com/news/local/fairfax-county-strikes-down-proposed-data-center-substation-alexandria-homeowners-public-hearing-virginia-homes-noise-noisy-dominion-energy-alyia-gaskins",
         "https://www.fox5dc.com/news/proposed-power-substation-data-center-fairfax-county-faces-opposition",
         "https://www.alxnow.com/2026/07/22/morning-notes-for-july-22-2026/",
         "https://northernvirginiamag.com/news/2026/07/22/developer-files-plans-for-2-data-centers-near-alexandria/",
@@ -7785,9 +7792,10 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "Aligned Data Centers' 'Project Phoenix' — a ~$10B, 2 GW hyperscale AI / high-performance-computing campus on the 660-acre former Bruce Mansfield coal plant site (2.49 GW, decommissioned 2019) in Shippingport, Beaver County, developed with site owner Frontier Group of Companies. Three data center buildings of 600,000+ sq ft each, co-located with a planned 3.6 GW natural-gas power station supplying behind-the-meter power. Groundbreaking was announced Sept 10, 2026, following a Sept 9 community event; ~3,000 construction jobs and ~640 permanent positions are projected. Distinct from the separate unnamed Midland Borough proposal a few miles west. Coordinates are the Shippingport centroid (approximate; the plant site is adjacent).",
+      "summary": "Aligned Data Centers' 'Project Phoenix' — a ~$10B, 2 GW hyperscale AI / high-performance-computing campus on the 660-acre former Bruce Mansfield coal plant site (2.49 GW, decommissioned 2019) in Shippingport, Beaver County, developed with site owner Frontier Group of Companies. Three data center buildings of 600,000+ sq ft each, co-located with a planned 3.6 GW natural-gas power station supplying behind-the-meter power. Groundbreaking was announced Sept 10, 2026, following a Sept 9 community event; ~3,000 construction jobs and ~640 permanent positions are projected. Distinct from the separate unnamed Midland Borough proposal a few miles west. In early December 2026 the Pennsylvania DEP held a public hearing on the campus's air quality plan approval: at least 20 people spoke, with the Shippingport mayor, building trades and economic-development leaders in support and residents and advocates objecting to cumulative pollution from nearby industry. The draft shows potential emissions of 49 tons of VOCs a year — one ton under the threshold for stricter major-source review — and several speakers said the Pennsylvania Bulletin notice misstated the fuel cells' capacity and asked for a corrected notice and a new 30-day comment period. No action was taken; written comments run through Dec 14, 2026 (TribLIVE, Dec 4). Coordinates are the Shippingport centroid (approximate; the plant site is adjacent).",
       "website": null,
       "sources": [
+        "https://triblive.com/local/regional/state-environmental-officials-hear-testimony-regarding-a-planned-data-center-in-beaver-county/",
         "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ0pvdS1CdHpnanlnY0xKRkJfY0t2UUxpZmNZQUhqMUZpZ2xjTUY1azc3Y1lHZERUem1DLTh3ZGFmWURDeDV4T2tWcUhaQ2Z2SG5VYk9mY0JwcUtiMjRoakpTQlQ4VXJGZDhZbFZxeVNfVTEwUEVpVlIyU0ZudXJBdDdVdzlxR1lNNXByNjk2Y290TUJHajBHTzBrY3MzellZNUJ5WUhpOGZ4dVVPZWwxS0ZJcVVfcHlMTnh4MVhNa1pUV3BydFBR0gHbAUFVX3lxTE4yYjB0RFhLclh1OUEwR0FnWjU4b3dGbVU0dWdTbnFZQkU5c2l4Rm9jUmROQ1I5Szgtc05PQU8ycWFyY1hJVGN6ZFBQWTV5MHZOMGxRWVhMY3VhRkt1eTlQdzE0dmhnNl9iaDVST042TGM4bF92WXBqblpBbGlJSllJbmJSeGhOMmwycWN",
         "https://www.globenewswire.com/news-release/2026/09/10/3359602/0/en/aligned-data-centers-and-shippingport-community-mark-revitalization-of-legacy-energy-site-with-groundbreaking-of-2-gw-project-phoenix-campus.html",
         "https://www.datacenterdynamics.com/en/news/shippingport-industrial-park/",
@@ -10952,9 +10960,10 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Preliminary plans for a data center north of Interstate 8 near Jacumba Hot Springs, in the backcountry of eastern San Diego County, surfaced through county records that the Jacumba Community Sponsor Group obtained under the California Public Records Act; the plan dominated the group's Nov 9, 2026 meeting (KPBS, Nov 10). ABC 10News reported on Nov 19, 2026 that the records describe 'Project ECO' as a load of up to 500 MW on 177 acres, less than a mile from the nearest homes; the sponsor group's vice president is leading opposition, in a community that recently fought two county-approved solar and battery-storage projects. No developer or end user has been named and no formal application, hearing date or developer response had been reported as of Nov 24, 2026. capacity_mw is the load figure in the county records, not confirmed IT load. Coordinates are the Jacumba Hot Springs geocode, not the parcel (approximate).",
+      "summary": "Preliminary plans for a data center north of Interstate 8 near Jacumba Hot Springs, in the backcountry of eastern San Diego County, surfaced through county records that the Jacumba Community Sponsor Group obtained under the California Public Records Act; the plan dominated the group's Nov 9, 2026 meeting (KPBS, Nov 10). ABC 10News reported on Nov 19, 2026 that the records describe 'Project ECO' as a load of up to 500 MW on 177 acres, less than a mile from the nearest homes; the sponsor group's vice president is leading opposition, in a community that recently fought two county-approved solar and battery-storage projects. No developer or end user has been named and no formal application, hearing date or developer response had been reported as of Nov 24, 2026. A Village News piece of Dec 2, 2026 names the developer as IGNIS, a Spain-based energy company (single source, so the operator field is left empty), and reports that Assemblymember Carl DeMaio says he will lead opposition unless the developer guarantees mitigation and protects residents from higher water and electricity rates; county officials are said to have flagged water availability and asked for a review of the project's electrical infrastructure. The project is still described as preliminary, with no formal application submitted. capacity_mw is the load figure in the county records, not confirmed IT load. Coordinates are the Jacumba Hot Springs geocode, not the parcel (approximate).",
       "website": null,
       "sources": [
+        "https://www.villagenews.com/story/2026/12/03/opinion/demaio-warns-public-on-risks-of-massive-data-center-proposed-in-san-diego-county/83368.html",
         "https://www.10news.com/news/local-news/east-county-news/massive-data-center-proposed-near-jacumba-hot-springs-alarms-residents",
         "https://www.kpbs.org/news/quality-of-life/2026/11/10/a-data-center-proposal-could-be-brewing-in-jacumba-hot-springs"
       ]
@@ -11302,6 +11311,72 @@
         "https://www.wapt.com/article/jackson-residents-raise-concerns-over-proposed-data-center/74583673",
         "https://www.mississippifreepress.org/jackson-data-center-proposal-expands-to-230-acres-amid-mounting-local-opposition/",
         "https://mississippitoday.org/2026/05/27/jackson-data-center-rezoning-postponed/"
+      ]
+    },
+    {
+      "id": "curated/news/chazy-ny-northstar-technology-center-503",
+      "name": "Proposed data center — NorthStar Technology Center, Chazy (Clinton County)",
+      "operator": null,
+      "lat": 44.88993,
+      "lng": -73.43605,
+      "city": "Chazy",
+      "state": "NY",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "The owners of the NorthStar Technology Center in Chazy, Clinton County, in New York's North Country, are exploring a data center at the existing facility; WCAX (Nov 25, 2026) obtained a mockup presented to the Chazy Town Board showing its preliminary placement on the site. Residents have raised noise, water use, groundwater contamination and electricity rates, and NCPR reported on Dec 3, 2026 that the proposal faces opposition ahead of a town public meeting set for 6 p.m. on Dec 7, 2026 at the Chazy Central School auditorium. NorthStar's owners did not respond to WCAX; no developer, end user, size, capacity or formal application has been reported (New York's statewide moratorium applies only to projects above 50 MW). Early-stage and contested. Coordinates are the Chazy town geocode, not the parcel (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.wcax.com/2026/11/25/data-center-proposal-northern-new-york-met-with-pushback/",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRmlFRjJENDFrNV9RbVFWZHRqN1U2aFJaNmdEdmViSDRFZHFBWEYyVk1zSnZTNy1JemNuY094YmlsanQ4VzY2WG9hamk5SmJXeDJvUzhLMU5LQUF3WllEVUhfNUpHdEtIeGpYZWs4bE4wdGpXZkNvWjg1STJ3NUI4U3d1NnItaFlIOFIwN3B3ODlhN0VBWFphb2lzM3UwanVLaEQ3Z2xhTHMtcndxQ19QQnloMktvTmFreVNUZ2hZUjRjOTBsRWFtYS1vbkktQXlVSXc?oc=5"
+      ]
+    },
+    {
+      "id": "curated/news/blue-tx-softbank-southridge-504",
+      "name": "SoftBank 'Southridge Data Center' — former Sandow Lakes Ranch / Alcoa land near Blue, outside Rockdale",
+      "operator": "SoftBank Group",
+      "lat": 30.39103,
+      "lng": -97.14809,
+      "city": "Blue",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 548950,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "SoftBank-linked entities bought about 4,700 acres (reported as 4,709) of the former Sandow Lakes Ranch — land tied to Alcoa's former Rockdale smelter operations, near the community of Blue, roughly 60 miles east of Austin — in June 2026. DCD reported on Dec 4, 2026, citing the Austin Business Journal and The Registry, that an air permit application has been filed with the Texas environmental regulator for a project called the 'Southridge Data Center': a roughly $470M first phase with a single-story 548,950 sq ft building (the Business Journal suggests two buildings are planned), likely gas-powered. A SoftBank spokesperson said the company is advancing plans for energy generation and AI infrastructure on the property; there has been no formal announcement, and no tenant or capacity has been disclosed. This is separate from SB Energy's 1.2 GW Stargate campus for OpenAI elsewhere in Milam County and from the Riot Platforms and Bitdeer sites at the former smelter near Rockdale. area_sqft is the single building in the filing. Coordinates are the 'Blue, Lee County' geocode — the parcel was not confirmed and the tract is large, so the pin is approximate.",
+      "website": null,
+      "sources": [
+        "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/",
+        "https://therealdeal.com/texas/2026/06/17/softbank-tied-to-detail-sparse-land-purchase-in-milam-county/"
+      ]
+    },
+    {
+      "id": "curated/news/aurora-co-microsoft-e470-56th-505",
+      "name": "Microsoft data center campus (proposed, four buildings) — E-470 & East 56th Avenue, Aurora",
+      "operator": "Microsoft",
+      "lat": 39.79844,
+      "lng": -104.75952,
+      "city": "Aurora",
+      "state": "CO",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 1540000,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "Microsoft has applied to the City of Aurora, Colorado for a data center campus of four buildings of about 385,000 sq ft each, plus a substation, on a roughly 260-acre site northeast of E-470 and East 56th Avenue that it bought in 2022 (DCD, Dec 4, 2026; a revised application is reported as dated Nov 20, 2026). The application went in three days before the City Council's Nov 23, 2026 moratorium on new data centers across much of the city — including this property — which runs until after Sept 30, 2027 or until land-use rules are adopted; how the moratorium treats the already-filed application is not settled in the coverage found. The land is in the airport zoning district, where approval does not require a public hearing, though the code allows referral to the Planning and Zoning Commission. Microsoft says it is committed to responsible data center development and had not answered CBS Colorado's questions; no capacity or timeline has been disclosed. The site is a mile or so north of the E-470 / East 48th Avenue parcel where Vantage abandoned its 'Trident' campus on Nov 23 (separate entry). area_sqft is the four buildings combined. Coordinates are the 'East 56th Avenue, Aurora' road geocode, which falls a few km west of the E-470 interchange (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.datacenterdynamics.com/en/news/microsoft-proposes-data-center-campus-in-aurora-colorado/",
+        "https://constructionreviewonline.com/aurora-data-center-plan-63-5m-land-purchase-precedes-385000-sq-ft-microsoft-construction-proposal/"
       ]
     }
   ]

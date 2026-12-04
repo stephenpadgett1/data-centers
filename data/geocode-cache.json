@@ -468,6 +468,10 @@
     "lat": 43.45933,
     "lng": -116.14123
   },
+  "blue, lee county, tx": {
+    "lat": 30.39103,
+    "lng": -97.14809
+  },
   "boling, tx": {
     "lat": 29.26249,
     "lng": -95.9398
@@ -626,6 +630,10 @@
   "charlestown, in": {
     "lat": 38.44286,
     "lng": -85.66203
+  },
+  "chazy, clinton county, ny": {
+    "lat": 44.88993,
+    "lng": -73.43605
   },
   "cherokee industrial park, tulsa county, ok": null,
   "chesterfield, va": {
@@ -866,6 +874,10 @@
   "east 48th avenue and e-470, aurora, co": {
     "lat": 39.7838,
     "lng": -104.72599
+  },
+  "east 56th avenue, aurora, co": {
+    "lat": 39.79844,
+    "lng": -104.75952
   },
   "east river road, fridley, mn": {
     "lat": 45.04552,
