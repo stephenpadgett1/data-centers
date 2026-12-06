@@ -644,6 +644,10 @@
     "lat": 41.13998,
     "lng": -104.82025
   },
+  "chickasaw county, ms": {
+    "lat": 33.91375,
+    "lng": -88.93574
+  },
   "childress, tx": {
     "lat": 34.51966,
     "lng": -100.20677
@@ -1801,6 +1805,10 @@
     "lat": 35.62309,
     "lng": -95.97197
   },
+  "okolona, chickasaw county, ms": {
+    "lat": 34.00201,
+    "lng": -88.75474
+  },
   "old amston rd, colchester, ct": {
     "lat": 41.59519,
     "lng": -72.3292
@@ -2465,6 +2473,10 @@
     "lng": -82.36301
   },
   "wagner street, south hanover township, dauphin county, pa": null,
+  "wahpeton, richland county, nd": {
+    "lat": 46.26588,
+    "lng": -96.60886
+  },
   "wakarusa, shawnee county, ks": {
     "lat": 38.88584,
     "lng": -95.69582

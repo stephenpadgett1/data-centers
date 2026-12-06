@@ -640,9 +640,10 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "West Virginia has approved state certification for a data center proposed by Texas-based LM Core Energy Services on the former Hobet surface-mine property near Danville in Boone County (the Hobet tract also extends into Lincoln County). WV News (Nov 10, 2026) puts the project at $9.65B; WV MetroNews (Nov 9), citing the Charleston Gazette-Mail, reported that the certification was approved without a public comment period, and former state Sen. Ron Stollings has raised questions about the project and about how little data center tax revenue stays with host counties under the state's 2025 microgrid/data center law, which also pre-empts local regulation. No capacity, acreage, tenant or timeline was found in this run, and the $9.65B figure rests on the WV News headline alone. WCHS reported on Dec 4, 2026 that residents packed the Danville Community Center to question the project — referred to as 'Project Country Roads' — over property values, flooding, health and wildlife, accused officials of withholding information, and objected to House Bill 2014 for stripping local control over data centers; the Hobet land had earlier been floated by the state as a nuclear campus site before that plan was dropped. Coordinates are the Danville, Boone County geocode (approximate; the Hobet site lies to the west).",
+      "summary": "West Virginia has approved state certification for a data center proposed by Texas-based LM Core Energy Services on the former Hobet surface-mine property near Danville in Boone County (the Hobet tract also extends into Lincoln County). WV News (Nov 10, 2026) puts the project at $9.65B; WV MetroNews (Nov 9), citing the Charleston Gazette-Mail, reported that the certification was approved without a public comment period, and former state Sen. Ron Stollings has raised questions about the project and about how little data center tax revenue stays with host counties under the state's 2025 microgrid/data center law, which also pre-empts local regulation. No capacity, acreage, tenant or timeline was found in this run, and the $9.65B figure rests on the WV News headline alone. WCHS reported on Dec 4, 2026 that residents packed the Danville Community Center to question the project — referred to as 'Project Country Roads' — over property values, flooding, health and wildlife, accused officials of withholding information, and objected to House Bill 2014 for stripping local control over data centers; the Hobet land had earlier been floated by the state as a nuclear campus site before that plan was dropped. WOWK (Dec 4, 2026) likewise reported residents' complaints about the lack of public information on Project Country Roads, plus worries about warm-water discharge harming fish and bald eagles and the loss of land used for hunting and recreation. Secondary trackers describe the certified project as a ~1.4 GW AI campus certified on Sept 30, 2026; that figure was not confirmed in primary coverage, so capacity_mw is left empty. Coordinates are the Danville, Boone County geocode (approximate; the Hobet site lies to the west).",
       "website": null,
       "sources": [
+        "https://www.wowktv.com/top-stories/residents-raise-concerns-over-lack-of-transparency-in-proposed-data-center-campus-at-hobet-mine-property/",
         "https://wchstv.com/news/local/boone-residents-question-property-flooding-and-health-impacts-of-proposed-data-center",
         "https://wvmetronews.com/2026/11/09/former-state-lawmaker-hoping-for-economic-development-beyond-data-centers-in-boone-county/",
         "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRFBQTGJzcl9hdDF2VVY2LUtMWlhRLTh5NlJQZk1pMFhpMHd3LVFvSXd1amtmM1hYc0h2RF9UeEszamdtMVV6bDZ3R2hWd0xQb3AxTG5RYlFHUUxBeXVGb2FJSkxDMC1EV2hwTmt4TkZ3Qk5pOE4wYWRSaTZvWXZJMnhqYXkzTVBpRUZMOG0yN2R6ZXhQYjhUTWRvNVZmSm9BcEhkWEpObWZ3cWNqbjFZcWFBVm9VYV9JMDZJYXVVSWdleHZhck9NSndjZTNyTkFnYm04RHpVNGk2X0pC?oc=5"
@@ -675,20 +676,21 @@
       "id": "curated/news/swansea-ma-456",
       "name": "Proposed AI 'inference point' facility (Edge / Prime Group Holdings) — Swansea (Bristol County)",
       "operator": "Edge Inference / Prime Group Holdings",
-      "lat": 41.74816,
-      "lng": -71.18977,
+      "lat": 41.75363,
+      "lng": -71.21444,
       "city": "Swansea",
       "state": "MA",
       "status": "planned",
       "capacity_mw": null,
-      "area_sqft": null,
+      "area_sqft": 20000,
       "operator_type": "unknown",
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "Town officials in Swansea, Massachusetts were to be presented with a plan for an AI data center at a meeting on Tuesday Nov 10, 2026 (WPRI, WJAR). No vote was expected, and as of the reports neither the location within town, the size nor the developer had been made public. The Nov 10 meeting was postponed after the turnout exceeded the venue's capacity; as of the evening of Nov 11 no new date or location had been published (WJAR, WPRI). Per the posted town agenda the developers would be 'Edge' and Prime Group Holdings, LLC, which reportedly operates the self-storage facility at the former Swansea Mall, and they describe the proposal as an 'inference point facility' rather than a data center — the same Edge Inference / Prime Storage concept filed in Greenville County, South Carolina (~5 MW inside an existing storage building; separate entry). Residents at the aborted meeting noted that neighbouring towns have refused or paused such proposals. The site has not been confirmed by the town, so the pin stays on the Swansea town geocode (approximate; the former mall is ~2 km west).",
+      "summary": "Town officials in Swansea, Massachusetts were to be presented with a plan for an AI data center at a meeting on Tuesday Nov 10, 2026 (WPRI, WJAR). No vote was expected, and as of the reports neither the location within town, the size nor the developer had been made public. The Nov 10 meeting was postponed after the turnout exceeded the venue's capacity; as of the evening of Nov 11 no new date or location had been published (WJAR, WPRI). Per the posted town agenda the developers would be 'Edge' and Prime Group Holdings, LLC, which reportedly operates the self-storage facility at the former Swansea Mall, and they describe the proposal as an 'inference point facility' rather than a data center — the same Edge Inference / Prime Storage concept filed in Greenville County, South Carolina (~5 MW inside an existing storage building; separate entry). Residents at the aborted meeting noted that neighbouring towns have refused or paused such proposals. Update (Boston Business Journal via NBC Boston, Dec 4, 2026): the site is now reported — Edge Inference proposes a roughly 20,000 sq ft data center in part of the self-storage facility that occupies the former Apex department store at the former Swansea Mall. No power figure for Swansea has been published (Edge Inference describes its inference points generally as drawing up to about 20 MW with no water use; the Greenville County filing is ~5 MW), and no rescheduled public meeting date had been found as of Dec 6, 2026. Coordinates are now the 'Swansea Mall Drive' geocode (approximate).",
       "website": null,
       "sources": [
+        "https://www.nbcboston.com/boston-business-journal/data-center-proposed-mass-mall/4059291/",
         "https://turnto10.com/news/local/public-meeting-on-proposed-ai-facility-in-swansea-postponed-due-to-capacity-concerns",
         "https://turnto10.com/news/local/swansea-town-officials-to-discuss-building-an-ai-data-center-nov-10-2026",
         "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRV8xeFAyQl9McXQzaVdUdUdKaER5YUdNdklDZ08wUFpvSEdCNC1zSkZLZUk3bkNRUi1OLTdJbTdzc2NxNE1pOGlrbElfd25xWFM3STF1STVrbllWSktBMVhJRy1FU2ZsTUgtclpJVzhzcHEyQXBkeE9xZV9kSTRQQkhHcEw3MTdLaFpha04yTjVTZlljSE1pa1h6aVllOVVFLWpMWNIBqgFBVV95cUxNQ2dUbnRfaFlYRE9RalZrZ3hHM3BMZ0tzT1d5Z2pocmxBWnJuSlVYSV9memhxYmN2RDVLVHZUY2NyeWtjTlZBZGxlZEhtNDNSaVVmQ2p5QVBwOWJXSW1ZYjZLZHpSNWtkRjhBN2FxX2J0Mkd3NlpwMW9jZnpGZnhWYmVnRkRJR2lJWmRoQXlFWDFSVlMwb3prRVJvVEg5aFBrdGR1X3JtNkRSQQ?oc=5"
@@ -10970,22 +10972,24 @@
     },
     {
       "id": "curated/news/fridley-mn-bae-site-488",
-      "name": "Proposed $4.8B data center campus — former BAE Systems site, Fridley (Anoka County)",
-      "operator": null,
+      "name": "Link Logistics 'Project Sunflower' $4.8B data center campus — Northern Stacks / former BAE Systems site, Fridley (Anoka County)",
+      "operator": "Link Logistics (Blackstone)",
       "lat": 45.04552,
       "lng": -93.27485,
       "city": "Fridley",
       "state": "MN",
       "status": "planned",
-      "capacity_mw": null,
-      "area_sqft": null,
+      "capacity_mw": 252,
+      "area_sqft": 676000,
       "operator_type": "unknown",
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Headline-level entry: on Nov 23–24, 2026 the Minneapolis/St. Paul Business Journal and Bring Me The News reported that a Blackstone-backed developer / investment company wants to build a $4.8 billion data center campus at the former BAE Systems site in Fridley, a northern Minneapolis suburb. The site is understood to be the former naval ordnance / BAE plant off East River Road, part of which was redeveloped as the Northern Stacks industrial park. The developer's name, capacity, acreage and approval timeline could not be confirmed in this run — three searches found no readable copy of either article — so operator and capacity are left blank. Coordinates are the East River Road, Fridley geocode (approximate).",
+      "summary": "Headline-level entry: on Nov 23–24, 2026 the Minneapolis/St. Paul Business Journal and Bring Me The News reported that a Blackstone-backed developer / investment company wants to build a $4.8 billion data center campus at the former BAE Systems site in Fridley, a northern Minneapolis suburb. The site is understood to be the former naval ordnance / BAE plant off East River Road, part of which was redeveloped as the Northern Stacks industrial park. Update (Star Tribune, KARE 11, Dec 3–4, 2026): the developer is Link Logistics, Blackstone's industrial real-estate subsidiary, which owns the Northern Stacks site; the pitch is called 'Project Sunflower' and would redevelop about 41 acres into a two-building, ~676,000 sq ft campus totalling 252 MW (a southern building of 84 MW and a northern one of 168 MW), with power from Xcel Energy via a new 4.3-acre on-site substation. Of the $4.8B, Link would fund about $2.4B and an unidentified future tenant the other half; construction could start in 2028 and finish in 2030, pending approvals and environmental review. It would be among the largest data centers in Minnesota. The November presentation was informal — no development application has been filed and the city has made no decision; Fridley says it has not signed, been asked to sign, and will not sign a non-disclosure agreement, and has opened its files on the pitch. Reported water-use figures differ (6–10 million gallons a year in one account, 'about 58 single-family homes' in another), and a petition asks the council to reject the project before an application arrives. capacity_mw is the reported gross campus figure. Coordinates are the East River Road, Fridley geocode (approximate).",
       "website": null,
       "sources": [
+        "https://www.startribune.com/fridley-data-center-project-sunflower/601933033",
+        "https://www.kare11.com/article/news/local/fridley-data-center-project-sunflower/89-4089548b-03fe-406f-bf87-892864e3a2c9",
         "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0RiRDB1YUY3Y1gwUm1PSG0wNmlyMmtUbTZiWlF4SjlUMExmdUFzZnZGWWxrZ0FTbWJTakJoQk5kWXJHV252S1ZiZUZDdlp1XzlHcnZjOG8yeWgtUXI5OC1aU0FrdVF3TUUzV3lPeFJUdkZzdlZoVlV2UkZTVzNVcm01aVFVck9YM1RGaVJfQ2I5djZsLUFKdFBJN0x6UjVyVXo2YTVGeUxhMU4zQ2Q5S2xXVGQ?oc=5",
         "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSzFjY2VVRlh1cE5yZlR3OUQtMzVqb3dYN1FjbmdDVkpOVXVaSmZYazhFbXh5Um5kRExTU1Z0SC03MlpjRjRpYmhlSkZjT3J4LUt3VFFpVUkzMTFURzZ2Q3Y2UUJ2a0FNYXV5eWdOMUZRNTVLQ0x0ZThIVU8teVVjdU9QeTVYcDhhZlc2RVZFTHhqbURldlAxU29UdnloZGphbXFFMUpIWmVmY3ZmMVE?oc=5"
       ]
@@ -11170,9 +11174,11 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "A small AI 'inference point' that storage owner Prime Storage plans to add at its 2.3-acre self-storage property along Highway 17 Business in Surfside Beach, South Carolina; the storage business would keep operating. The site sits partly in the town and partly in unincorporated Horry County, and Town Council passed first reading of an annexation of the unincorporated portion in autumn 2026, then pulled the second reading after public outcry. Mayor Robert Krouse says the facility is not a data center — far smaller, far less power, no water for cooling — that it is separate from the annexation vote, and that he is seeking assurances on noise, water and the owner paying for any extra energy (WMBF, Nov 11, 2026). Two council members oppose it ('it's still a data center') and residents fear the zoning could later permit a full data center with diesel generators. The town published an FAQ on Nov 14 and set a special called meeting for Dec 1, 2026 (3–5 p.m.) with the owner and zoning director; its outcome was not yet reported in this run. No power figure has been published. The same Prime Storage 'Inference Point' concept is pending in Greenville County, SC (~5 MW, separate entry) and Swansea, MA (separate entry). Coordinates are the Surfside Beach town geocode (approximate).",
+      "summary": "A small AI 'inference point' that storage owner Prime Storage plans to add at its 2.3-acre self-storage property along Highway 17 Business in Surfside Beach, South Carolina; the storage business would keep operating. The site sits partly in the town and partly in unincorporated Horry County, and Town Council passed first reading of an annexation of the unincorporated portion in autumn 2026, then pulled the second reading after public outcry. Mayor Robert Krouse says the facility is not a data center — far smaller, far less power, no water for cooling — that it is separate from the annexation vote, and that he is seeking assurances on noise, water and the owner paying for any extra energy (WMBF, Nov 11, 2026). Two council members oppose it ('it's still a data center') and residents fear the zoning could later permit a full data center with diesel generators. The town published an FAQ on Nov 14 and set a special called meeting for Dec 1, 2026 (3–5 p.m.) with the owner and zoning director. At that Dec 1 meeting — the room reached capacity, with residents queuing around the parking lot and protesting outside — Town Council voted 4–3 to wait for an impact study that Prime Storage is paying for before voting on the annexation (requested with C-1 zoning), and moved to seek proposals from an independent company to verify the facility's claimed benefits and drawbacks, including noise; the annexation vote is expected no earlier than January 2027 (My Horry News, WPDE, WMBF, Dec 1–2). The inference point would occupy up to 25,000 sq ft inside the existing Prime Storage building, with about 70,000 sq ft staying self-storage; benefits cited by the mayor include redevelopment of Martin Field and a possible fire department training center. No power figure has been published. The same Prime Storage 'Inference Point' concept is pending in Greenville County, SC (~5 MW, separate entry) and Swansea, MA (separate entry). Coordinates are the Surfside Beach town geocode (approximate).",
       "website": null,
       "sources": [
+        "https://www.myhorrynews.com/news/surfside-beach-town-council-postpones-vote-on-small-scale-data-center-annexation-request/article_e48508c1-11c4-480f-a4e1-e86786a88426.html",
+        "https://www.wmbfnews.com/2026/12/02/surfside-beach-residents-oppose-annexation-tied-proposed-ai-inference-point/",
         "https://www.wmbfnews.com/2026/11/11/surfside-beach-mayor-says-proposed-ai-inference-point-is-not-data-center/",
         "https://wpde.com/news/local/annexation-plan-for-prime-storage-land-paused-surfside-beach-sets-dec-1-meeting",
         "https://wpde.com/news/local/surfside-beach-residents-question-annexation-plan-tied-to-data-center-or-storage-site-prime-storage-edge-data-center-inference-point-krouse",
@@ -11377,6 +11383,51 @@
       "sources": [
         "https://www.datacenterdynamics.com/en/news/microsoft-proposes-data-center-campus-in-aurora-colorado/",
         "https://constructionreviewonline.com/aurora-data-center-plan-63-5m-land-purchase-precedes-385000-sq-ft-microsoft-construction-proposal/"
+      ]
+    },
+    {
+      "id": "curated/news/wahpeton-nd-outlaw-ventures-506",
+      "name": "Outlaw Ventures proposed data center — city land at County Road 87 W & 15th Street N, Wahpeton (Richland County)",
+      "operator": "Outlaw Ventures",
+      "lat": 46.26588,
+      "lng": -96.60886,
+      "city": "Wahpeton",
+      "state": "ND",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "The City of Wahpeton, North Dakota (Richland County, on the Minnesota border south of Fargo) is moving ahead with talks that could bring a data center to a 15.93-acre city-owned property at County Road 87 W and 15th Street N. A letter of intent names Outlaw Ventures or an affiliate as the buyer, and the developer's presentation describes the use as a data center, subject to a full feasibility review of power, fiber, zoning and utilities. A City Council committee voted unanimously in late November 2026 to recommend negotiating with the developer over the land, and the recommendation was due before the full City Council on Dec 7, 2026 (Valley News Live, Nov 27–28); the outcome was not yet known in this run. No capacity, building size, tenant or cost has been reported — a small, early-stage proposal. Coordinates are the Wahpeton city geocode (approximate — parcel not pinned).",
+      "website": null,
+      "sources": [
+        "https://www.valleynewslive.com/2026/11/28/wahpeton-committee-recommends-negotiating-with-data-center-developer-over-city-land/",
+        "https://www.valleynewslive.com/2026/11/27/wahpeton-moves-ahead-with-talks-proposed-data-center/"
+      ]
+    },
+    {
+      "id": "curated/news/chickasaw-county-ms-prado-ai-507",
+      "name": "Prado AI 'Chickasaw Campus' self-powered data center campus (~2,400 acres) — Chickasaw County, north Mississippi",
+      "operator": "Prado AI",
+      "lat": 33.91375,
+      "lng": -88.93574,
+      "city": "Okolona",
+      "state": "MS",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "Mississippi developer Prado AI unveiled on Dec 3, 2026 the site plan and design for a roughly 2,400-acre 'self-powered' AI computing campus in a rural part of north Mississippi, and says it will pursue permits. The design is fully behind-the-meter and islanded — on-site gas generation, closed-loop cooling for both the data center and the generators, an industrial groundwater well and on-site industrial wastewater treatment. The company did not name the location, timeline, investment or capacity. Mississippi Today reported the same day that Mississippi Department of Environmental Quality records show a construction permit application, with site plans submitted Sept 28, 2026, for a 'data center campus w/ power generation plant, support buildings & utilities/infrastructure' called the 'Prado AI Chickasaw Campus' in Chickasaw County; a separate MDEQ application received the same date covers a 320-acre data center in Okolona, and it is not confirmed that these filings are the campus Prado announced. Prado's earlier proposal — a Ridgeland campus with a 350 MW dedicated gas plant — was opposed by Entergy Mississippi and Mississippi Power, which argued that selling power to a campus tenant would make Prado a public utility; the Public Service Commission declined to rule in May 2026, and it is unclear whether the islanded design would draw the same challenge. Funding was reported as not fully secured (Mississippi Free Press, Dec 4: 'questions remain'). Early-stage; coordinates are the Chickasaw County geocode, not a parcel (approximate).",
+      "website": null,
+      "sources": [
+        "https://mississippitoday.org/2026/12/03/prado-data-center-chickasaw-county/",
+        "https://www.mississippifreepress.org/prado-ai-announces-plan-for-self-powered-data-center-campus-in-north-mississippi-but-questions-remain/",
+        "https://www.wlox.com/2026/12/03/prado-ai-unveils-design-self-powered-computing-campus/"
       ]
     }
   ]
