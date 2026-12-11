@@ -1158,9 +1158,10 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "Applied Digital's ~$3.6B 'Delta Forge 1' AI Factory campus — a ~300 MW (critical IT load), ~300-acre site near Boyce in Rapides Parish, Central Louisiana ('Cenla') — is the company's first Louisiana campus. Announced alongside Gov. Jeff Landry in May 2026; site development began in January 2026 with initial operations expected mid-2027. Coordinates approximate.",
+      "summary": "Applied Digital's ~$3.6B 'Delta Forge 1' AI Factory campus — a ~300 MW (critical IT load), ~300-acre site near Boyce in Rapides Parish, Central Louisiana ('Cenla') — is the company's first Louisiana campus. Announced alongside Gov. Jeff Landry in May 2026; site development began in January 2026 with initial operations expected mid-2027. A Dec 7, 2026 Form 8-K shows subsidiary APLD ComputeCo 4 offering $1.49B of senior secured notes due 2031 to fund a 150 MW (critical IT load) data center at Delta Forge 1, backed by a 15-year lease to Meta subsidiary Crossers LLC that Meta Platforms guarantees, with proceeds also repaying a Nov 20 bridge loan (Fortune, Dec 10). This appears to be the 150 MW lease Applied Digital announced on Nov 23 without naming a campus. Coordinates approximate.",
       "website": null,
       "sources": [
+        "https://blockspace.media/insight/applied-digital-louisiana-secured-notes/",
         "https://www.opportunitylouisiana.gov/news/central-louisiana-secures-3-6-billion-applied-digital-ai-factory-campus",
         "https://technical.ly/civics/applied-digital-ai-campus-louisiana/"
       ]
@@ -2996,7 +2997,7 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "high",
-      "summary": "A ~10 GW AI data center campus being developed by SoftBank's SB Energy on DOE-owned land at the Portsmouth Site (former Portsmouth Gaseous Diffusion Plant) near Piketon, Pike County, in south-central Ohio. DOE announced the partnership in March 2026 and ground was broken that month; SB Energy has committed to ~10 GW of new on-site generation (at least 9.2 GW natural gas), with a first ~800 MW data center phase targeted for early 2028 at a reported $30–40B initial cost. The anchor lease was confirmed on Aug 17, 2026: an Nvidia securities filing disclosed a guarantee of up to $105B in conditional lease and power-payment obligations to SB Energy, which will build and operate the campus under a 20-year lease to OpenAI. The credit supports an initial 4.25 GW with an option for a further 3.75 GW, and Nvidia is the exclusive chip supplier, with capacity phasing in from 2028. The guarantee was scaled back from an earlier ~$250B/10 GW backstop discussed in July 2026 (reported cut to under $120B before landing at $105B). Nvidia is separately investing ~$1.5B in SB Energy, after earlier reports of talks up to $3B. OpenAI formally announced it had joined the 'PORTS-Pike Technology Campus' on Aug 17, 2026, contracting for ~8 GW-IT on private land plus remediated federal property, with a six-year buildout through 2032, ~35,000 construction jobs, ~2,500 long-term operating jobs and a $40M community grant fund; Nvidia collaborates on design, testing and commissioning and provides credit support for the land, power and shell buildout of the initial 4.25 GW-IT. The campus is still marketed as ~10 GW total. On Oct 15, 2026 a Trump administration energy official (Tim Walsh) visited Cincinnati to tout the project as a ~$33B Japanese-backed investment under the U.S.–Japan trade deal funding 9.2 GW of new on-site gas generation, paired with a ~$4.2B AEP Ohio transmission investment under the administration's 'Ratepayer Protection Pledge' and, officials said, no public dollars; SB Energy's initial $10B / 800 MW phase (~4,000 construction and 300–400 operating jobs) is to start construction in 2026 and come online in about two years (WCPO). On Nov 10, 2026 SoftBank Group reported a fiscal second-quarter net loss of roughly $7B, including a ~$3.7B charge from changed procurement plans for power-generation equipment for its U.S. AI data center projects such as PORTS-Pike; cumulative payments for that equipment totalled ~$9.48B at the end of September, and SoftBank said the advance 'bridge' purchases were made to secure scarce generation gear (CNBC, W.Media). SoftBank reiterated the 20-year OpenAI lease for 8 GW-IT and an ~800 MW first phase expected in 2028; no change to the campus plan itself was announced. WOUB reported on Nov 17, 2026 that SB Energy's latest Ohio EPA filings cut the private-land project area roughly in half — to under 500 acres from the ~1,016 acres in its May 2026 application — and that the federal Permitting Council said an Army Corps of Engineers permit would be delayed because the boundary was changed to avoid a cultural site; SB Energy says parcels were dropped for several reasons and that the plan remains a 10 GW complex of multiple standalone projects. Grading has begun on a limited area that does not disturb waterways, and the company expects the first 800 MW phase to start before the end of 2026. Coordinates approximate.",
+      "summary": "A ~10 GW AI data center campus being developed by SoftBank's SB Energy on DOE-owned land at the Portsmouth Site (former Portsmouth Gaseous Diffusion Plant) near Piketon, Pike County, in south-central Ohio. DOE announced the partnership in March 2026 and ground was broken that month; SB Energy has committed to ~10 GW of new on-site generation (at least 9.2 GW natural gas), with a first ~800 MW data center phase targeted for early 2028 at a reported $30–40B initial cost. The anchor lease was confirmed on Aug 17, 2026: an Nvidia securities filing disclosed a guarantee of up to $105B in conditional lease and power-payment obligations to SB Energy, which will build and operate the campus under a 20-year lease to OpenAI. The credit supports an initial 4.25 GW with an option for a further 3.75 GW, and Nvidia is the exclusive chip supplier, with capacity phasing in from 2028. The guarantee was scaled back from an earlier ~$250B/10 GW backstop discussed in July 2026 (reported cut to under $120B before landing at $105B). Nvidia is separately investing ~$1.5B in SB Energy, after earlier reports of talks up to $3B. OpenAI formally announced it had joined the 'PORTS-Pike Technology Campus' on Aug 17, 2026, contracting for ~8 GW-IT on private land plus remediated federal property, with a six-year buildout through 2032, ~35,000 construction jobs, ~2,500 long-term operating jobs and a $40M community grant fund; Nvidia collaborates on design, testing and commissioning and provides credit support for the land, power and shell buildout of the initial 4.25 GW-IT. The campus is still marketed as ~10 GW total. On Oct 15, 2026 a Trump administration energy official (Tim Walsh) visited Cincinnati to tout the project as a ~$33B Japanese-backed investment under the U.S.–Japan trade deal funding 9.2 GW of new on-site gas generation, paired with a ~$4.2B AEP Ohio transmission investment under the administration's 'Ratepayer Protection Pledge' and, officials said, no public dollars; SB Energy's initial $10B / 800 MW phase (~4,000 construction and 300–400 operating jobs) is to start construction in 2026 and come online in about two years (WCPO). On Nov 10, 2026 SoftBank Group reported a fiscal second-quarter net loss of roughly $7B, including a ~$3.7B charge from changed procurement plans for power-generation equipment for its U.S. AI data center projects such as PORTS-Pike; cumulative payments for that equipment totalled ~$9.48B at the end of September, and SoftBank said the advance 'bridge' purchases were made to secure scarce generation gear (CNBC, W.Media). SoftBank reiterated the 20-year OpenAI lease for 8 GW-IT and an ~800 MW first phase expected in 2028; no change to the campus plan itself was announced. WOUB reported on Nov 17, 2026 that SB Energy's latest Ohio EPA filings cut the private-land project area roughly in half — to under 500 acres from the ~1,016 acres in its May 2026 application — and that the federal Permitting Council said an Army Corps of Engineers permit would be delayed because the boundary was changed to avoid a cultural site; SB Energy says parcels were dropped for several reasons and that the plan remains a 10 GW complex of multiple standalone projects. Grading has begun on a limited area that does not disturb waterways, and the company expects the first 800 MW phase to start before the end of 2026. WOUB reported on Dec 7, 2026 that the overall footprint has in fact grown: after cutting the original Ohio EPA application to 486 acres by late September, SB Energy filed two further data center applications in October, and the three projects together cover about 4,469 acres and roughly 7.5 GW of data capacity (the company says the balance of the 10 GW is power for cooling and support systems). SB Energy says the May filing covered only its initial design and that it is permitting project areas separately; it has bought about 1,500 acres, holds options on roughly 5,800 more, plans a gas plant on 800-plus acres nearby, and still intends to put one of 17 buildings on the former A-plant site. Coordinates approximate.",
       "website": "https://portscampus.com/",
       "sources": [
         "https://woub.org/2026/11/17/concerns-cultural-sites-downsizing-proposed-locations-pike-county-data-center-complex/",
@@ -3692,7 +3693,7 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "A proposed AI data center on a 1,000+ acre site in Angelina County outside Lufkin, Texas, backed by Denver-based AmpZ Champion Data Center Holdings with Atlanta-based renewable-energy partner EPG Champion Development. Planned closed-loop cooling (~30,000 gallons filled once and reused). Drew resident concerns at June 2026 county meetings. The site is the former Southland Paper Mill property (Lufkin Daily News). On Dec 1, 2026 the developer and Lufkin / Angelina County officials said the project is moving ahead at an expanded scope: about $18B of private investment, two data center buildings of 200 MW IT capacity each and an on-site natural gas plant of roughly 743 MW gross, with 2,500 construction jobs and 400 permanent positions projected. Site preparation is planned for December 2026 and construction for 2027, with Building 1 in commercial operation in Q3 2028; ERCOT's 'Batch Zero' review is expected to conclude in December 2026 and a permit modification for the new gas-generator design was filed Nov 16, 2026. Amp Z has withdrawn its tax abatement application after the county rejected a 10-year abatement request. City and county officials say the figures are developer estimates still subject to review, state permitting and final agreements, and that water, power, road, noise and air impacts are still being evaluated; a public open house was scheduled at the Pitser Garrison Convention Center (KTRE / KLTV, Dec 1; CBS19, Dec 2). capacity_mw is the developer's stated IT load for the two buildings. Coordinates approximate (city center, not the mill site).",
+      "summary": "A proposed AI data center on a 1,000+ acre site in Angelina County outside Lufkin, Texas, backed by Denver-based AmpZ Champion Data Center Holdings with Atlanta-based renewable-energy partner EPG Champion Development. Planned closed-loop cooling (~30,000 gallons filled once and reused). Drew resident concerns at June 2026 county meetings. The site is the former Southland Paper Mill property (Lufkin Daily News). On Dec 1, 2026 the developer and Lufkin / Angelina County officials said the project is moving ahead at an expanded scope: about $18B of private investment, two data center buildings of 200 MW IT capacity each and an on-site natural gas plant of roughly 743 MW gross, with 2,500 construction jobs and 400 permanent positions projected. Site preparation is planned for December 2026 and construction for 2027, with Building 1 in commercial operation in Q3 2028; ERCOT's 'Batch Zero' review is expected to conclude in December 2026 and a permit modification for the new gas-generator design was filed Nov 16, 2026. Amp Z has withdrawn its tax abatement application after the county rejected a 10-year abatement request. City and county officials say the figures are developer estimates still subject to review, state permitting and final agreements, and that water, power, road, noise and air impacts are still being evaluated; a public open house was scheduled at the Pitser Garrison Convention Center (KTRE / KLTV, Dec 1; CBS19, Dec 2). On Dec 8, 2026 Angelina County commissioners met Amp Z representatives in closed executive session and took no action; County Judge Keith Wright said the company is not currently seeking a county abatement and that he expects further talks, and the open house was set for Dec 10, 4–7 pm (KTRE / KLTV, Dec 8). The site is off Highway 103 East. capacity_mw is the developer's stated IT load for the two buildings. Coordinates approximate (city center, not the mill site).",
       "website": null,
       "sources": [
         "https://www.ktre.com/2026/12/01/data-center-developer-says-18-billion-project-is-moving-forward-lufkin/",
@@ -5093,7 +5094,7 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A data center development proposed on land in Tucker County, West Virginia (near Davis/Thomas), where advocates are pressing to learn who owns the land assembled for the project. The project is Fundamental Data's 'Ridgeline' facility, an off-grid data center with its own power plant on a reclaimed coal-mining site: plans are for an initial 291 acres that, according to local reports, could eventually expand to as much as 10,000 acres and reach into neighbouring Grant County; company representative Casey Chapman has declined to speculate on its ultimate size. The West Virginia DEP approved the project's air-quality permit — opponents including Tucker United say without a comprehensive public-health assessment, and the permit is in litigation — and a state law exempts certified microgrid districts and high-impact data centers from county and municipal zoning, leaving local governments no say. NPR reported on Oct 31, 2026 that the site threatens the dark skies and scenery around Blackwater Falls State Park (which is pursuing dark-sky certification), Spruce Knob and the Monongahela National Forest; a Northern Virginia Astronomy Club analysis cited in the piece estimated the initial footprint could raise sky glow near Blackwater by 528%, while the company promises 'well-designed' lighting. No capacity, tenant or construction start has been confirmed. Locally contested. Coordinates approximate.",
+      "summary": "A data center development proposed on land in Tucker County, West Virginia (near Davis/Thomas), where advocates are pressing to learn who owns the land assembled for the project. The project is Fundamental Data's 'Ridgeline' facility, an off-grid data center with its own power plant on a reclaimed coal-mining site: plans are for an initial 291 acres that, according to local reports, could eventually expand to as much as 10,000 acres and reach into neighbouring Grant County; company representative Casey Chapman has declined to speculate on its ultimate size. The West Virginia DEP approved the project's air-quality permit — opponents including Tucker United say without a comprehensive public-health assessment, and the permit is in litigation — and a state law exempts certified microgrid districts and high-impact data centers from county and municipal zoning, leaving local governments no say. NPR reported on Oct 31, 2026 that the site threatens the dark skies and scenery around Blackwater Falls State Park (which is pursuing dark-sky certification), Spruce Knob and the Monongahela National Forest; a Northern Virginia Astronomy Club analysis cited in the piece estimated the initial footprint could raise sky glow near Blackwater by 528%, while the company promises 'well-designed' lighting. In December 2026 Tucker United released a study it commissioned from economist Michael Hicks projecting no net job gains, falling home values, higher health costs and little benefit to local government budgets from the project (tourism effects were not studied); Fundamental Data did not comment (West Virginia Public Broadcasting, West Virginia Watch, Dec 9). No capacity, tenant or construction start has been confirmed. Locally contested. Coordinates approximate.",
       "website": null,
       "sources": [
         "https://www.wamc.org/2026-10-31/plans-for-a-data-center-threaten-scenic-wilderness-and-dark-skies-in-west-virginia",
@@ -5558,7 +5559,7 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "A ~$100B AI data center campus announced July 29, 2026 at the DOE's former Paducah Gaseous Diffusion Plant site in western Kentucky. Brookfield will develop and operate the campus (selected via DOE's November 2025 Request for Offers); NextEra will build up to 2 GW of natural-gas generation and up to 2.6 GW of battery storage, alongside Big Rivers Electric, Jackson Purchase Energy and Paducah Power System. More than 1.2 GW of compute capacity planned, with up to 1.8 GW of utility capacity by 2032; construction expected to complete around 2031. No compute tenant announced yet. Politically contested: a proposed federal land-transfer ban targeting the DOE site put the project in Democrats' crosshairs in early August 2026.",
+      "summary": "A ~$100B AI data center campus announced July 29, 2026 at the DOE's former Paducah Gaseous Diffusion Plant site in western Kentucky. Brookfield will develop and operate the campus (selected via DOE's November 2025 Request for Offers); NextEra will build up to 2 GW of natural-gas generation and up to 2.6 GW of battery storage, alongside Big Rivers Electric, Jackson Purchase Energy and Paducah Power System. More than 1.2 GW of compute capacity planned, with up to 1.8 GW of utility capacity by 2032; construction expected to complete around 2031. No compute tenant announced yet. Politically contested: a proposed federal land-transfer ban targeting the DOE site put the project in Democrats' crosshairs in early August 2026. The partners — NextEra Energy Resources, Brookfield, PowerHouse Data Centers, Big Rivers, Jackson Purchase Energy and Paducah Power System — held a public open house for the 'Paducah American Energy Hub' on Dec 10, 2026 at West Kentucky Community and Technical College; PowerHouse said tree clearing and construction could start sometime in 2027 and that a tenant search would begin soon, and residents asked about noise, traffic, water and utility bills (KFVS, WPSD, Dec 10–11). Full build-out is now described as 2032.",
       "website": null,
       "sources": [
         "https://www.bloomberg.com/news/articles/2026-07-29/nextera-brookfield-to-build-100-billion-kentucky-data-campus",
@@ -5652,7 +5653,7 @@
       "purpose": "speculative",
       "workload": "unknown",
       "confidence": "low",
-      "summary": "Louisville-based Poe Companies and PowerHouse Data Centers announced (July 23, 2026) a ~$9.6B, 550-acre data center campus along Green's Bottom Road just east of I-71 in Carroll County, Kentucky, with ~300 acres of data center development and the rest kept as buffers. The team has secured purchase options, completed power studies and drafted an economic analysis (~$93M projected local tax revenue); community outreach is planned before advancing. The same team is developing an ~$11B campus in southwest Louisville. Residents have demanded more details.",
+      "summary": "Louisville-based Poe Companies and PowerHouse Data Centers announced (July 23, 2026) a ~$9.6B, 550-acre data center campus along Green's Bottom Road just east of I-71 in Carroll County, Kentucky, with ~300 acres of data center development and the rest kept as buffers. The team has secured purchase options, completed power studies and drafted an economic analysis (~$93M projected local tax revenue); community outreach is planned before advancing. The same team is developing an ~$11B campus in southwest Louisville. Residents have demanded more details. In September 2026 Poe released projections of about $96.4M a year in local tax revenue over the first 20 years (Spectrum News). Distinct from DECA Companies' campus east of Ghent, which received a state sales tax break on Dec 10, 2026 (separate entry).",
       "website": null,
       "sources": [
         "https://www.wdrb.com/news/business/louisville-based-development-team-announces-plans-for-9-6b-data-center-campus-in-carroll-county/article_fbadd4b9-3df3-4a85-8e1c-ed98165aec07.html",
@@ -6956,7 +6957,7 @@
       "purpose": "purpose_built",
       "workload": "mixed",
       "confidence": "high",
-      "summary": "Google's confirmed data center campus on a 312-acre site inside the Botetourt Center at Greenfield in Daleville, Botetourt County — its first in the Roanoke region, confirmed in March 2026. Botetourt County issued a land-disturbance permit on Aug 28, 2026, clearing Google to begin phased grading (with erosion/stormwater controls and permitted intermittent blasting); Virginia DEQ continues to review environmental permits, and Google has said groundbreaking follows in the coming months. Coordinates approximate (Daleville).",
+      "summary": "Google's confirmed data center campus on a 312-acre site inside the Botetourt Center at Greenfield in Daleville, Botetourt County — its first in the Roanoke region, confirmed in March 2026. Botetourt County issued a land-disturbance permit on Aug 28, 2026, clearing Google to begin phased grading (with erosion/stormwater controls and permitted intermittent blasting); Virginia DEQ continues to review environmental permits, and Google has said groundbreaking follows in the coming months. County resident Robert Dallas sued the Board of Supervisors in early November 2026, alleging the June 24, 2025 approval of the performance agreement for the ~$3B campus violated Virginia's open-meetings and open-records laws; a circuit judge ruled on Nov 11 that the suit could proceed and on Nov 17 asked for final briefs (Cardinal News). WDBJ reported on Nov 24 that the challenge had brought construction to a halt, and an Inc. headline of Nov 25 describes construction as 'frozen'; one aggregator says a judge voided the approval on Nov 24, which was not confirmed in primary coverage, and Cardinal News noted work continuing on site shortly after a county statement. Status is left as planned pending a confirmed ruling. Coordinates approximate (Daleville).",
       "website": "https://www.botetourtva.gov/1021/Google-Data-Center",
       "sources": [
         "https://www.wsls.com/news/local/2026/08/28/grading-to-begin-for-google-data-center-campus-in-botetourt-county/",
@@ -8012,7 +8013,7 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "Stokes County commissioners voted 3-2 on Sept 14, 2026 to rezone roughly 1,800 acres of farmland near Walnut Cove, along the Dan River, for developer Engineered Land Solutions' 'Project Delta' data center campus. It repeats an identical 3-2 approval from Jan 12, 2026 that was voided after a legal challenge over a notice-timing violation in North Carolina's rezoning procedure; the current application was submitted July 20, 2026. Months of contested hearings focused on water consumption, noise and the area's rural character, while commissioners voting in favor cited projected tax revenue; the board had separately rejected a data center moratorium. No tenant, IT capacity or investment figure has been announced. Coordinates are Walnut Cove (approximate).",
+      "summary": "Stokes County commissioners voted 3-2 on Sept 14, 2026 to rezone roughly 1,800 acres of farmland near Walnut Cove, along the Dan River, for developer Engineered Land Solutions' 'Project Delta' data center campus. It repeats an identical 3-2 approval from Jan 12, 2026 that was voided after a legal challenge over a notice-timing violation in North Carolina's rezoning procedure; the current application was submitted July 20, 2026. Months of contested hearings focused on water consumption, noise and the area's rural character, while commissioners voting in favor cited projected tax revenue; the board had separately rejected a data center moratorium. In late November 2026 (reported Nov 23–24, after a Nov 9 public hearing) the commissioners approved, again 3-2, a 15-year development agreement with Engineered Land Solutions that exempts Project Delta from future data center moratoriums, shields it from certain new county regulations and commits the county to cooperate in defending the project against legal challenges (WUNC, WFMY). A legal challenge to the rezoning remains unresolved and the project has not cleared every requirement needed to start construction. No tenant or IT capacity has been announced; trade outlets cite $10–15 billion project values, unconfirmed. Coordinates are Walnut Cove (approximate).",
       "website": null,
       "sources": [
         "https://www.wfmynews2.com/article/news/community/data-centers/stokes-county-commissioners-vote-on-massive-data-center-project/83-9a99d9e8-9acb-4f2f-842c-72f88561e555",
@@ -8165,7 +8166,7 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "On Sept 14, 2026 Google announced it is 'exploring' a potential data center in Lea County, in the southeast corner of New Mexico on the Texas border, and launched a project website. It would be Google's first self-built facility in the state. Lea County officials say the land under consideration is county-owned and under an option-to-purchase agreement with Excelsior Hobbs Power LLC, which is partnering with Google. Exact site and facility specifications have not been disclosed, and Google describes many details as still outstanding. On Nov 19, 2026 the Lea County Commission voted 4–1 (Commissioner Pat Sims opposed) to approve a $130 billion industrial revenue bond for the project, now called 'Project Rancho', west of Hobbs — a lease-and-payment-in-lieu-of-taxes structure rather than county borrowing — and rejected a proposed six-month moratorium on data center development. As presented, the development covers nearly 1,900 acres with two ~900,000 sq ft buildings, closed-loop cooling and an associated solar facility; construction is expected to begin in 2027 and operations in 2029, with 1,000+ construction jobs at peak and 100+ permanent jobs. Two commissioners conceded the process seemed rushed, and critics noted that the lease, community benefits agreement and other commitments were still being negotiated when the ordinance came up; some Lovington residents oppose it (Albuquerque Journal, KOB, KRQE, Searchlight New Mexico, Nov 19–20). No capacity has been disclosed, and the bond approval is not a final construction commitment. Coordinates approximate (Hobbs; the site is west of the city).",
+      "summary": "On Sept 14, 2026 Google announced it is 'exploring' a potential data center in Lea County, in the southeast corner of New Mexico on the Texas border, and launched a project website. It would be Google's first self-built facility in the state. Lea County officials say the land under consideration is county-owned and under an option-to-purchase agreement with Excelsior Hobbs Power LLC, which is partnering with Google. Exact site and facility specifications have not been disclosed, and Google describes many details as still outstanding. On Nov 19, 2026 the Lea County Commission voted 4–1 (Commissioner Pat Sims opposed) to approve a $130 billion industrial revenue bond for the project, now called 'Project Rancho', west of Hobbs — a lease-and-payment-in-lieu-of-taxes structure rather than county borrowing — and rejected a proposed six-month moratorium on data center development. As presented, the development covers nearly 1,900 acres with two ~900,000 sq ft buildings, closed-loop cooling and an associated solar facility; construction is expected to begin in 2027 and operations in 2029, with 1,000+ construction jobs at peak and 100+ permanent jobs. Two commissioners conceded the process seemed rushed, and critics noted that the lease, community benefits agreement and other commitments were still being negotiated when the ordinance came up; some Lovington residents oppose it (Albuquerque Journal, KOB, KRQE, Searchlight New Mexico, Nov 19–20). Days after the vote, New Mexico Attorney General Raúl Torrez opened an inquiry into the economic development deals behind Project Rancho, seeking records and communications on the data center and the associated solar project; County Manager Corey Needham said the county welcomes the review and that no county official signed a non-disclosure agreement with Google or its representatives (Albuquerque Journal, Bond Buyer, Nov 23, 2026). No outcome of the inquiry had been reported as of Dec 11, 2026. No capacity has been disclosed, and the bond approval is not a final construction commitment. Coordinates approximate (Hobbs; the site is west of the city).",
       "website": null,
       "sources": [
         "https://www.abqjournal.com/news/lea-county-approves-130-billion-google-data-center-deal/3166583",
@@ -9377,7 +9378,7 @@
     {
       "id": "curated/news/metter-ga-candler-387",
       "name": "Proposed multi-building data center campus — Metter / Candler County (near Metter Municipal Airport, I-16)",
-      "operator": "Unknown developer",
+      "operator": "Canoochee River RV Resort LLC",
       "lat": 32.37357,
       "lng": -82.07952,
       "city": "Metter",
@@ -9388,7 +9389,7 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Data Center Dynamics reported on Oct 12, 2026 that a five-building data center campus has been proposed in Metter (Candler County), Georgia. Local coverage since mid-September 2026 describes two separate groups approaching officials: one site in the county beside the Metter Municipal Airport adjacent to I-16 (the county has received an application, though fees were unpaid as of Oct 6, and commissioners describe a smaller-footprint, multi-building site rather than a large campus), and a second inside Metter city limits west of US-129 off East Hiawatha Street, for which the city — now with a data center task force — says it has no formal application. Developer, capacity and acreage not disclosed in available coverage. Pinned at the airport site; coordinates approximate.",
+      "summary": "Data Center Dynamics reported on Oct 12, 2026 that a five-building data center campus has been proposed in Metter (Candler County), Georgia. Local coverage since mid-September 2026 describes two separate groups approaching officials: one site in the county beside the Metter Municipal Airport adjacent to I-16 (the county has received an application, though fees were unpaid as of Oct 6, and commissioners describe a smaller-footprint, multi-building site rather than a large campus), and a second inside Metter city limits west of US-129 off East Hiawatha Street, for which the city — now with a data center task force — says it has no formal application. Later coverage identifies the airport-side applicant as Canoochee River RV Resort LLC ('Project Metter'): a rezoning for five data center buildings of up to 250,000 sq ft each, with two on-site substations, on about 470 acres at 2700 Airport Road south of I-16, with completion targeted for 2033. Candler County commissioners tabled the rezoning request in the week of Dec 7, 2026 (WSAV, Dec 8–9), with a decision now reported for Jan 4, 2027; they had earlier unanimously rejected a data center moratorium. A '$48 billion' cost figure appears in one trade outlet and is unconfirmed. No operator, tenant or capacity has been disclosed. Pinned at the airport site; coordinates approximate.",
       "website": null,
       "sources": [
         "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2hjYkg2RjR5aWl1R2JHdTh4WkEzN2pzYlQzRmlKX3FqQTdGV2NoX3ZDNmxubHNRMXl4YWxfTHdQUWJOaWFpY083TGZmcDFIM1lkWnpZSFYzMExyUEt4TVVoc1IybVJuWm5GQTVsR0V0d3RoWk40SzJPOU5qWWZxRWhoM0hGWnV6UmxBV2ZlaVVvRXJRY3NIaXV3dGgxcFhpZlhmd3ZB?oc=5",
@@ -11441,6 +11442,118 @@
         "https://mississippitoday.org/2026/12/03/prado-data-center-chickasaw-county/",
         "https://www.mississippifreepress.org/prado-ai-announces-plan-for-self-powered-data-center-campus-in-north-mississippi-but-questions-remain/",
         "https://www.wlox.com/2026/12/03/prado-ai-unveils-design-self-powered-computing-campus/"
+      ]
+    },
+    {
+      "id": "curated/news/walker-county-al-project-flicker-508",
+      "name": "'Project Flicker' $6B data center (Headwaters Site Development) — Heritage Landing / Heritage Industrial Park, eastern Walker County",
+      "operator": "Headwaters Site Development",
+      "lat": 33.75542,
+      "lng": -87.05042,
+      "city": "Sumiton",
+      "state": "AL",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "On Dec 7, 2026 the Walker County Commission unanimously approved industrial development agreements and tax abatements with Texas-based Headwaters Site Development LLC for 'Project Flicker', a data center described as a roughly $6 billion investment on about 200 acres at Heritage Landing, in the new Heritage Industrial Park in eastern Walker County, Alabama (Daily Mountain Eagle via Business Alabama; ABC 33/40; AL.com headline, Dec 8). The vote came about seven weeks after the commission designated the ~200 acres as an industrial park at the Walker County Development Authority's request. Developer and county officials project more than 150 permanent jobs and about $25M a year in county revenue, and Headwaters says the project will pay for all of its site-specific electrical upgrades. Headwaters prepares sites for future data center owners: the eventual operator has not been identified, and the value and duration of the abatements, the capacity and any construction schedule were not disclosed. Coordinates are the Sumiton town geocode, used as a stand-in for 'eastern Walker County' because neither Heritage Landing nor the industrial park geocoded — not the parcel (approximate).",
+      "website": null,
+      "sources": [
+        "https://abc3340.com/news/local/6-billion-data-center-deal-gets-green-light-in-walker-county",
+        "https://businessalabama.com/walker-county-greenlights-6-billion-data-center-army-showcases-self-navigating-black-hawk-helicopter-at-redstone-arsenal-university-of-west-alabama-starts-new-25-9-million-residential-complex-tub/",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQTJKNncyRzQxb3FiWUxIOXVORVFVVkFWUXpRVDYwN1NMWmc4T0xPd21ORnVOdUw2MGpTb1RyZi1qQlltLXZnb2NjV21WTDF3bDR3U2trY2lfWXV6R2t2ZEtLanViaWRjbEhxYUdRU1lSS3RlV0Z0NjVVMnZvZUpDNGJSaWdNSHNDV1JqRHhSZ21JelFGRWpvLWpHMTZnUEpPT2VqTVdqUEc1bENjMXllTTM1OExaQkEwdXkzeDVpd0dJLTZ5M3BCZWtDWWprZEh5blE?oc=5"
+      ]
+    },
+    {
+      "id": "curated/news/west-valley-city-ut-databank-509",
+      "name": "DataBank proposed data center — ~57 acres of Property Reserve (LDS Church) land, West Valley City",
+      "operator": "DataBank",
+      "lat": 40.65313,
+      "lng": -112.0256,
+      "city": "West Valley City",
+      "state": "UT",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "Texas-based colocation provider DataBank won a conditional use permit from the West Valley City Planning Commission on Dec 9, 2026 (5–1, Commissioner Nancy Drozdek opposed, one member absent) for a data center on roughly 56–57 acres owned by Property Reserve, the real estate investment arm of The Church of Jesus Christ of Latter-day Saints (KSL, KUTV, Salt Lake Tribune, Dec 9–10). The land is zoned for manufacturing and the city treats data centers as warehouses under its code; the city attorney told commissioners the permit had to be approved if it met ordinance standards, and no City Council vote is required. The permit carries 13 conditions, including a noise-modelling study before a building permit and a post-construction test; because the site borders a residential/agricultural parcel, noise is limited to 55 decibels at that property line, and the city must still sign off on lighting and drainage plans. DataBank says the facility would serve enterprise customers and some AI workloads rather than large-scale AI training, with construction starting in 2028 or 2029 and finishing by 2032. Residents who packed the hearing raised water, air-quality, noise and light concerns and say they will keep fighting it. No capacity or building size was reported in the coverage found. A third-party tracker places the site near 5400 South and the Bacchus Highway (unconfirmed); coordinates are the '5400 South, West Valley City' geocode, not a surveyed parcel (approximate). Distinct from DataBank's existing Granite Point campus in Bluffdale.",
+      "website": null,
+      "sources": [
+        "https://www.ksl.com/article/51650993/planning-commission-approves-ai-data-center-proposed-near-west-valley-residential-area",
+        "https://kutv.com/news/local/planning-commission-votes-to-approve-conditional-use-permit-for-proposed-data-center",
+        "https://www.sltrib.com/news/2026/12/10/west-valley-city-approves-data/"
+      ]
+    },
+    {
+      "id": "curated/news/carroll-county-ky-deca-510",
+      "name": "DECA Companies 'Carroll County Digital Campus' — east of Ghent, toward the Carroll / Gallatin county line",
+      "operator": "DECA Companies",
+      "lat": 38.70951,
+      "lng": -85.00935,
+      "city": "Ghent",
+      "state": "KY",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "On Dec 10, 2026 the Kentucky Economic Development Finance Authority approved a sales tax break projected at about $1 billion for DECA Companies' planned data center campus in Carroll County — the first data center sales tax break the state has granted (Kentucky Lantern, Dec 10). As reported, about $411M over the first five years is tied to the initial investment and the remaining ~$623M depends on the developer meeting employment, investment and environmental targets; the state says the project would still generate about $423M in state and local taxes over five years. The Lantern coverage describes a roughly 2,000-acre campus on the Carroll–Gallatin county line and a $9.6B investment, while a trade tracker describes a ~$4B campus on several hundred acres along Sharon Road east of Ghent — the size and cost figures are not reconciled here, and the $9.6B figure matches the separate Poe / PowerHouse 'Carrollton Industrial Campus' on Green's Bottom Road (separate entry), so it should be treated with caution. Carroll County Fiscal Court voted on June 24, 2026 to start the state incentive process for DECA and approved a community benefits agreement in October; a county ethics board has reportedly been looking into dealings tied to a proposed hyperscale data center. The Kentucky Center for Economic Policy called the break hugely expensive and Gov. Andy Beshear has said he opposes tax incentives for data centers. No tenant, capacity or construction schedule has been reported. Coordinates are the 'Sharon Road, Carroll County' geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://kentuckylantern.com/2026/12/10/ky-economic-incentive-board-gives-1-billion-sales-tax-break-to-carroll-county-data-center/",
+        "https://baxtel.com/data-center/deca-companies-carroll-county-digital-campus"
+      ]
+    },
+    {
+      "id": "curated/news/millersport-oh-vantage-oh2-511",
+      "name": "Vantage Data Centers 'OH2' $2.1B campus + Fairfield Energy Center gas plant — Millersport (Fairfield County)",
+      "operator": "Vantage Data Centers",
+      "lat": 39.90006,
+      "lng": -82.53405,
+      "city": "Millersport",
+      "state": "OH",
+      "status": "under_construction",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "colocation",
+      "purpose": "purpose_built",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "Vantage Data Centers' roughly $2.1 billion campus in the Village of Millersport, Fairfield County, east of Columbus — four data center buildings, two security buildings and an administrative warehouse on about 500 acres annexed from Walnut Township, near State Routes 204 and 37 (NBC4 Columbus). NBC4 reports construction is under way; trade trackers list the first building for 2027 and a planned capacity of up to about 800 MW, a figure not confirmed in primary coverage, so capacity_mw is left null. On Nov 19, 2026 the Ohio Power Siting Board authorized Fairfield Energy Center LLC (Advanced Power) to build and operate a 1,350 MW gas-fired generating facility and a 1,040 MW battery storage facility on 122 acres next to the campus to serve it behind the meter, adopting a staff agreement with 36 conditions; opponents had 30 days to seek rehearing, an appeal to the Ohio Supreme Court could follow, and Ohio EPA air permits are still required (Columbus Business First headline, Dec 7, 2026). The plant has drawn skepticism from some residents. Coordinates are the Millersport village geocode, not the campus parcel (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.nbc4i.com/news/local-news/fairfield-county/2-1-billion-vantage-data-center-announced-for-fairfield-county/amp/",
+        "https://www.nbc4i.com/news/local-news/fairfield-county/epa-considers-power-plant-for-fairfield-county-data-centers/amp/",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdGgzUmpHMl9aMUI3c2xhRWUxZVROSnhJMVRGZlBDQ3RJaVpOLXJfemN3dEFmaG95WDFCQ0JHb28xRlVTZTh5Qi1QOVFEY3dQUnl4Qy1PVFV1YWQ0QXlNRE1uZU51aEhmdHhlYlduWlg4eWRMTHRpbGhRRE5mSDVhRmhqMEFzeEJyN1lDZXltVTFmR3psMDAzMEY0aFJIZHpOSFhZ?oc=5"
+      ]
+    },
+    {
+      "id": "curated/news/buckeye-az-sr85-patterson-512",
+      "name": "Proposed 300 MW data center campus + gas plant — ~157 acres near State Route 85 & Patterson Road, Buckeye (reported at Fortescue's Phoenix Hydrogen Hub site)",
+      "operator": null,
+      "lat": 33.20691,
+      "lng": -112.64706,
+      "city": "Buckeye",
+      "state": "AZ",
+      "status": "planned",
+      "capacity_mw": 300,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "One of three Phoenix-area proposals reported by Data Center Dynamics on Nov 25, 2026: a campus on about 157 acres near State Route 85 and Patterson Road, south of Buckeye, Arizona, with three 100 MW data center buildings, an approximately 300 MW natural gas-fired generating plant and battery energy storage. Search summaries tie the site to Fortescue's 'Phoenix Hydrogen Hub' property; the article text itself was not read, so the applicant, the approval body and the timeline are unconfirmed and the operator is left blank. The other two projects in the DCD roundup could not be identified from the coverage found. capacity_mw is the three-building total as reported. Coordinates are the 'Patterson Road, Buckeye' geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://datacenterdynamics.com/en/news/three-data-center-projects-planned-around-phoenix-arizona/"
       ]
     }
   ]

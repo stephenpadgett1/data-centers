@@ -13,6 +13,10 @@
     "lat": 37.08088,
     "lng": -113.5866
   },
+  "11300 south houghton road, tucson, az": {
+    "lat": 32.04851,
+    "lng": -110.77389
+  },
   "11530 elevate drive, manassas, va": null,
   "1265 hartrey ave, evanston, il": {
     "lat": 42.04042,
@@ -177,6 +181,10 @@
     "lat": 33.61205,
     "lng": -84.55684
   },
+  "5400 south, west valley city, ut": {
+    "lat": 40.65313,
+    "lng": -112.0256
+  },
   "5615 ok-97, sand springs, ok": {
     "lat": 36.2344,
     "lng": -96.11548
@@ -236,6 +244,10 @@
   "810 pace road, auburndale, fl": {
     "lat": 28.13585,
     "lng": -81.82855
+  },
+  "8400 west 5400 south, salt lake county, ut": {
+    "lat": 40.65297,
+    "lng": -111.92647
   },
   "853 kenwood avenue, slingerlands, ny": {
     "lat": 42.62911,
@@ -305,6 +317,10 @@
   "ahwatukee, az": {
     "lat": 33.31942,
     "lng": -112.0313
+  },
+  "airport road, metter, candler county, ga": {
+    "lat": 32.37229,
+    "lng": -82.07584
   },
   "albany, tx": {
     "lat": 32.72807,
@@ -407,6 +423,11 @@
     "lat": 33.4356,
     "lng": -112.3496
   },
+  "bacchus highway, salt lake county, ut": {
+    "lat": 40.57339,
+    "lng": -112.06212
+  },
+  "bacchus highway, west valley city, ut": null,
   "barker, ny": {
     "lat": 43.32768,
     "lng": -78.55476
@@ -1056,6 +1077,10 @@
     "lat": 38.67087,
     "lng": -83.79204
   },
+  "ghent, carroll county, ky": {
+    "lat": 38.73756,
+    "lng": -85.05828
+  },
   "gilroy, ca": {
     "lat": 37.00651,
     "lng": -121.56317
@@ -1181,6 +1206,10 @@
     "lat": 34.82455,
     "lng": -102.39878
   },
+  "heritage industrial park, walker county, al": null,
+  "heritage landing, dora, al": null,
+  "heritage landing, sumiton, al": null,
+  "heritage landing, walker county, al": null,
   "hermantown, mn": {
     "lat": 46.80689,
     "lng": -92.23825
@@ -1298,6 +1327,10 @@
   "jacumba hot springs, san diego county, ca": {
     "lat": 32.61756,
     "lng": -116.18974
+  },
+  "jasper, walker county, al": {
+    "lat": 33.83122,
+    "lng": -87.27751
   },
   "jay, franklin county, me": {
     "lat": 44.48097,
@@ -1639,6 +1672,10 @@
     "lat": 44.88315,
     "lng": -122.96941
   },
+  "millersport, fairfield county, oh": {
+    "lat": 39.90006,
+    "lng": -82.53405
+  },
   "millerton street se, canton, oh": {
     "lat": 40.77176,
     "lng": -81.35641
@@ -1868,6 +1905,10 @@
     "lat": 40.63867,
     "lng": -75.54915
   },
+  "patterson road, buckeye, az": {
+    "lat": 33.20691,
+    "lng": -112.64706
+  },
   "pecos, reeves county, tx": {
     "lat": 31.42541,
     "lng": -103.49529
@@ -1905,6 +1946,7 @@
     "lat": 39.06813,
     "lng": -83.01434
   },
+  "pima county fairgrounds, tucson, az": null,
   "pinch highway, eaton county, mi": {
     "lat": 42.65493,
     "lng": -84.78238
@@ -2162,6 +2204,10 @@
     "lat": 37.88181,
     "lng": -78.03833
   },
+  "sharon road, carroll county, ky": {
+    "lat": 38.70951,
+    "lng": -85.00935
+  },
   "sharon, barber county, ks": {
     "lat": 37.24863,
     "lng": -98.42063
@@ -2223,6 +2269,10 @@
     "lat": 40.29429,
     "lng": -76.70859
   },
+  "south houghton road, pima county, az": {
+    "lat": 32.22468,
+    "lng": -110.77281
+  },
   "south huntingdon township, westmoreland county, pa": {
     "lat": 40.17256,
     "lng": -79.69861
@@ -2259,6 +2309,7 @@
     "lat": 25.99146,
     "lng": -97.18298
   },
+  "state route 204, millersport, oh": null,
   "statesboro, ga": {
     "lat": 32.44901,
     "lng": -81.78329
@@ -2279,6 +2330,10 @@
   "strasburg, va": {
     "lat": 38.98873,
     "lng": -78.36228
+  },
+  "sumiton, walker county, al": {
+    "lat": 33.75542,
+    "lng": -87.05042
   },
   "sunflower army ammunition plant, de soto, ks": null,
   "surfside beach, horry county, sc": {
@@ -2548,6 +2603,10 @@
   "west richland, benton county, wa": {
     "lat": 46.30039,
     "lng": -119.34731
+  },
+  "west valley city, salt lake county, ut": {
+    "lat": 40.69679,
+    "lng": -111.9867
   },
   "westfield, ma": {
     "lat": 42.12054,

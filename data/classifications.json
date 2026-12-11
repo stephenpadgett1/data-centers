@@ -5767,5 +5767,32 @@
     "summary": "Unnamed data center under construction, tagged 25218 Woodnook Drive, Chantilly VA 20152 (38.9207,-77.4805, Loudoun County). It sits ~100 m from the OSM way 'Amazon IAD-327' (25145 Woodnook Drive, operator Amazon Web Services, under construction, 65 MW) and ~250 m east of the two buildings already attributed to AWS's Lone Cedar Lane campus, so it is taken to be another AWS building on the same street. Identified by address and proximity; no name or operator tag.",
     "source": "claude",
     "classified_on": "2026-12-03"
+  },
+  "osm/way/1386926534": {
+    "operator_type": "hyperscaler",
+    "purpose": "purpose_built",
+    "workload": "ai",
+    "confidence": "high",
+    "summary": "'Macrohard' — the OSM way (operator tag 'SpaceXSI', ~960k sq ft) for xAI's second Memphis-area supercomputer building, on the Tennessee side of the state line in Whitehaven (34.998,-90.035), part of the Colossus AI training complex now run under the merged SpaceX / xAI entity. Dedicated AI training capacity; see the curated xAI Colossus entry for the campus history and the Southaven turbine dispute.",
+    "source": "claude",
+    "classified_on": "2026-12-11"
+  },
+  "osm/way/1077131079": {
+    "operator_type": "hyperscaler",
+    "purpose": "purpose_built",
+    "workload": "ai",
+    "confidence": "high",
+    "summary": "'Macroharder' — the OSM way (operator tag 'SpaceXSI', ~815k sq ft) immediately south of 'Macrohard' at 34.993,-90.034, which puts it just across the state line in Southaven, Mississippi even though the OSM address tags say Memphis, TN. Part of the xAI / SpaceX Colossus AI training complex; classified from the name and operator tags.",
+    "source": "claude",
+    "classified_on": "2026-12-11"
+  },
+  "osm/way/1592528988": {
+    "operator_type": "unknown",
+    "purpose": "speculative",
+    "workload": "unknown",
+    "confidence": "medium",
+    "summary": "Unnamed ~175-acre landuse=construction polygon tagged telecom=data_center at 32.0526,-110.7804, south-east of Tucson (mapper note: 'approximate area from Google Earth'). It lies ~600 m north-west of the Pima County Fairgrounds (11300 S Houghton Road geocodes to 32.0485,-110.7739), matching the 290-acre 'Project Blue' site north of the fairgrounds that Pima County sold to developer Beale Infrastructure on Dec 24, 2025 (TEP energy supply agreement for a ~286 MW first phase; up to ~1 GW at full build). Amazon Web Services, the original end user, withdrew in December 2025 and no replacement tenant has been confirmed, so operator type and workload are left unknown. Identified by location only; the pipeline shows it as operational because of the landuse=construction tag, but no completed building is reported.",
+    "source": "claude",
+    "classified_on": "2026-12-11"
   }
 }

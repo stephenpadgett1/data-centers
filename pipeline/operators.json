@@ -10,7 +10,7 @@
     { "name": "IBM", "aliases": ["ibm", "international business machines", "softlayer"], "operator_type": "hyperscaler", "workload": "mixed", "purpose": "purpose_built" },
     { "name": "Alibaba", "aliases": ["alibaba", "aliyun"], "operator_type": "hyperscaler", "workload": "mixed", "purpose": "purpose_built" },
     { "name": "CoreWeave", "aliases": ["coreweave"], "operator_type": "hyperscaler", "workload": "ai", "purpose": "purpose_built" },
-    { "name": "xAI", "aliases": ["xai", "x.ai"], "operator_type": "hyperscaler", "workload": "ai", "purpose": "purpose_built" },
+    { "name": "xAI", "aliases": ["xai", "x.ai", "spacexsi", "spacexai"], "operator_type": "hyperscaler", "workload": "ai", "purpose": "purpose_built" },
     { "name": "OpenAI", "aliases": ["openai"], "operator_type": "hyperscaler", "workload": "ai", "purpose": "purpose_built" },
     { "name": "Crusoe", "aliases": ["crusoe"], "operator_type": "hyperscaler", "workload": "ai", "purpose": "purpose_built" },
     { "name": "Lambda", "aliases": ["lambda labs", "lambda cloud"], "operator_type": "hyperscaler", "workload": "ai", "purpose": "purpose_built" },
