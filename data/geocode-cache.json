@@ -644,6 +644,7 @@
     "lat": 42.20396,
     "lng": -91.52436
   },
+  "central new mexico rail park, los lunas, nm": null,
   "charleston, bradley county, tn": {
     "lat": 35.28584,
     "lng": -84.7575
@@ -853,6 +854,10 @@
   "dickerson, md": {
     "lat": 39.2201,
     "lng": -77.42415
+  },
+  "dierking terrace, elk grove village, il": {
+    "lat": 42.01303,
+    "lng": -87.95495
   },
   "dimondale, eaton county, mi": {
     "lat": 42.64559,
@@ -1096,6 +1101,10 @@
   "goochland, va": {
     "lat": 37.72043,
     "lng": -77.8838
+  },
+  "gooding road, augusta township, washtenaw county, mi": {
+    "lat": 42.09861,
+    "lng": -83.63772
   },
   "gouldsboro, pa": {
     "lat": 41.24596,
@@ -1504,6 +1513,10 @@
     "lat": 41.16598,
     "lng": -80.85743
   },
+  "los lunas, valencia county, nm": {
+    "lat": 34.81421,
+    "lng": -106.76131
+  },
   "lost cabin, fremont county, wy": {
     "lat": 43.28672,
     "lng": -107.63276
@@ -1644,6 +1657,11 @@
     "lat": 31.4367,
     "lng": -97.40809
   },
+  "mcleod road, colleton county, sc": {
+    "lat": 32.99402,
+    "lng": -80.65231
+  },
+  "mcleod road, walterboro, colleton county, sc": null,
   "mcminnville, tn": {
     "lat": 35.6834,
     "lng": -85.76998
@@ -2028,6 +2046,7 @@
     "lat": 32.91045,
     "lng": -96.13349
   },
+  "rail park road, los lunas, valencia county, nm": null,
   "raleigh, nc": {
     "lat": 35.7804,
     "lng": -78.6391
@@ -2114,6 +2133,7 @@
     "lat": 34.93932,
     "lng": -79.77395
   },
+  "roppolo drive, elk grove village, il": null,
   "ross, tx": {
     "lat": 31.7185,
     "lng": -97.11917
@@ -2280,6 +2300,10 @@
   "south whitehall township, pa": {
     "lat": 40.61001,
     "lng": -75.55559
+  },
+  "southwest warfield boulevard, indiantown, martin county, fl": {
+    "lat": 27.01551,
+    "lng": -80.45911
   },
   "spanish fork, utah county, ut": {
     "lat": 40.11501,

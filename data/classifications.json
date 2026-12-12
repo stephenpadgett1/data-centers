@@ -5794,5 +5794,14 @@
     "summary": "Unnamed ~175-acre landuse=construction polygon tagged telecom=data_center at 32.0526,-110.7804, south-east of Tucson (mapper note: 'approximate area from Google Earth'). It lies ~600 m north-west of the Pima County Fairgrounds (11300 S Houghton Road geocodes to 32.0485,-110.7739), matching the 290-acre 'Project Blue' site north of the fairgrounds that Pima County sold to developer Beale Infrastructure on Dec 24, 2025 (TEP energy supply agreement for a ~286 MW first phase; up to ~1 GW at full build). Amazon Web Services, the original end user, withdrew in December 2025 and no replacement tenant has been confirmed, so operator type and workload are left unknown. Identified by location only; the pipeline shows it as operational because of the landuse=construction tag, but no completed building is reported.",
     "source": "claude",
     "classified_on": "2026-12-11"
+  },
+  "osm/way/1177076862": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "general",
+    "confidence": "low",
+    "summary": "A ~16.5-acre fenced construction site (landuse=construction, telecom=data_center) at 42.0162,-87.9572 in the Elk Grove Village, IL data center corridor north of Landmeier Road. By proximity it is most likely Stream Data Centers' campus approved for the former residential blocks around Roppolo Drive, Richard Lane, Landmeier Road and Dierking Terrace (Dierking Terrace geocodes ~380 m away, and two OSM ways named for Stream sit just south-east); EdgeConneX's Busse/Landmeier campus is also ~430 m away, so the operator is unconfirmed. Under construction, not operational.",
+    "source": "claude",
+    "classified_on": "2026-12-12"
   }
 }
