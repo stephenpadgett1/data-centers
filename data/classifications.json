@@ -5803,5 +5803,23 @@
     "summary": "A ~16.5-acre fenced construction site (landuse=construction, telecom=data_center) at 42.0162,-87.9572 in the Elk Grove Village, IL data center corridor north of Landmeier Road. By proximity it is most likely Stream Data Centers' campus approved for the former residential blocks around Roppolo Drive, Richard Lane, Landmeier Road and Dierking Terrace (Dierking Terrace geocodes ~380 m away, and two OSM ways named for Stream sit just south-east); EdgeConneX's Busse/Landmeier campus is also ~430 m away, so the operator is unconfirmed. Under construction, not operational.",
     "source": "claude",
     "classified_on": "2026-12-12"
+  },
+  "osm/way/1594198727": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "general",
+    "confidence": "medium",
+    "summary": "Site outline of RadiusDC's proposed edge data center in Johnson Creek, Jefferson County, Wisconsin — a one-story, ~100,000 sq ft facility near River Drive and County Road Y. This is a proposal, not an operating facility: the polygon (~34 acres) is the site area rather than a building, and the Village Board tabled its vote in November 2026, with the item expected back on Jan 11, 2027. RadiusDC is a metro-edge colocation operator backed by IPI Partners / Blue Owl. See the curated Johnson Creek entry for details.",
+    "source": "claude",
+    "classified_on": "2026-12-15"
+  },
+  "osm/node/14488642496": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "general",
+    "confidence": "high",
+    "summary": "Aventus 715, a colocation data center at 901 East Commerce Drive in Marshfield, Wisconsin, run by Aventus Data Centers (a division of Vincent Companies). The ~20,000 sq ft purpose-built Tier III facility was originally Marshfield Clinic's primary data center and was acquired by Aventus around 2022–23; directories list two 3,600 sq ft data vaults, about 320 cabinet positions and roughly 2 MW operational. JLL has handled facilities management and leasing since April 2025.",
+    "source": "claude",
+    "classified_on": "2026-12-15"
   }
 }

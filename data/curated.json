@@ -2,6 +2,52 @@
   "_comment": "Curated layer of headline announced / under-construction AI megacampuses that OSM doesn't yet capture well. Coordinates are approximate campus locations drawn from the cited public sources. Maintained by the daily editorial pass: re-check status and capacity, add newly-announced campuses. capacity_mw uses the headline planned full-buildout figure where stated.",
   "facilities": [
     {
+      "id": "curated/news/huron-sd-vantage-business-park-517",
+      "name": "Proposed 'Huron Data Center' (JLL / CSW) — Vantage Business Park, US Highway 14 east of Huron (Beadle County)",
+      "operator": "JLL / CSW (development team; end user undisclosed)",
+      "lat": 44.35232,
+      "lng": -98.17431,
+      "city": "Huron",
+      "state": "SD",
+      "status": "planned",
+      "capacity_mw": 200,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "A data center of up to 200 MW is proposed on about 93 acres of the Vantage Business Park, a state-certified industrial site at US Highway 14 and Custer Avenue on the east side of Huron, South Dakota, owned by the Greater Huron Development Corporation rather than the city (Mitchell Now, Nov 25, 2026; KELOLAND). Representatives of JLL and CSW presented the proposal to the City Commission in the first week of December 2026, citing about 50 permanent on-site jobs at full build and saying daily water use could be lower than a car wash's (a developer claim); a separate open forum the night before drew a large crowd that was mostly opposed. No end user or operator has been named and officials described the meetings as informational, with no decision made. On Dec 7, 2026 the City Commission unanimously approved a pause on data center permits, shortened by amendment from the six months first proposed to 62 days (Dakota News Now, KELOLAND, Dec 8). A third-party tracker also lists the project at 200 MW with no confirmed operator. capacity_mw is the stated maximum, not a confirmed IT load. Coordinates are the 'Custer Avenue, Huron' geocode (approximate; the business park itself did not geocode).",
+      "website": null,
+      "sources": [
+        "https://www.keloland.com/keloland-com-original/developers-outline-huron-data-center-proposal/",
+        "https://www.dakotanewsnow.com/2026/12/08/huron-puts-62-day-pause-data-center-permit/",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVjNiVFM3bzh1RnBuTzVhaTVnRkVsR0V0SlJMZWt4Vll2MmxtaTFYRGVaNmNBb08zVXFFU2tXUGZLb053ZW83UXJuekhNLV9ITmhUZVc1MmFycUxIbVZoTC1HbmpfQXhwYWVodHk0bmRYVTNXUG5idU5xaEpjdWY1VTFLc1NQeDFfbURER3N3RUNmdw?oc=5"
+      ]
+    },
+    {
+      "id": "curated/news/albuquerque-nm-energy-vault-mesa-del-sol-518",
+      "name": "Energy Vault proposed energy campus and data center — Mesa del Sol, southeast Albuquerque (Bernalillo County)",
+      "operator": "Energy Vault (data center customer not named)",
+      "lat": 34.98735,
+      "lng": -106.61398,
+      "city": "Albuquerque",
+      "state": "NM",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Energy storage company Energy Vault is pursuing a battery storage, power generation and data center project at Mesa del Sol, the master-planned development in southeast Albuquerque, according to its SEC filings as reported by the Albuquerque Journal, KOB 4 and Searchlight New Mexico (Dec 15, 2026). As reported, the energy facilities would start at 75 MW with potential to grow to 1 GW, and the company's investor materials say it is seeking a data center customer for the campus; a September 2026 filing describes March 2026 agreements with PNM covering preliminary interconnection, infrastructure planning and engineering, for which it paid an $8M engineering deposit, and the company has until Dec 18, 2026 to buy 100 acres. Energy Vault says it is prioritising grid power while exploring generation options including solar; activist groups YUCCA and Indivisible Albuquerque characterise the plan as a 'massive gas-powered data center', which the company's statements do not support. It has had a pre-application review with the city and acknowledges that Albuquerque's proposed data center moratorium could affect permitting; residents have asked for more answers on water use. No data center tenant, building size or IT load has been disclosed — the 75 MW / 1 GW figures are power capacity, so capacity_mw is null. Not confirmed from the filings themselves. Energy Vault is also building a data center in Snyder, Texas. Coordinates are the 'Mesa del Sol, Albuquerque' geocode (approximate; the 100-acre parcel is not identified).",
+      "website": null,
+      "sources": [
+        "https://www.abqjournal.com/business/energy-company-eyes-mesa-del-sol-land-to-power-potential-data-center/3179264",
+        "https://www.kob.com/new-mexico/mesa-del-sol-energy-campus-faces-calls-for-more-water-use-answers/",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbU0tUkVCWk1xdUh3TGRhbXNETFpRaEw0U2w2SWVna0hlZ0lPcTJLWjhqTmk2ekUtaW1FQXBIdXJRcEFVRlNmSVBiVU5RR2IydUNSSVdBbHpEb21LMmZ5RDVPRTlVSWxYNlhuZ0dNc2Z2V2RPY25Qb2phay1yaXItRm5GOVdvcnp1Nkk2SE8zLVExM3BMQ00zTQ?oc=5"
+      ]
+    },
+    {
       "id": "curated/news/indiantown-fl-coreweave-project-growler-513",
       "name": "CoreWeave 'Project Growler' AI data center campus — former Florida Steel mill site, Indiantown (Martin County)",
       "operator": "CoreWeave (with Fontainebleau Digital / Warfield 18 LLC)",
@@ -5633,10 +5679,11 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "medium",
-      "summary": "Starwood Capital plans two data centers at the 34-acre Plaza 500 site off Edsall Road in Fairfax County, just outside Alexandria city limits (site bought for $165M in 2022; first-building permit plans filed July 16, 2026). Facing opposition from adjacent Bren Mar residents over a planned substation; Fairfax County planning commission review expected September 2026. Update (Dec 3, 2026): the data centers themselves are by-right at 6295 Edsall Road, so opposition has focused on Dominion Energy's substation, which needs a '2232' public-facilities review; that Planning Commission hearing was postponed from Sept 24 at Dominion's request and held at 7:30 p.m. on Dec 2, 2026. County staff found the substation consistent with the comprehensive plan, while the Mason District Land Use Committee voted 5–2 to recommend rejecting it; Rep. Don Beyer, Mason District Supervisor Andres Jimenez, Alexandria's mayor and council and the Fairfax County Federation of Citizens Associations all oppose it, and the nearest homes are roughly 110–125 ft away. The substation is reported as sized to deliver about 176 MW to the campus — a power-delivery figure, not confirmed IT load, so capacity_mw stays null. Outcome (WJLA, Dec 4, 2026): after a hearing that ran across two days with more than 100 speakers, most of them opposed, the Planning Commission voted unanimously to deny the substation, on a motion by Commissioner Alis Wang that it fails the county's location, character and extent standards — against the staff recommendation and Dominion's argument that state regulators had already approved the need. The applicant has 10 days to appeal to the Board of Supervisors; no appeal had been reported as of Dec 4. Status stays 'planned' because the data centers themselves remain by-right, but without the substation their power supply is unresolved.",
+      "summary": "Starwood Capital plans two data centers at the 34-acre Plaza 500 site off Edsall Road in Fairfax County, just outside Alexandria city limits (site bought for $165M in 2022; first-building permit plans filed July 16, 2026). Facing opposition from adjacent Bren Mar residents over a planned substation; Fairfax County planning commission review expected September 2026. Update (Dec 3, 2026): the data centers themselves are by-right at 6295 Edsall Road, so opposition has focused on Dominion Energy's substation, which needs a '2232' public-facilities review; that Planning Commission hearing was postponed from Sept 24 at Dominion's request and held at 7:30 p.m. on Dec 2, 2026. County staff found the substation consistent with the comprehensive plan, while the Mason District Land Use Committee voted 5–2 to recommend rejecting it; Rep. Don Beyer, Mason District Supervisor Andres Jimenez, Alexandria's mayor and council and the Fairfax County Federation of Citizens Associations all oppose it, and the nearest homes are roughly 110–125 ft away. The substation is reported as sized to deliver about 176 MW to the campus — a power-delivery figure, not confirmed IT load, so capacity_mw stays null. Outcome (WJLA, Dec 4, 2026): after a hearing that ran across two days with more than 100 speakers, most of them opposed, the Planning Commission voted unanimously to deny the substation, on a motion by Commissioner Alis Wang that it fails the county's location, character and extent standards — against the staff recommendation and Dominion's argument that state regulators had already approved the need. The applicant has 10 days to appeal to the Board of Supervisors; no appeal had been reported as of Dec 4. Update: Dominion Energy and Starwood filed a 25-page appeal on Dec 11, 2026 asking the Board of Supervisors to overrule the denial, arguing the commission did not confine itself to the state-code test of whether the substation's location, character and extent fit the comprehensive plan; no board hearing date had been reported as of Dec 15 (FFXnow, ALXnow, Dec 14–15). Status stays 'planned' because the data centers themselves remain by-right, but without the substation their power supply is unresolved.",
       "website": null,
       "sources": [
         "https://wjla.com/news/local/fairfax-county-strikes-down-proposed-data-center-substation-alexandria-homeowners-public-hearing-virginia-homes-noise-noisy-dominion-energy-alyia-gaskins",
+        "https://ffxnow.com/2026/12/14/morning-notes-for-december-14-2026",
         "https://www.fox5dc.com/news/proposed-power-substation-data-center-fairfax-county-faces-opposition",
         "https://www.alxnow.com/2026/07/22/morning-notes-for-july-22-2026/",
         "https://northernvirginiamag.com/news/2026/07/22/developer-files-plans-for-2-data-centers-near-alexandria/",

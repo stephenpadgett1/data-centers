@@ -798,6 +798,10 @@
     "lat": 35.10069,
     "lng": -78.83068
   },
+  "custer avenue, huron, beadle county, sd": {
+    "lat": 44.35232,
+    "lng": -98.17431
+  },
   "daleville, va": {
     "lat": 37.40934,
     "lng": -79.92048
@@ -1670,6 +1674,10 @@
     "lat": 40.60186,
     "lng": -74.68511
   },
+  "mesa del sol, albuquerque, bernalillo county, nm": {
+    "lat": 34.98735,
+    "lng": -106.61398
+  },
   "metter municipal airport, metter, ga": {
     "lat": 32.37357,
     "lng": -82.07952
@@ -2519,6 +2527,7 @@
     "lat": 40.80147,
     "lng": -84.60099
   },
+  "vantage business park, huron, beadle county, sd": null,
   "verizon wireless, branchburg, nj": {
     "lat": 40.5556,
     "lng": -74.70588
