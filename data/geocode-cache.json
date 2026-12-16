@@ -489,6 +489,10 @@
     "lat": 43.45933,
     "lng": -116.14123
   },
+  "blue grass army depot, richmond, ky": {
+    "lat": 37.69811,
+    "lng": -84.22039
+  },
   "blue, lee county, tx": {
     "lat": 30.39103,
     "lng": -97.14809
@@ -932,6 +936,10 @@
   "edsall road, alexandria, va": {
     "lat": 38.80771,
     "lng": -77.12957
+  },
+  "edwin robertson road, person county, nc": {
+    "lat": 36.51234,
+    "lng": -79.02316
   },
   "el paso, tx": {
     "lat": 31.7601,
@@ -1947,6 +1955,7 @@
     "lat": 30.42131,
     "lng": -87.21691
   },
+  "person county mega park, roxboro, nc": null,
   "petersburg, va": {
     "lat": 37.22793,
     "lng": -77.40193
@@ -2160,6 +2169,10 @@
     "lng": -104.88001
   },
   "roundtop road, cheyenne, laramie county, wy": null,
+  "roxboro, person county, nc": {
+    "lat": 36.39375,
+    "lng": -78.98279
+  },
   "royse city, hunt county, tx": {
     "lat": 33.00707,
     "lng": -96.29415
@@ -2687,6 +2700,10 @@
   "wood haven road, roanoke county, va": {
     "lat": 37.33213,
     "lng": -80.00611
+  },
+  "woodsdale, person county, nc": {
+    "lat": 36.48986,
+    "lng": -78.95973
   },
   "woodward, dallas county, ia": {
     "lat": 41.85693,

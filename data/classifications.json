@@ -5821,5 +5821,14 @@
     "summary": "Aventus 715, a colocation data center at 901 East Commerce Drive in Marshfield, Wisconsin, run by Aventus Data Centers (a division of Vincent Companies). The ~20,000 sq ft purpose-built Tier III facility was originally Marshfield Clinic's primary data center and was acquired by Aventus around 2022–23; directories list two 3,600 sq ft data vaults, about 320 cabinet positions and roughly 2 MW operational. JLL has handled facilities management and leasing since April 2025.",
     "source": "claude",
     "classified_on": "2026-12-15"
+  },
+  "osm/way/1318322780": {
+    "operator_type": "hyperscaler",
+    "purpose": "purpose_built",
+    "workload": "general",
+    "confidence": "high",
+    "summary": "Apple's data center campus in Waukee, Iowa, announced in August 2017 as a ~400,000 sq ft, $1.3B facility serving Apple's own services. City planning documents released in December 2026 show Apple proposing a second data center of nearly 200,000 sq ft on the campus, which the city says could eventually hold up to six; the Planning and Zoning Commission was due to consider it in mid-December and the City Council on Dec 21, 2026, with the existing 20-year tax abatement extending to the new building (Axios Des Moines, Dec 11; Des Moines Register, Dec 16).",
+    "source": "claude",
+    "classified_on": "2026-12-16"
   }
 }
