@@ -525,6 +525,10 @@
     "lat": 36.66731,
     "lng": -78.3882
   },
+  "brambleton, loudoun county, va": {
+    "lat": 38.98091,
+    "lng": -77.53977
+  },
   "brandon, rankin county, ms": {
     "lat": 32.27315,
     "lng": -89.98681
@@ -1885,6 +1889,10 @@
     "lng": -72.3292
   },
   "old amston road, colchester, new london county, ct": null,
+  "old folsom road, pennington county, sd": {
+    "lat": 43.99915,
+    "lng": -103.14815
+  },
   "old lower river road nw, cleveland, tn": null,
   "olive avenue and litchfield road, glendale, maricopa county, az": null,
   "olyphant, pa": {
@@ -2265,6 +2273,7 @@
     "lat": 42.93613,
     "lng": -114.40602
   },
+  "shreveport drive, loudoun county, va": null,
   "shreveport, la": {
     "lat": 32.51354,
     "lng": -93.74778
