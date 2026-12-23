@@ -5900,7 +5900,7 @@
       "purpose": "speculative",
       "workload": "unknown",
       "confidence": "low",
-      "summary": "Louisville-based Poe Companies and PowerHouse Data Centers announced (July 23, 2026) a ~$9.6B, 550-acre data center campus along Green's Bottom Road just east of I-71 in Carroll County, Kentucky, with ~300 acres of data center development and the rest kept as buffers. The team has secured purchase options, completed power studies and drafted an economic analysis (~$93M projected local tax revenue); community outreach is planned before advancing. The same team is developing an ~$11B campus in southwest Louisville. Residents have demanded more details. In September 2026 Poe released projections of about $96.4M a year in local tax revenue over the first 20 years (Spectrum News). Distinct from DECA Companies' campus east of Ghent, which received a state sales tax break on Dec 10, 2026 (separate entry).",
+      "summary": "Louisville-based Poe Companies and PowerHouse Data Centers announced (July 23, 2026) a ~$9.6B, 550-acre data center campus along Green's Bottom Road just east of I-71 in Carroll County, Kentucky, with ~300 acres of data center development and the rest kept as buffers. The team has secured purchase options, completed power studies and drafted an economic analysis (~$93M projected local tax revenue); community outreach is planned before advancing. The same team is developing an ~$11B campus in southwest Louisville. Residents have demanded more details. In September 2026 Poe released projections of about $96.4M a year in local tax revenue over the first 20 years (Spectrum News). A WDRB headline of Dec 19, 2026 reports that neighbors have filed a lawsuit over a proposed hyperscale data center in Carrollton, understood to be this project; the claims were not reviewed. Distinct from DECA Companies' campus east of Ghent, which received a state sales tax break on Dec 10, 2026 (separate entry).",
       "website": null,
       "sources": [
         "https://www.wdrb.com/news/business/louisville-based-development-team-announces-plans-for-9-6b-data-center-campus-in-carroll-county/article_fbadd4b9-3df3-4a85-8e1c-ed98165aec07.html",
@@ -7199,15 +7199,17 @@
       "lng": -79.92048,
       "city": "Daleville",
       "state": "VA",
-      "status": "under_construction",
+      "status": "planned",
       "capacity_mw": null,
       "operator_type": "hyperscaler",
       "purpose": "purpose_built",
       "workload": "mixed",
       "confidence": "high",
-      "summary": "Google's confirmed data center campus on a 312-acre site inside the Botetourt Center at Greenfield in Daleville, Botetourt County — its first in the Roanoke region, confirmed in March 2026. Botetourt County issued a land-disturbance permit on Aug 28, 2026, clearing Google to begin phased grading (with erosion/stormwater controls and permitted intermittent blasting); Virginia DEQ continues to review environmental permits, and Google has said groundbreaking follows in the coming months. County resident Robert Dallas sued the Board of Supervisors in early November 2026, alleging the June 24, 2025 approval of the performance agreement for the ~$3B campus violated Virginia's open-meetings and open-records laws; a circuit judge ruled on Nov 11 that the suit could proceed and on Nov 17 asked for final briefs (Cardinal News). WDBJ reported on Nov 24 that the challenge had brought construction to a halt, and an Inc. headline of Nov 25 describes construction as 'frozen'; one aggregator says a judge voided the approval on Nov 24, which was not confirmed in primary coverage, and Cardinal News noted work continuing on site shortly after a county statement. Status is left as planned pending a confirmed ruling. Coordinates approximate (Daleville).",
+      "summary": "Google's confirmed data center campus on a 312-acre site inside the Botetourt Center at Greenfield in Daleville, Botetourt County — its first in the Roanoke region, confirmed in March 2026. Botetourt County issued a land-disturbance permit on Aug 28, 2026, clearing Google to begin phased grading (with erosion/stormwater controls and permitted intermittent blasting); Virginia DEQ continues to review environmental permits, and Google has said groundbreaking follows in the coming months. County resident Robert Dallas sued the Board of Supervisors in early November 2026, alleging the June 24, 2025 approval of the performance agreement for the ~$3B campus violated Virginia's open-meetings and open-records laws; a circuit judge ruled on Nov 11 that the suit could proceed and on Nov 17 asked for final briefs (Cardinal News). On Nov 23, 2026 Substitute Judge Michael Doucette ruled that the board had agreed to the deal in a closed meeting in violation of Virginia's Freedom of Information Act, voided the vote and ordered construction related to the performance agreement to stop (Cardinal News, WDBJ, Virginia Business). In early December Google's lawyer told the judge the company is not bound by the order, because the land sale was a separate agreement and data centers are permitted by right on the site; Dallas's attorney disputed that on Dec 10. No ruling on that dispute had been found as of Dec 23. Status is 'planned' while the order stands, since only grading had begun. Coordinates approximate (Daleville).",
       "website": "https://www.botetourtva.gov/1021/Google-Data-Center",
       "sources": [
+        "https://cardinalnews.org/2026/12/10/botetourt-resident-who-sued-over-google-data-center-disagrees-with-the-companys-assertion-that-construction-work-can-continue-at-the-site/",
+        "https://cardinalnews.org/2026/11/23/judge-halts-google-data-center-construction-in-botetourt-county-orders-public-hearing/",
         "https://www.wsls.com/news/local/2026/08/28/grading-to-begin-for-google-data-center-campus-in-botetourt-county/",
         "https://virginiabusiness.com/google-botetourt-county-data-center/",
         "https://cardinalnews.org/2026/03/27/google-says-it-will-break-ground-on-botetourt-data-center-campus-in-coming-months/"
@@ -10874,7 +10876,7 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "At a privately organized community meeting at Cochise Elementary on Wednesday Nov 4, 2026 (~275 attendees, many opposed), SpaceX announced it is the company behind the application; a SpaceX representative said filing under the Tombstone Resources name was to avoid drawing outside attention (KVOA, KOLD/AZFamily, Nov 5). SpaceX said the campus — 700+ acres with up to nine computing buildings and a battery energy storage system — would draw roughly 6 GW at full build-out (grid demand, not confirmed IT load, so capacity_mw is left null), use dry (air) cooling, pump no Willcox-basin groundwater for industrial needs and create ~1,000 permanent jobs; the county stressed it was not hosting the meeting, Supervisor Frank Antenori has been supportive, and petition organizer Patsy Nyberg wants more studies (sandhill cranes). Next step is the Planning and Zoning Commission public hearing on Dec 9, 2026 at 4 p.m., which has final say unless appealed to the Board of Supervisors. Earlier: Tombstone Resources LLC has applied to Cochise County, Arizona for a special use authorization for a data center campus of 700+ acres (the Herald/Review says 747 acres) near the Apache Generating Station, about 13 miles from Willcox, with a battery energy storage system and — per the Herald/Review — nine 'supercomputing' buildings, ~1,000 permanent jobs and ~$3.6B of electrical upgrades (KVOA, Nov 3, 2026). The application says the project would use no industrial groundwater, no cooling towers (stormwater basins draining within a day) and would lower bills for Sulphur Springs Valley Electric Cooperative members; an online petition against it had 1,100+ signatures, citing sandhill cranes and other birds. It is the first campus to come under the county's April 2026 data center rules (special use authorization, noise analysis, water plan, no potable water for server cooling); the Planning and Zoning Commission hearing was set for Dec 9, 2026 at 4 p.m. DCD (Nov 6) and the Arizona Daily Star (Nov 7) add that the 747-acre site is near the Willcox Playa about 80 miles east of Tucson, that construction could begin in March 2027 if the zoning is approved, that the company hopes to bring the campus online in four ~1.5 GW stages as grid upgrades (which it says it will fund, ~$3.6B) are completed, and that a petition against the permit had reached ~2,400 signatures; DCD also reports Musk saying SpaceXAI will be renamed SpaceXSI. A tracker report quotes a SpaceX representative putting total investment at up to $50B, and Bloomberg's Nov 12, 2026 headline counts $74B across SpaceX's Arizona and Texas data center projects — consistent with ~$50B here plus the ~$24B Starbase first phase (separate entry), though that split is an inference from the headline; KJZZ (Nov 10) says the Arizona cost is not clear; AZFamily (Nov 17) and Bloomberg (Nov 19) now both use the $50B figure. On Nov 19, 2026 Arizona Attorney General Kris Mayes wrote to the county asking it to delay the Dec 9 vote on the special use permit until state and federal agencies have reviewed grid and water impacts; if the vote goes ahead she asked for conditions including that the permit not take effect until SpaceX holds all state and federal authorizations and that the county assess cumulative impacts rather than let the campus be phased in through piecemeal applications. She will hold her own town hall on Dec 3, 2026 (5:30–7 p.m., Cochise Elementary School gym). No county response had been reported as of Nov 21 (KJZZ, AZFamily, Nov 19). On Nov 27, 2026 Elon Musk announced on social media that the campus will be called 'Colossus 3' (after the Memphis-area Colossus sites), with SpaceX describing it as a supercomputing campus that will rank among the world's most advanced AI training clusters (KJZZ Nov 27, AZFamily and KVOA Nov 28). The Board of Supervisors has meanwhile directed staff to draft a response to the Attorney General's request and authorized public-records litigation against her office (Herald/Review); the Dec 9 Planning and Zoning vote remained scheduled as of Nov 30. In early December the supervisors replied that the Attorney General has no authority over local zoning, county planning staff recommended approval with 13 conditions, and SpaceX asked the county to rezone roughly 600 more acres, taking the project to more than 1,300 acres (AZFamily/KOLD, Dec 2 and Dec 5; Herald/Review). On Dec 9, 2026, after a public hearing of more than eight hours dominated by opponents, the Planning and Zoning Commission approved the special use authorization 7–2 (Commissioners John Benedict and Christy Zoumis opposed), adding a net-zero water-use requirement and a ban on evaporative spray cooling and misting; motions to table the item to January and to add further conditions each failed 6–3 (Herald/Review, AZFamily, KVOA, KGUN, Dec 10). The authorization does not permit construction: any appeal filed within 15 days goes to the Board of Supervisors, and SpaceX still needs a development agreement approved by the supervisors, building permits and other regulatory approvals, so status stays planned. Coordinates are the Apache Generating Station geocode (approximate).",
+      "summary": "At a privately organized community meeting at Cochise Elementary on Wednesday Nov 4, 2026 (~275 attendees, many opposed), SpaceX announced it is the company behind the application; a SpaceX representative said filing under the Tombstone Resources name was to avoid drawing outside attention (KVOA, KOLD/AZFamily, Nov 5). SpaceX said the campus — 700+ acres with up to nine computing buildings and a battery energy storage system — would draw roughly 6 GW at full build-out (grid demand, not confirmed IT load, so capacity_mw is left null), use dry (air) cooling, pump no Willcox-basin groundwater for industrial needs and create ~1,000 permanent jobs; the county stressed it was not hosting the meeting, Supervisor Frank Antenori has been supportive, and petition organizer Patsy Nyberg wants more studies (sandhill cranes). Next step is the Planning and Zoning Commission public hearing on Dec 9, 2026 at 4 p.m., which has final say unless appealed to the Board of Supervisors. Earlier: Tombstone Resources LLC has applied to Cochise County, Arizona for a special use authorization for a data center campus of 700+ acres (the Herald/Review says 747 acres) near the Apache Generating Station, about 13 miles from Willcox, with a battery energy storage system and — per the Herald/Review — nine 'supercomputing' buildings, ~1,000 permanent jobs and ~$3.6B of electrical upgrades (KVOA, Nov 3, 2026). The application says the project would use no industrial groundwater, no cooling towers (stormwater basins draining within a day) and would lower bills for Sulphur Springs Valley Electric Cooperative members; an online petition against it had 1,100+ signatures, citing sandhill cranes and other birds. It is the first campus to come under the county's April 2026 data center rules (special use authorization, noise analysis, water plan, no potable water for server cooling); the Planning and Zoning Commission hearing was set for Dec 9, 2026 at 4 p.m. DCD (Nov 6) and the Arizona Daily Star (Nov 7) add that the 747-acre site is near the Willcox Playa about 80 miles east of Tucson, that construction could begin in March 2027 if the zoning is approved, that the company hopes to bring the campus online in four ~1.5 GW stages as grid upgrades (which it says it will fund, ~$3.6B) are completed, and that a petition against the permit had reached ~2,400 signatures; DCD also reports Musk saying SpaceXAI will be renamed SpaceXSI. A tracker report quotes a SpaceX representative putting total investment at up to $50B, and Bloomberg's Nov 12, 2026 headline counts $74B across SpaceX's Arizona and Texas data center projects — consistent with ~$50B here plus the ~$24B Starbase first phase (separate entry), though that split is an inference from the headline; KJZZ (Nov 10) says the Arizona cost is not clear; AZFamily (Nov 17) and Bloomberg (Nov 19) now both use the $50B figure. On Nov 19, 2026 Arizona Attorney General Kris Mayes wrote to the county asking it to delay the Dec 9 vote on the special use permit until state and federal agencies have reviewed grid and water impacts; if the vote goes ahead she asked for conditions including that the permit not take effect until SpaceX holds all state and federal authorizations and that the county assess cumulative impacts rather than let the campus be phased in through piecemeal applications. She will hold her own town hall on Dec 3, 2026 (5:30–7 p.m., Cochise Elementary School gym). No county response had been reported as of Nov 21 (KJZZ, AZFamily, Nov 19). On Nov 27, 2026 Elon Musk announced on social media that the campus will be called 'Colossus 3' (after the Memphis-area Colossus sites), with SpaceX describing it as a supercomputing campus that will rank among the world's most advanced AI training clusters (KJZZ Nov 27, AZFamily and KVOA Nov 28). The Board of Supervisors has meanwhile directed staff to draft a response to the Attorney General's request and authorized public-records litigation against her office (Herald/Review); the Dec 9 Planning and Zoning vote remained scheduled as of Nov 30. In early December the supervisors replied that the Attorney General has no authority over local zoning, county planning staff recommended approval with 13 conditions, and SpaceX asked the county to rezone roughly 600 more acres, taking the project to more than 1,300 acres (AZFamily/KOLD, Dec 2 and Dec 5; Herald/Review). On Dec 9, 2026, after a public hearing of more than eight hours dominated by opponents, the Planning and Zoning Commission approved the special use authorization 7–2 (Commissioners John Benedict and Christy Zoumis opposed), adding a net-zero water-use requirement and a ban on evaporative spray cooling and misting; motions to table the item to January and to add further conditions each failed 6–3 (Herald/Review, AZFamily, KVOA, KGUN, Dec 10). The authorization does not permit construction: any appeal filed within 15 days goes to the Board of Supervisors, and SpaceX still needs a development agreement approved by the supervisors, building permits and other regulatory approvals, so status stays planned. Opponents say they have retained counsel and plan to appeal; the deadline is 5 p.m. on Dec 24, 2026 (KTAR). Coordinates are the Apache Generating Station geocode (approximate).",
       "website": null,
       "sources": [
         "https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/",
@@ -11809,6 +11811,120 @@
       "website": null,
       "sources": [
         "https://datacenterdynamics.com/en/news/three-data-center-projects-planned-around-phoenix-arizona/"
+      ]
+    },
+    {
+      "id": "curated/news/ellisville-ms-coreweave-513",
+      "name": "CoreWeave $6.1B AI data center — I-59 South Industrial Site, Ellisville (Jones County)",
+      "operator": "CoreWeave",
+      "lat": 31.60477,
+      "lng": -89.19564,
+      "city": "Ellisville",
+      "state": "MS",
+      "status": "planned",
+      "capacity_mw": 140,
+      "area_sqft": null,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "On Dec 21, 2026 CoreWeave and Mississippi officials announced a 140 MW AI data center costing up to $6.1 billion at the I-59 South Industrial Site in Ellisville, Jones County. CoreWeave projects 40 permanent jobs, about 1,100 construction jobs at peak and more than $300 million in local tax revenue, and plans to contribute $20 million over 10 years through a community benefits agreement (company figures). The value of public incentives had not been reported. Coordinates are the Ellisville town geocode, not the parcel (approximate).",
+      "website": "https://www.coreweave.com/ai-data-center-development/ellisville-mississippi",
+      "sources": [
+        "https://www.coreweave.com/ai-data-center-development/ellisville-mississippi",
+        "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
+        "https://constructionreviewonline.com/coreweave-to-build-140mw-6-1-billion-ai-data-center-in-ellisville-mississippi/"
+      ]
+    },
+    {
+      "id": "curated/news/carson-city-nv-ebay-514",
+      "name": "eBay waterless data center — Carson City",
+      "operator": "eBay",
+      "lat": 39.16633,
+      "lng": -119.76704,
+      "city": "Carson City",
+      "state": "NV",
+      "status": "planned",
+      "capacity_mw": 24.9,
+      "area_sqft": null,
+      "operator_type": "enterprise",
+      "purpose": "purpose_built",
+      "workload": "general",
+      "confidence": "medium",
+      "summary": "In December 2026 eBay announced plans, alongside Mayor Lori Bagwell, for a data center in Carson City, Nevada with an initial capacity of 24.9 MW, to be used only for eBay's own operations. The design uses no regular water for cooling; eBay would help fund a three-million-gallon water storage tank for the community and says it will match the site's annual electricity use with renewable energy. Construction is expected to start in early 2027, subject to approvals. The site address and cost were not found. Coordinates are the Carson City geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/",
+        "https://www.fox5vegas.com/2026/12/21/ebay-announces-plans-waterless-data-center-carson-city/",
+        "https://www.blackridgeresearch.com/news-releases/ebay-plans-24-9-mw-waterless-carson-city-data-center-in-nevada-us"
+      ]
+    },
+    {
+      "id": "curated/news/campbell-county-wy-bedrock-thunderbasin-515",
+      "name": "Bedrock 'Thunderbasin I & II' gas-powered data center campuses — north of Gillette and east of Arvada (Campbell County)",
+      "operator": "Bedrock Infrastructure Group (developer)",
+      "lat": 44.29064,
+      "lng": -105.50188,
+      "city": "Gillette",
+      "state": "WY",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Bedrock Infrastructure Group proposes two data center campuses on private land in Campbell County, Wyoming — one north of Gillette and one east of Arvada — on a combined 2,600–2,800 acres (reports differ), with about 2 GW of dedicated natural gas generation that Bedrock would build and own behind the meter. That is a generation figure, not a disclosed IT load, so capacity_mw is null. No tenant, cost or construction timeline has been disclosed. The county Planning Commission is due to hear the industrial rezoning requests for both sites on Jan 21, 2027. Separate from Peabody's Spaeth Ranch plan (own entry). One pin stands for both sites, at the Gillette geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://cowboystatedaily.com/2026/12/10/two-proposed-campbell-county-data-centers-will-use-as-much-power-as-all-of-wyoming/",
+        "https://www.dakotanewsnow.com/2026/12/12/two-proposed-data-center-campuses-campbell-county-could-use-much-power-entire-state-wyoming/",
+        "https://baxtel.com/news/bedrock-plans-two-gas-fired-data-center-campuses-totaling-2gw-in-wyoming"
+      ]
+    },
+    {
+      "id": "curated/news/campbell-county-wy-peabody-spaeth-ranch-516",
+      "name": "'Peabody Energy & Technology Park' (data centers + coal plant) — Spaeth Ranch, Campbell County",
+      "operator": "Peabody Energy (developer)",
+      "lat": 44.29064,
+      "lng": -105.50188,
+      "city": "Campbell County",
+      "state": "WY",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "On Dec 2, 2026 Campbell County commissioners voted to sell the 5,289-acre Spaeth Ranch to Peabody Energy for $13 million, over a higher $15 million bid, for a proposed 'Peabody Energy & Technology Park' with two data centers, a power plant and manufacturing, at an estimated investment of more than $2.5 billion. The park would first draw power from Powder River Energy Corp., with coal-fired mine-mouth generation to follow. One tracker lists 300 MW, which was not confirmed elsewhere, so capacity_mw is null; no data center operator was found in the coverage and further approvals are needed. Coordinates are the Gillette geocode, a stand-in for the ranch (approximate).",
+      "website": null,
+      "sources": [
+        "https://cowboystatedaily.com/2026/12/02/campbell-county-picks-13m-peabody-data-center-bid-over-higher-15m-offer/",
+        "https://www.blackridgeresearch.com/news-releases/campbell-county-selects-peabody-s-usd-13-million-ranch-bid-in-wyoming-us"
+      ]
+    },
+    {
+      "id": "curated/news/kansas-city-mo-lambda-numerios-517",
+      "name": "Lambda AI factory (Numerios.AI-owned, former Bank of America data center) — 11155 N Airworld Drive, Kansas City",
+      "operator": "Lambda (tenant) / Numerios.AI (owner)",
+      "lat": 39.29594,
+      "lng": -94.67634,
+      "city": "Kansas City",
+      "state": "MO",
+      "status": "unknown",
+      "capacity_mw": 24,
+      "area_sqft": 259000,
+      "operator_type": "colocation",
+      "purpose": "purpose_built",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "A 24 MW, roughly 259,000 sq ft data center campus on 16.9 acres near Kansas City International Airport, a former Bank of America facility leased to GPU-cloud provider Lambda. Lambda announced the site in October 2025 with 10,000+ Nvidia Blackwell Ultra GPUs, a planned early-2026 launch and potential to grow to 100 MW. In December 2026 Primary Digital Infrastructure sold the campus to AI investment firm Numerios.AI, with an affiliate, Primary Digital Development, keeping a stake; Numerios reportedly sees room to expand to about 74 MW. Status is 'unknown' because no source found confirms that the site is live.",
+      "website": null,
+      "sources": [
+        "https://baxtel.com/news/numerios-ai-acquires-24mw-kansas-city-data-center-leased-to-lambda",
+        "https://ded.mo.gov/press-room/lambda-establish-ai-factory-facility-kansas-city",
+        "https://missouripartnership.com/lambda-to-build-ai-factory-in-kansas-city-mo/"
       ]
     }
   ]

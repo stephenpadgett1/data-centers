@@ -13,6 +13,10 @@
     "lat": 37.08088,
     "lng": -113.5866
   },
+  "11155 n airworld drive, kansas city, platte county, mo": {
+    "lat": 39.29594,
+    "lng": -94.67634
+  },
   "11300 south houghton road, tucson, az": {
     "lat": 32.04851,
     "lng": -110.77389
@@ -322,6 +326,10 @@
     "lat": 32.37229,
     "lng": -82.07584
   },
+  "airworld drive, kansas city, mo": {
+    "lat": 39.29642,
+    "lng": -94.67608
+  },
   "albany, tx": {
     "lat": 32.72807,
     "lng": -99.2946
@@ -394,6 +402,10 @@
   "arney, tx": {
     "lat": 34.68729,
     "lng": -102.10297
+  },
+  "arvada, sheridan county, wy": {
+    "lat": 44.65359,
+    "lng": -106.13113
   },
   "ashburn, va": {
     "lat": 39.02978,
@@ -594,6 +606,10 @@
   "carrollton, ky": {
     "lat": 38.6809,
     "lng": -85.1794
+  },
+  "carson city, nv": {
+    "lat": 39.16633,
+    "lng": -119.76704
   },
   "cartersville, ga": {
     "lat": 34.16523,
@@ -957,6 +973,10 @@
     "lat": 44.18579,
     "lng": -92.61297
   },
+  "ellisville, jones county, ms": {
+    "lat": 31.60477,
+    "lng": -89.19564
+  },
   "elyria, oh": {
     "lat": 41.36732,
     "lng": -82.10736
@@ -1101,6 +1121,10 @@
   "ghent, carroll county, ky": {
     "lat": 38.73756,
     "lng": -85.05828
+  },
+  "gillette, campbell county, wy": {
+    "lat": 44.29064,
+    "lng": -105.50188
   },
   "gilroy, ca": {
     "lat": 37.00651,
