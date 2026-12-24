@@ -125,6 +125,7 @@
     "lng": -96.68844
   },
   "305 fintail drive, indianapolis, in": null,
+  "3138 county road h, sturtevant, wi": null,
   "31800 w 196th st, edgerton, ks": {
     "lat": 38.77374,
     "lng": -94.95364
@@ -382,6 +383,10 @@
   "apex power parkway, north las vegas, nv": {
     "lat": 36.42265,
     "lng": -114.95585
+  },
+  "apple grove, mason county, wv": {
+    "lat": 38.66623,
+    "lng": -82.17237
   },
   "appling, columbia county, ga": {
     "lat": 33.5585,
@@ -808,6 +813,7 @@
     "lng": -86.09228
   },
   "county road 500 w and county road 500 n, hancock county, in": null,
+  "county road h, sturtevant, racine county, wi": null,
   "covington, newton county, ga": {
     "lat": 33.5966,
     "lng": -83.85987
@@ -1110,6 +1116,10 @@
     "lat": 38.84671,
     "lng": -91.94796
   },
+  "gallipolis ferry, mason county, wv": {
+    "lat": 38.77438,
+    "lng": -82.20537
+  },
   "garner, ia": {
     "lat": 43.10215,
     "lng": -93.60201
@@ -1182,6 +1192,10 @@
   "greeley, co": {
     "lat": 40.42331,
     "lng": -104.70913
+  },
+  "greene township, st. joseph county, in": {
+    "lat": 41.59255,
+    "lng": -86.3439
   },
   "greenfield, in": {
     "lat": 39.78551,
@@ -1324,6 +1338,10 @@
   "hubbard, tx": {
     "lat": 31.84755,
     "lng": -96.79631
+  },
+  "hull, sioux county, ia": {
+    "lat": 43.18976,
+    "lng": -96.13388
   },
   "hutto, tx": {
     "lat": 30.54276,
@@ -1515,6 +1533,10 @@
     "lat": 42.76436,
     "lng": -82.79667
   },
+  "letart, mason county, wv": {
+    "lat": 38.8948,
+    "lng": -81.93347
+  },
   "letcher county, ky": {
     "lat": 37.12088,
     "lng": -82.84517
@@ -1526,6 +1548,10 @@
   "lexington ave, de soto, ks": {
     "lat": 38.96441,
     "lng": -94.9832
+  },
+  "liberty high school, hillsboro, or": {
+    "lat": 45.56234,
+    "lng": -122.90238
   },
   "liberty, mo": {
     "lat": 39.24648,
@@ -1664,6 +1690,10 @@
   "maryville, mo": {
     "lat": 40.34605,
     "lng": -94.87239
+  },
+  "mason county, wv": {
+    "lat": 38.7499,
+    "lng": -82.05246
   },
   "mason, ingham county, mi": {
     "lat": 42.57971,
@@ -1818,6 +1848,10 @@
     "lat": 30.66243,
     "lng": -81.77073
   },
+  "ne wagon drive, hillsboro, or": {
+    "lat": 45.55869,
+    "lng": -122.89994
+  },
   "new ellenton, sc": {
     "lat": 33.42153,
     "lng": -81.68567
@@ -1825,6 +1859,10 @@
   "new florence, mo": {
     "lat": 38.91032,
     "lng": -91.44822
+  },
+  "new haven, mason county, wv": {
+    "lat": 38.98647,
+    "lng": -81.97347
   },
   "new hudson, mi": {
     "lat": 42.51173,
@@ -1975,6 +2013,8 @@
     "lat": 33.20691,
     "lng": -112.64706
   },
+  "peach road, greene township, st. joseph county, in": null,
+  "peach road, south bend, in": null,
   "pecos, reeves county, tx": {
     "lat": 31.42541,
     "lng": -103.49529
@@ -1986,6 +2026,10 @@
   "pensacola, fl": {
     "lat": 30.42131,
     "lng": -87.21691
+  },
+  "perkins, sioux county, ia": {
+    "lat": 43.18807,
+    "lng": -96.1858
   },
   "person county mega park, roxboro, nc": null,
   "petersburg, va": {
@@ -2409,6 +2453,10 @@
     "lat": 38.98873,
     "lng": -78.36228
   },
+  "sturtevant, racine county, wi": {
+    "lat": 42.69807,
+    "lng": -87.89452
+  },
   "sumiton, walker county, al": {
     "lat": 33.75542,
     "lng": -87.05042
@@ -2464,6 +2512,11 @@
     "lat": 31.09837,
     "lng": -97.34296
   },
+  "ten mile creek road, mason county, wv": {
+    "lat": 38.82424,
+    "lng": -81.94091
+  },
+  "tenmile creek, mason county, wv": null,
   "texarkana, ar": {
     "lat": 33.42543,
     "lng": -94.04309

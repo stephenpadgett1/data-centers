@@ -1,4 +1,13 @@
 {
+  "osm/node/14516403614": {
+    "operator_type": "education",
+    "purpose": "unknown",
+    "workload": "ai",
+    "confidence": "high",
+    "summary": "Empire AI Beta, the $40 million NVIDIA-based supercomputer of New York's academic AI consortium, housed at the University at Buffalo's Center of Excellence in Bioinformatics and Life Sciences on the Buffalo medical campus. It was announced as fully online in August 2026; the consortium's permanent 'Gamma' center is a separate project under construction on UB's North Campus in Amherst.",
+    "source": "claude",
+    "classified_on": "2026-12-24"
+  },
   "osm/way/1575979078": {
     "operator_type": "colocation",
     "purpose": "purpose_built",
