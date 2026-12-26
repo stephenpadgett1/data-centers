@@ -190,6 +190,14 @@
     "lat": 40.65313,
     "lng": -112.0256
   },
+  "550 club drive, montgomery, tx 77316": {
+    "lat": 30.2555,
+    "lng": -95.44114
+  },
+  "554 club drive, montgomery, tx 77316": {
+    "lat": 30.25487,
+    "lng": -95.44167
+  },
   "5615 ok-97, sand springs, ok": {
     "lat": 36.2344,
     "lng": -96.11548
@@ -749,6 +757,14 @@
     "lat": 32.34106,
     "lng": -90.3216
   },
+  "club drive, montgomery, montgomery county, tx": {
+    "lat": 30.20913,
+    "lng": -95.47771
+  },
+  "club drive, montgomery, tx 77316": {
+    "lat": 30.42519,
+    "lng": -95.62419
+  },
   "cochise, cochise county, az": {
     "lat": 32.11396,
     "lng": -109.92113
@@ -780,6 +796,10 @@
     "lng": -84.98804
   },
   "concord township, hancock county, ia": null,
+  "conroe, montgomery county, tx": {
+    "lat": 30.31188,
+    "lng": -95.45605
+  },
   "conshohocken road, plymouth township, montgomery county, pa": {
     "lat": 40.10294,
     "lng": -75.31839
@@ -1787,6 +1807,10 @@
   "montgomery, al": {
     "lat": 32.37771,
     "lng": -86.30908
+  },
+  "montgomery, tx 77316": {
+    "lat": 30.30195,
+    "lng": -95.50659
   },
   "monticello, jasper county, ga": {
     "lat": 33.30447,
