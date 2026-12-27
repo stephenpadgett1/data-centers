@@ -10045,9 +10045,11 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "Digi Power X (Nasdaq: DGXX, formerly Digihost) is building a modular AI/HPC data center in Columbiana, Shelby County, Alabama, south of Birmingham: phase 1 is 15 MW of IT load targeted for December 2026 and phase 2 adds 25 MW by March 2027, for up to 40 MW (a mid-2026 permit report described a 55 MW two-phase plan, superseded by the company's own 40 MW figures). Building permits were pulled in June 2026, the city is to receive ~$3.5M under its development agreement (WBRC, July 24, 2026), and after reporting $142M of cash and no long-term debt at June 30, 2026 the company engaged Goldman Sachs to syndicate project-level debt; DCD reported on Oct 14, 2026 that it secured $200M of debt financing for the project. Coordinates are the Columbiana centroid (approximate).",
+      "summary": "Digi Power X (Nasdaq: DGXX, formerly Digihost) is building a modular AI/HPC data center in Columbiana, Shelby County, Alabama, south of Birmingham: phase 1 is 15 MW of IT load targeted for December 2026 and phase 2 adds 25 MW by March 2027, for up to 40 MW (a mid-2026 permit report described a 55 MW two-phase plan, superseded by the company's own 40 MW figures). Building permits were pulled in June 2026, the city is to receive ~$3.5M under its development agreement (WBRC, July 24, 2026), and after reporting $142M of cash and no long-term debt at June 30, 2026 the company engaged Goldman Sachs to syndicate project-level debt; DCD reported on Oct 14, 2026 that it secured $200M of debt financing for the project. Chipmaker Cerebras Systems is the tenant for all 40 MW under a ~$1.1B colocation agreement, and in mid-December 2026 the company said it had given its tenant early access to the site; no report that phase 1 is energized or in commercial service had surfaced as of Dec 27, 2026. Coordinates are the Columbiana centroid (approximate).",
       "website": null,
       "sources": [
+        "https://www.blackridgeresearch.com/news-releases/digi-power-x-gives-tenant-early-access-at-40-mw-ai-data-center-in-alabama-us",
+        "https://www.datacenterdynamics.com/en/news/cerebras-signs-on-for-40mw-of-capacity-at-digi-power-x-data-center-in-alabama/",
         "https://www.datacenterdynamics.com/en/news/digi-power-x-secures-200m-in-debt-financing-for-alabama-data-center-project/",
         "https://www.wbrc.com/2026/07/24/columbiana-receive-35m-data-center-deal-heres-how-it-could-change-your-neighborhood/",
         "https://bhamnow.com/2026/06/29/data-center-columbiana-building-permits/",
@@ -12075,6 +12077,75 @@
         "https://www.blackridgeresearch.com/news-releases/amsys-acquires-50-acre-conroe-data-center-with-10-mw-energized-capacity-in-texas-us",
         "https://www.tdlr.texas.gov/TABS/Projects/TABS2025017148",
         "https://datacentermap.com/usa/texas/montgomery-tx/montgomery-westland-bunker"
+      ]
+    },
+    {
+      "id": "curated/news/milford-ut-google-beaver-county-529",
+      "name": "Google proposed data center campus — north of Milford (Beaver County)",
+      "operator": "Google",
+      "lat": 38.39691,
+      "lng": -113.01079,
+      "city": "Milford",
+      "state": "UT",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "A proposed Google data center campus in the Milford area of Beaver County, southwest Utah, starting with two buildings and potentially adding up to a dozen more over later phases. The Utah Inland Port Authority has proposed rebating personal property taxes (servers and equipment) worth up to about $6.1 billion over 73 years; that cap rests on a long-range projection of about $626 billion in capital spending, which is not a committed construction budget. The terms would also have Google pay an annual energy fee equal to 4% of its electricity costs. The port authority board is due to vote on Dec 28, 2026 (Salt Lake Tribune, FOX 13, Construction Review). Critics, and earlier remarks by Gov. Spencer Cox, question large tax breaks for data centers. A trade summary puts the site at about 3,950 acres north of Milford, east of State Route 257, and cites Google's 396 MW geothermal agreement with Fervo Energy, whose Cape Station project is in the county; that is contracted supply, not campus load, so capacity_mw is null. Coordinates are the Milford geocode, not the parcel (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.sltrib.com/news/environment/2026/12/22/utah-inland-port-authority-set/",
+        "https://www.fox13now.com/news/politics/critics-question-utahs-6-1-billion-tax-deal-for-google-data-center-project",
+        "https://constructionreviewonline.com/googles-utah-data-center-plan-faces-6-1b-incentive-vote/"
+      ]
+    },
+    {
+      "id": "curated/news/victorville-ca-scla-technology-center-530",
+      "name": "Middle River Power data center (proposed) — SCLA Technology Center, Southern California Logistics Airport, Victorville",
+      "operator": "Middle River Power",
+      "lat": 34.59974,
+      "lng": -117.37849,
+      "city": "Victorville",
+      "state": "CA",
+      "status": "planned",
+      "capacity_mw": 400,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "A 400 MW data center that Middle River Power, operator of the nearby High Desert Power Plant, is developing as the first project in a technology center the City of Victorville is exploring on about 140 acres of undeveloped industrial land north of the runways at Southern California Logistics Airport (city announcement Dec 17, 2026; KVCR, Victor Valley News). Electricity would come through the city-owned Victorville Municipal Utility Services and cooling would rely on recycled wastewater. Electrical, environmental and financial studies are under way, and the developer aims to file its permit application with the city before the end of January 2027. Nothing has been approved and no tenant is named. The 400 MW figure is the announced size, not confirmed IT load. Coordinates are the airport geocode (approximate; the site is north of the runways).",
+      "website": "https://www.victorvilleca.gov/Government/City-Departments/Economic-Development/SCLA-Technology-Center",
+      "sources": [
+        "https://www.kvcrnews.org/local-news/2026-12-19/victorville-explores-400-megawatt-data-center-at-southern-california-logistics-airport",
+        "https://www.vvng.com/victorville-exploring-400-megawatt-data-center-on-140-acres-at-southern-california-logistics-airport/",
+        "https://www.victorvilleca.gov/Government/City-Departments/Economic-Development/SCLA-Technology-Center"
+      ]
+    },
+    {
+      "id": "curated/news/fort-mccoy-wi-army-solicitation-531",
+      "name": "US Army power plant + optional data center solicitation — Fort McCoy (Monroe County)",
+      "operator": null,
+      "lat": 44.0323,
+      "lng": -90.67978,
+      "city": "Fort McCoy",
+      "state": "WI",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Fort McCoy, a 60,000-acre Army installation between Sparta and Tomah in Monroe County, Wisconsin, is one of nine sites where the US Army is soliciting privately financed power plants with an optional co-located data center, under a request for proposals issued in November 2026 with bids due Jan 18, 2027 and an initial 25-year lease; data-center-only bids are not accepted. In December 2026 Sen. Tammy Baldwin asked the Army to halt the plan, saying state and local officials were not consulted, and requested answers by Jan 11 on electricity rates, water, farms and the environment (WPR, Urban Milwaukee). Monroe County has adopted a moratorium on large-scale data centers. This is a solicitation, not an announced project: no developer, tenant, capacity or award exists. The size of the lease area was not found. See also the separate Blue Grass Army Depot entry from the same solicitation. Coordinates are the Fort McCoy geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.wpr.org/news/baldwin-army-brakes-proposed-data-center-fort-mccoy",
+        "https://urbanmilwaukee.com/pressrelease/baldwin-demands-army-halt-plans-for-data-center-at-fort-mccoy/",
+        "https://federalnewsnetwork.com/army/2026/12/army-offers-its-land-to-private-companies-for-power-plants-data-centers-at-9-installations/"
       ]
     }
   ]

@@ -1086,6 +1086,10 @@
     "lat": 36.9424,
     "lng": -80.96231
   },
+  "fort mccoy, monroe county, wi": {
+    "lat": 44.0323,
+    "lng": -90.67978
+  },
   "fort meade, polk county, fl": {
     "lat": 27.75225,
     "lng": -81.80175
@@ -1780,6 +1784,10 @@
     "lat": 33.40565,
     "lng": -82.00622
   },
+  "milford, beaver county, ut": {
+    "lat": 38.39691,
+    "lng": -113.01079
+  },
   "mill creek corporate center, salem, or": {
     "lat": 44.88315,
     "lng": -122.96941
@@ -2422,6 +2430,10 @@
   "south whitehall township, pa": {
     "lat": 40.61001,
     "lng": -75.55559
+  },
+  "southern california logistics airport, victorville, ca": {
+    "lat": 34.59974,
+    "lng": -117.37849
   },
   "southwest warfield boulevard, indiantown, martin county, fl": {
     "lat": 27.01551,
