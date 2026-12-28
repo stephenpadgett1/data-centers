@@ -2,6 +2,54 @@
   "_comment": "Curated layer of headline announced / under-construction AI megacampuses that OSM doesn't yet capture well. Coordinates are approximate campus locations drawn from the cited public sources. Maintained by the daily editorial pass: re-check status and capacity, add newly-announced campuses. capacity_mw uses the headline planned full-buildout figure where stated.",
   "facilities": [
     {
+      "id": "curated/news/tonopah-az-hassayampa-ranch-532",
+      "name": "Hassayampa Ranch data center campus (proposed) — near Tonopah, west of Buckeye (Maricopa County)",
+      "operator": "Arizona Land Consulting (developer)",
+      "lat": 33.47957,
+      "lng": -112.78158,
+      "city": "Tonopah",
+      "state": "AZ",
+      "status": "planned",
+      "capacity_mw": 1500,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "A proposed 1.5 GW data center campus on roughly 2,000 acres of former Hassayampa Ranch land near Tonopah, Arizona, led by Anita Verma-Lallian's Arizona Land Consulting with investors including Chamath Palihapitiya, who bought the land for $51 million in May 2025. Maricopa County supervisors unanimously approved a plan amendment allowing industrial rezoning in December 2025 despite neighbor petitions (Fortune), and the tracker Baxtel says light-industrial zoning followed in April 2026, with a plan of development still needing county approval. Build-out was estimated at up to $25 billion; Baxtel reports a later figure above $50 billion. The investors reportedly intend to resell the land to a data center builder, and no end user is named. December 2026 coverage based on a TechCrunch report says the pair have spent about $100 million on four Arizona parcels and are targeting 6 GW in the state by 2031. One of the other parcels is the 956-acre 'Desert Whisper' site about three miles west, bought in May 2026 for $25 million, where industrial and data center rezoning is being sought. Acreage is reported as 1,687 to 2,100. capacity_mw is the reported project figure, not confirmed IT load. Coordinates are the North 339th Avenue geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.aol.com/finance/edges-ai-data-center-boom-120000041.html",
+        "https://baxtel.com/data-center/arizona-land-hassayampa-ranch",
+        "https://www.connectcre.com/stories/25b-data-center-greenlit-near-buckeye/",
+        "https://www.orionprop.com/topfive/arizona-landowner-scoops-up-more-acreage-to-expand-data-center-empire/",
+        "https://theaiinsider.tech/2026/12/10/chamath-palihapitiya-targets-arizona-land-as-the-next-ai-data-center-hub/"
+      ]
+    },
+    {
+      "id": "curated/news/tonopah-az-film-studio-data-center-533",
+      "name": "Tonopah film studio + data center and technology campus (proposed) — I-10 & 411th Avenue, Tonopah (Maricopa County)",
+      "operator": "Arizona Land Consulting (developer)",
+      "lat": 33.48632,
+      "lng": -112.93696,
+      "city": "Tonopah",
+      "state": "AZ",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Arizona Land Consulting plans a roughly 1,350-acre mixed-use development off Interstate 10 and 411th Avenue in Tonopah, Arizona, that pairs a 355-acre film production studio and retail with a data center and technology campus of about 300 acres (KJZZ, Sept 30, 2026). Maricopa County supervisors approved a pair of rezoning requests on Sept 2, 2026 (AZBEX). CEO Anita Verma-Lallian said she expected to submit final site plans within six months and that construction could begin within two years. Total development cost is estimated at $6 billion to $10 billion for the whole project, not the data center alone. Interconnection timing with utility APS was still being negotiated and water supply was unclear; no capacity or tenant is disclosed. Distinct from the same developer's Hassayampa Ranch campus to the east (separate entry). Coordinates are the 411th Avenue, Tonopah geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.kjzz.org/business/2026-09-30/plans-for-a-massive-film-studio-and-retail-complex-in-tonopah-also-include-a-large-scale-data-center",
+        "https://azbex.com/planning-development/tonopah-mixed-use-development-rezoning/",
+        "https://ktar.com/arizona-business/movie-studio-amusement-park-planned-for-huge-site-near-phoenix"
+      ]
+    },
+    {
       "id": "curated/news/south-bend-in-flywheel-project-wrigley-523",
       "name": "Flywheel Infrastructure 'Project Wrigley' campus (proposed) — SR 23 / Peach Road, Greene Township (St. Joseph County)",
       "operator": "Flywheel Infrastructure",
@@ -12094,7 +12142,7 @@
       "purpose": "purpose_built",
       "workload": "mixed",
       "confidence": "medium",
-      "summary": "A proposed Google data center campus in the Milford area of Beaver County, southwest Utah, starting with two buildings and potentially adding up to a dozen more over later phases. The Utah Inland Port Authority has proposed rebating personal property taxes (servers and equipment) worth up to about $6.1 billion over 73 years; that cap rests on a long-range projection of about $626 billion in capital spending, which is not a committed construction budget. The terms would also have Google pay an annual energy fee equal to 4% of its electricity costs. The port authority board is due to vote on Dec 28, 2026 (Salt Lake Tribune, FOX 13, Construction Review). Critics, and earlier remarks by Gov. Spencer Cox, question large tax breaks for data centers. A trade summary puts the site at about 3,950 acres north of Milford, east of State Route 257, and cites Google's 396 MW geothermal agreement with Fervo Energy, whose Cape Station project is in the county; that is contracted supply, not campus load, so capacity_mw is null. Coordinates are the Milford geocode, not the parcel (approximate).",
+      "summary": "A proposed Google data center campus in the Milford area of Beaver County, southwest Utah, starting with two buildings and potentially adding up to a dozen more over later phases. The Utah Inland Port Authority has proposed rebating personal property taxes (servers and equipment) worth up to about $6.1 billion over 73 years; that cap rests on a long-range projection of about $626 billion in capital spending, which is not a committed construction budget. The terms would also have Google pay an annual energy fee equal to 4% of its electricity costs. The port authority board is due to vote on Dec 28, 2026 on Resolution 2026-55 (Salt Lake Tribune, FOX 13, Construction Review); no outcome had been reported when this entry was checked that day. A port authority presentation describes 14 data center buildings at full buildout. Critics, and earlier remarks by Gov. Spencer Cox, question large tax breaks for data centers. A trade summary puts the site at about 3,950 acres north of Milford, east of State Route 257, and cites Google's 396 MW geothermal agreement with Fervo Energy, whose Cape Station project is in the county; that is contracted supply, not campus load, so capacity_mw is null. Coordinates are the Milford geocode, not the parcel (approximate).",
       "website": null,
       "sources": [
         "https://www.sltrib.com/news/environment/2026/12/22/utah-inland-port-authority-set/",

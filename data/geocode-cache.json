@@ -134,6 +134,7 @@
     "lat": 40.74326,
     "lng": -111.96773
   },
+  "339th avenue, tonopah, az": null,
   "3500 west county road 0 north, frankfort, in": null,
   "3700 commerce center boulevard, bethlehem, pa": {
     "lat": 40.60794,
@@ -151,6 +152,10 @@
   "400 n wolf rd, northlake, il": {
     "lat": 41.9145,
     "lng": -87.90361
+  },
+  "411th avenue, tonopah, az": {
+    "lat": 33.48632,
+    "lng": -112.93696
   },
   "4300 new getwell road, memphis, tn": {
     "lat": 35.05115,
@@ -1156,6 +1161,10 @@
     "lat": 38.73756,
     "lng": -85.05828
   },
+  "gila bend, maricopa county, az": {
+    "lat": 32.94762,
+    "lng": -112.7145
+  },
   "gillette, campbell county, wy": {
     "lat": 44.29064,
     "lng": -105.50188
@@ -1265,6 +1274,7 @@
     "lat": 33.15422,
     "lng": -99.72
   },
+  "hassayampa ranch, maricopa county, az": null,
   "hawesville, ky": {
     "lat": 37.90006,
     "lng": -86.75499
@@ -1936,6 +1946,14 @@
     "lat": 40.84033,
     "lng": -111.95511
   },
+  "north 339th avenue, maricopa county, az": {
+    "lat": 33.47957,
+    "lng": -112.78158
+  },
+  "north 411th avenue, maricopa county, az": {
+    "lat": 33.504,
+    "lng": -112.93693
+  },
   "north bly road, independence, mo": {
     "lat": 39.11314,
     "lng": -94.30934
@@ -2572,6 +2590,10 @@
   "tonganoxie, ks": {
     "lat": 39.10972,
     "lng": -95.08775
+  },
+  "tonopah, maricopa county, az": {
+    "lat": 33.51469,
+    "lng": -112.90736
   },
   "tool, tx": {
     "lat": 32.27203,
