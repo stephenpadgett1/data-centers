@@ -2,6 +2,52 @@
   "_comment": "Curated layer of headline announced / under-construction AI megacampuses that OSM doesn't yet capture well. Coordinates are approximate campus locations drawn from the cited public sources. Maintained by the daily editorial pass: re-check status and capacity, add newly-announced campuses. capacity_mw uses the headline planned full-buildout figure where stated.",
   "facilities": [
     {
+      "id": "curated/news/johnstown-oh-edgeconnex-534",
+      "name": "EdgeConneX data center campus (proposed) — southwest Johnstown (Licking County)",
+      "operator": "EdgeConneX",
+      "lat": 40.15367,
+      "lng": -82.68517,
+      "city": "Johnstown",
+      "state": "OH",
+      "status": "planned",
+      "capacity_mw": 400,
+      "area_sqft": null,
+      "operator_type": "colocation",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "medium",
+      "summary": "EdgeConneX has proposed a hyperscale data center of about 400 MW on roughly 300 acres on the southwest side of Johnstown, Ohio: about 99 acres already inside the city and about 200 adjacent acres it would like annexed. The mayor wrote that the company signed an agreement with AEP in January 2026 for 415 MW at full build-out and that current plans do not include an on-site power plant. A draft term sheet offers about $51 million in one-time community payments, including $15 million for wastewater treatment expansion, and no request for tax abatements (The Reporting Project, Dec 2026). City voters decide on Jan 5, 2027 whether to ban data centers using more than 25 MW; EdgeConneX has said it will not file a formal proposal until after that election, and the city manager says it would build anyway, without the city benefiting, if the ban passes. capacity_mw is the reported project size, not confirmed IT load. Coordinates are the Johnstown geocode, not the parcel (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.thereportingproject.org/edgeconnex-proposes-johnstown-data-center-and-51-million-in-community-benefits-but-not-if-voters-approve-ban/",
+        "https://www.thereportingproject.org/johnstown-vote-on-data-centers-presents-two-paths-forward-one-with-at-least-one-data-center-and-one-without/",
+        "https://abc6onyourside.com/news/local/early-voting-begins-on-johnstown-data-center-ban-ahead-of-january-special-election-columbus-ohio-city-council-terry-emery-mayor-tiffany-hollis-edgeconnex"
+      ]
+    },
+    {
+      "id": "curated/news/newton-county-tx-project-citadel-535",
+      "name": "Clean Holding Company 'Project Citadel' energy and data center campus (proposed) — near Bon Wier (Newton County)",
+      "operator": "Clean Holding Company (developer)",
+      "lat": 30.74022,
+      "lng": -93.64223,
+      "city": "Bon Wier",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Clean Holding Company proposes an estimated $12.5 billion campus, known locally as Project Citadel, on about 1,650 acres near Bon Wier in Newton County, East Texas. Reports describe two data centers, an on-site gas-fired power plant and a solar panel manufacturing facility, with potential output of more than 1.8 GW (KFDM, Baxtel, Construction Review, Dec 2026). County officials were still waiting for formal development plans, expected in January 2027. No data center operator or construction timeline has been announced. The 1.8 GW figure describes power generation, not data center load, so capacity_mw is null. Coordinates are the Bon Wier geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://constructionreviewonline.com/newton-county-awaits-january-plans-for-proposed-12-5b-project-citadel-in-texas/",
+        "https://constructionreviewonline.com/12-5-billion-project-citadel-gas-fired-power-plant-and-data-center-in-newton-county-advances/",
+        "https://baxtel.com/news/clean-holding-proposes-12-5b-data-center-and-gas-plant-in-newton-county"
+      ]
+    },
+    {
       "id": "curated/news/tonopah-az-hassayampa-ranch-532",
       "name": "Hassayampa Ranch data center campus (proposed) — near Tonopah, west of Buckeye (Maricopa County)",
       "operator": "Arizona Land Consulting (developer)",
@@ -1840,10 +1886,10 @@
     },
     {
       "id": "curated/news/north-slope-borough-ak-0",
-      "name": "Proposed AI data center — Alaska North Slope",
-      "operator": null,
-      "lat": 69.53351,
-      "lng": -153.82207,
+      "name": "Stak Energy campus (proposed) — Dalton Highway south of Deadhorse, Alaska North Slope",
+      "operator": "Stak Energy",
+      "lat": 70.19995,
+      "lng": -148.46182,
       "city": "North Slope Borough",
       "state": "AK",
       "status": "planned",
@@ -1852,9 +1898,13 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "A massive AI data center floated for Alaska's North Slope, tapping stranded North Slope energy. Highly preliminary / speculative.",
+      "summary": "Anchorage-based Stak Energy proposes an off-grid, air-cooled AI and cloud computing campus on about 715 acres of state land just off the Dalton Highway, some 25 miles south of Deadhorse on Alaska's North Slope, powered by North Slope natural gas. DCD describes the proposal as 3 GW; that is not confirmed IT load, so capacity_mw is null. The state approved a 50-year land lease in November 2026 after more than 1,200 public comments, most of them opposed, and the company signed a 15-year gas sale agreement with ExxonMobil Alaska Production the same month (Alaska Beacon). On Dec 10, 2026 the state agreed to reconsider the lease; no outcome had been found as of Dec 29. A federal wetlands permit and a state air permit are still needed. Initial site development is estimated at $500 million, with one report putting the total above $10 billion. No tenant is named. Coordinates are the Deadhorse geocode; the site itself is about 25 miles further south (approximate).",
       "website": null,
       "sources": [
+        "https://alaskabeacon.com/2026/11/11/alaska-approves-50-year-land-lease-for-large-natural-gas-powered-data-center-in-the-arctic/",
+        "https://alaskabeacon.com/2026/12/22/economic-report-highlights-value-of-natural-environmental-assets-of-southeast-alaska/",
+        "https://www.datacenterdynamics.com/en/news/stak-energy-proposes-3gw-natural-gas-powered-data-center-in-alaskas-north-slope/",
+        "https://www.adn.com/business-economy/2026/05/18/a-huge-data-center-could-rise-on-alaskas-north-slope/",
         "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeWVZVmJyVHJDRWF0bTZleGktdEhwdlNUQjU5RlNxTUdnaHJrNlVpeWp2V2RXSEUwcVJaM1FWTDQtT1cxX0VCRFBLRzdQbm0wZ0Q5bnBaakNGdDFDSHFseWdtS1JRU2VIbjBVLXlVVEhfcUhHc2h6YlpfV2U1Qm1yMkdGeEZQUmtKeG5vemRPZHR5NFE3cUwtRUd6cGVLQ2NFNkozVnN0dWFYdEYyRVdielBiRk1fTUp0ODlV?oc=5"
       ]
     },
@@ -3541,9 +3591,10 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "Nscale's 'Monarch Compute Campus' near Point Pleasant in Mason County, WV — on a ~2,380-acre site with 2,080 acres rezoned from agricultural to rural-industrial in May 2026 — is a 2 GW AI data center (scalable to 8 GW by 2031) with the first state-certified on-site AI microgrid in the US. Nscale bought the original developer in March 2026; site preparation began in April 2026, the builder said in July 2026 that vertical construction on the three-building first phase (backed by nearly 1,000 natural-gas and diesel engines) was weeks away, and the company targets first operations in January 2027 with ~700 permanent jobs, so the campus is carried as under construction. On Dec 9, 2026 Nscale announced a 'managed ramp-down' of work at the site, saying construction will pause temporarily while it secures project financing, which it expects to close in the first quarter of 2027; local reporting says hundreds of workers are affected, and Bloomberg tied the pause to a cash crunch and reported that Nscale also dropped a planned $1.65B acquisition of Anyscale (Bisnow, TechCrunch, Dec 10) — status is kept under_construction because the company describes the halt as temporary, but the January 2027 first-operations target now looks unlikely. The Financial Times is cited as reporting that Nscale has until February 2027 to secure the financing and that Anthropic can terminate if deadlines are missed; Nscale has not confirmed this. Days earlier, on Dec 4, 2026, the state DEP issued Monarch Cloud Campus LLC the air quality permit for its off-grid gas plant: 864 gas-fired engine generator sets, about 2.16 GW (Herald-Dispatch / Charleston Gazette-Mail). Nscale's earlier letter of intent to provide the site's capacity to Microsoft reportedly fell through over summer 2026; on Aug 27, 2026 Gov. Morrisey touted a reported $45B, six-year agreement under which Anthropic will buy ~460 MW of computing capacity at the campus, with Nscale deploying NVIDIA's next-generation Vera Rubin systems; Anthropic has not confirmed the deal and the capacity is reported as due in late 2027. Bloomberg reported on Oct 19, 2026 that Nscale and Anthropic are negotiating a second ~$45B deal for a second ~460 MW building at Monarch, with Reuters adding that Anthropic holds a right of first refusal on a planned third building; and on Oct 29, 2026 The Information reported that Nvidia is in talks to guarantee billions of dollars of the debt Nscale would raise to build that second phase, so it can borrow more cheaply (DCD, Nov 2, 2026) — nothing signed, size undisclosed, terms could change. Coordinates approximate.",
+      "summary": "Nscale's 'Monarch Compute Campus' near Point Pleasant in Mason County, WV — on a ~2,380-acre site with 2,080 acres rezoned from agricultural to rural-industrial in May 2026 — is a 2 GW AI data center (scalable to 8 GW by 2031) with the first state-certified on-site AI microgrid in the US. Nscale bought the original developer in March 2026; site preparation began in April 2026, the builder said in July 2026 that vertical construction on the three-building first phase (backed by nearly 1,000 natural-gas and diesel engines) was weeks away, and the company targets first operations in January 2027 with ~700 permanent jobs, so the campus is carried as under construction. On Dec 9, 2026 Nscale announced a 'managed ramp-down' of work at the site, saying construction will pause temporarily while it secures project financing, which it expects to close in the first quarter of 2027; local reporting says hundreds of workers are affected, and Bloomberg tied the pause to a cash crunch and reported that Nscale also dropped a planned $1.65B acquisition of Anyscale (Bisnow, TechCrunch, Dec 10) — status is kept under_construction because the company describes the halt as temporary, but the January 2027 first-operations target now looks unlikely. The Financial Times is cited as reporting that Nscale has until February 2027 to secure the financing and that Anthropic can terminate if deadlines are missed; Nscale has not confirmed this. The state DEP also confirmed a structural collapse at the site before the pause and said the matter has been resolved (WOWK). Days before the pause, on Dec 4, 2026, the state DEP issued Monarch Cloud Campus LLC the air quality permit for its off-grid gas plant: 864 gas-fired engine generator sets, about 2.16 GW (Herald-Dispatch / Charleston Gazette-Mail). Nscale's earlier letter of intent to provide the site's capacity to Microsoft reportedly fell through over summer 2026; on Aug 27, 2026 Gov. Morrisey touted a reported $45B, six-year agreement under which Anthropic will buy ~460 MW of computing capacity at the campus, with Nscale deploying NVIDIA's next-generation Vera Rubin systems; Anthropic has not confirmed the deal and the capacity is reported as due in late 2027. Bloomberg reported on Oct 19, 2026 that Nscale and Anthropic are negotiating a second ~$45B deal for a second ~460 MW building at Monarch, with Reuters adding that Anthropic holds a right of first refusal on a planned third building; and on Oct 29, 2026 The Information reported that Nvidia is in talks to guarantee billions of dollars of the debt Nscale would raise to build that second phase, so it can borrow more cheaply (DCD, Nov 2, 2026) — nothing signed, size undisclosed, terms could change. Coordinates approximate.",
       "website": null,
       "sources": [
+        "https://www.wowktv.com/news/west-virginia/mason-county-wv/wvdep-confirms-structural-collapse-at-monarch-site-prior-to-nscale-pause/",
         "https://www.herald-dispatch.com/news/dep-issues-key-permit-for-mason-county-gas-fired-plant-to-support-data-center-campus/article_bc99075e-885d-4461-878d-445295001691.html",
         "https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project",
         "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
@@ -8909,21 +8960,22 @@
     },
     {
       "id": "curated/news/strasburg-va-oranda-road-providence-349",
-      "name": "Providence Digital Capital proposed data center campus — Oranda Road, Strasburg (Shenandoah County)",
+      "name": "Providence Digital Capital 'Blue Ridge Innovation Campus' (proposed) — 1095 Oranda Road, Strasburg (Shenandoah County)",
       "operator": "Providence Digital Capital",
-      "lat": 38.98873,
-      "lng": -78.36228,
+      "lat": 39.03826,
+      "lng": -78.35067,
       "city": "Strasburg",
       "state": "VA",
       "status": "planned",
-      "capacity_mw": null,
+      "capacity_mw": 96,
       "operator_type": "unknown",
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "A data center campus pitched by Providence Digital Capital of Middleburg, VA (managing member and engineer Alax von Hell) for a site on Oranda Road near Strasburg in Shenandoah County, Virginia, presented to a skeptical crowd of residents in September 2026. Von Hell said the design would be the third of its kind in the world (she designed the other two, including the Middletown Data Center in neighboring Frederick County), that Providence would retain ownership and lease the buildings long term, that it is seeking no state, county or town tax breaks, and that the project would generate roughly $137M in tax revenue for the county and town over an unstated period. Residents raised a 2025 lawsuit filed against von Hell by her former partner Foundation Data Centers. No formal application, capacity or timeline has been reported. Very early-stage; coordinates are the Strasburg town centroid (approximate; Oranda Road lies south of town).",
+      "summary": "A data center campus pitched by Providence Digital Capital of Middleburg, VA (managing member and engineer Alax von Hell) for a site on Oranda Road near Strasburg in Shenandoah County, Virginia, presented to a skeptical crowd of residents in September 2026. Von Hell said the design would be the third of its kind in the world (she designed the other two, including the Middletown Data Center in neighboring Frederick County), that Providence would retain ownership and lease the buildings long term, that it is seeking no state, county or town tax breaks, and that the project would generate roughly $137M in tax revenue for the county and town over an unstated period. Residents raised a 2025 lawsuit filed against von Hell by her former partner Foundation Data Centers. On Nov 20, 2026 the company applied to the county for a special use permit for the 'Blue Ridge Innovation Campus' on about 104 acres at 1095 Oranda Road: a 96 MW, roughly $1.6 billion project with buildings of about 270,000 sq ft each and its own gas-engine power plant ($240 million of the cost), with no grid connection (Northern Virginia Daily, Dec 28, 2026). The application names no tenant; the developer says the buildings are designed for federal agencies. No hearing date had been set, with Jan 7 (Planning Commission) and Jan 26, 2027 (supervisors) listed as the earliest possible. The state had received no air permit application as of early December, and Strasburg has not approved water or sewer service. capacity_mw is the reported project figure, not confirmed IT load. Coordinates are the Oranda Road geocode (approximate).",
       "website": null,
       "sources": [
+        "https://www.nvdaily.com/nvdaily/developer-seeks-permit-for-data-center-campus-on-oranda-road/article_f638d3af-d3a9-55f1-96b1-6c6513fbb3c4.html",
         "https://www.winchesterstar.com/winchester_star/developer-pitches-data-center-to-skeptical-crowd/article_990f08e6-83ea-510d-b1e2-846da4407249.html",
         "https://www.nvdaily.com/nvdaily/developer-pitches-oranda-road-data-center-to-a-skeptical-crowd/article_21e64423-acd3-50c2-8500-b0d79151fd22.html"
       ]
@@ -10013,9 +10065,11 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "Minnesota-based Geronimo Power (formerly National Grid Renewables) has applied to Cass County for a conditional use permit for a data center it calls Harmony Energy Park in Harmony Township, near the Bison Substation north of Mapleton, west of Fargo. The company says the project would draw 540 MW at peak demand — roughly double Applied Digital's 280 MW Polaris Forge II campus near Harwood — supplied by new generation (a solar farm under construction next to the substation, wind, and potentially natural gas) with Otter Tail Power as the area utility; Minnkota Power's separately planned gas plant in Harmony Township is not being built for it. In early Sept 2026 the company had not yet filed; by late Sept/early Oct 2026 the CUP was on file, Harmony Township's board (chaired since Sept 22 by resident Dustin Burchill) faced questions over zoning changes already made, Casselton-area residents objected to covering prime farmland and raised noise, water and rate concerns, and Valley News Live reported on Oct 14, 2026 on residents learning more about the proposal. The conditional use permit, filed with Harmony Township on Sept 15, 2026, describes two main data center buildings on ~640 acres (a footprint similar to the Harwood campus) kept at least a mile from any home, closed-loop cooling with ~20,000 gallons/day peak water demand, a two-to-four-year construction period, and new generation under a large-load tariff that the North Dakota Public Service Commission is reviewing. The township board has been weighing a 24-month moratorium covering data centers, solar and wind facilities, battery storage, transmission lines and gas-fired generation; Geronimo responded with a petition drive, pledged more than $140M in local financial incentives, and its president called for more dialogue. The vote was moved from the Oct 20 regular meeting to a special meeting on Thursday Oct 22, 2026 (7 p.m.), and an attorney filed a complaint with the North Dakota Attorney General alleging the township violated open-meetings and notice rules for that vote. The proposal had grown to six separate 24-month moratoria (data centers, solar, wind, battery storage, gas generation and transmission lines), which regional utilities opposed at a contentious Oct 20 board meeting where the chairman refused public comment. On Oct 22, 2026 the township cancelled that evening's hearings and votes (KFGO): an affidavit showed the notice ran in The Forum on Oct 9, only 13 days before the hearing against the 15 days state law requires for township zoning restrictions; township attorney Sarah Aaberg confirmed the cancellation and said future dates will be publicly noticed. Geronimo CEO Blake Nixon offered to pause the data center application for six months so the township could study it, while declining to rule out litigation if the moratorium is enacted or the permit rejected. No rescheduled date for the moratorium hearings or for action on the CUP had been reported as of Oct 25, 2026 (checked Oct 23 and Oct 25). Separately, the North Dakota Public Service Commission scheduled an Oct 23, 2026 hearing in Casselton on Geronimo's related battery-storage project (KFGO). End user not named. capacity_mw is the stated peak power demand, not IT load. Coordinates are the Harmony Township geocode (approximate).",
+      "summary": "Minnesota-based Geronimo Power (formerly National Grid Renewables) has applied to Cass County for a conditional use permit for a data center it calls Harmony Energy Park in Harmony Township, near the Bison Substation north of Mapleton, west of Fargo. The company says the project would draw 540 MW at peak demand — roughly double Applied Digital's 280 MW Polaris Forge II campus near Harwood — supplied by new generation (a solar farm under construction next to the substation, wind, and potentially natural gas) with Otter Tail Power as the area utility; Minnkota Power's separately planned gas plant in Harmony Township is not being built for it. In early Sept 2026 the company had not yet filed; by late Sept/early Oct 2026 the CUP was on file, Harmony Township's board (chaired since Sept 22 by resident Dustin Burchill) faced questions over zoning changes already made, Casselton-area residents objected to covering prime farmland and raised noise, water and rate concerns, and Valley News Live reported on Oct 14, 2026 on residents learning more about the proposal. The conditional use permit, filed with Harmony Township on Sept 15, 2026, describes two main data center buildings on ~640 acres (a footprint similar to the Harwood campus) kept at least a mile from any home, closed-loop cooling with ~20,000 gallons/day peak water demand, a two-to-four-year construction period, and new generation under a large-load tariff that the North Dakota Public Service Commission is reviewing. The township board has been weighing a 24-month moratorium covering data centers, solar and wind facilities, battery storage, transmission lines and gas-fired generation; Geronimo responded with a petition drive, pledged more than $140M in local financial incentives, and its president called for more dialogue. The vote was moved from the Oct 20 regular meeting to a special meeting on Thursday Oct 22, 2026 (7 p.m.), and an attorney filed a complaint with the North Dakota Attorney General alleging the township violated open-meetings and notice rules for that vote. The proposal had grown to six separate 24-month moratoria (data centers, solar, wind, battery storage, gas generation and transmission lines), which regional utilities opposed at a contentious Oct 20 board meeting where the chairman refused public comment. On Oct 22, 2026 the township cancelled that evening's hearings and votes (KFGO): an affidavit showed the notice ran in The Forum on Oct 9, only 13 days before the hearing against the 15 days state law requires for township zoning restrictions; township attorney Sarah Aaberg confirmed the cancellation and said future dates will be publicly noticed. Geronimo CEO Blake Nixon offered to pause the data center application for six months so the township could study it, while declining to rule out litigation if the moratorium is enacted or the permit rejected. On Dec 28, 2026 the township board unanimously passed a 12-month moratorium on new data centers, solar farms, wind farms and battery storage (gas-fired plants were dropped from it), but it covers only applications submitted after it takes effect, so Geronimo's pending permit request continues; supervisors tentatively set a public hearing on that permit for April 1, 2027 (KFGO, North Dakota Monitor). Separately, the North Dakota Public Service Commission scheduled an Oct 23, 2026 hearing in Casselton on Geronimo's related battery-storage project (KFGO). End user not named. capacity_mw is the stated peak power demand, not IT load. Coordinates are the Harmony Township geocode (approximate).",
       "website": null,
       "sources": [
+        "https://northdakotamonitor.com/2026/12/28/north-dakota-township-enacts-data-center-moratorium-but-proposed-project-still-alive/",
+        "https://kfgo.com/2026/12/28/harmony-township-passes-one-year-energy-moratorium-sets-tentative-april-hearing-for-data-center/",
         "https://www.newsfromthestates.com/node/429906",
         "https://kfgo.com/?p=1363270",
         "https://kfgo.com/?p=1365860",
@@ -10146,8 +10200,8 @@
     },
     {
       "id": "curated/news/south-huntingdon-pa-401",
-      "name": "Proposed data center — South Huntingdon Township (Westmoreland County)",
-      "operator": null,
+      "name": "TriEnergy data center (proposed) — off Route 31, South Huntingdon Township (Westmoreland County)",
+      "operator": "TriEnergy (developer)",
       "lat": 40.17256,
       "lng": -79.69861,
       "city": "South Huntingdon Township",
@@ -10158,9 +10212,12 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "low",
-      "summary": "TribLive reported (Oct 14, 2026) that a data center has been proposed for South Huntingdon Township in southwestern Westmoreland County, Pennsylvania (near West Newton and Smithton, southeast of Pittsburgh), described as 'still in early stages'; the article text could not be retrieved in this run and two searches found no other coverage, so developer, site, size and capacity are unknown. A separate Oct 2026 report of a ~$25M data center planned somewhere in Westmoreland County could not be tied to a municipality and may refer to the same proposal. Westmoreland County has floated county-level data center rules for the roughly half of its municipalities that lack zoning. Coordinates are the township geocode (approximate).",
+      "summary": "Sewickley-based TriEnergy proposes a data center, reported at $25 million, in a 1 million sq ft warehouse-style building on Stanton Farm land off Route 31 in South Huntingdon Township, southwestern Westmoreland County, Pennsylvania (TribLive). The township adopted a data center ordinance in September 2026, including a 500-foot setback, and declined to waive it for this project; no permits have been granted. TriEnergy and the landowner have sued the township, arguing the ordinance cannot apply because they sought a land use permit in May 2026. The township asked the county to steer the developer toward an industrial park, an idea two of the three county commissioners rejected. In December 2026 coverage, residents and health advocates raised concerns about air, noise and well water. No capacity or tenant is disclosed. Coordinates are the township geocode (approximate).",
       "website": null,
       "sources": [
+        "https://triblive.com/local/westmoreland/proposed-south-huntingdon-data-center-prompts-concerns-about-impact-on-health/",
+        "https://triblive.com/local/westmoreland/south-huntingdon-wants-data-center-developer-to-put-it-in-an-industrial-park/",
+        "https://triblive.com/local/westmoreland/south-huntingdon-oks-data-center-regulations-amidst-opposition-to-facilities/",
         "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbkdtVFdWVGJxN2FSZkNfWEl4VDBNNjdRX05jeC12UFBpQUFvNUFkUWZKSTFLdGl6cWpPVlp3V2RfUXJLMXcwamlaQUItdE9jU1YzN0RQZTBnVjJaeUdvSmtheEFCaUtBdkVmdm5TSFBKbXpoUUNqLUd1cm5MZUlCWDJlTHAtYXhaQzhldjdVSzdjTUlPaEJlVFVQVkpTVy1WVGhGazNodw?oc=5",
         "https://www.dailycourier.com/mt_pleasant_journal/county-level-data-center-regulation-may-be-on-horizon/article_7b111217-c095-4e0c-85db-db78b1a81258.html"
       ]
@@ -12142,9 +12199,12 @@
       "purpose": "purpose_built",
       "workload": "mixed",
       "confidence": "medium",
-      "summary": "A proposed Google data center campus in the Milford area of Beaver County, southwest Utah, starting with two buildings and potentially adding up to a dozen more over later phases. The Utah Inland Port Authority has proposed rebating personal property taxes (servers and equipment) worth up to about $6.1 billion over 73 years; that cap rests on a long-range projection of about $626 billion in capital spending, which is not a committed construction budget. The terms would also have Google pay an annual energy fee equal to 4% of its electricity costs. The port authority board is due to vote on Dec 28, 2026 on Resolution 2026-55 (Salt Lake Tribune, FOX 13, Construction Review); no outcome had been reported when this entry was checked that day. A port authority presentation describes 14 data center buildings at full buildout. Critics, and earlier remarks by Gov. Spencer Cox, question large tax breaks for data centers. A trade summary puts the site at about 3,950 acres north of Milford, east of State Route 257, and cites Google's 396 MW geothermal agreement with Fervo Energy, whose Cape Station project is in the county; that is contracted supply, not campus load, so capacity_mw is null. Coordinates are the Milford geocode, not the parcel (approximate).",
+      "summary": "A proposed Google data center campus in the Milford area of Beaver County, southwest Utah, starting with two buildings and potentially adding up to a dozen more over later phases. The Utah Inland Port Authority has proposed rebating personal property taxes (servers and equipment) worth up to about $6.1 billion over 73 years; that cap rests on a long-range projection of about $626 billion in capital spending, which is not a committed construction budget. The terms would also have Google pay an annual energy fee equal to 4% of its electricity costs. The port authority board unanimously approved the deal on Dec 28, 2026 (Salt Lake Tribune, FOX 13). KUTV reports that the agreement guarantees at least $26.4 million a year for local governments, schools and emergency services, and officials project about 800 permanent jobs. A port authority presentation describes 14 data center buildings at full buildout. Critics, and earlier remarks by Gov. Spencer Cox, question large tax breaks for data centers. A trade summary puts the site at about 3,950 acres north of Milford, east of State Route 257, and cites Google's 396 MW geothermal agreement with Fervo Energy, whose Cape Station project is in the county; that is contracted supply, not campus load, so capacity_mw is null. Coordinates are the Milford geocode, not the parcel (approximate).",
       "website": null,
       "sources": [
+        "https://www.sltrib.com/news/environment/2026/12/29/utah-inland-port-authority/",
+        "https://www.fox13now.com/news/local-news/beaver-county/board-votes-unanimously-to-approve-google-data-center-in-beaver-county",
+        "https://kutv.com/news/local/google-data-center-agreement-guarantees-264-million-a-year-for-beaver-county-area",
         "https://www.sltrib.com/news/environment/2026/12/22/utah-inland-port-authority-set/",
         "https://www.fox13now.com/news/politics/critics-question-utahs-6-1-billion-tax-deal-for-google-data-center-project",
         "https://constructionreviewonline.com/googles-utah-data-center-plan-faces-6-1b-incentive-vote/"

@@ -1,4 +1,13 @@
 {
+  "osm/way/1598207906": {
+    "operator_type": "colocation",
+    "purpose": "multi_tenant",
+    "workload": "general",
+    "confidence": "low",
+    "summary": "Likely Novva Data Centers' Tahoe Reno facility at 3399 Peru Drive, McCarran, in the Tahoe Reno Industrial Center, reported at 300,000 sq ft and 60 MW. The OpenStreetMap building has no name or operator; the match is inferred from its similar size (about 308,000 sq ft) and its position roughly 0.5 km from the Peru Drive geocode, and is not confirmed.",
+    "source": "claude",
+    "classified_on": "2026-12-29"
+  },
   "osm/node/14516403614": {
     "operator_type": "education",
     "purpose": "unknown",

@@ -9,6 +9,7 @@
     "lat": 33.59879,
     "lng": -83.8354
   },
+  "1095 oranda road, strasburg, va": null,
   "1108 west 1600 south, st. george, ut": {
     "lat": 37.08088,
     "lng": -113.5866
@@ -134,6 +135,8 @@
     "lat": 40.74326,
     "lng": -111.96773
   },
+  "3399 peru drive, mccarran, nv 89437": null,
+  "3399 peru drive, sparks, nv": null,
   "339th avenue, tonopah, az": null,
   "3500 west county road 0 north, frankfort, in": null,
   "3700 commerce center boulevard, bethlehem, pa": {
@@ -531,6 +534,10 @@
     "lat": 29.26249,
     "lng": -95.9398
   },
+  "bon wier, newton county, tx": {
+    "lat": 30.74022,
+    "lng": -93.64223
+  },
   "boswell, choctaw county, ok": {
     "lat": 34.02732,
     "lng": -95.86914
@@ -571,6 +578,7 @@
     "lat": 38.92002,
     "lng": -76.86026
   },
+  "britain drive, mccarran, nv": null,
   "broadview, montana": {
     "lat": 46.09773,
     "lng": -108.8771
@@ -889,6 +897,10 @@
   "de soto, ks": {
     "lat": 38.97917,
     "lng": -94.96858
+  },
+  "deadhorse, north slope borough, ak": {
+    "lat": 70.19995,
+    "lng": -148.46182
   },
   "declo, cassia county, id": {
     "lat": 42.51824,
@@ -1448,6 +1460,10 @@
   "johnson creek, jefferson county, wi": {
     "lat": 43.07592,
     "lng": -88.77484
+  },
+  "johnstown, licking county, oh": {
+    "lat": 40.15367,
+    "lng": -82.68517
   },
   "joppa, dallas, tx": {
     "lat": 32.71268,
@@ -2011,6 +2027,10 @@
     "lat": 41.46883,
     "lng": -75.60239
   },
+  "oranda road, shenandoah county, va": {
+    "lat": 39.03826,
+    "lng": -78.35067
+  },
   "oregon, oh": {
     "lat": 41.64366,
     "lng": -83.48688
@@ -2082,6 +2102,11 @@
     "lng": -96.1858
   },
   "person county mega park, roxboro, nc": null,
+  "peru drive, mccarran, nv": null,
+  "peru drive, storey county, nv": {
+    "lat": 39.5312,
+    "lng": -119.49219
+  },
   "petersburg, va": {
     "lat": 37.22793,
     "lng": -77.40193
