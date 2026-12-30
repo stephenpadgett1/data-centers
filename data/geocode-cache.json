@@ -530,6 +530,7 @@
     "lat": 30.39103,
     "lng": -97.14809
   },
+  "bob white road, lockhart, tx": null,
   "boling, tx": {
     "lat": 29.26249,
     "lng": -95.9398
@@ -762,6 +763,10 @@
     "lat": 41.22286,
     "lng": -75.54769
   },
+  "clifton, bosque county, tx": {
+    "lat": 31.78007,
+    "lng": -97.57933
+  },
   "clinton, ia": {
     "lat": 41.90547,
     "lng": -90.56
@@ -846,6 +851,10 @@
     "lng": -86.09228
   },
   "county road 500 w and county road 500 n, hancock county, in": null,
+  "county road 51, jemison, al": {
+    "lat": 32.9683,
+    "lng": -86.65931
+  },
   "county road h, sturtevant, racine county, wi": null,
   "covington, newton county, ga": {
     "lat": 33.5966,
@@ -905,6 +914,10 @@
   "declo, cassia county, id": {
     "lat": 42.51824,
     "lng": -113.62806
+  },
+  "demopolis, marengo county, al": {
+    "lat": 32.51783,
+    "lng": -87.83682
   },
   "depot park, sacramento, ca": {
     "lat": 38.51931,
@@ -1076,6 +1089,10 @@
   "floydada, tx": {
     "lat": 33.98397,
     "lng": -101.33446
+  },
+  "fm 2720, caldwell county, tx": {
+    "lat": 29.93877,
+    "lng": -97.78604
   },
   "fm 818, howard county, tx": {
     "lat": 32.11546,
@@ -1449,6 +1466,10 @@
     "lat": 44.48097,
     "lng": -70.19848
   },
+  "jemison, chilton county, al": {
+    "lat": 32.95964,
+    "lng": -86.74521
+  },
   "jenkins, ky": {
     "lat": 37.17344,
     "lng": -82.63099
@@ -1619,6 +1640,10 @@
   "little rock, ar": {
     "lat": 34.74651,
     "lng": -92.28963
+  },
+  "lockhart, caldwell county, tx": {
+    "lat": 29.88321,
+    "lng": -97.67363
   },
   "lone wolf drive, south bend, in": {
     "lat": 41.72865,
@@ -2668,6 +2693,10 @@
     "lat": 38.91913,
     "lng": -77.22296
   },
+  "uhland, tx": {
+    "lat": 29.95772,
+    "lng": -97.78611
+  },
   "umatilla, or": {
     "lat": 45.6417,
     "lng": -118.76711
@@ -2865,6 +2894,10 @@
   "wisconsin rapids, wood county, wi": {
     "lat": 44.39176,
     "lng": -89.82288
+  },
+  "wolcott, white county, in": {
+    "lat": 40.75801,
+    "lng": -87.04142
   },
   "wood haven road, roanoke county, va": {
     "lat": 37.33213,

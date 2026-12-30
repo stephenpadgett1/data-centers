@@ -918,7 +918,7 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "Millennia Companies (founder Frank Sinito) has pitched a reworked mixed-use redevelopment of the long-vacant historic Union Trust Building ('The Centennial') at 925 Euclid Avenue in downtown Cleveland that would include data center / 'advanced technology' space, working with a newer firm, Hyperscape Digital, which markets AI-compute campuses and calls its Ohio site 'The Opal' (Data Center Dynamics, Nov 11, 2026; Cleveland Magazine, Sept 3, 2026; News 5 Cleveland). The wider plan is reported as 200+ residential units, ~420,000 sq ft of offices, retail, a hotel and the restored bank hall; the size and power of the data center portion have not been disclosed, so capacity_mw and area_sqft are null. The proposal is highly uncertain: Deutsche Bank began foreclosure in late 2025 over more than $33M of unpaid debt, a receiver has been appointed, Hyperscape has reportedly discussed a ~$50M refinancing loan, and a court-ordered auction is on hold until Dec 17, 2026. Cleveland's moratorium on new standalone data centers (passed July 2026, extended to the end of January 2027) is also in force, though data center space inside a building has been treated as an office use under the zoning code. Distinct from Lakeland Equity Group's $1.6B Slavic Village proposal, whose permit the city rejected in May 2026. Coordinates geocoded from the street address.",
+      "summary": "Millennia Companies (founder Frank Sinito) has pitched a reworked mixed-use redevelopment of the long-vacant historic Union Trust Building ('The Centennial') at 925 Euclid Avenue in downtown Cleveland that would include data center / 'advanced technology' space, working with a newer firm, Hyperscape Digital, which markets AI-compute campuses and calls its Ohio site 'The Opal' (Data Center Dynamics, Nov 11, 2026; Cleveland Magazine, Sept 3, 2026; News 5 Cleveland). The wider plan is reported as 200+ residential units, ~420,000 sq ft of offices, retail, a hotel and the restored bank hall; the size and power of the data center portion have not been disclosed, so capacity_mw and area_sqft are null. The proposal is highly uncertain: Deutsche Bank began foreclosure in late 2025 over more than $33M of unpaid debt, a receiver has been appointed, Hyperscape has reportedly discussed a ~$50M refinancing loan, and a court-ordered auction was put on hold until Dec 17, 2026 (no report of the outcome had surfaced as of Dec 30). Cleveland's moratorium on new standalone data centers (passed July 2026, extended to the end of January 2027) is also in force, though data center space inside a building has been treated as an office use under the zoning code. Distinct from Lakeland Equity Group's $1.6B Slavic Village proposal, whose permit the city rejected in May 2026. Coordinates geocoded from the street address.",
       "website": null,
       "sources": [
         "https://www.datacenterdynamics.com/en/news/data-center-proposed-within-clevelands-union-trust-building-ohio/",
@@ -6428,7 +6428,7 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "Atlanta-based T5 Data Centers' ~$18B AI-ready campus on ~472 acres in Grayslake, Lake County — up to 10 million sq ft across 18 buildings, which would be the largest development in county history. Village approvals were granted between late 2024 and mid-2025, and on Sept 1, 2026 the village issued the first building permit, allowing site work on the ~800,000 sq ft first building to begin immediately, with the first phase slated to come online in 2027. Construction is proceeding despite a lawsuit filed July 31, 2026 by the Preservation of Community Well-Being Collective and nine residents, who argue the village code does not expressly permit data centers and that officials violated the Open Meetings Act; in late July T5 had also voluntarily suspended its US Army Corps application to fill ~15.75 acres of wetlands after community pushback. In late November 2026 the village issued a second building permit, for a 456,270 sq ft building (Daily Herald Nov 24, Lake & McHenry County Scanner Nov 25); when work on it will start is unclear. The village and T5 have moved to dismiss the lawsuit as untimely (they say the deadline to challenge the last approval was Aug 4, 2025); Lake County Judge Janelle Christensen heard arguments on Nov 6, voiced concern about a possible due-process problem if residents were kept from a September 2024 zoning hearing, and said she will rule in writing by Dec 30, 2026. Separately, the Lake County Board has barred new data centers in unincorporated areas until May 2027, which does not affect this village-approved project. No tenant announced. Coordinates approximate (Grayslake).",
+      "summary": "Atlanta-based T5 Data Centers' ~$18B AI-ready campus on ~472 acres in Grayslake, Lake County — up to 10 million sq ft across 18 buildings, which would be the largest development in county history. Village approvals were granted between late 2024 and mid-2025, and on Sept 1, 2026 the village issued the first building permit, allowing site work on the ~800,000 sq ft first building to begin immediately, with the first phase slated to come online in 2027. Construction is proceeding despite a lawsuit filed July 31, 2026 by the Preservation of Community Well-Being Collective and nine residents, who argue the village code does not expressly permit data centers and that officials violated the Open Meetings Act; in late July T5 had also voluntarily suspended its US Army Corps application to fill ~15.75 acres of wetlands after community pushback. In late November 2026 the village issued a second building permit, for a 456,270 sq ft building (Daily Herald Nov 24, Lake & McHenry County Scanner Nov 25); when work on it will start is unclear. The village and T5 have moved to dismiss the lawsuit as untimely (they say the deadline to challenge the last approval was Aug 4, 2025); Lake County Judge Janelle Christensen heard arguments on Nov 6, voiced concern about a possible due-process problem if residents were kept from a September 2024 zoning hearing, and said she will rule in writing by Dec 30, 2026; no report of the ruling had surfaced as of Dec 30. Separately, the Lake County Board has barred new data centers in unincorporated areas until May 2027, which does not affect this village-approved project. No tenant announced. Coordinates approximate (Grayslake).",
       "website": null,
       "sources": [
         "https://www.lakemchenryscanner.com/2026/11/25/grayslake-issues-permit-for-2nd-building-on-mega-data-center-campus-while-judge-weighs-residents-lawsuit-to-stop-it/",
@@ -9027,9 +9027,10 @@
       "purpose": "purpose_built",
       "workload": "mixed",
       "confidence": "medium",
-      "summary": "Amazon Web Services is seeking to buy about 2,200 acres in Center and Blacklick Townships in Indiana County, Pennsylvania — the site of the former Homer City coal-fired power plant, now being redeveloped as a gas-fired energy campus — and has asked the county to approve a preliminary master land-development plan for a six-phase campus of 36 data center buildings. More than 100 residents packed the county courthouse in early September 2026, with Amazon representatives present, to voice concerns about noise, water and unanswered questions; several told Amazon it was 'not welcome' while a few supporters cited job prospects. Part of Amazon's $20B+ Pennsylvania data center commitment. Capacity and timeline not disclosed. Coordinates are Homer City borough (approximate; the plant site lies just outside it).",
+      "summary": "Amazon Web Services is seeking to buy about 2,200 acres in Center and Blacklick Townships in Indiana County, Pennsylvania — the site of the former Homer City coal-fired power plant, now being redeveloped as a gas-fired energy campus — and has asked the county to approve a preliminary master land-development plan for a six-phase campus of 36 data center buildings. More than 100 residents packed the county courthouse in early September 2026, with Amazon representatives present, to voice concerns about noise, water and unanswered questions; several told Amazon it was 'not welcome' while a few supporters cited job prospects. In December 2026 the county planning commission voted 8–1 to approve the preliminary application after negotiating over setbacks and noise limits; AWS cannot break ground until the commission approves a final application, and road, state and federal permits are also needed (WJAC / ABC23, Dec 9). Part of Amazon's $20B+ Pennsylvania data center commitment. Capacity and timeline not disclosed. Coordinates are Homer City borough (approximate; the plant site lies just outside it).",
       "website": null,
       "sources": [
+        "https://abc23.com/news/local/homer-city-aws-campus-plan-advances-wednesday-as-indiana-county-panel-votes-1-against",
         "https://wjactv.com/news/local/not-welcome-indiana-county-residents-voice-concerns-over-proposed-amazon-data-centers-homer-city-power-plant-site-pennsylvania-aws-ai",
         "https://hoodline.com/2026/09/indiana-county-residents-grill-commissioners-over-amazon-data-center-secrecy/",
         "https://www.constructiondive.com/news/amazon-pennsylvania-data-centers-invest/750284/"
@@ -9232,9 +9233,10 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "A ~$2.6B hyperscale AI data center campus proposed by Maryland-based Stonebridge on a ~1,300-acre former phosphate mine just west of US 98 in Fort Meade (Polk County), Florida — pitched as Florida's first hyperscale data center, starting at ~1.9 million sq ft and expandable to ~4.4 million sq ft. After a vote was delayed in spring 2026 amid heavy pushback (a ~500-signature petition; nearly every public-comment speaker opposed), Fort Meade city commissioners unanimously approved a developer agreement, and in June 2026 residents sued the city for negligence, alleging it skipped a state-mandated review process. Opposition continued with a rally outside city hall on Sept 22, 2026 over power, water, noise and pollution concerns. Capacity not disclosed. Coordinates are the Fort Meade centroid (approximate).",
+      "summary": "A ~$2.6B hyperscale AI data center campus proposed by Maryland-based Stonebridge on a ~1,300-acre former phosphate mine just west of US 98 in Fort Meade (Polk County), Florida — pitched as Florida's first hyperscale data center, starting at ~1.9 million sq ft and expandable to ~4.4 million sq ft. After a vote was delayed in spring 2026 amid heavy pushback (a ~500-signature petition; nearly every public-comment speaker opposed), Fort Meade city commissioners unanimously approved a developer agreement, and in June 2026 residents sued the city for negligence, alleging it skipped a state-mandated review process. Opposition continued with a rally outside city hall on Sept 22, 2026 over power, water, noise and pollution concerns. In December 2026 the mayor withdrew support for the project in a letter saying Stonebridge had not delivered the community outreach it promised (Tampa Bay 28, Dec 23–24); the city's development agreement had not been reported as rescinded. Capacity not disclosed. Coordinates are the Fort Meade centroid (approximate).",
       "website": null,
       "sources": [
+        "https://www.tampabay28.com/news/local-news/lakeland-polk-county/fort-meade-mayor-withdraws-support-for-proposed-data-center",
         "https://www.fox13news.com/news/fort-meade-data-center-project-community-opposition",
         "https://www.wlrn.org/florida-news/2026-06-30/polk-dad-suing-fort-meade-over-ai-data-center-has-concerns-about-living-next-door",
         "https://www.tampabay.com/news/environment/2026/06/04/florida-data-center-citrus-polk-fort-meade-desantis-petition/",
@@ -10384,9 +10386,12 @@
       "purpose": "speculative",
       "workload": "unknown",
       "confidence": "low",
-      "summary": "Alcoa said with its Q3 2026 results (mid-October 2026) that it has a definitive agreement to sell part of its long-idled Massena East aluminum smelter site in Massena, St. Lawrence County, New York, for up to $315M to a buyer that plans to build a data center there. Alcoa did not name the buyer, but in April 2026 Bloomberg and DCD reported it was in advanced talks with Bitcoin miner NYDIG, and DCD's Oct 19, 2026 report says the signs still point to NYDIG. Alcoa expects $50–65M at closing within about six months and the balance before 2030, and the agreement allows up to seven years for commissioning; CEO William Oplinger called it the first of roughly ten dormant Alcoa sites being marketed to data center developers under a $500M–$1B asset-monetization target. The former Reynolds Metals / Massena East smelter has been idle for over a decade and sits in the St. Lawrence-FDR hydropower area; no capacity, tenant or timeline for the data center has been disclosed, and the workload could be Bitcoin mining, AI or both if NYDIG is the buyer. Coordinates are the Massena town centroid (approximate; the East plant lies east of the village).",
+      "summary": "Alcoa said with its Q3 2026 results (mid-October 2026) that it has a definitive agreement to sell part of its long-idled Massena East aluminum smelter site in Massena, St. Lawrence County, New York, for up to $315M to a buyer that plans to build a data center there. Alcoa did not name the buyer, but in April 2026 Bloomberg and DCD reported it was in advanced talks with Bitcoin miner NYDIG, and DCD's Oct 19, 2026 report says the signs still point to NYDIG. Alcoa expects $50–65M at closing within about six months and the balance before 2030, and the agreement allows up to seven years for commissioning; CEO William Oplinger called it the first of roughly ten dormant Alcoa sites being marketed to data center developers under a $500M–$1B asset-monetization target. The former Reynolds Metals / Massena East smelter has been idle for over a decade and sits in the St. Lawrence-FDR hydropower area; no capacity, tenant or timeline for the data center has been disclosed, and the workload could be Bitcoin mining, AI or both if NYDIG is the buyer. Later coverage names the developer as North Country Colocation Services (NCCS), described as a NYDIG affiliate, and puts the proposal at up to 635 MW in two buildings. Around Dec 23–24, 2026 Gov. Hochul signed the Responsible Data Center Development Act, which includes a one-year moratorium on projects over 20 MW; the chair of Massena's data center focus group, citing information from the developers, said the project is not happening for now (WWNY, Dec 24 and 28). The developers had not commented as of Dec 24, and the town still plans a data center hearing on Jan 11, 2027. Status stays 'planned' because the state pause is temporary and no formal cancellation was found. Coordinates are the Massena town centroid (approximate; the East plant lies east of the village).",
       "website": null,
       "sources": [
+        "https://www.wwnytv.com/2026/12/28/massena-group-says-planned-data-center-is-not-happening-now/",
+        "https://www.wwnytv.com/2026/12/24/no-data-massena-project-not-happening-now-after-gov-signs-new-law/",
+        "https://www.wcax.com/news/2026/12/17/massena-awaits-data-center-decision-albany/",
         "https://www.datacenterdynamics.com/en/news/alcoa-sells-new-york-aluminum-smelter-to-data-center-developer-for-315-million/",
         "https://www.manufacturingdive.com/news/alcoa-sell-massena-east-assets-315-m-q3-2026-south32-progress/833226/",
         "https://www.datacenterdynamics.com/en/news/alcoa-in-talks-to-sell-former-new-york-smelter-site-to-bitcoin-miner-nydig"
@@ -12254,6 +12259,120 @@
         "https://www.wpr.org/news/baldwin-army-brakes-proposed-data-center-fort-mccoy",
         "https://urbanmilwaukee.com/pressrelease/baldwin-demands-army-halt-plans-for-data-center-at-fort-mccoy/",
         "https://federalnewsnetwork.com/army/2026/12/army-offers-its-land-to-private-companies-for-power-plants-data-centers-at-9-installations/"
+      ]
+    },
+    {
+      "id": "curated/news/jemison-al-alabama-land-venture-536",
+      "name": "Alabama Land Venture Group data center site (proposed) — 13700 County Road 51, near Jemison (Chilton County)",
+      "operator": "Alabama Land Venture Group LLC (developer; no operator named)",
+      "lat": 32.9683,
+      "lng": -86.65931,
+      "city": "Jemison",
+      "state": "AL",
+      "status": "planned",
+      "capacity_mw": 250,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "Alabama Land Venture Group LLC wants to market about 160 acres at 13700 County Road 51 near Jemison, Alabama, to data center companies as a 250 MW site; no operator has been named. More than 300 residents attended a special Chilton County Commission meeting on Dec 28, 2026 on a requested 30-year partial tax abatement, and most speakers opposed the project. The commission did not vote because the developer said shortly beforehand that it had no finalized proposal (Alabama Reflector, WBRC, 1819 News). The county has no zoning, so commissioners say they can decide only on the tax break, not on the data center itself. A new state law caps some data center abatements granted from Jan 1, 2027 at 20 years. capacity_mw is the reported project size, not a confirmed IT load. Coordinates are the County Road 51 geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://alabamareflector.com/2026/12/30/more-than-300-chilton-county-residents-attend-hearing-on-proposed-data-center/",
+        "https://www.wbrc.com/2026/12/29/no-vote-data-center-chilton-county-neighbors-still-raise-concerns-meeting/",
+        "https://1819news.com/news/item/does-not-alter-alabama-land-venture-groups-plans-no-vote-held-by-chilton-county-commission-on-data-center-tax-abatement"
+      ]
+    },
+    {
+      "id": "curated/news/wolcott-in-blue-ladder-537",
+      "name": "Blue Ladder / BL Wolcott Development data center campus (proposed) — U.S. 24, Wolcott (White County)",
+      "operator": "Blue Ladder Development (BL Wolcott Development)",
+      "lat": 40.75801,
+      "lng": -87.04142,
+      "city": "Wolcott",
+      "state": "IN",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "BL Wolcott Development, tied to Blue Ladder Development, proposes a multi-phase data center campus on about 362 acres along U.S. 24 near Wolcott, Indiana, in the Mid-America Commerce Park area. On Dec 14, 2026 the White County Area Plan Commission sent six requests to rezone the land from agricultural to industrial park to the county commissioners with favorable recommendations; the commissioners have the final say, and one report expects a vote in January 2027. An earlier 2025 rezoning of four parcels was reversed by a judge in October 2026 over a missing site plan and owner letters, a ruling reported to be under appeal. The county also adopted a data center moratorium in October 2025, and whether it has lapsed was not confirmed. No tenant or capacity found. Coordinates are the Wolcott geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.newsbreak.com/news/5070465790301-white-county-area-plan-commission-advances-six-rezoning-requests-for-proposed-data-center",
+        "https://datacenternewsusa.com/news/d14-white-county-planners-advance-362-acre-wolcott-data-center",
+        "https://www.datacenterdynamics.com/en/news/322-acre-data-center-could-be-built-in-white-county-indiana/"
+      ]
+    },
+    {
+      "id": "curated/news/demopolis-al-marengo-hale-538",
+      "name": "Unnamed developer's $1B data center (proposed) — Marengo / Hale county line, east of Demopolis",
+      "operator": null,
+      "lat": 32.51783,
+      "lng": -87.83682,
+      "city": "Demopolis",
+      "state": "AL",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "An unnamed company plans a roughly $1 billion data center on more than 3,000 acres spanning Marengo and Hale counties east of Demopolis, Alabama. In December 2026 both county commissions and then the Demopolis City Council approved tax abatement, payment-in-lieu-of-taxes and joint industrial development authority agreements; Marengo and Hale would each receive 40% of the shared revenue and Demopolis 20% (Black Belt News Network). Reported payments start at $5.5 million a year for the first building and rise for later ones. Officials have declined to release the agreement terms, and the deal was reported to have been re-approved a week later with undisclosed changes. Company, tenant and capacity are not public. Coordinates are the Demopolis geocode (approximate; the site lies east of the city).",
+      "website": null,
+      "sources": [
+        "https://www.blackbeltnewsnetwork.com/business/demopolis-joins-marengo-hale-counties-in-approving-tax-abatement-agreements-for-1b-data-center/article_575d3ed1-dad6-41a6-98f4-828aa01bb439.html",
+        "https://www.blackbeltnewsnetwork.com/news/marengo-hale-counties-approve-agreements-tied-to-proposed-data-center-development/article_e82c172d-dc51-414a-8700-065d3775a309.html",
+        "https://greensborowatchman.com/2026/12/19/hale-county-a-partner-in-data-center-tax-agreement",
+        "https://birminghamfreepress.com/2026/12/19/unnamed-company-plans-1-billion-data-center-east-of-demopolis/"
+      ]
+    },
+    {
+      "id": "curated/news/clifton-tx-clf-voltcore-539",
+      "name": "CLF Voltcore data center (proposed) — Highway 6, Clifton (Bosque County)",
+      "operator": "CLF Voltcore LLC",
+      "lat": 31.78007,
+      "lng": -97.57933,
+      "city": "Clifton",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "low",
+      "summary": "CLF Voltcore LLC has acquired about 14 acres along Highway 6 at Clifton, Texas, for a proposed data center and has petitioned to be removed from the city's extraterritorial jurisdiction, which would mean fewer regulations (KXXV, citing the Clifton Record, Dec 29, 2026). The local group Bosque County We Decide is asking for disclosure of who is behind the company, its water and power use and any tax-break requests. The company's ownership and the project's capacity were not found in the coverage. Distinct from CyrusOne's Bosque County campus near Whitney. Coordinates are the Clifton geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.kxxv.com/news/local-news/in-your-neighborhood/new-proposed-data-center-coming-to-clifton"
+      ]
+    },
+    {
+      "id": "curated/news/lockhart-tx-prime-aus01-540",
+      "name": "Prime Data Centers Austin campus (AUS01) — FM 2720 / Bob White Road, between Uhland and Lockhart (Caldwell County)",
+      "operator": "Prime Data Centers",
+      "lat": 29.93877,
+      "lng": -97.78604,
+      "city": "Lockhart",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "colocation",
+      "purpose": "multi_tenant",
+      "workload": "general",
+      "confidence": "medium",
+      "summary": "Prime Data Centers is developing a campus along FM 2720 between Uhland and Lockhart in Caldwell County, Texas; its own plans are reported as eight buildings on 205 acres. State (TDLR) filings from May 2026 registered the first two buildings at $400 million, with a listed start of June 2026 and completion in September 2027. A second $400 million registration in December 2026 adds two more buildings totaling about 760,000 sq ft at 1395 Bob White Road, with construction listed from February 2027 to August 2028 (KVUE, Dec 30, 2026). Whether work on the first two buildings has begun was not confirmed, so status stays planned. Caldwell County commissioners voted in August 2026 to suspend new tax abatements for large data centers. Capacity not confirmed. Coordinates are the FM 2720 geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.yahoo.com/news/articles/400m-data-center-expansion-planned-131421884.html",
+        "https://theamericandeveloper.com/news/prime-lockhart-data-center-800m-four-shells-tdlr/",
+        "https://www.datacenterdynamics.com/en/news/prime-data-centers-looking-to-build-13bn-data-center-near-austin-texas/"
       ]
     }
   ]
