@@ -951,6 +951,10 @@
     "lat": 30.10519,
     "lng": -90.98759
   },
+  "donie, freestone county, tx": {
+    "lat": 31.47737,
+    "lng": -96.22308
+  },
   "dowagiac, mi": {
     "lat": 41.98247,
     "lng": -86.10888
@@ -966,6 +970,14 @@
   "dubuque, ia": {
     "lat": 42.50062,
     "lng": -90.6648
+  },
+  "dugway proving ground, ut": {
+    "lat": 40.18868,
+    "lng": -113.21268
+  },
+  "dugway, tooele county, ut": {
+    "lat": 40.2287,
+    "lng": -112.75325
   },
   "dumas, tx": {
     "lat": 35.86148,
@@ -1401,6 +1413,10 @@
   "hubbard, tx": {
     "lat": 31.84755,
     "lng": -96.79631
+  },
+  "huffaker road, rome, ga": {
+    "lat": 34.27926,
+    "lng": -85.2422
   },
   "hull, sioux county, ia": {
     "lat": 43.18976,
@@ -2326,6 +2342,10 @@
     "lat": 34.93932,
     "lng": -79.77395
   },
+  "rome, floyd county, ga": {
+    "lat": 34.25704,
+    "lng": -85.16467
+  },
   "roppolo drive, elk grove village, il": null,
   "ross, tx": {
     "lat": 31.7185,
@@ -2738,6 +2758,7 @@
     "lat": 40.80147,
     "lng": -84.60099
   },
+  "vann road, coosa, floyd county, ga": null,
   "vantage business park, huron, beadle county, sd": null,
   "verizon wireless, branchburg, nj": {
     "lat": 40.5556,

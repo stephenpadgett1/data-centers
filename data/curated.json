@@ -1615,8 +1615,8 @@
     },
     {
       "id": "curated/news/el-paso-tx-2",
-      "name": "Proposed Fort Bliss data center",
-      "operator": null,
+      "name": "Proposed Fort Bliss data center (Carlyle / US Army enhanced use lease)",
+      "operator": "Carlyle (conditionally selected developer)",
       "lat": 32.24638,
       "lng": -106.37426,
       "city": "El Paso",
@@ -1627,9 +1627,13 @@
       "purpose": "speculative",
       "workload": "ai",
       "confidence": "low",
-      "summary": "A large data center proposed near Fort Bliss, El Paso — reportedly could draw more power than the entire city. Early-stage proposal.",
+      "summary": "A hyperscale data center proposed on about 1,384 acres of Fort Bliss land at El Paso, for which the Army conditionally selected Carlyle in March 2026 for exclusive lease negotiations. The Army has projected about 3 GW of demand — more than the entire city uses — with the power source, grid connection and water supply still under review (Texas Tribune); that is a demand projection, so capacity_mw is left empty. Rep. Veronica Escobar asked the Army in May 2026 to re-evaluate the site. A tracker (Baxtel) says the proposed 50-year lease was still being negotiated in November 2026 with an environmental review under way. On Dec 30, 2026 the Army's principal deputy assistant secretary for installations said the service is optimistic about 'some sort of groundbreaking' on its first base data center in 2027, without a firm commitment (Military Times).",
       "website": null,
       "sources": [
+        "https://www.militarytimes.com/industry/techwatch/2026/12/30/army-wants-to-break-ground-on-first-base-data-center-in-2027-top-installations-official-says/",
+        "https://www.army.mil/article/291360",
+        "https://www.texastribune.org/2026/04/30/el-paso-fort-bliss-data-center-water-electricity/",
+        "https://baxtel.com/data-center/carlyle-fort-bliss",
         "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcFpkbTcxb3FxcFozQUtDV0NJVGZCdnBaUkxQWFdkenhRSmNrZVY1SllqcEZoQklOY3NSU3dTYVZhVTQwZXdjNXozWU1rb3RZZ2NjdzNuc2tHc3AwSzlMWXhCZ0JnSXNXYl9EaUxZaEM1dUZvbXFSN2xDSDZEbUZ5d0JkZzVwdE9lN0U4aGNGNmFKT2V5czRRRFcwNVNCbmFpTGNjeHBDdVFRZ3Eta2VNcHB1RWNReTM2bDF1anpSQQ?oc=5"
       ]
     },
@@ -5436,7 +5440,7 @@
       "purpose": "purpose_built",
       "workload": "ai",
       "confidence": "medium",
-      "summary": "Hyperscale Data's (formerly Ault Alliance, via subsidiary Sentinum) Dowagiac, Michigan facility — a former bitcoin-mining site being converted and expanded for AI/HPC hosting. In June 2026 the company outlined a 52 MW Michigan buildout with 20 MW contracted, and on Sept 1, 2026 it switched off all bitcoin miners at the site to prepare it for a master services agreement with a California-based neocloud: 20 MW over an initial 10-year term with two five-year extension options (more than $1.2B in revenue if fully extended), plus a customer option on a further 32 MW within two years (~$3B potential). To fund the buildout the company 'repurposed' its bitcoin treasury strategy in July 2026 and liquidated most of its holdings (from ~1,106 BTC in late July to ~215 BTC by Aug 30, 2026). The site is therefore in conversion rather than operating; the expansion has drawn neighbor concerns and an active lawsuit, and Hyperscale continues mining in Montana. In December 2026 subsidiary Alliance Cloud Services received the City of Dowagiac's building permit to complete the first 20 MW (a ~60,000 sq ft data hall), which it plans to energize in phases through Q2 2027.",
+      "summary": "Hyperscale Data's (formerly Ault Alliance, via subsidiary Sentinum) Dowagiac, Michigan facility — a former bitcoin-mining site being converted and expanded for AI/HPC hosting. In June 2026 the company outlined a 52 MW Michigan buildout with 20 MW contracted, and on Sept 1, 2026 it switched off all bitcoin miners at the site to prepare it for a master services agreement with a California-based neocloud: 20 MW over an initial 10-year term with two five-year extension options (more than $1.2B in revenue if fully extended), plus a customer option on a further 32 MW within two years (~$3B potential). To fund the buildout the company 'repurposed' its bitcoin treasury strategy in July 2026 and liquidated most of its holdings (from ~1,106 BTC in late July to ~215 BTC by Aug 30, 2026). The site is therefore in conversion rather than operating; the expansion has drawn neighbor concerns and an active lawsuit, and Hyperscale continues mining in Montana. In December 2026 subsidiary Alliance Cloud Services received the City of Dowagiac's building permit to complete the first 20 MW (a ~60,000 sq ft data hall), which it plans to energize in phases through Q2 2027. A Dec 31, 2026 company announcement says an existing neocloud customer completed its first installation of NVIDIA B300 servers at the site (headline only; size not confirmed).",
       "website": null,
       "sources": [
         "https://constructionreviewonline.com/hyperscale-data-targets-q2-2027-opening-for-20mw-michigan-ai-data-center/",
@@ -7536,16 +7540,18 @@
       "lng": -84.45772,
       "city": "Trenton",
       "state": "OH",
-      "status": "planned",
+      "status": "unknown",
       "capacity_mw": null,
       "area_sqft": 3960000,
       "operator_type": "hyperscaler",
       "purpose": "purpose_built",
       "workload": "general",
       "confidence": "low",
-      "summary": "Amazon is reported (Aug 2026) to be pursuing a ~$5B data center campus on a ~601-acre, largely undeveloped site in Madison and St. Clair townships just south of Trenton in Butler County, northwest of Cincinnati, along Wayne Madison and Hawkins roads near the Great Miami River — 18 buildings of ~220,000 sq ft each (~3.96M sq ft total), close to a Duke Energy substation and the 692 MW Madison gas plant. Complicated by a six-month county data center moratorium adopted in June 2026 at the request of six townships including Madison. Amazon has not publicly confirmed the plan. On Sept 1, 2026 the Ohio Supreme Court ordered the City of Trenton to let residents vote on a citizen charter amendment banning data centers (council had refused to certify the petition), and council then placed the ban on the Nov 3, 2026 ballot; the measure targets this campus, which is being negotiated with the city and has an unresolved annexation dispute, as well as a separate Prologis plan for a ~141-acre data center inside Trenton. On Nov 3, 2026 Trenton voters approved the ban with nearly 80% of the vote (it bars data centers of 25 MW or more inside city limits; Prologis says its project is unaffected and sued the city on Nov 12 — see the separate 'Project Mila' entry). Trenton has withdrawn its annexation petition for the ~600 acres, to which both Madison and St. Clair townships had objected, so the land remains in the townships; St. Clair Township is now moving to bar data centers as a primary land use — the county planning commission and township zoning commission have backed the amendment, which returns to the zoning commission and then goes to the trustees for a final vote — and the county moratorium covering Madison Township expires in December 2026 (Journal-News, WCPO, Nov 10–11, 2026). Status kept planned pending the township vote and any statement from Amazon. Coordinates are the Trenton centroid (approximate).",
+      "summary": "Amazon is reported (Aug 2026) to be pursuing a ~$5B data center campus on a ~601-acre, largely undeveloped site in Madison and St. Clair townships just south of Trenton in Butler County, northwest of Cincinnati, along Wayne Madison and Hawkins roads near the Great Miami River — 18 buildings of ~220,000 sq ft each (~3.96M sq ft total), close to a Duke Energy substation and the 692 MW Madison gas plant. Complicated by a six-month county data center moratorium adopted in June 2026 at the request of six townships including Madison. Amazon has not publicly confirmed the plan. On Sept 1, 2026 the Ohio Supreme Court ordered the City of Trenton to let residents vote on a citizen charter amendment banning data centers (council had refused to certify the petition), and council then placed the ban on the Nov 3, 2026 ballot; the measure targets this campus, which is being negotiated with the city and has an unresolved annexation dispute, as well as a separate Prologis plan for a ~141-acre data center inside Trenton. On Nov 3, 2026 Trenton voters approved the ban with nearly 80% of the vote (it bars data centers of 25 MW or more inside city limits; Prologis says its project is unaffected and sued the city on Nov 12 — see the separate 'Project Mila' entry). Trenton has withdrawn its annexation petition for the ~600 acres, to which both Madison and St. Clair townships had objected, so the land remains in the townships. On Dec 7, 2026 St. Clair Township trustees unanimously banned data centers, and local coverage says Amazon has ended the project tied to the annexation plan (Local 12, WCPO); on Dec 8 Butler County commissioners extended the moratorium covering Madison Township by another six months. Status is set to unknown because the project is reported as no longer moving forward. Coordinates are the Trenton centroid (approximate).",
       "website": null,
       "sources": [
+        "https://local12.com/news/local/township-bans-data-centers-amazon-ends-project-tied-annexation-plan-annex-st-clair-township-banning-voters-voting-electricty-tech-technology-generators-water-air-quality-cincinnati-ohio",
+        "https://www.wcpo.com/news/local-news/butler-county/st-clair-township/st-clair-township-trustees-vote-to-ban-data-centers",
         "https://www.journal-news.com/local/proposed-amazon-data-center-could-face-another-hurdle-as-township-moves-to-ban-the-developments/article_bb83bba2-9a91-563b-bb44-220dc9de2ad3.html",
         "https://www.wcpo.com/news/local-news/saint-clair-township-moves-to-block-data-centers-after-neighboring-trenton-voters-reject-large-scale-projects",
         "https://www.datacenterdynamics.com/en/news/amazon-plans-18-building-campus-outside-cincinnati-ohio/",
@@ -11583,14 +11589,16 @@
       "purpose": "speculative",
       "workload": "general",
       "confidence": "medium",
-      "summary": "Project Sail is a ~$17B, nine-building data center campus on roughly 800–830 acres of forested rural-conservation land in western Coweta County, southwest of Atlanta, developed by Prologis (which took the project over from Atlas Development in 2025); it would need about 900 MW. After a 2025 postponement amid public backlash, Coweta County commissioners approved the rezoning 3–2 in April 2026. Opponents have since pursued two tracks: nearly 20 residents sued the county and the developer to block it, and organizers gathered more than 14,000 signatures on a home-rule petition under the Georgia Constitution to reverse the approval and bar future data centers through zoning — the probate judge has 60 days to certify the signatures and, if certified, the county must call a special election within 90 days (WSB-TV put a possible vote around mid-January 2027). An OilPrice headline of Nov 27, 2026 says Georgia voters will decide the project's fate, but certification and an election date could not be confirmed in this run. Prologis says the petition does not change its commitment. Projected local tax revenue was revised from an erroneous $1B+/yr to about $100M/yr (AJC). The county also adopted a 180-day moratorium on new data center proposals. No tenant announced. capacity_mw is the reported power requirement, not confirmed IT load. Coordinates are the Welcome Sargent Road, Coweta County geocode (approximate — parcel not confirmed).",
+      "summary": "Project Sail is a ~$17B, nine-building data center campus on roughly 800–830 acres of forested rural-conservation land in western Coweta County, southwest of Atlanta, developed by Prologis (which took the project over from Atlas Development in 2025); it would need about 900 MW. After a 2025 postponement amid public backlash, Coweta County commissioners approved the rezoning 3–2 in April 2026. Opponents have since pursued two tracks: nearly 20 residents sued the county and the developer to block it, and organizers gathered more than 14,000 signatures on a home-rule petition under the Georgia Constitution to reverse the approval and bar future data centers through zoning — the county elections director certified 11,065 signatures (10,971 were needed) and in late November 2026 the probate judge ordered a special election for Jan 12, 2027 on repealing the rezoning and banning data centers countywide (WSB-TV, DeSmog, Atlanta News First, Nov 26–27); the residents' lawsuit was still pending. Prologis says the petition does not change its commitment. Projected local tax revenue was revised from an erroneous $1B+/yr to about $100M/yr (AJC). The county also adopted a 180-day moratorium on new data center proposals. No tenant announced. capacity_mw is the reported power requirement, not confirmed IT load. Coordinates are the Welcome Sargent Road, Coweta County geocode (approximate — parcel not confirmed).",
       "website": null,
       "sources": [
         "https://www.ajc.com/business/2026/04/coweta-votes-to-turn-this-800-acre-forest-into-17b-data-center-campus",
         "https://www.wsbtv.com/news/local/thousands-georgia-voters-push-first-of-its-kind-election-data-centers/GJ246S2AGZF2ZFLKFVVN7BFQ3A/",
         "https://www.wsbtv.com/news/local/residents-sue-county-government-developer-over-17b-data-center-construction/FJP7PCHLCNCYBGQ6HGGQJWABSE/",
         "https://www.fox5atlanta.com/news/coweta-county-approves-massive-project-sail-data-center",
-        "https://thecitizen.com/?p=251488"
+        "https://thecitizen.com/?p=251488",
+        "https://www.atlantanewsfirst.com/2026/11/26/coweta-county-voters-decide-jan-12-17-billion-data-center-project/",
+        "https://www.desmog.com/2026/11/27/georgia-county-to-hold-landmark-vote-on-overturning-data-center-mega-project/"
       ]
     },
     {
@@ -12373,6 +12381,78 @@
         "https://www.yahoo.com/news/articles/400m-data-center-expansion-planned-131421884.html",
         "https://theamericandeveloper.com/news/prime-lockhart-data-center-800m-four-shells-tdlr/",
         "https://www.datacenterdynamics.com/en/news/prime-data-centers-looking-to-build-13bn-data-center-near-austin-texas/"
+      ]
+    },
+    {
+      "id": "curated/news/donie-tx-nrg-jewett-541",
+      "name": "NRG / Jewett Data Solutions hyperscale data center site — former Jewett mine land, near Donie (Freestone County)",
+      "operator": "Undisclosed hyperscaler (NRG Energy affiliate Jewett Data Solutions is landowner)",
+      "lat": 31.47737,
+      "lng": -96.22308,
+      "city": "Donie",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": null,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "ai",
+      "confidence": "medium",
+      "summary": "NRG Energy announced on Dec 30, 2026 a power purchase agreement of about 15 years with an unnamed AI hyperscaler, under which it will build a $3.2 billion, 1.2 GW combined-cycle gas plant near Donie in Freestone County, Texas, to supply a data center. According to CoStar, citing state utility filings, NRG affiliate Jewett Data Solutions owns the data center property, part of a nearly 3,900-acre development spanning three counties, next to a 453-acre power site; county officials are due to consider a reinvestment zone in January 2027. The tracker Baxtel places the holding on former Jewett mine land in Freestone and Limestone counties. The 1.2 GW figure is generation, not data center load (one headline cites about 1 GW of load), so capacity_mw is left empty. Distinct from CyrusOne's Freestone Energy Center campus near Fairfield. Coordinates are the Donie geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.nrg.com/en/about/newsroom/2026/46251",
+        "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
+        "https://www.costar.com/article/35830437/nrg-strikes-major-power-deal-for-texas-data-center-campus",
+        "https://baxtel.com/data-center/nrg-jewett-data-center"
+      ]
+    },
+    {
+      "id": "curated/news/dugway-ut-cyrusone-542",
+      "name": "CyrusOne / US Army proposed data center — Dugway Proving Ground (Tooele County)",
+      "operator": "CyrusOne (conditionally selected developer)",
+      "lat": 40.2287,
+      "lng": -112.75325,
+      "city": "Dugway",
+      "state": "UT",
+      "status": "planned",
+      "capacity_mw": 1000,
+      "area_sqft": null,
+      "operator_type": "colocation",
+      "purpose": "speculative",
+      "workload": "ai",
+      "confidence": "low",
+      "summary": "The US Army conditionally selected KKR-backed CyrusOne in March 2026 for exclusive negotiations to build a hyperscale data center on roughly 1,200 acres at Dugway Proving Ground in Tooele County, Utah, under an enhanced use lease; initial operation is projected for fiscal 2029. In December 2026 CyrusOne said it was still going through the process, and Tooele County said no final agreement had been reached (Salt Lake Tribune, Dec 6). The Skull Valley Band of Goshute Indians opposes the project over groundwater. The Army said on Dec 30, 2026 it is optimistic about a 2027 groundbreaking on its first base data center, without naming a firm site or date (Military Times); Fort Bliss, a separate entry, is on the earlier schedule. The 1,000 MW figure is the reported project size, not confirmed IT load. Coordinates are the Dugway community geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.army.mil/article/291360",
+        "https://sltrib.com/news/2026/12/06/us-army-eyes-another-utah-base/",
+        "https://www.ksl.com/article/51617458/goshute-indian-tribe-voices-opposition-to-us-army-data-center-proposal-in-tooele-county",
+        "https://cleanview.co/data-centers/utah/cyrusone-dugway-proving-ground-565",
+        "https://www.militarytimes.com/industry/techwatch/2026/12/30/army-wants-to-break-ground-on-first-base-data-center-in-2027-top-installations-official-says/"
+      ]
+    },
+    {
+      "id": "curated/news/rome-ga-microsoft-huffaker-543",
+      "name": "Microsoft Rome campus (ATL80) — Huffaker Road, Floyd County",
+      "operator": "Microsoft",
+      "lat": 34.27926,
+      "lng": -85.2422,
+      "city": "Rome",
+      "state": "GA",
+      "status": "planned",
+      "capacity_mw": 422,
+      "area_sqft": 1659000,
+      "operator_type": "hyperscaler",
+      "purpose": "purpose_built",
+      "workload": "mixed",
+      "confidence": "medium",
+      "summary": "Microsoft filed a Development of Regional Impact application on Oct 20, 2026 for a three-building, ~1.66M sq ft data center campus on about 349 acres off Huffaker Road near Rome, in Floyd County, Georgia, on land it bought in 2023. The filing lists a 422 MW peak load to be served by Georgia Power, completion around 2032 and about 150 permanent jobs. Floyd County passed a short moratorium in June 2026 and in August limited data centers to heavy industrial zoning with power, water and broadband studies. Some trackers list the site as under construction, but the state filing describes a pending proposal, so status is planned. capacity_mw is the filed peak load, not confirmed IT load. Coordinates are the Huffaker Road geocode (approximate).",
+      "website": null,
+      "sources": [
+        "https://baxtel.com/news/microsoft-files-for-422mw-three-building-data-center-campus-in-rome-georgia",
+        "https://signaldata.org/ga/data-centers/projects/microsoft-rome/",
+        "https://datacenterdynamics.com/en/news/microsoft-files-for-data-center-campus-in-floyd-county-georgia"
       ]
     }
   ]
