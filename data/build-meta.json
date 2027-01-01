@@ -1,0 +1,29 @@
+{
+  "built_at": "2027-01-01T09:31:34-08:00",
+  "refreshed_date": "2027-01-01",
+  "total": 2482,
+  "from_osm": 1943,
+  "from_curated": 539,
+  "by_status": {
+    "planned": 442,
+    "operational": 1858,
+    "under_construction": 159,
+    "unknown": 23
+  },
+  "by_type": {
+    "unknown": 357,
+    "enterprise": 112,
+    "hyperscaler": 767,
+    "colocation": 1002,
+    "education": 27,
+    "government": 39,
+    "telecom": 110,
+    "crypto": 68
+  },
+  "total_capacity_mw": 172030.4,
+  "total_capacity_gw": 172.0,
+  "unclassified": 23,
+  "sha256": "1f47f5a2322a20eb58284d6e3947b807c6a2b2e4a4f7c717587dc078fe26e70c",
+  "bytes": 2569599,
+  "attribution": "\u00a9 OpenStreetMap contributors (ODbL) \u00b7 curated megacampus data from public announcements"
+}
