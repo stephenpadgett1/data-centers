@@ -63,6 +63,7 @@
     "lat": 38.87652,
     "lng": -104.88335
   },
+  "18701 roberts road, hockley, tx": null,
   "1911 logan ave, youngstown, oh": {
     "lat": 41.12679,
     "lng": -80.63865
@@ -91,6 +92,10 @@
   "2505 n sherman drive, indianapolis, in": {
     "lat": 39.8036,
     "lng": -86.10237
+  },
+  "25747 bauer hockley road, hockley, tx": {
+    "lat": 30.03632,
+    "lng": -95.8262
   },
   "2800 summit avenue, plano, tx": {
     "lat": 33.00918,
@@ -468,6 +473,10 @@
   "bastrop, tx": {
     "lat": 30.05411,
     "lng": -97.38878
+  },
+  "bauer hockley road, harris county, tx": {
+    "lat": 30.02816,
+    "lng": -95.84278
   },
   "beaver dam, wi": {
     "lat": 43.45777,
@@ -1089,6 +1098,10 @@
     "lat": 43.6648,
     "lng": -93.95105
   },
+  "farmington, dakota county, mn": {
+    "lat": 44.64024,
+    "lng": -93.14355
+  },
   "ferguson, st. louis county, mo": {
     "lat": 38.74471,
     "lng": -90.3039
@@ -1380,6 +1393,10 @@
   "hockett road, goochland county, va": {
     "lat": 37.63235,
     "lng": -77.68114
+  },
+  "hockley, harris county, tx": {
+    "lat": 30.02582,
+    "lng": -95.84521
   },
   "holmdel, nj": {
     "lat": 40.34511,

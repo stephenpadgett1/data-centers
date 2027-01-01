@@ -157,11 +157,12 @@
       "purpose": "multi_tenant",
       "workload": "general",
       "confidence": "medium",
-      "summary": "Digital Realty has applied to build a two-story, 497,000 sq ft data center across NE Wagon Drive from Liberty High School in Hillsboro, Oregon, just under 200 feet from the school (case DR26-0030). The application was filed on July 21, 2026, six days before the city adopted its data center moratorium, so the city says it must be reviewed under the earlier rules; the moratorium was extended by six months in November. The city issued public notice on Dec 16, 2026. No public hearing is scheduled, written comments are open until 5 p.m. on Dec 30, 2026, and the decision can be appealed to the Planning Commission. Digital Realty is also seeking an adjustment to the building height standard (Hillsboro Herald; Forest Grove News-Times, Dec 23). Capacity not found in the coverage. Coordinates are the NE Wagon Drive geocode.",
+      "summary": "Digital Realty has applied to build a two-story, 497,000 sq ft data center across NE Wagon Drive from Liberty High School in Hillsboro, Oregon, just under 200 feet from the school (case DR26-0030). The application was filed on July 21, 2026, six days before the city adopted its data center moratorium, so the city says it must be reviewed under the earlier rules; the moratorium was extended by six months in November. The city issued public notice on Dec 16, 2026. No public hearing is scheduled, written comments closed on Dec 30, 2026 (the Hillsboro School District filed a letter raising concerns on Dec 22), the city tentatively expects a written decision at the end of January 2027 (KATU), and the decision can be appealed to the Planning Commission. Digital Realty is also seeking an adjustment to the building height standard (Hillsboro Herald; Forest Grove News-Times, Dec 23). Capacity not found in the coverage. Coordinates are the NE Wagon Drive geocode.",
       "website": null,
       "sources": [
         "https://forestgrovenewstimes.com/2026/12/23/data-center-proposed-across-from-hillsboros-liberty-high-school-advances-amid-moratorium/",
         "https://hillsboroherald.com/data-center-proposed-across-from-liberty-high-you-have-until-december-30-to-speak-up/",
+        "https://katu.com/news/local/residents-have-until-wednesday-to-weigh-in-on-data-center-near-liberty-high-school-digital-realty-trust-hillsboro-wagon-data-center",
         "https://katu.com/news/local/new-data-center-in-hillsboro-could-be-200-feet-away-from-high-school-portland-oregon-tech-controversy-environment-politics-local-community"
       ]
     },
@@ -12453,6 +12454,54 @@
         "https://baxtel.com/news/microsoft-files-for-422mw-three-building-data-center-campus-in-rome-georgia",
         "https://signaldata.org/ga/data-centers/projects/microsoft-rome/",
         "https://datacenterdynamics.com/en/news/microsoft-files-for-data-center-campus-in-floyd-county-georgia"
+      ]
+    },
+    {
+      "id": "curated/news/hockley-tx-anchor-twin-sisters-544",
+      "name": "Anchor Twin Sisters data center campus (proposed) — Bauer Hockley Road, Hockley (Harris County)",
+      "operator": "Quality Infratech Intelligence (QII) / Anchor Twin Sisters (developer)",
+      "lat": 30.03632,
+      "lng": -95.8262,
+      "city": "Hockley",
+      "state": "TX",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 4500000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "medium",
+      "summary": "Texas licensing filings registered on Dec 24, 2026 describe an eight-building data center campus of about 4.5 million sq ft in Hockley, northwest of Houston, with estimated construction costs of roughly $688 million. The filings list addresses on Bauer Hockley Road, Hegar Road and Roberts Road, and a state environmental filing links owner Anchor Twin Sisters I, LLC to Quality Infratech Intelligence (QII). Secondary reports put the site at about 1,300 acres. No tenant or megawatt figure is given. An air permit application for on-site engines and gas turbines, filed Nov 19, 2026, is pending after an earlier request was withdrawn. Listed completion dates run from 2028 into 2029, but they are estimates and do not confirm that construction will go ahead. Coordinates are the geocode of 25747 Bauer Hockley Road, the Phase I address (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.click2houston.com/news/local/2026/12/29/christmas-eve-filings-reveal-plans-for-sprawling-data-center-development-in-hockley/",
+        "https://communityimpact.com/cypress/development/688m-data-center-proposed-for-north-houston-what-you-need-to-know/",
+        "https://constructionreviewonline.com/twin-sisters-data-center-hockley-files-687m-build/",
+        "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027008879"
+      ]
+    },
+    {
+      "id": "curated/news/farmington-mn-tract-545",
+      "name": "Tract data center park (proposed) — Farmington (Dakota County)",
+      "operator": "Tract (developer)",
+      "lat": 44.64024,
+      "lng": -93.14355,
+      "city": "Farmington",
+      "state": "MN",
+      "status": "planned",
+      "capacity_mw": null,
+      "area_sqft": 2500000,
+      "operator_type": "unknown",
+      "purpose": "speculative",
+      "workload": "general",
+      "confidence": "medium",
+      "summary": "Tract plans a data center park of up to 12 buildings and more than 2.5 million sq ft on about 340 acres in Farmington, Minnesota, reported as a $5 billion project. The city council approved the final plat and planned-unit development in late 2024, and a coalition of Farmington and Castle Rock Township residents sued the city on Nov 29, 2024 over its environmental review, water use and an annexation agreement. MPR News reported in December 2026 that the project appears likely to move forward after residents dropped the lawsuit. No end user was found in the coverage reviewed. Coordinates are the Farmington geocode, not the parcel (approximate).",
+      "website": null,
+      "sources": [
+        "https://www.mprnews.org/story/2026/12/17/monticello-poised-to-vote-on-massive-data-center",
+        "https://www.startribune.com/farmington-data-center-lawsuit-tract/601194541",
+        "https://www.datacenterdynamics.com/en/news/minnesotas-city-of-farmington-sued-over-tract-data-center-build/",
+        "https://www.govtech.com/artificial-intelligence/how-minnesotas-proposed-data-centers-picked-their-locations"
       ]
     }
   ]
